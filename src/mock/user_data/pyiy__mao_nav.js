@@ -467,7 +467,7 @@ export const mockData = {
       ]
     }
   ],
-  "title": "猫猫导航🐱",
+  "title": "away's Nav",
   "search": "bing",
   "icp": ""
 }
