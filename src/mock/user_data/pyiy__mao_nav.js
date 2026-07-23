@@ -54,6 +54,20 @@ export const mockData = {
           "url": "https://sublink1.away.nyc.mn/",
           "description": "格式互转/规则定制",
           "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn"
+        },
+        {
+          "id": "site-1784792103605",
+          "name": "深度研究",
+          "url": "https://research.away.nyc.mn/",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn"
+        },
+        {
+          "id": "site-1784792128776",
+          "name": "在线画图",
+          "url": "https://draw.away.nyc.mn/",
+          "description": "开放，不限制使用",
+          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn"
         }
       ]
     }
