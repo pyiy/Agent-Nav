@@ -26,6 +26,34 @@ export const mockData = {
           "url": "https://tz.step.qzz.io/",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io"
+        },
+        {
+          "id": "site-1784791977408",
+          "name": "在线笔记本",
+          "url": "https://note.step.qzz.io/",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/note.step.qzz.io"
+        },
+        {
+          "id": "site-1784792012943",
+          "name": "萌萌哒临时邮箱",
+          "url": "https://mail.step.qzz.io/zh-CN",
+          "description": "不开放",
+          "icon": "https://www.faviconextractor.com/favicon/mail.step.qzz.io"
+        },
+        {
+          "id": "site-1784792030891",
+          "name": "云邮箱",
+          "url": "https://mail.away.nyc.mn/inbox",
+          "description": "不开放",
+          "icon": "https://www.faviconextractor.com/favicon/mail.away.nyc.mn"
+        },
+        {
+          "id": "site-1784792072434",
+          "name": "Sublink Worker",
+          "url": "https://sublink1.away.nyc.mn/",
+          "description": "格式互转/规则定制",
+          "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn"
         }
       ]
     }
