@@ -19,6 +19,13 @@ export const mockData = {
           "url": "https://umami.hiing.net/",
           "description": "不开放",
           "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net"
+        },
+        {
+          "id": "site-1784791955305",
+          "name": "服务器探针",
+          "url": "https://tz.step.qzz.io/",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io"
         }
       ]
     }
