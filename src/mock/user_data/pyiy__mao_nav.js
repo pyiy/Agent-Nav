@@ -468,6 +468,6 @@ export const mockData = {
     }
   ],
   "title": "away's Nav",
-  "search": "bing",
+  "search": "duckduckgo",
   "icp": ""
 }
