@@ -1,6 +1,6 @@
 export const mockData = {
   "categories": [],
-  "title": "猫猫导航🐱",
+  "title": "away's Nav",
   "search": "duckduckgo",
   "icp": ""
 }
