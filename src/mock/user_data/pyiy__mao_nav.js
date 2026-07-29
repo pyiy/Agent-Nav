@@ -68,6 +68,13 @@ export const mockData = {
           "url": "https://draw.away.nyc.mn/",
           "description": "开放，不限制使用",
           "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn"
+        },
+        {
+          "id": "site-1785303472171",
+          "name": "4K壁纸",
+          "url": "https://wallpaper.step.qzz.io/",
+          "description": "",
+          "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io"
         }
       ]
     }
