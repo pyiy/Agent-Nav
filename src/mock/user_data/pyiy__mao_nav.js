@@ -79,7 +79,7 @@ export const mockData = {
       ]
     }
   ],
-  "title": "away's Nav",
+  "title": "away导航",
   "search": "duckduckgo",
   "icp": ""
 }
