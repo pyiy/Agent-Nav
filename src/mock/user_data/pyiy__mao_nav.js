@@ -75,6 +75,13 @@ export const mockData = {
           "url": "https://wallpaper.step.qzz.io/",
           "description": "",
           "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io"
+        },
+        {
+          "id": "site-1785728802288",
+          "name": "模拟黑洞",
+          "url": "https://blackhole.pull.eu.org/",
+          "description": "by Hy3",
+          "icon": ""
         }
       ]
     }
