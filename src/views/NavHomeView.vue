@@ -38,7 +38,7 @@
 
       <!-- 分类导航 -->
       <nav class="category-nav">
-        <h2 class="nav-title">分类导航</h2>
+        <h2 class="nav-title">Categories</h2>
                 <ul class="category-list">
           <li
             v-for="category in categories"
@@ -48,6 +48,7 @@
           >
             <span class="category-icon">{{ category.icon }}</span>
             <span class="category-name">{{ category.name }}</span>
+            <span class="category-count">{{ category.sites?.length || 0 }}</span>
           </li>
         </ul>
       </nav>
@@ -73,6 +74,10 @@
     <main class="main-content">
                   <!-- 顶部搜索栏 -->
       <header class="search-header">
+        <div class="mobile-brand">
+          <img src="/logo.png" alt="" class="mobile-brand-logo" />
+          <span>{{ title || 'away Nav' }}</span>
+        </div>
         <div class="search-container">
           <div class="search-engine-selector">
             <img :src="searchEngines[selectedEngine].icon" :alt="selectedEngine" class="engine-logo" />
@@ -151,8 +156,37 @@
 
                 <!-- 分类内容 -->
         <div v-else class="categories-container">
+          <section class="directory-hero" aria-labelledby="directory-title">
+            <p class="directory-eyebrow">{{ filteredSiteCount }} tools across {{ visibleCategoryCount }} categories</p>
+            <h2 id="directory-title">发现值得收藏的工具与网站。</h2>
+            <p class="directory-intro">按分类浏览你的数字工作台，快速找到下一件趁手的工具。</p>
+          </section>
+
+          <section class="directory-toolbar" aria-label="工具筛选">
+            <label class="directory-search">
+              <span aria-hidden="true">⌕</span>
+              <input v-model="directoryQuery" type="search" placeholder="Search tools..." />
+            </label>
+            <label class="directory-select">
+              <span>分类</span>
+              <select v-model="activeCategoryId">
+                <option value="all">全部分类</option>
+                <option v-for="category in categories" :key="category.id" :value="String(category.id)">{{ category.name }}</option>
+              </select>
+            </label>
+            <label class="directory-select">
+              <span>排序</span>
+              <select v-model="sortMode">
+                <option value="default">默认顺序</option>
+                <option value="name">名称 A-Z</option>
+                <option value="updated">最近更新</option>
+              </select>
+            </label>
+          </section>
+
+          <p v-if="!filteredSiteCount" class="directory-empty">没有找到匹配的工具。</p>
           <section
-            v-for="category in categories"
+            v-for="category in displayedCategories"
             :key="category.id"
             class="category-section"
             :id="`category-${category.id}`"
@@ -163,22 +197,46 @@
             </h2>
 
             <div class="sites-grid">
-              <a
-                v-for="site in category.sites"
-                :key="site.id"
-                :href="site.url"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="site-card"
-              >
-                <div class="site-icon">
-                  <img :src="site.icon" :alt="site.name" @error="handleImageError" />
+              <article v-for="site in category.sites" :key="site.id" class="site-card">
+                <div class="site-card-preview">
+                  <span class="preview-category">{{ category.icon }} {{ category.name }}</span>
+                  <strong>{{ getDomain(site.url) }}</strong>
                 </div>
-                <div class="site-info">
-                  <h3 class="site-name">{{ site.name }}</h3>
-                  <p class="site-description">{{ site.description }}</p>
-                </div>
-              </a>
+                <button
+                  type="button"
+                  class="site-detail-trigger"
+                  :aria-label="`查看 ${site.name} 的产品详情`"
+                  :data-product-key="getProductKey(category, site)"
+                  @click="openProductDetails(site, category)"
+                >
+                  <div class="site-icon" :style="getSharedElementStyle('product-icon', category, site)">
+                    <img :src="site.icon" :alt="site.name" @error="handleImageError" />
+                  </div>
+                  <div class="site-info">
+                    <h3 class="site-name" :style="getSharedElementStyle('product-title', category, site)">{{ site.name }}</h3>
+                    <p class="site-description">{{ site.description || '暂无产品介绍' }}</p>
+                  </div>
+                </button>
+
+                <footer class="site-card-footer">
+                  <a
+                    :href="site.url"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="product-home-link"
+                  >
+                    产品主页 <span aria-hidden="true">↗</span>
+                  </a>
+                  <p class="site-update" :class="`is-${getUpdateState(site)}`">
+                    <span>Last Update</span>
+                    <time v-if="getUpdateState(site) === 'ready'" :datetime="getUpdateInfo(site).pushedAt">
+                      {{ formatLastUpdate(getUpdateInfo(site).pushedAt) }}
+                    </time>
+                    <span v-else>{{ getLastUpdateLabel(site) }}</span>
+                  </p>
+                  <span class="site-domain">{{ getDomain(site.url) }}</span>
+                </footer>
+              </article>
             </div>
           </section>
 
@@ -192,12 +250,15 @@
         </a>
       </footer>
     </main>
+
   </div>
 </template>
 
 <script setup>
-import { ref, onMounted, onUnmounted } from 'vue'
+import { computed, ref, nextTick, onMounted, onUnmounted } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 import { useNavigation } from '@/apis/useNavigation.js'
+import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
 import { useThemeStore } from '@/stores/counter.js'
 // 导入搜索引擎logo图片
 import googleLogo from '@/assets/goolge.png'
@@ -209,14 +270,21 @@ import githubLogo from '@/assets/github.png'
 
 // 使用导航API
 const { categories, title, icpNumber, defaultSearchEngine, loading, error, fetchCategories } = useNavigation()
+const route = useRoute()
+const router = useRouter()
 
 // 使用主题store
 const themeStore = useThemeStore()
 
 // 响应式数据
 const searchQuery = ref('') // 搜索查询
+const directoryQuery = ref('')
+const activeCategoryId = ref('all')
+const sortMode = ref('default')
 const selectedEngine = ref('bing') // 选中的搜索引擎，初始值会在组件挂载后更新
 const showMobileMenu = ref(false) // 移动端菜单显示状态
+const repositoryUpdates = ref({})
+let repositoryUpdateTimer = null
 
 // 锁定功能相关
 const isLocked = ref(false) // 是否启用锁定功能
@@ -247,6 +315,164 @@ const searchEngines = {
     icon: duckLogo,
     placeholder: 'DuckDuckGo (点logo切换搜索引擎)'
   }
+}
+
+const getDomain = (url) => {
+  if (!url) return '未设置主页'
+
+  try {
+    return new URL(url).hostname.replace(/^www\./, '')
+  } catch {
+    return url.replace(/^https?:\/\//, '').split('/')[0]
+  }
+}
+
+const displayedCategories = computed(() => {
+  const query = directoryQuery.value.trim().toLowerCase()
+  const categoryId = String(activeCategoryId.value)
+
+  return categories.value
+    .filter((category) => categoryId === 'all' || String(category.id) === categoryId)
+    .map((category) => {
+      const sites = (category.sites || [])
+        .filter((site) => {
+          if (!query) return true
+          return [site.name, site.description, site.url, site.githubRepo]
+            .filter(Boolean)
+            .some((value) => String(value).toLowerCase().includes(query))
+        })
+        .slice()
+
+      if (sortMode.value === 'name') {
+        sites.sort((a, b) => String(a.name).localeCompare(String(b.name), 'zh-CN'))
+      } else if (sortMode.value === 'updated') {
+        sites.sort((a, b) => {
+          const aInfo = getUpdateInfo(a)
+          const bInfo = getUpdateInfo(b)
+          return new Date(bInfo.pushedAt || 0).getTime() - new Date(aInfo.pushedAt || 0).getTime()
+        })
+      }
+
+      return { ...category, sites }
+    })
+    .filter((category) => category.sites.length)
+})
+
+const filteredSiteCount = computed(() => displayedCategories.value.reduce((total, category) => total + category.sites.length, 0))
+const visibleCategoryCount = computed(() => displayedCategories.value.length)
+
+const getRepositoryForSite = (site) => normalizeGitHubRepository(site.githubRepo || site.github || site.url)
+
+const getUpdateInfo = (site) => repositoryUpdates.value[site.id] || { state: getRepositoryForSite(site) ? 'loading' : 'unavailable' }
+
+const getUpdateState = (site) => getUpdateInfo(site).state
+
+const getLastUpdateLabel = (site) => {
+  const updateInfo = getUpdateInfo(site)
+
+  if (updateInfo.state === 'loading') return '读取中'
+  if (updateInfo.state === 'error') return '暂时无法获取'
+  return '未关联 GitHub'
+}
+
+const formatLastUpdate = (value) => {
+  if (!value) return '暂无记录'
+
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return '暂无记录'
+
+  return new Intl.DateTimeFormat('zh-CN', {
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(date)
+}
+
+const loadRepositoryUpdates = async () => {
+  const sitesByRepository = new Map()
+
+  categories.value.forEach((category) => {
+    category.sites?.forEach((site) => {
+      const repository = getRepositoryForSite(site)
+      if (!repository) return
+
+      const sites = sitesByRepository.get(repository) || []
+      sites.push(site)
+      sitesByRepository.set(repository, sites)
+      repositoryUpdates.value[site.id] = { state: 'loading' }
+    })
+  })
+
+  await Promise.all([...sitesByRepository.entries()].map(async ([repository, sites]) => {
+    try {
+      const update = await fetchRepositoryUpdate(repository)
+      sites.forEach((site) => {
+        repositoryUpdates.value[site.id] = { state: 'ready', ...update }
+      })
+    } catch (error) {
+      sites.forEach((site) => {
+        repositoryUpdates.value[site.id] = { state: 'error', error: error.message }
+      })
+    }
+  }))
+}
+
+const getProductKey = (category, site) => `${category.id}:${site.id}`
+
+const createSharedElementName = (part, category, site) => {
+  const productKey = getProductKey(category, site).replace(/[^A-Za-z0-9_-]/g, '-')
+  return `${part}-${productKey}`
+}
+
+const getSharedElementStyle = (part, category, site) => ({
+  '--shared-element-transition-name': createSharedElementName(part, category, site),
+})
+
+const restoreProductPosition = async () => {
+  const restoreData = sessionStorage.getItem('product-detail-return')
+  if (!restoreData) return
+
+  sessionStorage.removeItem('product-detail-return')
+
+  try {
+    const { categoryId, siteId, scrollTop } = JSON.parse(restoreData)
+    const productKey = `${categoryId}:${siteId}`
+    const contentArea = document.querySelector('.content-area')
+    const trigger = document.querySelector(`[data-product-key="${productKey}"]`)
+
+    if (contentArea && Number.isFinite(scrollTop)) contentArea.scrollTop = scrollTop
+    trigger?.focus({ preventScroll: true })
+  } catch {
+    // Ignore stale values left by a previous browser session.
+  }
+}
+
+const openProductDetails = async (site, category) => {
+  const contentArea = document.querySelector('.content-area')
+  sessionStorage.setItem('product-detail-return', JSON.stringify({
+    categoryId: category.id,
+    siteId: site.id,
+    scrollTop: contentArea?.scrollTop ?? 0,
+  }))
+
+  const navigateToDetail = async () => {
+    await router.push({
+      name: 'product-detail',
+      params: {
+        categoryId: category.id,
+        siteId: site.id,
+      },
+    })
+    await nextTick()
+  }
+
+  if (typeof document.startViewTransition === 'function') {
+    const transition = document.startViewTransition(navigateToDetail)
+    transition.finished.catch(() => {})
+    return
+  }
+
+  await navigateToDetail()
 }
 
 // 自定义固定时间滚动函数
@@ -402,12 +628,32 @@ onMounted(async () => {
   await fetchCategories()
   // 设置默认搜索引擎
   selectedEngine.value = defaultSearchEngine.value
+  await nextTick()
+  await restoreProductPosition()
+
+  const refreshRepositoryUpdates = () => {
+    repositoryUpdateTimer = null
+    loadRepositoryUpdates()
+  }
+
+  if (typeof window.requestIdleCallback === 'function') {
+    repositoryUpdateTimer = window.requestIdleCallback(refreshRepositoryUpdates, { timeout: 1200 })
+  } else {
+    repositoryUpdateTimer = window.setTimeout(refreshRepositoryUpdates, 0)
+  }
 })
 
-// 组件卸载时清理样式
 onUnmounted(() => {
-  // 确保卸载时恢复body滚动
-  document.body.style.overflow = ''
+  if (repositoryUpdateTimer !== null) {
+    if (typeof window.cancelIdleCallback === 'function' && typeof repositoryUpdateTimer === 'number') {
+      window.cancelIdleCallback(repositoryUpdateTimer)
+    } else {
+      window.clearTimeout(repositoryUpdateTimer)
+    }
+    repositoryUpdateTimer = null
+  }
+
+  if (route.name !== 'product-detail') sessionStorage.removeItem('product-detail-return')
 })
 </script>
 
@@ -948,38 +1194,40 @@ onUnmounted(() => {
 }
 
 .site-card {
-  display: flex;
-  align-items: center;
   background: white;
-  border-radius: 12px;
-  padding: 20px;
-  text-decoration: none;
+  border: 1px solid #e1e7ed;
+  border-radius: 8px;
   color: inherit;
-  transition: all 0.3s ease;
-  border: 1px solid #e9ecef;
-  position: relative;
   overflow: hidden;
 }
 
-.site-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: linear-gradient(135deg, rgba(52, 152, 219, 0.1), rgba(155, 89, 182, 0.1));
-  opacity: 0;
-  transition: opacity 0.3s ease;
+.site-detail-trigger {
+  width: 100%;
+  min-height: 104px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 160ms ease, transform 160ms ease;
 }
 
-.site-card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+.site-detail-trigger:hover {
+  background: #f6f9fc;
 }
 
-.site-card:hover::before {
-  opacity: 1;
+.site-detail-trigger:active {
+  transform: scale(0.96);
+}
+
+.site-detail-trigger:focus-visible,
+.product-home-link:focus-visible {
+  outline: 2px solid #1d66d1;
+  outline-offset: -2px;
 }
 
 .site-icon {
@@ -987,15 +1235,14 @@ onUnmounted(() => {
   height: 48px;
   min-width: 48px;
   flex-shrink: 0;
-  margin-right: 16px;
+  margin: 0;
   border-radius: 8px;
   overflow: hidden;
   background: #f8f9fa;
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
-  z-index: 1;
+  view-transition-name: var(--shared-element-transition-name, none);
 }
 
 .site-icon img {
@@ -1008,8 +1255,6 @@ onUnmounted(() => {
   flex: 1;
   min-width: 0;
   overflow: hidden;
-  position: relative;
-  z-index: 1;
 }
 
 .site-name {
@@ -1017,6 +1262,7 @@ onUnmounted(() => {
   font-weight: 600;
   margin: 0 0 5px 0;
   color: #2c3e50;
+  view-transition-name: var(--shared-element-transition-name, none);
 }
 
 .site-description {
@@ -1024,9 +1270,55 @@ onUnmounted(() => {
   color: #7f8c8d;
   margin: 0;
   line-height: 1.4;
-  white-space: nowrap;
+  display: -webkit-box;
   overflow: hidden;
-  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.site-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  border-top: 1px solid #e8edf2;
+}
+
+.product-home-link {
+  color: #1d66d1;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.product-home-link:hover {
+  text-decoration: underline;
+}
+
+.site-update {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 4px;
+  margin: 0;
+  color: #66727f;
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: right;
+}
+
+.site-update time {
+  color: #283644;
+  font-variant-numeric: tabular-nums;
+}
+
+.site-update.is-loading {
+  color: #66727f;
+}
+
+.site-update.is-error {
+  color: #a34b16;
 }
 
 /* 备案信息 */
@@ -1103,14 +1395,19 @@ onUnmounted(() => {
   }
 
   .site-card {
-    padding: 12px;
+    padding: 0;
+  }
+
+  .site-detail-trigger {
+    min-height: 0;
     flex-direction: column;
+    gap: 8px;
+    padding: 12px;
     text-align: center;
   }
 
   .site-card .site-icon {
-    margin-right: 0;
-    margin-bottom: 8px;
+    margin: 0;
   }
 
   .site-card .site-name {
@@ -1119,6 +1416,18 @@ onUnmounted(() => {
 
   .site-card .site-description {
     font-size: 12px;
+  }
+
+  .site-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 12px;
+  }
+
+  .site-update {
+    justify-content: flex-start;
+    text-align: left;
   }
 
   .category-title {
@@ -1235,12 +1544,8 @@ onUnmounted(() => {
   color: #e2e8f0;
 }
 
-.dark .site-card:hover {
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
-}
-
-.dark .site-card::before {
-  background: linear-gradient(135deg, rgba(59, 130, 246, 0.15), rgba(139, 92, 246, 0.15));
+.dark .site-detail-trigger:hover {
+  background: #465468;
 }
 
 .dark .site-name {
@@ -1253,6 +1558,22 @@ onUnmounted(() => {
 
 .dark .site-icon {
   background: #4b5563;
+}
+
+.dark .site-card-footer {
+  border-color: #4b5563;
+}
+
+.dark .site-update {
+  color: #b5c0ce;
+}
+
+.dark .site-update time {
+  color: #eef4fa;
+}
+
+.dark .product-home-link {
+  color: #8bbcff;
 }
 
 .dark .category-title {
@@ -1342,5 +1663,530 @@ onUnmounted(() => {
 
 .dark .unlock-btn:hover:not(:disabled) {
   box-shadow: 0 10px 30px rgba(59, 130, 246, 0.4);
+}
+
+/* VibeIndex-inspired directory treatment */
+.nav-home {
+  background: #f7f8fa;
+  color: #20242a;
+}
+
+.sidebar {
+  width: 248px;
+  background: #ffffff;
+  color: #20242a;
+  border-right: 1px solid #e5e7eb;
+  box-shadow: none;
+}
+
+.logo-section {
+  padding: 22px 20px;
+  border-bottom-color: #eef0f2;
+}
+
+.logo {
+  width: 40px;
+  height: 40px;
+  margin-right: 12px;
+  border-radius: 10px;
+}
+
+.site-title {
+  color: #17191c;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.category-nav {
+  height: calc(100vh - 138px);
+  padding: 24px 12px;
+}
+
+.nav-title {
+  margin: 0 12px 12px;
+  color: #8a9098;
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.category-item {
+  gap: 8px;
+  margin: 2px 0;
+  padding: 9px 12px;
+  border-radius: 6px;
+  color: #5f6670;
+}
+
+.category-item:hover {
+  background: #f0f2f4;
+  box-shadow: none;
+  color: #17191c;
+}
+
+.category-item .category-icon {
+  margin-right: 2px;
+  font-size: 16px;
+}
+
+.category-item .category-name {
+  flex: 1;
+  font-size: 13px;
+}
+
+.category-count {
+  color: #a0a6ae;
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.sidebar-footer {
+  padding: 16px 20px;
+  border-top-color: #eef0f2;
+}
+
+.github-link {
+  color: #757c85;
+  padding: 8px 0;
+}
+
+.github-link:hover {
+  background: transparent;
+  color: #17191c;
+  transform: none;
+}
+
+.main-content {
+  background: #f7f8fa;
+}
+
+.search-header {
+  min-height: 68px;
+  padding: 14px clamp(20px, 4vw, 52px);
+  border-bottom: 1px solid #e5e7eb;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: none;
+}
+
+.search-container {
+  max-width: 560px;
+  border: 1px solid #e0e3e7;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.search-input {
+  background: #ffffff;
+  color: #20242a;
+}
+
+.theme-toggle-btn {
+  margin-right: 0;
+  color: #626a74;
+}
+
+.theme-toggle-btn:hover {
+  background: #f0f2f4;
+  transform: none;
+}
+
+.mobile-brand {
+  display: none;
+  align-items: center;
+  gap: 8px;
+  color: #17191c;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.mobile-brand-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+}
+
+.content-area {
+  padding: 0 clamp(20px, 4vw, 52px) 120px;
+}
+
+.categories-container {
+  max-width: 1280px;
+}
+
+.directory-hero {
+  padding: 64px 0 34px;
+}
+
+.directory-eyebrow {
+  margin: 0 0 14px;
+  color: #7a828c;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.directory-hero h2 {
+  max-width: 720px;
+  margin: 0;
+  color: #17191c;
+  font-size: clamp(30px, 4vw, 52px);
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.08;
+}
+
+.directory-intro {
+  max-width: 620px;
+  margin: 16px 0 0;
+  color: #69717b;
+  font-size: 16px;
+}
+
+.directory-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 0 0 34px;
+  border-bottom: 1px solid #e3e6ea;
+}
+
+.directory-search {
+  display: flex;
+  align-items: center;
+  flex: 1 1 280px;
+  min-height: 42px;
+  gap: 8px;
+  padding: 0 13px;
+  border: 1px solid #dfe3e7;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #8c939c;
+}
+
+.directory-search input {
+  width: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #20242a;
+  font: inherit;
+  font-size: 14px;
+}
+
+.directory-select {
+  display: flex;
+  align-items: center;
+  min-height: 42px;
+  gap: 8px;
+  padding: 0 10px 0 13px;
+  border: 1px solid #dfe3e7;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #7a828c;
+  font-size: 12px;
+}
+
+.directory-select select {
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #343a40;
+  font: inherit;
+  font-size: 13px;
+}
+
+.directory-empty {
+  padding: 56px 0;
+  color: #7a828c;
+  text-align: center;
+}
+
+.category-section {
+  margin-bottom: 56px;
+}
+
+.category-title {
+  margin: 0 0 18px;
+  color: #20242a;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.category-title .category-icon {
+  margin-right: 8px;
+  font-size: 20px;
+}
+
+.category-title .category-name {
+  margin-left: 0;
+  font-size: 20px;
+}
+
+.sites-grid {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.site-card {
+  border: 1px solid #e1e5e9;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 1px 1px rgba(24, 31, 38, 0.02);
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.site-card:hover {
+  border-color: #cbd1d8;
+  box-shadow: 0 10px 26px rgba(24, 31, 38, 0.07);
+  transform: translateY(-2px);
+}
+
+.site-card-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 74px;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #edf0f2;
+  background: #f5f7f8;
+  color: #7a828c;
+}
+
+.site-card-preview .preview-category {
+  overflow: hidden;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.site-card-preview strong {
+  color: #9aa1a9;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.site-detail-trigger {
+  min-height: 138px;
+  align-items: flex-start;
+  gap: 13px;
+  padding: 17px 16px 15px;
+}
+
+.site-detail-trigger:hover {
+  background: #fbfcfc;
+}
+
+.site-icon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border: 1px solid #e3e7eb;
+  border-radius: 9px;
+  background: #ffffff;
+}
+
+.site-icon img {
+  width: 28px;
+  height: 28px;
+}
+
+.site-name {
+  margin-bottom: 6px;
+  color: #20242a;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.site-description {
+  color: #737b85;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.site-card-footer {
+  min-height: 48px;
+  padding: 11px 16px;
+  border-top-color: #edf0f2;
+}
+
+.product-home-link {
+  color: #3d6fbd;
+  font-size: 12px;
+}
+
+.site-update {
+  color: #8a929b;
+  font-size: 11px;
+}
+
+.site-update time {
+  color: #59616a;
+}
+
+.site-domain {
+  display: none;
+}
+
+.icp-footer {
+  background: transparent;
+  border-top-color: #e5e7eb;
+}
+
+.dark .nav-home,
+.dark .main-content {
+  background: #111315;
+}
+
+.dark .sidebar,
+.dark .search-header {
+  border-color: #292d32;
+  background: #181b1f;
+}
+
+.dark .site-title,
+.dark .directory-hero h2,
+.dark .category-title,
+.dark .site-name,
+.dark .mobile-brand {
+  color: #f1f3f5;
+}
+
+.dark .category-item,
+.dark .directory-intro,
+.dark .site-description {
+  color: #aab2bb;
+}
+
+.dark .category-item:hover,
+.dark .site-detail-trigger:hover {
+  background: #20252a;
+}
+
+.dark .site-card,
+.dark .directory-search,
+.dark .directory-select {
+  border-color: #30363d;
+  background: #1b1f23;
+}
+
+.dark .site-card-preview {
+  border-color: #30363d;
+  background: #20252a;
+}
+
+.dark .site-card-footer {
+  border-color: #30363d;
+}
+
+.dark .directory-search input,
+.dark .directory-select select {
+  color: #eef1f4;
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .mobile-brand {
+    display: inline-flex;
+  }
+
+  .search-header {
+    gap: 10px;
+    padding: 12px 15px;
+  }
+
+  .search-container {
+    min-width: 0;
+  }
+
+  .content-area {
+    padding: 0 15px 90px;
+  }
+
+  .directory-hero {
+    padding: 42px 0 26px;
+  }
+
+  .directory-hero h2 {
+    font-size: 32px;
+  }
+
+  .directory-toolbar {
+    align-items: stretch;
+    padding-bottom: 24px;
+  }
+
+  .directory-search {
+    flex-basis: 100%;
+  }
+
+  .directory-select {
+    flex: 1;
+    justify-content: space-between;
+  }
+
+  .sites-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .site-card-preview {
+    min-height: 58px;
+    padding: 11px 12px;
+  }
+
+  .site-card-preview strong {
+    display: none;
+  }
+
+  .site-detail-trigger {
+    min-height: 164px;
+    flex-direction: column;
+    gap: 10px;
+    padding: 13px 12px;
+  }
+
+  .site-name {
+    font-size: 14px;
+  }
+
+  .site-description {
+    font-size: 12px;
+  }
+
+  .site-card-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px 12px;
+  }
+
+  .site-update {
+    justify-content: flex-start;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-header {
+    flex-wrap: wrap;
+    row-gap: 10px;
+  }
+
+  .mobile-brand {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .search-container {
+    order: 5;
+    flex: 1 0 100%;
+    width: 100%;
+    max-width: none;
+  }
 }
 </style>

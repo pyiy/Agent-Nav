@@ -144,6 +144,18 @@
           </div>
 
           <div class="form-group">
+            <label for="github-repository">GitHub 仓库:</label>
+            <input
+              id="github-repository"
+              v-model="formData.githubRepo"
+              type="text"
+              placeholder="owner/repository 或 GitHub 仓库链接"
+              class="form-input"
+            >
+            <p class="field-hint">关联后，首页会显示该仓库的 Last Update 日期。</p>
+          </div>
+
+          <div class="form-group">
             <label>站点描述:</label>
             <textarea
               v-model="formData.description"
@@ -185,6 +197,7 @@
 <script setup>
 import { ref, computed, watch } from 'vue'
 import { useGitHubAPI } from '../../apis/useGitHubAPI.js'
+import { normalizeGitHubRepository } from '../../apis/useRepositoryUpdates.js'
 import draggable from 'vuedraggable'
 
 const props = defineProps({
@@ -228,6 +241,7 @@ const iconError = ref(false)
 const formData = ref({
   name: '',
   url: '',
+  githubRepo: '',
   description: '',
   icon: '',
   categoryId: ''
@@ -328,6 +342,7 @@ const editSite = (site) => {
   formData.value = {
     name: site.name,
     url: site.url,
+    githubRepo: site.githubRepo || site.github || '',
     description: site.description,
     icon: site.icon,
     categoryId: site.categoryId
@@ -364,7 +379,8 @@ const updateSitesOrder = (newSites) => {
     name: site.name,
     url: site.url,
     description: site.description,
-    icon: site.icon
+    icon: site.icon,
+    ...(site.githubRepo ? { githubRepo: site.githubRepo } : {})
   }))
 
   syncToParent()
@@ -748,6 +764,12 @@ const saveSite = () => {
     category.sites = []
   }
 
+  const githubRepo = normalizeGitHubRepository(formData.value.githubRepo)
+  if (formData.value.githubRepo.trim() && !githubRepo) {
+    alert('GitHub 仓库格式应为 owner/repository 或完整 GitHub 仓库链接')
+    return
+  }
+
   if (editingSite.value) {
     // 更新现有站点
     const originalCategory = localCategories.value.find(cat =>
@@ -759,7 +781,8 @@ const saveSite = () => {
       name: formData.value.name,
       url: formData.value.url,
       description: formData.value.description,
-      icon: formData.value.icon
+      icon: formData.value.icon,
+      ...(githubRepo ? { githubRepo } : {})
     }
 
     // 检查是否更改了分类
@@ -783,7 +806,8 @@ const saveSite = () => {
       name: formData.value.name,
       url: formData.value.url,
       description: formData.value.description,
-      icon: formData.value.icon
+      icon: formData.value.icon,
+      ...(githubRepo ? { githubRepo } : {})
     }
     category.sites.push(newSite)
   }
@@ -800,6 +824,7 @@ const openAddModal = () => {
   formData.value = {
     name: '',
     url: '',
+    githubRepo: '',
     description: '',
     icon: '',
     categoryId: defaultCategoryId
@@ -814,6 +839,7 @@ const closeModal = () => {
   formData.value = {
     name: '',
     url: '',
+    githubRepo: '',
     description: '',
     icon: '',
     categoryId: ''
@@ -1258,6 +1284,13 @@ watch(selectedCategoryId, () => {
   margin-bottom: 8px;
   color: #555;
   font-weight: 500;
+}
+
+.field-hint {
+  margin: 6px 0 0;
+  color: #6b7280;
+  font-size: 13px;
+  line-height: 1.5;
 }
 
 .form-input, .form-textarea {

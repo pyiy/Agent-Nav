@@ -221,10 +221,10 @@ mao_nav/
 │   ├── assets/         # 静态资源（图片、样式等）
 │   ├── components/     # Vue 组件
 │   ├── mock/
-│   │   ├── mock_data.js       # 上游默认数据模板
-│   │   ├── navigation_data.js # 优先加载用户数据的入口
-│   │   ├── user_data.js       # 静态版用户数据（用户自行创建）
-│   │   └── user_data/          # 完整版数据目录（后台首次保存后生成）
+│   │   ├── mock_data.js       # 保留的上游模板（当前站点不读取）
+│   │   ├── navigation_data.js # 固定读取 pyiy__mao_nav.js
+│   │   └── user_data/          # 当前站点数据目录
+│   │       └── pyiy__mao_nav.js
 │   ├── router/         # 路由配置
 │   ├── stores/         # Pinia 状态管理
 │   ├── views/          # 页面组件
@@ -257,14 +257,14 @@ mao_nav/
 
 **方式1：使用管理员界面（推荐）**
 
-部署完整版后访问 `/admin`。第一次点击“保存到 GitHub”会自动创建 `src/mock/user_data/<GitHub账号>__<仓库名>.js`，后续所有导航配置都保存在这个专属文件中。
+部署后访问 `/admin`。当前站点以 `src/mock/user_data/pyiy__mao_nav.js` 为唯一数据源；后台保存也会直接更新这个文件。
 
 **方式2：直接编辑文件**
 
-先复制默认模板，再编辑 `src/mock/user_data.js`：
+如需手动维护，可直接编辑 `src/mock/user_data/pyiy__mao_nav.js`：
 
 ```bash
-cp src/mock/mock_data.js src/mock/user_data.js
+编辑 src/mock/user_data/pyiy__mao_nav.js
 ```
 
 文件内容格式如下：
@@ -283,7 +283,8 @@ export const mockData = {
           name: "示例网站",
           url: "https://example.com",
           description: "网站描述",
-          icon: "https://example.com/favicon.ico"
+          icon: "https://example.com/favicon.ico",
+          githubRepo: "owner/repository"
         }
       ]
     }
@@ -293,6 +294,8 @@ export const mockData = {
   icp: "京ICP备12345678号-1"
 }
 ```
+
+`githubRepo` 是可选字段，可填写 `owner/repository` 或完整 GitHub 仓库链接。配置后，首页会读取该仓库的最新推送日期并显示为 `Last Update`；不填写时会显示“未关联 GitHub”。
 
 `icp` 留空时不显示备案信息；填写后会默认显示在页面底部，并链接到工信部备案管理系统。也可以进入 `/admin` → **系统设置** 在线修改或清空备案号。
 

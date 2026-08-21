@@ -1,5 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import NavHomeView from '../views/NavHomeView.vue'
+import ProductDetailView from '../views/ProductDetailView.vue'
 import TestView from '../views/TestView.vue'
 
 const router = createRouter({
@@ -9,6 +10,14 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: NavHomeView,
+    },
+    {
+      path: '/product/:categoryId/:siteId',
+      name: 'product-detail',
+      component: ProductDetailView,
+      meta: {
+        title: '产品详情 - 猫猫导航'
+      }
     },
     {
       path: '/admin',
@@ -28,6 +37,9 @@ const router = createRouter({
       }
     },
   ],
+  scrollBehavior() {
+    return { top: 0 }
+  },
 })
 
 // 路由前置守卫

@@ -12,31 +12,18 @@ export function clearAuthToken() {
 }
 
 // Repo config from frontend env vars (not sensitive)
-const STATIC_USER_DATA_PATH = 'src/mock/user_data.js'
-const USER_DATA_DIRECTORY = 'src/mock/user_data'
-const DEFAULT_DATA_PATH = 'src/mock/mock_data.js'
-
-function normalizePathSegment(value) {
-  return value.trim().toLowerCase().replace(/[^a-z0-9._-]/g, '-')
-}
+const CANONICAL_USER_DATA_PATH = 'src/mock/user_data/pyiy__mao_nav.js'
 
 function getRepoConfig() {
   return {
-    owner: import.meta.env.VITE_GITHUB_OWNER || '',
-    repo: import.meta.env.VITE_GITHUB_REPO || '',
+    owner: import.meta.env.VITE_GITHUB_OWNER || 'pyiy',
+    repo: import.meta.env.VITE_GITHUB_REPO || 'mao_nav',
     branch: import.meta.env.VITE_GITHUB_BRANCH || 'master',
   }
 }
 
 function getUserDataPath() {
-  const { owner, repo } = getRepoConfig()
-  const normalizedOwner = normalizePathSegment(owner)
-  const normalizedRepo = normalizePathSegment(repo)
-
-  if (!normalizedOwner || !normalizedRepo) {
-    throw new Error('VITE_GITHUB_OWNER 或 VITE_GITHUB_REPO 未配置，无法定位个人导航文件')
-  }
-  return `${USER_DATA_DIRECTORY}/${normalizedOwner}__${normalizedRepo}.js`
+  return CANONICAL_USER_DATA_PATH
 }
 
 // Call the server-side proxy (works on both CF Pages and Vercel)
@@ -104,25 +91,19 @@ export function useGitHubAPI() {
     return JSON.parse(exportMatch[1])
   }
 
-  // 优先读取仓库专属数据；再回退到静态版用户文件和旧 Fork 的原数据文件。
+  // 只读取当前站点的唯一数据文件，不再回退到默认数据。
   const loadCategoriesFromGitHub = async () => {
     const userDataPath = getUserDataPath()
-    const scopedUserFile = await getFileContent(userDataPath, false, true)
-    const staticUserFile = scopedUserFile.exists === false
-      ? await getFileContent(STATIC_USER_DATA_PATH, false, true)
-      : { exists: false }
-    const file = scopedUserFile.exists !== false
-      ? scopedUserFile
-      : staticUserFile.exists !== false
-        ? staticUserFile
-        : await getFileContent(DEFAULT_DATA_PATH)
+    const file = await getFileContent(userDataPath, false, true)
+    if (file.exists === false) {
+      throw new Error(`GitHub 中不存在唯一导航数据文件: ${userDataPath}`)
+    }
     const data = parseDataFile(file)
-    const dataSource = file === scopedUserFile ? 'scoped-user' : file === staticUserFile ? 'static-user' : 'default'
 
     return {
       ...data,
-      _fileSha: dataSource === 'default' ? null : file.sha,
-      _dataSource: dataSource,
+      _fileSha: file.sha,
+      _dataSource: 'pyiy__mao_nav',
     }
   }
 
