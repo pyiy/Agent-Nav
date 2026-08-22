@@ -166,6 +166,18 @@
           </div>
 
           <div class="form-group">
+            <label for="site-features">主要特性:</label>
+            <textarea
+              id="site-features"
+              v-model="formData.features"
+              placeholder="每行填写一项主要特性"
+              class="form-textarea"
+              rows="4"
+            ></textarea>
+            <p class="field-hint">每行一项，将显示在产品详情页中。</p>
+          </div>
+
+          <div class="form-group">
             <label>站点图标:</label>
             <div class="icon-input-group">
               <input
@@ -243,6 +255,7 @@ const formData = ref({
   url: '',
   githubRepo: '',
   description: '',
+  features: '',
   icon: '',
   categoryId: ''
 })
@@ -344,6 +357,7 @@ const editSite = (site) => {
     url: site.url,
     githubRepo: site.githubRepo || site.github || '',
     description: site.description,
+    features: (site.features || []).join('\n'),
     icon: site.icon,
     categoryId: site.categoryId
   }
@@ -379,6 +393,7 @@ const updateSitesOrder = (newSites) => {
     name: site.name,
     url: site.url,
     description: site.description,
+    ...(site.features?.length ? { features: site.features } : {}),
     icon: site.icon,
     ...(site.githubRepo ? { githubRepo: site.githubRepo } : {})
   }))
@@ -770,6 +785,11 @@ const saveSite = () => {
     return
   }
 
+  const features = formData.value.features
+    .split(/\r?\n/)
+    .map(feature => feature.trim())
+    .filter(Boolean)
+
   if (editingSite.value) {
     // 更新现有站点
     const originalCategory = localCategories.value.find(cat =>
@@ -781,6 +801,7 @@ const saveSite = () => {
       name: formData.value.name,
       url: formData.value.url,
       description: formData.value.description,
+      ...(features.length ? { features } : {}),
       icon: formData.value.icon,
       ...(githubRepo ? { githubRepo } : {})
     }
@@ -806,6 +827,7 @@ const saveSite = () => {
       name: formData.value.name,
       url: formData.value.url,
       description: formData.value.description,
+      ...(features.length ? { features } : {}),
       icon: formData.value.icon,
       ...(githubRepo ? { githubRepo } : {})
     }
@@ -826,6 +848,7 @@ const openAddModal = () => {
     url: '',
     githubRepo: '',
     description: '',
+    features: '',
     icon: '',
     categoryId: defaultCategoryId
   }
@@ -841,6 +864,7 @@ const closeModal = () => {
     url: '',
     githubRepo: '',
     description: '',
+    features: '',
     icon: '',
     categoryId: ''
   }

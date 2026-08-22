@@ -381,11 +381,10 @@ const formatLastUpdate = (value) => {
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return '暂无记录'
 
-  return new Intl.DateTimeFormat('zh-CN', {
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(date)
+  const month = String(date.getUTCMonth() + 1).padStart(2, '0')
+  const year = String(date.getUTCFullYear()).slice(-2)
+
+  return `${month}/${year}`
 }
 
 const loadRepositoryUpdates = async () => {

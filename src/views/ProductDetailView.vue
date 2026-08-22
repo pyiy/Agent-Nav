@@ -56,6 +56,12 @@
           <section class="product-detail-section" aria-labelledby="product-introduction-title">
             <p class="product-detail-eyebrow" id="product-introduction-title">产品介绍</p>
             <p class="product-detail-description">{{ product.description || '暂未提供产品介绍。' }}</p>
+            <template v-if="product.features?.length">
+              <p class="product-detail-eyebrow product-detail-feature-title">主要特性</p>
+              <ul class="product-detail-features">
+                <li v-for="feature in product.features" :key="feature">{{ feature }}</li>
+              </ul>
+            </template>
           </section>
 
           <section class="product-detail-section" aria-labelledby="product-facts-title">
@@ -135,11 +141,10 @@ const formatLastUpdate = (value) => {
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return '暂无记录'
 
-  return new Intl.DateTimeFormat('zh-CN', {
-    year: 'numeric',
-    month: '2-digit',
-    day: '2-digit',
-  }).format(date)
+  const month = String(date.getUTCMonth() + 1).padStart(2, '0')
+  const year = String(date.getUTCFullYear()).slice(-2)
+
+  return `${month}/${year}`
 }
 
 const handleImageError = (event) => {
@@ -366,6 +371,37 @@ watch(product, (site) => {
   white-space: pre-wrap;
 }
 
+.product-detail-feature-title {
+  margin-top: 18px;
+}
+
+.product-detail-features {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-detail-features li {
+  position: relative;
+  padding-inline-start: 22px;
+  color: #344454;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.product-detail-features li::before {
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.72em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #1d66d1;
+  content: '';
+}
+
 .product-detail-facts {
   margin: 0;
   border-top: 1px solid #dce3ea;
@@ -525,7 +561,8 @@ watch(product, (site) => {
 }
 
 .dark .product-detail-summary,
-.dark .product-detail-description {
+.dark .product-detail-description,
+.dark .product-detail-features li {
   color: #c5d0dd;
 }
 
