@@ -49,17 +49,17 @@
           </div>
           <p class="product-detail-category">{{ category.icon }} {{ category.name }}</p>
           <h1 id="product-detail-title" :style="sharedElementStyle('product-title')">{{ product.name }}</h1>
-          <p class="product-detail-summary">{{ product.description || '暂未提供产品介绍。' }}</p>
+          <p class="product-detail-summary">{{ displayDescription }}</p>
         </section>
 
         <div class="product-detail-content">
           <section class="product-detail-section" aria-labelledby="product-introduction-title">
             <p class="product-detail-eyebrow" id="product-introduction-title">产品介绍</p>
-            <p class="product-detail-description">{{ product.description || '暂未提供产品介绍。' }}</p>
-            <template v-if="product.features?.length">
+            <p class="product-detail-description">{{ detailedDescription }}</p>
+            <template v-if="displayFeatures.length">
               <p class="product-detail-eyebrow product-detail-feature-title">主要特性</p>
               <ul class="product-detail-features">
-                <li v-for="feature in product.features" :key="feature">{{ feature }}</li>
+                <li v-for="feature in displayFeatures" :key="feature">{{ feature }}</li>
               </ul>
             </template>
           </section>
@@ -107,12 +107,18 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useThemeStore } from '@/stores/counter.js'
 import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
+import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { useNavigation } from '@/apis/useNavigation.js'
 
 const route = useRoute()
 const router = useRouter()
 const themeStore = useThemeStore()
 const { categories, fetchCategories } = useNavigation()
+const {
+  lastFetchedAt: catalogLastFetchedAt,
+  fetchRepositoryCatalog,
+  getRepositoryRecord,
+} = useRepositoryCatalog()
 
 const loading = ref(!categories.value.length)
 const updateInfo = ref({ state: 'unavailable' })
@@ -125,6 +131,11 @@ const productKey = computed(() => `${routeCategoryId.value}:${routeSiteId.value}
 
 const category = computed(() => categories.value.find((item) => item.id === routeCategoryId.value) || null)
 const product = computed(() => category.value?.sites?.find((item) => item.id === routeSiteId.value) || null)
+const repository = computed(() => normalizeGitHubRepository(product.value?.githubRepo || product.value?.github || product.value?.url))
+const catalogInfo = computed(() => getRepositoryRecord(repository.value))
+const displayDescription = computed(() => catalogInfo.value?.shortDescription || product.value?.description || '暂未提供产品介绍。')
+const detailedDescription = computed(() => catalogInfo.value?.detailedDescription || displayDescription.value)
+const displayFeatures = computed(() => catalogInfo.value?.features?.length ? catalogInfo.value.features : (product.value?.features || []))
 
 const sharedElementStyle = (part) => ({
   '--shared-element-transition-name': `${part}-${productKey.value}`,
@@ -153,22 +164,36 @@ const handleImageError = (event) => {
 }
 
 const loadUpdateInfo = async (site) => {
-  const repository = normalizeGitHubRepository(site?.githubRepo || site?.github || site?.url)
-  if (!repository) {
+  const repositoryName = normalizeGitHubRepository(site?.githubRepo || site?.github || site?.url)
+  if (!repositoryName) {
     updateInfo.value = { state: 'unavailable' }
+    return
+  }
+
+  const cachedInfo = getRepositoryRecord(repositoryName)
+  if (cachedInfo?.pushedAt) {
+    updateInfo.value = {
+      state: 'ready',
+      repository: cachedInfo.repository || repositoryName,
+      pushedAt: cachedInfo.pushedAt,
+      htmlUrl: cachedInfo.htmlUrl || `https://github.com/${repositoryName}`,
+    }
     return
   }
 
   updateInfo.value = { state: 'loading' }
   try {
-    updateInfo.value = { state: 'ready', ...(await fetchRepositoryUpdate(repository)) }
+    updateInfo.value = { state: 'ready', ...(await fetchRepositoryUpdate(repositoryName)) }
   } catch (error) {
     updateInfo.value = { state: 'error', error: error.message }
   }
 }
 
 const loadProduct = async () => {
-  if (!categories.value.length) await fetchCategories()
+  await Promise.all([
+    categories.value.length ? Promise.resolve() : fetchCategories(),
+    fetchRepositoryCatalog(),
+  ])
   loading.value = false
 }
 
@@ -190,7 +215,7 @@ const goBack = () => {
 
 onMounted(loadProduct)
 watch(productKey, loadProduct)
-watch(product, (site) => {
+watch([product, catalogLastFetchedAt], ([site]) => {
   if (!site) return
   document.title = `${site.name} - 猫猫导航`
   loadUpdateInfo(site)

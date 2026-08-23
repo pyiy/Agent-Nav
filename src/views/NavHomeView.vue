@@ -97,6 +97,11 @@
           />
         </div>
 
+        <p class="catalog-status" :class="{ 'is-pending': !catalogLastFetchedAt }">
+          <span class="catalog-status-dot" aria-hidden="true"></span>
+          <span>最后抓取更新日期：{{ catalogLastFetchedLabel }}</span>
+        </p>
+
         <!-- 主题切换按钮 -->
         <button class="theme-toggle-btn" @click="themeStore.toggleTheme" :title="themeStore.isDarkMode ? '切换到日间模式' : '切换到夜间模式'">
           <svg v-if="!themeStore.isDarkMode" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
@@ -214,7 +219,7 @@
                   </div>
                   <div class="site-info">
                     <h3 class="site-name" :style="getSharedElementStyle('product-title', category, site)">{{ site.name }}</h3>
-                    <p class="site-description">{{ site.description || '暂无产品介绍' }}</p>
+                    <p class="site-description">{{ getSiteDescription(site) }}</p>
                   </div>
                 </button>
 
@@ -259,6 +264,7 @@ import { computed, ref, nextTick, onMounted, onUnmounted } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useNavigation } from '@/apis/useNavigation.js'
 import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
+import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { useThemeStore } from '@/stores/counter.js'
 // 导入搜索引擎logo图片
 import googleLogo from '@/assets/goolge.png'
@@ -285,6 +291,11 @@ const selectedEngine = ref('bing') // 选中的搜索引擎，初始值会在组
 const showMobileMenu = ref(false) // 移动端菜单显示状态
 const repositoryUpdates = ref({})
 let repositoryUpdateTimer = null
+const {
+  lastFetchedAt: catalogLastFetchedAt,
+  fetchRepositoryCatalog,
+  getRepositoryRecord,
+} = useRepositoryCatalog()
 
 // 锁定功能相关
 const isLocked = ref(false) // 是否启用锁定功能
@@ -363,6 +374,24 @@ const visibleCategoryCount = computed(() => displayedCategories.value.length)
 
 const getRepositoryForSite = (site) => normalizeGitHubRepository(site.githubRepo || site.github || site.url)
 
+const getSiteCatalogInfo = (site) => getRepositoryRecord(getRepositoryForSite(site))
+
+const getSiteDescription = (site) => getSiteCatalogInfo(site)?.shortDescription || site.description || '暂无产品介绍'
+
+const catalogLastFetchedLabel = computed(() => {
+  if (!catalogLastFetchedAt.value) return '等待首次同步'
+
+  const date = new Date(catalogLastFetchedAt.value)
+  if (Number.isNaN(date.getTime())) return '暂无记录'
+
+  return new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Shanghai',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+  }).format(date)
+})
+
 const getUpdateInfo = (site) => repositoryUpdates.value[site.id] || { state: getRepositoryForSite(site) ? 'loading' : 'unavailable' }
 
 const getUpdateState = (site) => getUpdateInfo(site).state
@@ -388,6 +417,7 @@ const formatLastUpdate = (value) => {
 }
 
 const loadRepositoryUpdates = async () => {
+  await fetchRepositoryCatalog()
   const sitesByRepository = new Map()
 
   categories.value.forEach((category) => {
@@ -403,6 +433,19 @@ const loadRepositoryUpdates = async () => {
   })
 
   await Promise.all([...sitesByRepository.entries()].map(async ([repository, sites]) => {
+    const catalogInfo = getRepositoryRecord(repository)
+    if (catalogInfo?.pushedAt) {
+      sites.forEach((site) => {
+        repositoryUpdates.value[site.id] = {
+          state: 'ready',
+          repository: catalogInfo.repository || repository,
+          pushedAt: catalogInfo.pushedAt,
+          htmlUrl: catalogInfo.htmlUrl || `https://github.com/${repository}`,
+        }
+      })
+      return
+    }
+
     try {
       const update = await fetchRepositoryUpdate(repository)
       sites.forEach((site) => {
@@ -912,10 +955,48 @@ onUnmounted(() => {
   flex: 1;
 }
 
+.catalog-status {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 7px;
+  margin: 0;
+  color: #66727f;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.catalog-status-dot {
+  width: 7px;
+  height: 7px;
+  flex: 0 0 auto;
+  border-radius: 50%;
+  background: #2f9e62;
+  box-shadow: 0 0 0 3px rgba(47, 158, 98, 0.12);
+}
+
+.catalog-status.is-pending .catalog-status-dot {
+  background: #9aa1a9;
+  box-shadow: none;
+}
+
 @media (max-width: 768px) {
   .search-container {
     margin: 0;
     max-width: none;
+  }
+
+  .search-header {
+    flex-wrap: wrap;
+    row-gap: 9px;
+  }
+
+  .catalog-status {
+    order: 5;
+    width: 100%;
+    justify-content: center;
+    font-size: 11px;
   }
 }
 
@@ -1377,7 +1458,7 @@ onUnmounted(() => {
   .content-area {
     flex: 1;
     padding: 20px 15px;
-    padding-top: 100px; /* 为固定的搜索框留出空间 */
+    padding-top: 126px; /* 为搜索框与抓取日期留出空间 */
     padding-bottom: 300px; /* 增加底部padding确保内容可以完全滚动 */
     overflow-y: auto;
     -webkit-overflow-scrolling: touch; /* iOS平滑滚动 */
@@ -2038,6 +2119,10 @@ onUnmounted(() => {
   background: #111315;
 }
 
+.dark .catalog-status {
+  color: #b5c0ce;
+}
+
 .dark .sidebar,
 .dark .search-header {
   border-color: #292d32;
@@ -2096,6 +2181,11 @@ onUnmounted(() => {
   .search-header {
     gap: 10px;
     padding: 12px 15px;
+    position: relative;
+    top: auto;
+    left: auto;
+    right: auto;
+    flex: 0 0 auto;
   }
 
   .search-container {

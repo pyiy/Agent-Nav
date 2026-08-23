@@ -1,0 +1,212 @@
+import { mkdir, readFile, writeFile } from 'node:fs/promises'
+import { dirname, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { mockData } from '../src/mock/user_data/pyiy__mao_nav.js'
+
+const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+const outputPath = resolve(rootDirectory, 'public/data/repository-catalog.json')
+const githubToken = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || ''
+
+const sites = mockData.categories
+  .flatMap((category) => category.sites || [])
+  .filter((site) => site.githubRepo)
+
+const sitesByRepository = new Map(sites.map((site) => [site.githubRepo.toLowerCase(), site]))
+
+const readExistingCatalog = async () => {
+  try {
+    return JSON.parse(await readFile(outputPath, 'utf8'))
+  } catch {
+    return { generatedAt: '', repositories: {} }
+  }
+}
+
+const githubHeaders = (accept = 'application/vnd.github+json') => ({
+  Accept: accept,
+  'User-Agent': 'mao-nav-catalog-sync',
+  ...(githubToken ? { Authorization: 'Bearer ' + githubToken } : {}),
+  'X-GitHub-Api-Version': '2022-11-28',
+})
+
+const fetchGitHub = async (path, accept) => {
+  const response = await fetch('https://api.github.com/' + path, {
+    headers: githubHeaders(accept),
+  })
+
+  if (!response.ok) {
+    const error = await response.json().catch(() => ({}))
+    throw new Error(error.message || 'GitHub API request failed with ' + response.status)
+  }
+
+  return response
+}
+
+const sanitizeReadme = (value) => value
+  .replace(/```[\s\S]*?```/g, ' ')
+  .replace(/!\[[^\]]*\]\([^)]*\)/g, ' ')
+  .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+  .replace(/<[^>]+>/g, ' ')
+  .replace(/https?:\/\/\S+/g, ' ')
+  .replace(/[ \t]+/g, ' ')
+  .replace(/\n{3,}/g, '\n\n')
+  .trim()
+  .slice(0, 6000)
+
+const buildFallbackContent = (site, existingRecord, metadata) => {
+  const shortDescription = existingRecord?.shortDescription || site.description || metadata.description || '开源 AI Agent 项目。'
+  const features = existingRecord?.features?.length ? existingRecord.features : (site.features || [])
+  const detailedDescription = existingRecord?.detailedDescription || [
+    shortDescription,
+    features.length ? '主要能力包括：' + features.join('；') + '。' : '',
+    '项目以 ' + (metadata.language || '开源技术栈') + ' 为主要开发语言，可从产品主页或 GitHub 仓库进一步了解。',
+  ].filter(Boolean).join('')
+
+  return { shortDescription, detailedDescription, features }
+}
+
+const featureRules = [
+  { pattern: /multi[- ]agent|agent team|agent fleet|parallel agent|agent orchestrat/i, feature: '支持多 Agent 并行协作与任务编排' },
+  { pattern: /local[- ]first|local memory|offline/i, feature: '采用本地优先设计并保留用户数据控制权' },
+  { pattern: /desktop|electron|tauri|macos|windows|linux/i, feature: '提供跨平台桌面应用体验' },
+  { pattern: /mobile|android|ios|phone/i, feature: '支持移动端访问与跨设备协同' },
+  { pattern: /webui|web ui|browser interface|web interface/i, feature: '提供可从浏览器访问的 Web 界面' },
+  { pattern: /terminal|\btui\b|\bcli\b|command line/i, feature: '支持终端与命令行工作流' },
+  { pattern: /model rout|provider|byok|openrouter|ollama|any llm/i, feature: '支持多模型接入与自定义模型路由' },
+  { pattern: /\bmcp\b|model context protocol|plugin|extension|skills/i, feature: '可通过 MCP、插件或技能扩展能力' },
+  { pattern: /git worktree|worktrees|git workflow|review diff|code review/i, feature: '集成 Git、worktree 与代码审查工作流' },
+  { pattern: /workflow|visual flow|automation|pipeline/i, feature: '支持可复用工作流与任务自动化' },
+  { pattern: /long[- ]term memory|knowledge base|\brag\b|research/i, feature: '具备知识库、长期记忆或研究能力' },
+  { pattern: /computer[- ]use|browser[- ]use|computer use|browser use/i, feature: '支持浏览器或桌面操作自动化' },
+  { pattern: /self[- ]host|self host|docker|on-prem/i, feature: '支持自托管部署与私有化运行' },
+  { pattern: /data analys|analytics|data source|data workbench/i, feature: '面向数据连接与交互式分析场景' },
+]
+
+const buildReadmeContent = (item) => {
+  const site = sitesByRepository.get(item.repository.toLowerCase())
+  const evidenceText = [
+    item.metadata.description || '',
+    ...(item.metadata.topics || []),
+    item.readme,
+  ].join('\n')
+
+  const detectedFeatures = featureRules
+    .filter((rule) => rule.pattern.test(evidenceText))
+    .map((rule) => rule.feature)
+
+  const features = [...new Set([
+    ...(site.features || []),
+    ...detectedFeatures,
+    ...(item.existingRecord?.features || []),
+  ])].slice(0, 5)
+
+  const shortDescription = item.existingRecord?.shortDescription || site.description || '开源 AI Agent 项目。'
+  const detailedDescription = [
+    shortDescription,
+    features.length ? '根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：' + features.join('；') + '。' : '',
+    '项目主要使用 ' + (item.metadata.language || '开源技术栈') + ' 开发，以上内容会随每日仓库同步持续更新。',
+  ].filter(Boolean).join('')
+
+  return { shortDescription, detailedDescription, features }
+}
+
+const fetchRepositoryEvidence = async (repository, existingRecord) => {
+  const metadata = await (await fetchGitHub('repos/' + repository)).json()
+  let readme = ''
+
+  try {
+    readme = sanitizeReadme(await (await fetchGitHub(
+      'repos/' + repository + '/readme',
+      'application/vnd.github.raw+json'
+    )).text())
+  } catch (error) {
+    console.warn(repository + ': README unavailable: ' + error.message)
+  }
+
+  const site = sitesByRepository.get(repository.toLowerCase())
+  const fallback = buildFallbackContent(site, existingRecord, metadata)
+
+  return {
+    repository: metadata.full_name,
+    metadata,
+    readme,
+    fallback,
+    existingRecord,
+  }
+}
+
+const mapWithConcurrency = async (items, concurrency, mapper) => {
+  const results = new Array(items.length)
+  let cursor = 0
+
+  const workers = Array.from({ length: Math.min(concurrency, items.length) }, async () => {
+    while (cursor < items.length) {
+      const index = cursor
+      cursor += 1
+      results[index] = await mapper(items[index], index)
+    }
+  })
+
+  await Promise.all(workers)
+  return results
+}
+
+const existingCatalog = await readExistingCatalog()
+const repositories = [...new Set(sites.map((site) => site.githubRepo))]
+const failures = []
+
+const evidenceResults = await mapWithConcurrency(repositories, 5, async (repository) => {
+  try {
+    const existingKey = Object.keys(existingCatalog.repositories || {})
+      .find((key) => key.toLowerCase() === repository.toLowerCase())
+    const existingRecord = existingKey ? existingCatalog.repositories[existingKey] : null
+    return await fetchRepositoryEvidence(repository, existingRecord)
+  } catch (error) {
+    failures.push({ repository, error: error.message })
+    console.error(repository + ': ' + error.message)
+    return null
+  }
+})
+
+const evidence = evidenceResults.filter(Boolean)
+
+const fetchedAt = new Date().toISOString()
+const nextRepositories = { ...(existingCatalog.repositories || {}) }
+
+for (const item of evidence) {
+  const repositoryKey = item.repository
+  const content = buildReadmeContent(item)
+
+  nextRepositories[repositoryKey] = {
+    repository: repositoryKey,
+    htmlUrl: item.metadata.html_url,
+    homepage: item.metadata.homepage || '',
+    pushedAt: item.metadata.pushed_at,
+    fetchedAt,
+    language: item.metadata.language || '',
+    topics: item.metadata.topics || [],
+    shortDescription: content.shortDescription,
+    detailedDescription: content.detailedDescription,
+    features: content.features,
+    sourcePushedAt: item.metadata.pushed_at,
+    contentSource: 'github-readme',
+  }
+}
+
+const output = {
+  generatedAt: fetchedAt,
+  repositoryCount: repositories.length,
+  successfulCount: evidence.length,
+  failedRepositories: failures,
+  repositories: Object.fromEntries(
+    Object.entries(nextRepositories)
+      .filter(([repository]) => repositories.some((item) => item.toLowerCase() === repository.toLowerCase()))
+      .sort(([left], [right]) => left.localeCompare(right))
+  ),
+}
+
+await mkdir(dirname(outputPath), { recursive: true })
+await writeFile(outputPath, JSON.stringify(output, null, 2) + '\n')
+
+console.log('Repository catalog updated: ' + evidence.length + '/' + repositories.length)
+console.log('Chinese README feature summaries refreshed: ' + evidence.length)
+if (failures.length) console.log('Failed repositories: ' + failures.map((item) => item.repository).join(', '))
