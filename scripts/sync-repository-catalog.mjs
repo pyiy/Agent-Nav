@@ -50,7 +50,7 @@ const sanitizeReadme = (value) => value
   .replace(/[ \t]+/g, ' ')
   .replace(/\n{3,}/g, '\n\n')
   .trim()
-  .slice(0, 6000)
+  .slice(0, 20000)
 
 const buildFallbackContent = (site, existingRecord, metadata) => {
   const shortDescription = existingRecord?.shortDescription || site.description || metadata.description || '开源 AI Agent 项目。'
@@ -80,6 +80,153 @@ const featureRules = [
   { pattern: /self[- ]host|self host|docker|on-prem/i, feature: '支持自托管部署与私有化运行' },
   { pattern: /data analys|analytics|data source|data workbench/i, feature: '面向数据连接与交互式分析场景' },
 ]
+
+const platformDefinitions = [
+  {
+    id: 'windows',
+    patterns: [
+      /\bwindows(?:\s*(?:10|11))?\b/i,
+      /\bwin(?:32|64|[-_](?:x64|arm64))\b/i,
+      /\.(?:exe|msi)(?:\b|$)/i,
+    ],
+  },
+  {
+    id: 'macos',
+    patterns: [
+      /\bmacos\b|\bmac\s*os\b|\bmacintosh\b|\bfor mac\b/i,
+      /\bhomebrew\b|\bdarwin[-_](?:x64|arm64)\b/i,
+      /\.dmg(?:\b|$)/i,
+    ],
+  },
+  {
+    id: 'android',
+    patterns: [
+      /\bandroid\b|\bgoogle play\b/i,
+      /\.(?:apk|aab)(?:\b|$)/i,
+    ],
+  },
+  {
+    id: 'ios',
+    patterns: [
+      /\bios\b|\biphone\b|\bipad(?:os)?\b|\bapp store\b/i,
+      /\.ipa(?:\b|$)/i,
+    ],
+  },
+  {
+    id: 'web',
+    patterns: [
+      /\bweb[- ]?(?:app|application|interface|client)\b/i,
+      /^webui$/i,
+      /\bweb\s*ui access\b|\bwebui access\b/i,
+      /\bbrowser[- ]based\b|\bprogressive web app\b|\bpwa\b/i,
+      /\bopen (?:it )?in (?:your )?browser\b|\bhosted version\b/i,
+      /\bsurfaces?\b.{0,60}\bweb\s*ui\b|\bweb\s*ui\b.{0,60}\bsurfaces?\b/i,
+      /\bnext\.js.{0,40}workspace(?:\s+ui)?\b|\bnpm run dev:web\b/i,
+    ],
+  },
+]
+
+const verifiedPlatformEvidence = {
+  'hkuds/agentspace': {
+    web: ['README：提供 Next.js Web 工作区与自托管部署模式'],
+  },
+}
+
+const cleanEvidence = (value) => value
+  .replace(/[#*_>|~\x60]/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim()
+  .slice(0, 180)
+
+const hasPlatformContext = (id, value, sourceLabel) => {
+  if (sourceLabel === 'Release') return true
+
+  const normalized = value.toLowerCase()
+  if (sourceLabel === 'GitHub Topics') {
+    const acceptedTopics = {
+      windows: ['windows'],
+      macos: ['macos', 'mac-os', 'osx'],
+      android: ['android'],
+      ios: ['ios'],
+      web: ['webapp', 'web-app', 'webui', 'pwa'],
+    }
+    return acceptedTopics[id]?.includes(normalized) || false
+  }
+
+  if (['windows', 'macos'].includes(id)) {
+    if (/remote desktop|remote machines?|target machines?|connected machines?/i.test(value)) return false
+    return /^(?:windows|macos|mac os)(?:\s*\([^)]*\))?:?$/i.test(value)
+      || /support|platform|desktop (?:app|application|client)|native (?:app|install)|cross[- ]platform|download|install|setup|release|requirement|available|runs? on|builds?|homebrew|winget|scoop|powershell|\.dmg|\.exe|\.msi|arm64|aarch64|x64|universal|manual npm/i.test(value)
+  }
+
+  if (['android', 'ios'].includes(id)) {
+    return /mobile|phone|client|companion|app store|google play|testflight|\.apk|\.aab|\.ipa|support|platform|download|install|available|cross[- ]device|remote connect|手机|移动|远程连接|支持|下载|客户端/i.test(value)
+      || (/\bios\b/i.test(value) && /\bandroid\b/i.test(value))
+  }
+
+  if (id === 'web') {
+    if (/provided by|come from|respectively|thanks/i.test(value)) return false
+    return sourceLabel === 'GitHub Topics'
+      || /access|browser|remote|surface|interface|client|hosted|available|open|connect|访问|浏览器|远程/i.test(value)
+  }
+
+  return false
+}
+
+const getPlatformEvidence = (item) => {
+  const sources = [
+    { label: 'GitHub 描述', lines: [item.metadata.description || ''] },
+    { label: 'GitHub Topics', lines: item.metadata.topics || [] },
+    { label: 'README', lines: item.readme.split('\n') },
+    {
+      label: 'Release',
+      lines: [
+        item.latestRelease?.name || '',
+        item.latestRelease?.tag_name || '',
+        ...(item.latestRelease?.assets || []).map((asset) => asset.name || ''),
+      ],
+    },
+  ]
+
+  const evidence = Object.fromEntries(platformDefinitions.map(({ id, patterns }) => {
+    const matches = []
+
+    for (const source of sources) {
+      for (const line of source.lines) {
+        const cleanedLine = cleanEvidence(line)
+        if (
+          !cleanedLine
+          || !patterns.some((pattern) => pattern.test(cleanedLine))
+          || !hasPlatformContext(id, cleanedLine, source.label)
+        ) continue
+        matches.push(source.label + '：' + cleanedLine)
+        if (matches.length === 2) break
+      }
+      if (matches.length === 2) break
+    }
+
+    return [id, matches]
+  }))
+
+  const desktopEvidence = [
+    item.metadata.description || '',
+    ...(item.metadata.topics || []),
+    item.readme,
+  ].join('\n')
+
+  if (/cross[- ]platform|跨平台/i.test(desktopEvidence) && /desktop (?:app|application|client)|\belectron\b|\btauri\b/i.test(desktopEvidence)) {
+    for (const id of ['windows', 'macos']) {
+      if (!evidence[id].length) evidence[id].push('README：跨平台桌面应用')
+    }
+  }
+
+  const verifiedEvidence = verifiedPlatformEvidence[item.repository.toLowerCase()] || {}
+  for (const [id, matches] of Object.entries(verifiedEvidence)) {
+    evidence[id] = [...new Set([...(evidence[id] || []), ...matches])].slice(0, 2)
+  }
+
+  return evidence
+}
 
 const buildReadmeContent = (item) => {
   const site = sitesByRepository.get(item.repository.toLowerCase())
@@ -112,6 +259,7 @@ const buildReadmeContent = (item) => {
 const fetchRepositoryEvidence = async (repository, existingRecord) => {
   const metadata = await (await fetchGitHub('repos/' + repository)).json()
   let readme = ''
+  let latestRelease = null
 
   try {
     readme = sanitizeReadme(await (await fetchGitHub(
@@ -122,6 +270,12 @@ const fetchRepositoryEvidence = async (repository, existingRecord) => {
     console.warn(repository + ': README unavailable: ' + error.message)
   }
 
+  try {
+    latestRelease = await (await fetchGitHub('repos/' + repository + '/releases/latest')).json()
+  } catch {
+    // Releases are optional; README and repository metadata remain authoritative.
+  }
+
   const site = sitesByRepository.get(repository.toLowerCase())
   const fallback = buildFallbackContent(site, existingRecord, metadata)
 
@@ -129,6 +283,7 @@ const fetchRepositoryEvidence = async (repository, existingRecord) => {
     repository: metadata.full_name,
     metadata,
     readme,
+    latestRelease,
     fallback,
     existingRecord,
   }
@@ -175,6 +330,10 @@ const nextRepositories = { ...(existingCatalog.repositories || {}) }
 for (const item of evidence) {
   const repositoryKey = item.repository
   const content = buildReadmeContent(item)
+  const platformEvidence = getPlatformEvidence(item)
+  const platforms = platformDefinitions
+    .map(({ id }) => id)
+    .filter((id) => platformEvidence[id].length)
 
   nextRepositories[repositoryKey] = {
     repository: repositoryKey,
@@ -187,6 +346,8 @@ for (const item of evidence) {
     shortDescription: content.shortDescription,
     detailedDescription: content.detailedDescription,
     features: content.features,
+    platforms,
+    platformEvidence,
     sourcePushedAt: item.metadata.pushed_at,
     contentSource: 'github-readme',
   }

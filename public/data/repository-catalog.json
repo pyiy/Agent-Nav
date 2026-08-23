@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-23T03:30:42.114Z",
+  "generatedAt": "2026-08-23T04:05:00.630Z",
   "repositoryCount": 43,
   "successfulCount": 43,
   "failedRepositories": [],
@@ -9,7 +9,7 @@
       "htmlUrl": "https://github.com/aaif-goose/goose",
       "homepage": "https://goose-docs.ai/",
       "pushedAt": "2026-08-22T00:11:06Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [
         "acp",
@@ -26,6 +26,23 @@
         "提供跨平台桌面应用体验",
         "支持终端与命令行工作流"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：A native desktop app for macOS, Linux, and Windows. A full CLI for terminal workflows. An API to embed it anywhere. Built in Rust for performance and portability.",
+          "README：Download the desktop app for macOS, Linux, and Windows."
+        ],
+        "macos": [
+          "README：A native desktop app for macOS, Linux, and Windows. A full CLI for terminal workflows. An API to embed it anywhere. Built in Rust for performance and portability.",
+          "README：Download the desktop app for macOS, Linux, and Windows."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T00:11:06Z",
       "contentSource": "github-readme"
     },
@@ -34,7 +51,7 @@
       "htmlUrl": "https://github.com/abcwyc/pi-agent-desktop",
       "homepage": "https://pi.348580.xyz",
       "pushedAt": "2026-08-20T08:13:50Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -43,14 +60,31 @@
         "pi"
       ],
       "shortDescription": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。",
-      "detailedDescription": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：下载后即可开始使用，无需配置开发环境；提供接近 Claude Code 的桌面编码体验；支持跨平台安装与项目操作；提供跨平台桌面应用体验；支持终端与命令行工作流。项目主要使用 TypeScript 开发，以上内容会随每日仓库同步持续更新。",
+      "detailedDescription": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：下载后即可开始使用，无需配置开发环境；提供接近 Claude Code 的桌面编码体验；支持跨平台安装与项目操作；提供跨平台桌面应用体验；提供可从浏览器访问的 Web 界面。项目主要使用 TypeScript 开发，以上内容会随每日仓库同步持续更新。",
       "features": [
         "下载后即可开始使用，无需配置开发环境",
         "提供接近 Claude Code 的桌面编码体验",
         "支持跨平台安装与项目操作",
         "提供跨平台桌面应用体验",
-        "支持终端与命令行工作流"
+        "提供可从浏览器访问的 Web 界面"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：pi-agent-desktop is a local AI agent desktop app for macOS and Windows. It packages the agent capabilities of pi into a standalone, installable application.",
+          "README：⬇️ Download Pi Agent (macOS / Windows)"
+        ],
+        "macos": [
+          "README：pi-agent-desktop is a local AI agent desktop app for macOS and Windows. It packages the agent capabilities of pi into a standalone, installable application.",
+          "README：⬇️ Download Pi Agent (macOS / Windows)"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-20T08:13:50Z",
       "contentSource": "github-readme"
     },
@@ -58,8 +92,8 @@
       "repository": "anywhere-labs/deepseek-harness-desktop",
       "htmlUrl": "https://github.com/anywhere-labs/deepseek-harness-desktop",
       "homepage": "https://dshdesktop.cn",
-      "pushedAt": "2026-08-23T01:58:30Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T03:33:47Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "cordis",
@@ -80,27 +114,73 @@
         "提供跨平台桌面应用体验",
         "支持移动端访问与跨设备协同"
       ],
-      "sourcePushedAt": "2026-08-23T01:58:30Z",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：当前正式安装包支持 Windows x64 和 macOS Universal。无需额外环境，下载安装，一键使用。",
+          "README：Windows x64 下载安装程序 运行 NSIS 安装程序并按提示完成安装"
+        ],
+        "macos": [
+          "README：当前正式安装包支持 Windows x64 和 macOS Universal。无需额外环境，下载安装，一键使用。",
+          "README：macOS Universal 下载 DMG 打开 DMG，将 DSH Desktop 拖入 Applications"
+        ],
+        "android": [
+          "README：通过 iOS 和 Android 远程连接 Desktop，在手机上发起任务、查看 Agent 进度，并在需要时继续跟进。"
+        ],
+        "ios": [
+          "README：通过 iOS 和 Android 远程连接 Desktop，在手机上发起任务、查看 Agent 进度，并在需要时继续跟进。"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-23T03:33:47Z",
       "contentSource": "github-readme"
     },
     "block/buzz": {
       "repository": "block/buzz",
       "htmlUrl": "https://github.com/block/buzz",
       "homepage": "",
-      "pushedAt": "2026-08-23T03:23:03Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T04:01:20Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [],
       "shortDescription": "让多个智能体协作交流的蜂群式通信平台。",
-      "detailedDescription": "让多个智能体协作交流的蜂群式通信平台。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：为智能体团队提供结构化通信能力；支持多参与者共享上下文与协同；采用 Rust 构建高性能核心；提供跨平台桌面应用体验；支持移动端访问与跨设备协同。项目主要使用 Rust 开发，以上内容会随每日仓库同步持续更新。",
+      "detailedDescription": "让多个智能体协作交流的蜂群式通信平台。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：为智能体团队提供结构化通信能力；支持多参与者共享上下文与协同；采用 Rust 构建高性能核心；支持多 Agent 并行协作与任务编排；提供跨平台桌面应用体验。项目主要使用 Rust 开发，以上内容会随每日仓库同步持续更新。",
       "features": [
         "为智能体团队提供结构化通信能力",
         "支持多参与者共享上下文与协同",
         "采用 Rust 构建高性能核心",
-        "提供跨平台桌面应用体验",
-        "支持移动端访问与跨设备协同"
+        "支持多 Agent 并行协作与任务编排",
+        "提供跨平台桌面应用体验"
       ],
-      "sourcePushedAt": "2026-08-23T03:23:03Z",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (x64) Buzz x64-setup alpha-unsigned.exe",
+          "README：The Windows build is not code-signed, so SmartScreen may show \"Windows protected your PC\" on first launch. If available, click More info , then Run anyway ."
+        ],
+        "macos": [
+          "README：macOS (Apple Silicon) Buzz aarch64.dmg",
+          "README：macOS (Intel) Buzz x64.dmg"
+        ],
+        "android": [
+          "README：Relay, channels, threads, DMs, canvases, media, search, audit log Mobile clients (iOS + Android, Flutter) Web-of-trust reputation across relays"
+        ],
+        "ios": [
+          "README：Relay, channels, threads, DMs, canvases, media, search, audit log Mobile clients (iOS + Android, Flutter) Web-of-trust reputation across relays"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-23T04:01:20Z",
       "contentSource": "github-readme"
     },
     "Breeze-mi/deepseek-harness-desktop": {
@@ -108,7 +188,7 @@
       "htmlUrl": "https://github.com/Breeze-mi/deepseek-harness-desktop",
       "homepage": "",
       "pushedAt": "2026-08-17T08:18:17Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [],
       "shortDescription": "免配置启动 DeepSeek Harness Web UI 的轻量桌面客户端。",
@@ -120,6 +200,19 @@
         "提供跨平台桌面应用体验",
         "提供可从浏览器访问的 Web 界面"
       ],
+      "platforms": [
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- -setup.exe （推荐）装到用户目录，不需要管理员",
+          "README：- .msi 装到 Program Files ，需要管理员，适合批量部署"
+        ],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-17T08:18:17Z",
       "contentSource": "github-readme"
     },
@@ -128,7 +221,7 @@
       "htmlUrl": "https://github.com/crynta/terax-ai",
       "homepage": "https://terax.app",
       "pushedAt": "2026-08-22T11:15:00Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "agents",
@@ -152,6 +245,23 @@
         "支持多 Agent 并行协作与任务编排",
         "采用本地优先设计并保留用户数据控制权"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "README：- Per-tab workspace environments on Windows (Local, or any installed WSL distro)"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "Release：Terax 0.8.6 aarch64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T11:15:00Z",
       "contentSource": "github-readme"
     },
@@ -160,7 +270,7 @@
       "htmlUrl": "https://github.com/ct-jyjntc/pi-web",
       "homepage": "https://ct-jyjntc.github.io/pi-web/",
       "pushedAt": "2026-08-18T22:42:54Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [],
       "shortDescription": "将聊天、文件、Git 与终端整合在一起的安静桌面应用。",
@@ -172,6 +282,23 @@
         "采用本地优先设计并保留用户数据控制权",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Desktop macOS arm64 DMG · Windows x64 NSIS · app:// UI + dual IPC runtimes",
+          "README：Windows (x64) Pi-Web- -x64.exe"
+        ],
+        "macos": [
+          "README：Desktop macOS arm64 DMG · Windows x64 NSIS · app:// UI + dual IPC runtimes",
+          "README：macOS (Apple Silicon) Pi-Web- -arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-18T22:42:54Z",
       "contentSource": "github-readme"
     },
@@ -180,7 +307,7 @@
       "htmlUrl": "https://github.com/datagallery-lab/datafoundry",
       "homepage": "https://datagallery-lab.github.io/datafoundry/",
       "pushedAt": "2026-08-17T07:29:20Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ag-ui",
@@ -202,6 +329,23 @@
         "提供跨平台桌面应用体验",
         "提供可从浏览器访问的 Web 界面"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows / macOS / other: manual npm",
+          "README：On native Windows, macOS, or other non-Ubuntu/Debian hosts, use manual npm. Install and run in the same environment; on Windows, do not share node modules between Windows and WSL."
+        ],
+        "macos": [
+          "README：Windows / macOS / other: manual npm",
+          "README：On native Windows, macOS, or other non-Ubuntu/Debian hosts, use manual npm. Install and run in the same environment; on Windows, do not share node modules between Windows and WSL."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-17T07:29:20Z",
       "contentSource": "github-readme"
     },
@@ -210,7 +354,7 @@
       "htmlUrl": "https://github.com/deer-flow/llm-space",
       "homepage": "https://deer-flow.github.io/llm-space/",
       "pushedAt": "2026-08-22T05:19:47Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -231,6 +375,19 @@
         "采用本地优先设计并保留用户数据控制权",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "README：Grab a DMG from the latest release — macOS, Apple Silicon and Intel. It comes in two editions:",
+          "Release：LLMSpace-performance-v4.14.1-macos-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T05:19:47Z",
       "contentSource": "github-readme"
     },
@@ -239,7 +396,7 @@
       "htmlUrl": "https://github.com/edison7009/EchoBird",
       "homepage": "https://Echobird.ai",
       "pushedAt": "2026-08-23T03:14:51Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [
         "claude-code",
@@ -261,6 +418,23 @@
         "提供跨平台桌面应用体验",
         "支持移动端访问与跨设备协同"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Cross-platform — Windows, macOS, Linux (x64 + arm64)",
+          "README：Windows (PowerShell)"
+        ],
+        "macos": [
+          "README：Cross-platform — Windows, macOS, Linux (x64 + arm64)",
+          "README：macOS (Apple Silicon) EchoBird macOS arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-23T03:14:51Z",
       "contentSource": "github-readme"
     },
@@ -268,8 +442,8 @@
       "repository": "esengine/DeepSeek-Reasonix",
       "htmlUrl": "https://github.com/esengine/DeepSeek-Reasonix",
       "homepage": "http://reasonix.io/",
-      "pushedAt": "2026-08-23T02:19:44Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T03:40:13Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Go",
       "topics": [
         "agent",
@@ -300,15 +474,32 @@
         "提供跨平台桌面应用体验",
         "支持终端与命令行工作流"
       ],
-      "sourcePushedAt": "2026-08-23T02:19:44Z",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Prebuilt archives ( darwin linux windows × amd64 arm64 ) and SHA256SUMS are on",
+          "README：Windows Installer .exe or portable .zip x64 / ARM64"
+        ],
+        "macos": [
+          "README：Homebrew on macOS:",
+          "README：macOS Universal .dmg or .zip Apple Silicon / Intel"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-23T03:40:13Z",
       "contentSource": "github-readme"
     },
     "FaqFirebase/pi-desktop": {
       "repository": "FaqFirebase/pi-desktop",
       "htmlUrl": "https://github.com/FaqFirebase/pi-desktop",
       "homepage": "https://pi-desktop.com",
-      "pushedAt": "2026-08-16T04:42:55Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T03:49:17Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -334,7 +525,24 @@
         "支持多 Agent 并行协作与任务编排",
         "提供跨平台桌面应用体验"
       ],
-      "sourcePushedAt": "2026-08-16T04:42:55Z",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：Pi Desktop — a free, open-source Electron GUI for the Pi coding agent. Chat, edit files, run a terminal, and review diffs in one window. Builds for Linux, macOS, and Windows.",
+          "README：Windows"
+        ],
+        "macos": [
+          "GitHub 描述：Pi Desktop — a free, open-source Electron GUI for the Pi coding agent. Chat, edit files, run a terminal, and review diffs in one window. Builds for Linux, macOS, and Windows.",
+          "README：macOS"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-23T03:49:17Z",
       "contentSource": "github-readme"
     },
     "fastclaw-ai/fastclaw": {
@@ -342,7 +550,7 @@
       "htmlUrl": "https://github.com/fastclaw-ai/fastclaw",
       "homepage": "https://fastclaw.ai",
       "pushedAt": "2026-08-22T14:40:46Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Go",
       "topics": [
         "agent-factory",
@@ -360,6 +568,19 @@
         "支持多 Agent 并行协作与任务编排",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows:",
+          "Release：fastclaw windows amd64.zip"
+        ],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T14:40:46Z",
       "contentSource": "github-readme"
     },
@@ -368,7 +589,7 @@
       "htmlUrl": "https://github.com/freestylefly/wesight",
       "homepage": "https://wesight.ai",
       "pushedAt": "2026-08-06T08:32:46Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "agent-skills",
@@ -401,6 +622,23 @@
         "采用本地优先设计并保留用户数据控制权",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Public releases ship signed and notarized macOS builds for Apple Silicon and Intel, plus a Windows x64 installer. If WeSight helps your agent workflow, a Star makes the project eas",
+          "README：Each stable release includes signed and notarized macOS Apple Silicon and Intel builds, a Windows x64 installer, update metadata, and SHA256 checksums. The Windows installer is cur"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：Public releases ship signed and notarized macOS builds for Apple Silicon and Intel, plus a Windows x64 installer. If WeSight helps your agent workflow, a Star makes the project eas"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-06T08:32:46Z",
       "contentSource": "github-readme"
     },
@@ -409,7 +647,7 @@
       "htmlUrl": "https://github.com/GCWing/BitFun",
       "homepage": "",
       "pushedAt": "2026-08-22T15:26:39Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [
         "agent-teams",
@@ -427,14 +665,31 @@
         "vibe-coding"
       ],
       "shortDescription": "融合 Rust Agent 运行时与桌面体验的通用智能工作台。",
-      "detailedDescription": "融合 Rust Agent 运行时与桌面体验的通用智能工作台。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：高性能 Rust Agent 运行时；覆盖编程及通用知识工作；提供桌面端多智能体协作体验；提供跨平台桌面应用体验；支持终端与命令行工作流。项目主要使用 Rust 开发，以上内容会随每日仓库同步持续更新。",
+      "detailedDescription": "融合 Rust Agent 运行时与桌面体验的通用智能工作台。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：高性能 Rust Agent 运行时；覆盖编程及通用知识工作；提供桌面端多智能体协作体验；提供跨平台桌面应用体验；支持移动端访问与跨设备协同。项目主要使用 Rust 开发，以上内容会随每日仓库同步持续更新。",
       "features": [
         "高性能 Rust Agent 运行时",
         "覆盖编程及通用知识工作",
         "提供桌面端多智能体协作体验",
         "提供跨平台桌面应用体验",
-        "支持终端与命令行工作流"
+        "支持移动端访问与跨设备协同"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：⬇ Download for macOS · Windows · Linux · Verify downloads",
+          "README：Cross-platform and model-agnostic Windows, macOS, and Linux. You choose what it runs on"
+        ],
+        "macos": [
+          "README：⬇ Download for macOS · Windows · Linux · Verify downloads",
+          "README：Cross-platform and model-agnostic Windows, macOS, and Linux. You choose what it runs on"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T15:26:39Z",
       "contentSource": "github-readme"
     },
@@ -443,7 +698,7 @@
       "htmlUrl": "https://github.com/getpaseo/paseo",
       "homepage": "https://paseo.sh",
       "pushedAt": "2026-08-22T21:45:01Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -471,6 +726,34 @@
         "提供跨平台桌面应用体验",
         "支持移动端访问与跨设备协同"
       ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "Release：Paseo-Setup-0.4.0-arm64.exe"
+        ],
+        "macos": [
+          "Release：Paseo-0.4.0-arm64.dmg",
+          "Release：Paseo-0.4.0-arm64.dmg.blockmap"
+        ],
+        "android": [
+          "GitHub Topics：android",
+          "README：- Cross-device: iOS, Android, desktop, web, and CLI. Start work at your desk, check in from your phone, script it from the terminal."
+        ],
+        "ios": [
+          "GitHub Topics：ios",
+          "README：- Cross-device: iOS, Android, desktop, web, and CLI. Start work at your desk, check in from your phone, script it from the terminal."
+        ],
+        "web": [
+          "README：Paseo runs a local server called the daemon that manages your coding agents. Clients like the desktop app, mobile app, web app, and CLI connect to it."
+        ]
+      },
       "sourcePushedAt": "2026-08-22T21:45:01Z",
       "contentSource": "github-readme"
     },
@@ -479,7 +762,7 @@
       "htmlUrl": "https://github.com/hanshuaikang/nezha",
       "homepage": "https://nezha.hanshutx.com/",
       "pushedAt": "2026-08-01T02:07:39Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -499,6 +782,23 @@
         "提供跨平台桌面应用体验",
         "集成 Git、worktree 与代码审查工作流"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：NeZha 0.4.7 arm64-setup.exe",
+          "Release：NeZha 0.4.7 arm64 en-US.msi"
+        ],
+        "macos": [
+          "Release：NeZha 0.4.7 aarch64.dmg",
+          "Release：NeZha 0.4.7 x64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-01T02:07:39Z",
       "contentSource": "github-readme"
     },
@@ -507,7 +807,7 @@
       "htmlUrl": "https://github.com/HKUDS/AgentSpace",
       "homepage": "https://hire-an-agent.online/",
       "pushedAt": "2026-07-24T03:40:37Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [],
       "shortDescription": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
@@ -519,6 +819,18 @@
         "支持多 Agent 并行协作与任务编排",
         "支持终端与命令行工作流"
       ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：提供 Next.js Web 工作区与自托管部署模式"
+        ]
+      },
       "sourcePushedAt": "2026-07-24T03:40:37Z",
       "contentSource": "github-readme"
     },
@@ -527,7 +839,7 @@
       "htmlUrl": "https://github.com/iOfficeAI/AionUi",
       "homepage": "https://www.aionui.com",
       "pushedAt": "2026-08-22T19:51:21Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "acp",
@@ -552,14 +864,29 @@
         "webui"
       ],
       "shortDescription": "可全天运行并组合 20 多种 CLI Agent 的开源协作应用。",
-      "detailedDescription": "可全天运行并组合 20 多种 CLI Agent 的开源协作应用。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：兼容 Claude Code、Codex、OpenCode 等 CLI Agent；支持自定义助手并组建 Agent 团队；提供持续运行的桌面与 Web 协作界面；支持多 Agent 并行协作与任务编排；支持移动端访问与跨设备协同。项目主要使用 TypeScript 开发，以上内容会随每日仓库同步持续更新。",
+      "detailedDescription": "可全天运行并组合 20 多种 CLI Agent 的开源协作应用。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：兼容 Claude Code、Codex、OpenCode 等 CLI Agent；支持自定义助手并组建 Agent 团队；提供持续运行的桌面与 Web 协作界面；支持多 Agent 并行协作与任务编排；提供跨平台桌面应用体验。项目主要使用 TypeScript 开发，以上内容会随每日仓库同步持续更新。",
       "features": [
         "兼容 Claude Code、Codex、OpenCode 等 CLI Agent",
         "支持自定义助手并组建 Agent 团队",
         "提供持续运行的桌面与 Web 协作界面",
         "支持多 Agent 并行协作与任务编排",
-        "支持移动端访问与跨设备协同"
+        "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "README：AionUi is a free and open-source Multi-AI Agent Desktop . Compared to Claude Cowork which only runs on macOS and is locked to Claude, AionUi is its full-model, cross-platform enhan"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "GitHub Topics：webui"
+        ]
+      },
       "sourcePushedAt": "2026-08-22T19:51:21Z",
       "contentSource": "github-readme"
     },
@@ -568,7 +895,7 @@
       "htmlUrl": "https://github.com/J3n5en/EnsoAI",
       "homepage": "https://enso.j3.do",
       "pushedAt": "2026-08-12T12:57:30Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [],
       "shortDescription": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
@@ -580,6 +907,23 @@
         "支持多 Agent 并行协作与任务编排",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (Scoop)",
+          "README：Windows (Winget)"
+        ],
+        "macos": [
+          "README：macOS (Homebrew)",
+          "README：macOS (Apple Silicon) EnsoAI-x.x.x-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-12T12:57:30Z",
       "contentSource": "github-readme"
     },
@@ -588,7 +932,7 @@
       "htmlUrl": "https://github.com/justhil/pi-app",
       "homepage": "",
       "pushedAt": "2026-08-14T09:12:55Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [],
       "shortDescription": "为 pi-agent 打造的简洁桌面图形界面。",
@@ -600,6 +944,23 @@
         "提供跨平台桌面应用体验",
         "支持终端与命令行工作流"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows — download the installer or portable build from Releases.",
+          "README：- Release: tag v triggers .github/workflows/release.yml → Windows, macOS, Linux builds"
+        ],
+        "macos": [
+          "README：- Release: tag v triggers .github/workflows/release.yml → Windows, macOS, Linux builds",
+          "Release：pi.Desktop-0.5.7-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-14T09:12:55Z",
       "contentSource": "github-readme"
     },
@@ -608,7 +969,7 @@
       "htmlUrl": "https://github.com/KunAgent/Kun",
       "homepage": "https://www.kun-agent.com",
       "pushedAt": "2026-08-23T02:42:25Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "agentic-workflow",
@@ -640,6 +1001,23 @@
         "支持多 Agent 并行协作与任务编排",
         "采用本地优先设计并保留用户数据控制权"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows .exe x64",
+          "Release：Kun-0.3.6-win-x64.exe"
+        ],
+        "macos": [
+          "README：macOS .dmg / .zip Apple Silicon / Intel",
+          "Release：Kun-0.3.6-mac-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-23T02:42:25Z",
       "contentSource": "github-readme"
     },
@@ -648,7 +1026,7 @@
       "htmlUrl": "https://github.com/lidge-jun/opencodex",
       "homepage": "https://opencodex.me/",
       "pushedAt": "2026-08-22T18:14:49Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai-gateway",
@@ -681,6 +1059,22 @@
         "提供跨平台桌面应用体验",
         "支持移动端访问与跨设备协同"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (PowerShell):",
+          "README：Windows (x64) Fully supported Task Scheduler (hidden) / opt-in native service ( --native , WinSW)"
+        ],
+        "macos": [
+          "README：macOS (arm64 / x64) Fully supported launchd"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T18:14:49Z",
       "contentSource": "github-readme"
     },
@@ -689,7 +1083,7 @@
       "htmlUrl": "https://github.com/makecindy/cindy",
       "homepage": "https://cindy.app",
       "pushedAt": "2026-08-23T02:47:41Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -715,6 +1109,30 @@
         "支持多 Agent 并行协作与任务编排",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "Release：cindy-0.1.55-win32-x64-cn.exe"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "Release：cindy-0.1.55-darwin-arm64-cn.dmg"
+        ],
+        "android": [
+          "GitHub Topics：android",
+          "README：apps/ -bin Tool binaries shipped with the desktop app; none are committed — claude-code, codex, and ripgrep are downloaded per platform by pnpm install , and the Android platform-t"
+        ],
+        "ios": [
+          "GitHub Topics：ios"
+        ],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-23T02:47:41Z",
       "contentSource": "github-readme"
     },
@@ -723,7 +1141,7 @@
       "htmlUrl": "https://github.com/nexu-io/nexu",
       "homepage": "https://nexu.io",
       "pushedAt": "2026-04-26T13:40:30Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai-agent",
@@ -755,6 +1173,23 @@
         "采用本地优先设计并保留用户数据控制权",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：🖥 Supported platforms : macOS (Apple Silicon) · macOS (Intel) · Windows — Download",
+          "README：🪟 Windows nexu.io · Releases"
+        ],
+        "macos": [
+          "README：🖥 Supported platforms : macOS (Apple Silicon) · macOS (Intel) · Windows — Download",
+          "README：🍎 macOS (Apple Silicon) nexu.io · Releases"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-04-26T13:40:30Z",
       "contentSource": "github-readme"
     },
@@ -763,7 +1198,7 @@
       "htmlUrl": "https://github.com/odysseus-dev/odysseus",
       "homepage": "https://odysseus-dev.github.io/odysseus",
       "pushedAt": "2026-08-20T17:39:01Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Python",
       "topics": [],
       "shortDescription": "面向个人与团队的可自托管 AI 工作空间。",
@@ -775,6 +1210,21 @@
         "提供跨平台桌面应用体验",
         "支持移动端访问与跨设备协同"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Native installs, GPU notes, Windows/macOS instructions, HTTPS, and configuration live in the setup guide."
+        ],
+        "macos": [
+          "README：Native installs, GPU notes, Windows/macOS instructions, HTTPS, and configuration live in the setup guide."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-20T17:39:01Z",
       "contentSource": "github-readme"
     },
@@ -783,7 +1233,7 @@
       "htmlUrl": "https://github.com/openchamber/openchamber",
       "homepage": "https://openchamber.dev/",
       "pushedAt": "2026-08-22T23:11:03Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai",
@@ -802,6 +1252,35 @@
         "提供跨平台桌面应用体验",
         "支持移动端访问与跨设备协同"
       ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：OpenChamber-1.20.0-win-arm64.exe",
+          "Release：OpenChamber-1.20.0-win-arm64.exe.blockmap"
+        ],
+        "macos": [
+          "Release：OpenChamber-1.20.0-mac-arm64.dmg",
+          "Release：OpenChamber-1.20.0-mac-arm64.dmg.blockmap"
+        ],
+        "android": [
+          "README：Open the same projects and sessions from Desktop, Web/PWA, VS Code, iOS, or Android. Check progress, answer questions, review changes, and reattach to a running terminal.",
+          "README：iOS / Android Review and steer work away from your desk, receive completion alerts, and use the terminal with touch controls"
+        ],
+        "ios": [
+          "README：Open the same projects and sessions from Desktop, Web/PWA, VS Code, iOS, or Android. Check progress, answer questions, review changes, and reattach to a running terminal.",
+          "README：iOS / Android Review and steer work away from your desk, receive completion alerts, and use the terminal with touch controls"
+        ],
+        "web": [
+          "GitHub 描述：Desktop and web interface for OpenCode AI agent",
+          "README：Open the same projects and sessions from Desktop, Web/PWA, VS Code, iOS, or Android. Check progress, answer questions, review changes, and reattach to a running terminal."
+        ]
+      },
       "sourcePushedAt": "2026-08-22T23:11:03Z",
       "contentSource": "github-readme"
     },
@@ -810,7 +1289,7 @@
       "htmlUrl": "https://github.com/openocta/openocta",
       "homepage": "http://www.openocta.com",
       "pushedAt": "2026-08-22T13:50:13Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "aiops",
@@ -834,6 +1313,23 @@
         "采用本地优先设计并保留用户数据控制权",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：OpenOcta is an open-source AIOps Agent installed on Windows & macOS.",
+          "README：Windows / macOS desktop install · full-stack IT ops · natural-language inspection / alerting / data Q&amp;A"
+        ],
+        "macos": [
+          "GitHub 描述：OpenOcta is an open-source AIOps Agent installed on Windows & macOS.",
+          "README：Windows / macOS desktop install · full-stack IT ops · natural-language inspection / alerting / data Q&amp;A"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T13:50:13Z",
       "contentSource": "github-readme"
     },
@@ -842,7 +1338,7 @@
       "htmlUrl": "https://github.com/openteams-lab/openteams",
       "homepage": "https://openteams-lab.com",
       "pushedAt": "2026-08-23T01:58:54Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "agency-agents",
@@ -866,6 +1362,23 @@
         "支持多 Agent 并行协作与任务编排",
         "采用本地优先设计并保留用户数据控制权"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：On Windows, if pnpm run dev reports error: no such command: watch , install cargo-watch and run the development command again. This installation is only needed when that error occu",
+          "Release：openteams-windows-x64.msi"
+        ],
+        "macos": [
+          "README：macOS: The current macOS release is not signed or notarized by Apple. Browsers add a quarantine attribute to apps downloaded from the internet, so Gatekeeper may report that opente",
+          "README：- macOS DMG installer styling; command help dialog for new users"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-23T01:58:54Z",
       "contentSource": "github-readme"
     },
@@ -874,7 +1387,7 @@
       "htmlUrl": "https://github.com/pingdotgg/t3code",
       "homepage": "https://t3.codes",
       "pushedAt": "2026-08-23T02:21:42Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [],
       "shortDescription": "面向现代开发流程的开源 AI 编程工作台。",
@@ -886,6 +1399,32 @@
         "提供跨平台桌面应用体验",
         "支持移动端访问与跨设备协同"
       ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows ( winget )",
+          "README：Windows"
+        ],
+        "macos": [
+          "README：macOS (Homebrew)",
+          "Release：T3-Code-0.0.33-arm64.dmg"
+        ],
+        "android": [
+          "README：T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop a"
+        ],
+        "ios": [
+          "README：T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop a"
+        ],
+        "web": [
+          "README：T3 Code is an \"agent harness control surface\". It enables control of the agents on your machine with a best-in-class mobile app (iOS, Android), web app and Electron-based desktop a"
+        ]
+      },
       "sourcePushedAt": "2026-08-23T02:21:42Z",
       "contentSource": "github-readme"
     },
@@ -894,7 +1433,7 @@
       "htmlUrl": "https://github.com/Skitre/PiDeck",
       "homepage": "",
       "pushedAt": "2026-08-22T15:37:07Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [],
       "shortDescription": "通过可视化工作流管理 Pi Coding Agent 的桌面界面。",
@@ -906,6 +1445,23 @@
         "提供跨平台桌面应用体验",
         "支持终端与命令行工作流"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 11 x64 PiDeck x64-setup.exe",
+          "README：Early-access builds. Windows candidates do not yet carry an accepted"
+        ],
+        "macos": [
+          "README：macOS Apple Silicon PiDeck aarch64.dmg",
+          "README：macOS Intel PiDeck x64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T15:37:07Z",
       "contentSource": "github-readme"
     },
@@ -913,8 +1469,8 @@
       "repository": "stablyai/orca",
       "htmlUrl": "https://github.com/stablyai/orca",
       "homepage": "https://onOrca.dev",
-      "pushedAt": "2026-08-23T03:24:22Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T04:03:27Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ade",
@@ -945,15 +1501,40 @@
         "支持多 Agent 并行协作与任务编排",
         "提供跨平台桌面应用体验"
       ],
-      "sourcePushedAt": "2026-08-23T03:24:22Z",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds",
+          "Release：orca-windows-setup.exe"
+        ],
+        "macos": [
+          "README：- Or grab a build directly: macOS Apple Silicon · macOS Intel · Windows (.exe) · Linux AppImage · All builds",
+          "Release：orca-macos-arm64.dmg"
+        ],
+        "android": [
+          "README：iOS App Store · TestFlight · Android APK 0.0.44 · Docs →",
+          "README：Mobile Companion — iOS, Android"
+        ],
+        "ios": [
+          "README：iOS App Store · TestFlight · Android APK 0.0.44 · Docs →",
+          "README：Mobile Companion — iOS, Android"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-23T04:03:27Z",
       "contentSource": "github-readme"
     },
     "Stack-Cairn/LiveAgent": {
       "repository": "Stack-Cairn/LiveAgent",
       "htmlUrl": "https://github.com/Stack-Cairn/LiveAgent",
       "homepage": "",
-      "pushedAt": "2026-08-23T02:38:10Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T03:58:20Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai-agents",
@@ -983,15 +1564,36 @@
         "采用本地优先设计并保留用户数据控制权",
         "提供跨平台桌面应用体验"
       ],
-      "sourcePushedAt": "2026-08-23T02:38:10Z",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows x64; requires the WebView2 runtime (bundled with Windows 11)",
+          "README：Windows"
+        ],
+        "macos": [
+          "README：macOS Both Intel (x64) and Apple Silicon (aarch64) architectures",
+          "README：macOS"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "GitHub 描述：A fully functional AI Agent desktop client that supports Webui access and can be creatively customized and expanded!",
+          "GitHub Topics：webui"
+        ]
+      },
+      "sourcePushedAt": "2026-08-23T03:58:20Z",
       "contentSource": "github-readme"
     },
     "TencentCloud/Octop": {
       "repository": "TencentCloud/Octop",
       "htmlUrl": "https://github.com/TencentCloud/Octop",
       "homepage": "https://tencentcloud.github.io/Octop/",
-      "pushedAt": "2026-08-23T03:17:19Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T03:47:43Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Python",
       "topics": [
         "agent",
@@ -1011,7 +1613,28 @@
         "支持多 Agent 并行协作与任务编排",
         "采用本地优先设计并保留用户数据控制权"
       ],
-      "sourcePushedAt": "2026-08-23T03:17:19Z",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (PowerShell) :",
+          "README：Windows (cmd) — download and run, or from a cloned repo:"
+        ],
+        "macos": [
+          "README：macOS / Linux — one-line installer (recommended):",
+          "README：Remote one-liner macOS / Linux curl …/octop/install.sh \\ bash"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：Instead of an external queue or message broker, Octop routes every surface — Web UI, IM, and cron — through one in-process HarnessProcessor . The result is a single, restart-safe p",
+          "README：- Unified message processing across Web UI, IM, and cron surfaces"
+        ]
+      },
+      "sourcePushedAt": "2026-08-23T03:47:43Z",
       "contentSource": "github-readme"
     },
     "the-open-agent/openagent": {
@@ -1019,7 +1642,7 @@
       "htmlUrl": "https://github.com/the-open-agent/openagent",
       "homepage": "https://www.openagentai.org/",
       "pushedAt": "2026-08-20T18:00:55Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Go",
       "topics": [
         "agent",
@@ -1051,6 +1674,22 @@
         "支持多 Agent 并行协作与任务编排",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Pre-built binaries for Linux , macOS , and Windows ( x86 64 / arm64 ). The installer downloads the latest release and starts OpenAgent on port 14000 .",
+          "README：Windows (PowerShell)"
+        ],
+        "macos": [
+          "README：Pre-built binaries for Linux , macOS , and Windows ( x86 64 / arm64 ). The installer downloads the latest release and starts OpenAgent on port 14000 ."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-20T18:00:55Z",
       "contentSource": "github-readme"
     },
@@ -1059,7 +1698,7 @@
       "htmlUrl": "https://github.com/thinkany-ai/dscode",
       "homepage": "https://dscode.ai",
       "pushedAt": "2026-08-14T03:24:33Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "coding-agent",
@@ -1075,6 +1714,23 @@
         "支持多 Agent 并行协作与任务编排",
         "采用本地优先设计并保留用户数据控制权"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows · x64 Setup EXE",
+          "README：The macOS builds are signed with a Developer ID certificate, notarized by Apple, and stapled. Windows"
+        ],
+        "macos": [
+          "README：The macOS builds are signed with a Developer ID certificate, notarized by Apple, and stapled. Windows",
+          "README：ripgrep through Homebrew when available."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-14T03:24:33Z",
       "contentSource": "github-readme"
     },
@@ -1083,7 +1739,7 @@
       "htmlUrl": "https://github.com/tinyhumansai/openhuman",
       "homepage": "https://tinyhumans.ai/openhuman",
       "pushedAt": "2026-08-22T20:26:54Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [],
       "shortDescription": "以本地记忆、Agent 编排和深度研究为核心的个人 AI。",
@@ -1095,6 +1751,23 @@
         "支持多 Agent 并行协作与任务编排",
         "采用本地优先设计并保留用户数据控制权"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：OpenHuman 0.63.12 x64-setup.exe",
+          "Release：OpenHuman 0.63.12 x64-setup.exe.sig"
+        ],
+        "macos": [
+          "README：For terminal installs (Homebrew, Debian/Ubuntu .deb , AUR, install scripts, and platform notes), see INSTALL.md .",
+          "Release：OpenHuman 0.63.12 aarch64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T20:26:54Z",
       "contentSource": "github-readme"
     },
@@ -1103,7 +1776,7 @@
       "htmlUrl": "https://github.com/TouchAI-org/TouchAI",
       "homepage": "https://Touch-AI.org",
       "pushedAt": "2026-08-09T14:44:01Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "agent",
@@ -1118,6 +1791,23 @@
         "提供跨平台桌面应用体验",
         "支持多模型接入与自定义模型路由"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：TouchAI-1.2.1-windows-delta.nupkg",
+          "Release：TouchAI-1.2.1-windows-full.nupkg"
+        ],
+        "macos": [
+          "Release：TouchAI-1.2.1-macos.app.tar.gz",
+          "Release：TouchAI-1.2.1-macos.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-09T14:44:01Z",
       "contentSource": "github-readme"
     },
@@ -1125,8 +1815,8 @@
       "repository": "Untrivial-ai/agent-orchestrator",
       "htmlUrl": "https://github.com/Untrivial-ai/agent-orchestrator",
       "homepage": "http://aoagents.dev/",
-      "pushedAt": "2026-08-23T03:27:27Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T03:50:38Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Go",
       "topics": [
         "agent-fleet",
@@ -1151,7 +1841,24 @@
         "支持多 Agent 并行协作与任务编排",
         "提供跨平台桌面应用体验"
       ],
-      "sourcePushedAt": "2026-08-23T03:27:27Z",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows Download",
+          "Release：agent-orchestrator-win32-x64.exe"
+        ],
+        "macos": [
+          "README：macOS (Apple silicon) Download",
+          "README：macOS (Intel) Download"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-23T03:50:38Z",
       "contentSource": "github-readme"
     },
     "vixues/LeAgent": {
@@ -1159,7 +1866,7 @@
       "htmlUrl": "https://github.com/vixues/LeAgent",
       "homepage": "https://vixues.com.cn",
       "pushedAt": "2026-08-11T12:28:44Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Python",
       "topics": [
         "agent",
@@ -1181,6 +1888,23 @@
         "采用本地优先设计并保留用户数据控制权",
         "提供跨平台桌面应用体验"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 10/11 (x64) LeAgent-Setup- .exe NSIS installer; desktop + start-menu shortcut",
+          "Release：LeAgent.Setup.1.2.7.exe"
+        ],
+        "macos": [
+          "README：macOS (Apple Silicon) LeAgent- -arm64.dmg Unsigned — xattr -dr com.apple.quarantine /Applications/LeAgent.app after install",
+          "README：macOS (Intel) LeAgent- .dmg Same Gatekeeper note as above"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-11T12:28:44Z",
       "contentSource": "github-readme"
     },
@@ -1188,8 +1912,8 @@
       "repository": "xintaofei/codeg",
       "htmlUrl": "https://github.com/xintaofei/codeg",
       "homepage": "https://docs.codeg.app",
-      "pushedAt": "2026-08-23T01:52:08Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "pushedAt": "2026-08-23T03:45:09Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [
         "acp",
@@ -1209,15 +1933,40 @@
         "worktrees"
       ],
       "shortDescription": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
-      "detailedDescription": "聚合多种编码 Agent 会话的协作式多智能体工作区。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：聚合 Claude Code、Codex、Pi 等会话；支持多 Agent 协作与 Git worktree；提供桌面端、自托管服务与 Docker 部署；支持多 Agent 并行协作与任务编排；提供跨平台桌面应用体验。项目主要使用 Rust 开发，以上内容会随每日仓库同步持续更新。",
+      "detailedDescription": "聚合多种编码 Agent 会话的协作式多智能体工作区。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：聚合 Claude Code、Codex、Pi 等会话；支持多 Agent 协作与 Git worktree；提供桌面端、自托管服务与 Docker 部署；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。项目主要使用 Rust 开发，以上内容会随每日仓库同步持续更新。",
       "features": [
         "聚合 Claude Code、Codex、Pi 等会话",
         "支持多 Agent 协作与 Git worktree",
         "提供桌面端、自托管服务与 Docker 部署",
         "支持多 Agent 并行协作与任务编排",
-        "提供跨平台桌面应用体验"
+        "采用本地优先设计并保留用户数据控制权"
       ],
-      "sourcePushedAt": "2026-08-23T01:52:08Z",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Desktop — download the installer for macOS, Windows, or Linux from Releases, then follow Installation.",
+          "README：On Windows, in PowerShell:"
+        ],
+        "macos": [
+          "README：Desktop — download the installer for macOS, Windows, or Linux from Releases, then follow Installation.",
+          "Release：codeg-server-darwin-arm64.tar.gz"
+        ],
+        "android": [
+          "README：📱 iPhone, iPad & Android",
+          "README：Step away from your desk, not your work. The native iOS and Android clients connect to the Codeg you already run — the Web Service of your desktop app, or your own codeg-server — a"
+        ],
+        "ios": [
+          "README：📱 iPhone, iPad & Android",
+          "README：Step away from your desk, not your work. The native iOS and Android clients connect to the Codeg you already run — the Web Service of your desktop app, or your own codeg-server — a"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-23T03:45:09Z",
       "contentSource": "github-readme"
     },
     "zenolab124/monet": {
@@ -1225,7 +1974,7 @@
       "htmlUrl": "https://github.com/zenolab124/monet",
       "homepage": "https://github.com/zenolab124/monet/releases",
       "pushedAt": "2026-08-22T18:49:21Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "Rust",
       "topics": [
         "agents",
@@ -1254,6 +2003,23 @@
         "提供跨平台桌面应用体验",
         "支持终端与命令行工作流"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "README：或从 Releases 下载：macOS .dmg / Windows 安装包。"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：Homebrew （macOS）："
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T18:49:21Z",
       "contentSource": "github-readme"
     },
@@ -1262,7 +2028,7 @@
       "htmlUrl": "https://github.com/zhukunpenglinyutong/desktop-cc-gui",
       "homepage": "https://www.mossx.ai/download",
       "pushedAt": "2026-08-22T17:49:41Z",
-      "fetchedAt": "2026-08-23T03:30:42.114Z",
+      "fetchedAt": "2026-08-23T04:05:00.630Z",
       "language": "TypeScript",
       "topics": [
         "ai-coding",
@@ -1283,6 +2049,23 @@
         "提供跨平台桌面应用体验",
         "提供可从浏览器访问的 Web 界面"
       ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：The app is built with Tauri 2 + React 19 + TypeScript + Rust and runs on macOS, Windows, and Linux. App settings, workspace indexes, and client state are persisted locally by defau",
+          "README：Windows .exe (NSIS)"
+        ],
+        "macos": [
+          "README：The app is built with Tauri 2 + React 19 + TypeScript + Rust and runs on macOS, Windows, and Linux. App settings, workspace indexes, and client state are persisted locally by defau",
+          "README：macOS (Apple Silicon) aarch64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
       "sourcePushedAt": "2026-08-22T17:49:41Z",
       "contentSource": "github-readme"
     }

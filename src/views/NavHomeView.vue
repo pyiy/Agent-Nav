@@ -220,6 +220,11 @@
                   <div class="site-info">
                     <h3 class="site-name" :style="getSharedElementStyle('product-title', category, site)">{{ site.name }}</h3>
                     <p class="site-description">{{ getSiteDescription(site) }}</p>
+                    <PlatformSupport
+                      class="site-platforms"
+                      :platforms="getSitePlatforms(site)"
+                      compact
+                    />
                   </div>
                 </button>
 
@@ -266,6 +271,7 @@ import { useNavigation } from '@/apis/useNavigation.js'
 import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { useThemeStore } from '@/stores/counter.js'
+import PlatformSupport from '@/components/PlatformSupport.vue'
 // 导入搜索引擎logo图片
 import googleLogo from '@/assets/goolge.png'
 import baiduLogo from '@/assets/baidu.png'
@@ -377,6 +383,12 @@ const getRepositoryForSite = (site) => normalizeGitHubRepository(site.githubRepo
 const getSiteCatalogInfo = (site) => getRepositoryRecord(getRepositoryForSite(site))
 
 const getSiteDescription = (site) => getSiteCatalogInfo(site)?.shortDescription || site.description || '暂无产品介绍'
+
+const getSitePlatforms = (site) => {
+  const platforms = getSiteCatalogInfo(site)?.platforms
+  if (Array.isArray(platforms)) return platforms
+  return getRepositoryForSite(site) ? [] : ['web']
+}
 
 const catalogLastFetchedLabel = computed(() => {
   if (!catalogLastFetchedAt.value) return '等待首次同步'
@@ -1354,6 +1366,10 @@ onUnmounted(() => {
   overflow: hidden;
   -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
+}
+
+.site-platforms {
+  margin-top: 9px;
 }
 
 .site-card-footer {

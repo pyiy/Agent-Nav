@@ -80,6 +80,12 @@
                   <span v-else>{{ lastUpdateLabel }}</span>
                 </dd>
               </div>
+              <div>
+                <dt>适用平台</dt>
+                <dd>
+                  <PlatformSupport :platforms="displayPlatforms" />
+                </dd>
+              </div>
               <div v-if="updateInfo.htmlUrl">
                 <dt>代码仓库</dt>
                 <dd>
@@ -109,6 +115,7 @@ import { useThemeStore } from '@/stores/counter.js'
 import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { useNavigation } from '@/apis/useNavigation.js'
+import PlatformSupport from '@/components/PlatformSupport.vue'
 
 const route = useRoute()
 const router = useRouter()
@@ -136,6 +143,11 @@ const catalogInfo = computed(() => getRepositoryRecord(repository.value))
 const displayDescription = computed(() => catalogInfo.value?.shortDescription || product.value?.description || '暂未提供产品介绍。')
 const detailedDescription = computed(() => catalogInfo.value?.detailedDescription || displayDescription.value)
 const displayFeatures = computed(() => catalogInfo.value?.features?.length ? catalogInfo.value.features : (product.value?.features || []))
+const displayPlatforms = computed(() => {
+  const platforms = catalogInfo.value?.platforms
+  if (Array.isArray(platforms)) return platforms
+  return repository.value ? [] : ['web']
+})
 
 const sharedElementStyle = (part) => ({
   '--shared-element-transition-name': `${part}-${productKey.value}`,
