@@ -164,10 +164,11 @@ const formatLastUpdate = (value) => {
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return '暂无记录'
 
+  const day = String(date.getUTCDate()).padStart(2, '0')
   const month = String(date.getUTCMonth() + 1).padStart(2, '0')
-  const year = String(date.getUTCFullYear()).slice(-2)
+  const year = String(date.getUTCFullYear())
 
-  return `${month}/${year}`
+  return `${day}/${month}/${year}`
 }
 
 const handleImageError = (event) => {
