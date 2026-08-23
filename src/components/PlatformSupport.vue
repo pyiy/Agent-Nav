@@ -1,15 +1,15 @@
 <template>
   <div
+    v-if="supportedPlatforms.length"
     class="platform-support"
     :class="{ 'is-compact': compact }"
     :aria-label="summaryLabel"
   >
     <span
-      v-for="platform in platformDefinitions"
+      v-for="platform in supportedPlatforms"
       :key="platform.id"
       class="platform-support-item"
-      :class="{ 'is-supported': supportedPlatformIds.has(platform.id) }"
-      :title="getPlatformTitle(platform)"
+      :title="platform.label + '：检测到支持'"
     >
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path :d="platform.path" />
@@ -49,17 +49,13 @@ const platformDefinitions = [
 ]
 
 const supportedPlatformIds = computed(() => new Set(props.platforms))
-const supportedLabels = computed(() => platformDefinitions
-  .filter((platform) => supportedPlatformIds.value.has(platform.id))
-  .map((platform) => platform.label))
+const supportedPlatforms = computed(() => platformDefinitions
+  .filter((platform) => supportedPlatformIds.value.has(platform.id)))
+const supportedLabels = computed(() => supportedPlatforms.value.map((platform) => platform.label))
 
 const summaryLabel = computed(() => supportedLabels.value.length
   ? '检测到支持：' + supportedLabels.value.join('、')
   : '尚未检测到明确支持的平台')
-
-const getPlatformTitle = (platform) => supportedPlatformIds.value.has(platform.id)
-  ? platform.label + '：检测到支持'
-  : platform.label + '：未检测到明确支持'
 </script>
 
 <style scoped>
@@ -76,9 +72,10 @@ const getPlatformTitle = (platform) => supportedPlatformIds.value.has(platform.i
   align-items: center;
   gap: 5px;
   padding: 0 8px;
-  border: 1px solid #dfe4e8;
+  border: 1px solid #cad7e5;
   border-radius: 5px;
-  color: #a8afb7;
+  background: #f3f7fa;
+  color: #263746;
   font-size: 12px;
   line-height: 1;
 }
@@ -88,12 +85,6 @@ const getPlatformTitle = (platform) => supportedPlatformIds.value.has(platform.i
   height: 15px;
   flex: 0 0 auto;
   fill: currentColor;
-}
-
-.platform-support-item.is-supported {
-  border-color: #cad7e5;
-  background: #f3f7fa;
-  color: #263746;
 }
 
 .platform-support.is-compact {
@@ -115,17 +106,12 @@ const getPlatformTitle = (platform) => supportedPlatformIds.value.has(platform.i
   height: 14px;
 }
 
-.is-compact .platform-support-item.is-supported {
+.is-compact .platform-support-item {
   border-color: #dbe3ea;
   background: #f0f4f7;
 }
 
 :global(.dark) .platform-support-item {
-  border-color: #31373d;
-  color: #606870;
-}
-
-:global(.dark) .platform-support-item.is-supported {
   border-color: #3b4650;
   background: #20262b;
   color: #d4dce3;
