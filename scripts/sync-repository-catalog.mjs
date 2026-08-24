@@ -53,7 +53,7 @@ const sanitizeReadme = (value) => value
   .slice(0, 20000)
 
 const buildFallbackContent = (site, existingRecord, metadata) => {
-  const shortDescription = existingRecord?.shortDescription || site.description || metadata.description || '开源 AI Agent 项目。'
+  const shortDescription = site.description || existingRecord?.shortDescription || metadata.description || '开源 AI Agent 项目。'
   const features = existingRecord?.features?.length ? existingRecord.features : (site.features || [])
   const detailedDescription = existingRecord?.detailedDescription || [
     shortDescription,
@@ -129,6 +129,12 @@ const platformDefinitions = [
 const verifiedPlatformEvidence = {
   'hkuds/agentspace': {
     web: ['README：提供 Next.js Web 工作区与自托管部署模式'],
+  },
+  'lsdefine/genericagent': {
+    android: ['README：支持通过 ADB 控制 Android 移动设备'],
+  },
+  'tioners/openficm': {
+    android: ['README：提供 Android 移动写作工作区'],
   },
 }
 
@@ -246,7 +252,7 @@ const buildReadmeContent = (item) => {
     ...(item.existingRecord?.features || []),
   ])].slice(0, 5)
 
-  const shortDescription = item.existingRecord?.shortDescription || site.description || '开源 AI Agent 项目。'
+  const shortDescription = site.description || item.existingRecord?.shortDescription || '开源 AI Agent 项目。'
   const detailedDescription = [
     shortDescription,
     features.length ? '根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：' + features.join('；') + '。' : '',

@@ -31,6 +31,19 @@ export const mockData = {
             "支持多参与者共享上下文与协同",
             "采用 Rust 构建高性能核心"
           ]
+        },
+        {
+          "id": "orca",
+          "name": "Orca",
+          "url": "https://onOrca.dev",
+          "description": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
+          "icon": "https://github.com/stablyai.png?size=128",
+          "githubRepo": "stablyai/orca",
+          "features": [
+            "并行运行与管理一组编码 Agent",
+            "支持自有订阅及多种 Agent CLI",
+            "覆盖桌面、移动设备与 VPS"
+          ]
         }
       ]
     },
@@ -90,6 +103,58 @@ export const mockData = {
             "高性能 Rust Agent 运行时",
             "覆盖编程及通用知识工作",
             "提供桌面端多智能体协作体验"
+          ]
+        },
+        {
+          "id": "generic-agent",
+          "name": "GenericAgent",
+          "url": "https://github.com/lsdefine/GenericAgent",
+          "description": "从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。",
+          "icon": "https://github.com/lsdefine.png?size=128",
+          "githubRepo": "lsdefine/GenericAgent",
+          "features": [
+            "以 9 个原子工具和精简 Agent Loop 驱动任务",
+            "可操作浏览器、终端、文件系统、键鼠与屏幕",
+            "通过 ADB 控制 Android 移动设备"
+          ]
+        },
+        {
+          "id": "monolith",
+          "name": "Monolith",
+          "url": "https://github.com/amine123max/Monolith",
+          "description": "本地优先、BYOK 且支持多 Agent 协作的桌面 AI 客户端。",
+          "icon": "https://github.com/amine123max.png?size=128",
+          "githubRepo": "amine123max/Monolith",
+          "features": [
+            "兼容 OpenAI 与 Anthropic 协议的多模型接入",
+            "支持多 Agent 协作与本地模型运行",
+            "在本地加密保存凭据与对话数据"
+          ]
+        },
+        {
+          "id": "snow-app",
+          "name": "Snow App",
+          "url": "https://github.com/MayDay-wpf/snow-app",
+          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
+          "icon": "https://github.com/MayDay-wpf.png?size=128",
+          "githubRepo": "MayDay-wpf/snow-app",
+          "features": [
+            "集成流式 AI 对话、终端、SSH 与 Git 工具",
+            "内置支持自动化的浏览器面板",
+            "支持 MCP、技能系统与并行 Sub-Agent"
+          ]
+        },
+        {
+          "id": "pinvou-agent",
+          "name": "Pinvou Agent",
+          "url": "https://pinvou.com/",
+          "description": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
+          "icon": "https://github.com/Pinvou.png?size=128",
+          "githubRepo": "Pinvou/pinvou-agent",
+          "features": [
+            "围绕工具、文件与知识组织 Agent 工作",
+            "通过工作流生成可直接使用的交付成果",
+            "采用 Rust 与 Tauri 构建本地优先桌面体验"
           ]
         },
         {
@@ -161,10 +226,11 @@ export const mockData = {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",
-          "description": "结合 RAG、Agent 循环及电脑操作能力的个人 AI 助手。",
+          "description": "使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。",
           "icon": "https://github.com/the-open-agent.png?size=128",
           "githubRepo": "the-open-agent/openagent",
           "features": [
+            "Go 后端编译为无运行时依赖的单文件二进制",
             "结合 RAG 与知识库增强回答",
             "支持电脑操作、浏览器操作和编码任务",
             "提供 MCP 与多智能体扩展能力"
@@ -233,19 +299,6 @@ export const mockData = {
             "轻量安装包与快速启动体验",
             "围绕终端组织 AI 开发任务",
             "支持 Windows、macOS 与 Linux"
-          ]
-        },
-        {
-          "id": "orca",
-          "name": "Orca",
-          "url": "https://onOrca.dev",
-          "description": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
-          "icon": "https://github.com/stablyai.png?size=128",
-          "githubRepo": "stablyai/orca",
-          "features": [
-            "并行运行与管理一组编码 Agent",
-            "支持自有订阅及多种 Agent CLI",
-            "覆盖桌面、移动设备与 VPS"
           ]
         },
         {
@@ -536,6 +589,319 @@ export const mockData = {
             "通过 Agent 运行时完成交互式数据分析",
             "在受控工作区中管理分析流程"
           ]
+        },
+        {
+          "id": "open-notebook",
+          "name": "Open Notebook",
+          "url": "https://www.open-notebook.ai",
+          "description": "灵活、可自托管的开源 NotebookLM 替代方案。",
+          "icon": "https://github.com/lfnovo.png?size=128",
+          "githubRepo": "lfnovo/open-notebook",
+          "features": [
+            "围绕来源资料开展对话、研究与内容整理",
+            "支持多模型接入及语音、视频等多种内容",
+            "可自托管并保留对数据与工作流的控制"
+          ]
+        },
+        {
+          "id": "reviva",
+          "name": "Reviva",
+          "url": "https://github.com/mingchen666/Reviva",
+          "description": "集资料问答、笔记、复习、Wiki 与 Agent 于一体的本地学习工作台。",
+          "icon": "https://github.com/mingchen666.png?size=128",
+          "githubRepo": "mingchen666/Reviva",
+          "features": [
+            "将资料问答、笔记与知识回顾集中管理",
+            "通过 Wiki 组织可持续积累的个人知识",
+            "以本地优先方式提供 Agent 辅助学习"
+          ]
+        },
+        {
+          "id": "presenton",
+          "name": "Presenton",
+          "url": "https://presenton.ai",
+          "description": "可自托管、可通过 API 使用的开源 AI 演示文稿生成器。",
+          "icon": "https://github.com/presenton.png?size=128",
+          "githubRepo": "presenton/presenton",
+          "features": [
+            "根据主题或资料自动生成完整演示文稿",
+            "提供 API 以接入自动化内容生产流程",
+            "支持自托管及多种模型配置"
+          ]
+        },
+        {
+          "id": "banana-slides",
+          "name": "Banana Slides",
+          "url": "https://github.com/Anionex/banana-slides",
+          "description": "支持模板与素材输入、可导出可编辑文件的原生 AI PPT 生成器。",
+          "icon": "https://github.com/Anionex.png?size=128",
+          "githubRepo": "Anionex/banana-slides",
+          "features": [
+            "可上传既有 PPT 模板并延续其视觉风格",
+            "结合参考资料和素材生成页面内容",
+            "导出可继续编辑的 PowerPoint 文件"
+          ]
+        },
+        {
+          "id": "xiaoye-ai",
+          "name": "Xiaoye AI",
+          "url": "https://github.com/capybara-zy/xiaoye-ai",
+          "description": "面向图像与视频生成的一站式多模态 AI 内容创作平台。",
+          "icon": "https://github.com/capybara-zy.png?size=128",
+          "githubRepo": "capybara-zy/xiaoye-ai",
+          "features": [
+            "集中使用多种图像与视频生成模型",
+            "管理提示词、素材与创作结果",
+            "覆盖从灵感到多模态内容交付的流程"
+          ]
+        },
+        {
+          "id": "burner-x",
+          "name": "Burner-X",
+          "url": "https://github.com/Feather-2/Burner-X",
+          "description": "在浏览器中完成文献识别、批量翻译、阅读与智能分析的工具。",
+          "icon": "https://github.com/Feather-2.png?size=128",
+          "githubRepo": "Feather-2/Burner-X",
+          "features": [
+            "识别网页与文档中的学术内容",
+            "支持批量翻译和沉浸式文献阅读",
+            "使用 AI 提取重点并辅助理解"
+          ]
+        },
+        {
+          "id": "bettafish",
+          "name": "BettaFish",
+          "url": "https://github.com/666ghj/BettaFish",
+          "description": "用于舆情分析、趋势预测与辅助决策的多 Agent 系统。",
+          "icon": "https://github.com/666ghj.png?size=128",
+          "githubRepo": "666ghj/BettaFish",
+          "features": [
+            "由多个专业 Agent 协作完成信息分析",
+            "聚合多渠道数据并识别舆情趋势",
+            "输出可用于研判与决策的结构化报告"
+          ]
+        },
+        {
+          "id": "landppt",
+          "name": "LandPPT",
+          "url": "https://github.com/sligter/LandPPT",
+          "description": "由大语言模型驱动、可将文档转为专业演示文稿的平台。",
+          "icon": "https://github.com/sligter.png?size=128",
+          "githubRepo": "sligter/LandPPT",
+          "features": [
+            "从主题或现有文档生成演示文稿",
+            "自动规划内容结构与页面布局",
+            "支持多模型和自定义模板配置"
+          ]
+        },
+        {
+          "id": "vozeb-pro",
+          "name": "VOZEB PRO",
+          "url": "https://github.com/csyqlz/VOZEB-PRO",
+          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
+          "icon": "https://github.com/csyqlz.png?size=128",
+          "githubRepo": "csyqlz/VOZEB-PRO",
+          "features": [
+            "从创作简报建立结构化生产任务",
+            "维持批量内容中的角色与视觉一致性",
+            "集中复盘生成结果并持续迭代"
+          ]
+        },
+        {
+          "id": "nova-image-studio",
+          "name": "Nova Image Studio",
+          "url": "https://github.com/tianjiangqiji/nova-image-studio",
+          "description": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
+          "icon": "https://github.com/tianjiangqiji.png?size=128",
+          "githubRepo": "tianjiangqiji/nova-image-studio",
+          "features": [
+            "在无限画布中组织图像生成与编辑流程",
+            "通过 Agent 辅助完成复杂视觉创作",
+            "支持自托管与 PWA 跨设备访问"
+          ]
+        },
+        {
+          "id": "agentero",
+          "name": "Agentero",
+          "url": "https://github.com/poco-ai/Agentero",
+          "description": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
+          "icon": "https://github.com/poco-ai.png?size=128",
+          "githubRepo": "poco-ai/Agentero",
+          "features": [
+            "以 Agent 友好的结构管理文献资料",
+            "辅助提取、检索和引用论文内容",
+            "连接研究资料与智能工作流"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "writing-agents",
+      "icon": "✎",
+      "name": "写作/笔记类Agent",
+      "order": 4,
+      "sites": [
+        {
+          "id": "narralume",
+          "name": "Narralume",
+          "url": "https://github.com/abligail/narralume",
+          "description": "覆盖设定、正文版本、审稿与交付的长篇小说 AI 写作工作室。",
+          "icon": "https://github.com/abligail.png?size=128",
+          "githubRepo": "abligail/narralume",
+          "features": ["管理世界观、角色与长篇故事设定", "保留正文版本并支持 AI 协作修订", "整合审稿、润色与作品交付流程"]
+        },
+        {
+          "id": "vlaina",
+          "name": "Vlaina",
+          "url": "http://vlaina.com",
+          "description": "强调现代编辑体验与知识整理的开源笔记应用。",
+          "icon": "https://github.com/vladelaina.png?size=128",
+          "githubRepo": "vladelaina/vlaina",
+          "features": ["通过现代编辑器记录和组织笔记", "集中管理个人知识与创作素材", "提供面向日常写作的清晰工作区"]
+        },
+        {
+          "id": "ai-novel-writer",
+          "name": "AI Novel Writer",
+          "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
+          "description": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。",
+          "icon": "https://github.com/EthanYoQ.png?size=128",
+          "githubRepo": "EthanYoQ/AI-Novel-Writer",
+          "features": ["逐步构建角色、世界观与故事大纲", "根据结构生成和续写章节内容", "通过审稿环节检查一致性与质量"]
+        },
+        {
+          "id": "openfic",
+          "name": "OpenFic",
+          "url": "https://github.com/syrizelink/OpenFic",
+          "description": "面向跨平台体验的 AI Native 一站式小说创作应用。",
+          "icon": "https://github.com/syrizelink.png?size=128",
+          "githubRepo": "syrizelink/OpenFic",
+          "features": ["在统一工作区完成小说规划与正文创作", "使用 AI 辅助续写、改写和内容管理", "提供跨平台的原生创作体验"]
+        },
+        {
+          "id": "qmai",
+          "name": "QMAI",
+          "url": "https://github.com/Mochocyang/QMAI",
+          "description": "关注角色性格和人设一致性的长篇小说 AI 写作工具。",
+          "icon": "https://github.com/Mochocyang.png?size=128",
+          "githubRepo": "Mochocyang/QMAI",
+          "features": ["记录角色档案与人物关系", "在长篇生成中维持角色性格一致", "辅助规划大纲并持续创作章节"]
+        },
+        {
+          "id": "agentic-writing-workbench",
+          "name": "Agentic Writing Workbench",
+          "url": "https://github.com/Peter-So/Agentic-Writing-Workbench",
+          "description": "本地优先、过程可审计的长篇创作 Agent 工作台。",
+          "icon": "https://github.com/Peter-So.png?size=128",
+          "githubRepo": "Peter-So/Agentic-Writing-Workbench",
+          "features": ["使用多个写作 Agent 分工完成长篇内容", "保留创作过程与修改依据以供审查", "采用本地优先方式管理作品资料"]
+        },
+        {
+          "id": "ainovel-cli",
+          "name": "AINovel CLI",
+          "url": "https://github.com/voocel/ainovel-cli",
+          "description": "使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。",
+          "icon": "https://github.com/voocel.png?size=128",
+          "githubRepo": "voocel/ainovel-cli",
+          "features": ["由多个专业 Agent 协作生成小说", "自动推进从规划到章节成稿的流程", "以 Go 实现便于部署的命令行体验"]
+        },
+        {
+          "id": "tolaria",
+          "name": "Tolaria",
+          "url": "https://github.com/refactoringhq/tolaria",
+          "description": "用于管理 Markdown 知识库与写作资料的桌面应用。",
+          "icon": "https://github.com/refactoringhq.png?size=128",
+          "githubRepo": "refactoringhq/tolaria",
+          "features": ["以 Markdown 文件组织知识与文本", "在桌面界面中浏览、编辑和关联内容", "保留开放文件格式便于迁移与版本管理"]
+        },
+        {
+          "id": "inkos",
+          "name": "Inkos",
+          "url": "https://github.com/Narcooo/inkos",
+          "description": "覆盖小说、剧本、翻译、互动游戏与 IP 内容的创作 Agent。",
+          "icon": "https://github.com/Narcooo.png?size=128",
+          "githubRepo": "Narcooo/inkos",
+          "features": ["为小说和剧本提供结构化 AI 创作", "支持翻译、互动叙事与游戏内容生产", "围绕角色和世界观复用 IP 资产"]
+        },
+        {
+          "id": "author",
+          "name": "Author",
+          "url": "https://github.com/YuanShiJiLoong/author",
+          "description": "为小说家与编剧设计的 AI 辅助写作平台。",
+          "icon": "https://github.com/YuanShiJiLoong.png?size=128",
+          "githubRepo": "YuanShiJiLoong/author",
+          "features": ["组织角色、剧情与创作素材", "辅助小说和剧本的规划与成稿", "在长篇项目中管理章节和上下文"]
+        },
+        {
+          "id": "novelforge",
+          "name": "NovelForge",
+          "url": "https://github.com/RhythmicWave/NovelForge",
+          "description": "采用卡片、结构化生成和上下文引用的长篇创作工作台。",
+          "icon": "https://github.com/RhythmicWave.png?size=128",
+          "githubRepo": "RhythmicWave/NovelForge",
+          "features": ["用卡片拆分和组织长篇创作要素", "通过 JSON Schema 约束结构化生成", "精确引用已有内容以维持上下文一致"]
+        },
+        {
+          "id": "ai-novelcraft",
+          "name": "AI NovelCraft",
+          "url": "https://github.com/15673312611/AI_NovelCraft-",
+          "description": "支持大纲、分卷、多章节续写和自然语言优化的长篇创作工具。",
+          "icon": "https://github.com/15673312611.png?size=128",
+          "githubRepo": "15673312611/AI_NovelCraft-",
+          "features": ["从大纲与分卷结构生成长篇小说", "连续创作和管理多个章节", "优化生成文本的自然度与连贯性"]
+        },
+        {
+          "id": "ai-paper",
+          "name": "AI Paper",
+          "url": "https://github.com/Abnerla/AI_paper",
+          "description": "覆盖定题、出稿、润色、纠错与降 AIGC 的学术论文助手。",
+          "icon": "https://github.com/Abnerla.png?size=128",
+          "githubRepo": "Abnerla/AI_paper",
+          "features": ["辅助选题、结构规划与论文初稿生成", "执行语言润色、错误检查和格式优化", "提供降低生成痕迹的文本调整能力"]
+        },
+        {
+          "id": "do-write",
+          "name": "Do Write",
+          "url": "https://github.com/zhazhahehedian/do-write",
+          "description": "面向多种内容场景的开源 AI 写作平台。",
+          "icon": "https://github.com/zhazhahehedian.png?size=128",
+          "githubRepo": "zhazhahehedian/do-write",
+          "features": ["通过 AI 辅助生成和改写文本", "集中管理写作任务与内容成果", "为不同写作场景提供可复用流程"]
+        },
+        {
+          "id": "novel-tool",
+          "name": "Novel Tool",
+          "url": "https://github.com/sum2yang/novel-tool",
+          "description": "结合项目状态、资料沉淀与 AI 协作的小说创作工具台。",
+          "icon": "https://github.com/sum2yang.png?size=128",
+          "githubRepo": "sum2yang/novel-tool",
+          "features": ["跟踪小说项目、章节和创作进度", "沉淀角色、设定与参考资料", "在统一上下文中与 AI 协作写作"]
+        },
+        {
+          "id": "mumu-ai-novel",
+          "name": "MuMu AI Novel",
+          "url": "https://github.com/xiamuceer-j/MuMuAINovel",
+          "description": "用于规划、生成和完善小说内容的 AI 智能创作助手。",
+          "icon": "https://github.com/xiamuceer-j.png?size=128",
+          "githubRepo": "xiamuceer-j/MuMuAINovel",
+          "features": ["辅助构建小说大纲和章节结构", "根据上下文生成与续写正文", "管理创作资料并优化成稿"]
+        },
+        {
+          "id": "arboris-novel",
+          "name": "Arboris Novel",
+          "url": "https://github.com/t59688/arboris-novel",
+          "description": "陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。",
+          "icon": "https://github.com/t59688.png?size=128",
+          "githubRepo": "t59688/arboris-novel",
+          "features": ["协助梳理故事构思与叙事结构", "围绕已有设定生成和修订章节", "管理长篇创作上下文与作品进度"]
+        },
+        {
+          "id": "openficm",
+          "name": "OpenFicM",
+          "url": "https://github.com/tioners/OpenFicM",
+          "description": "基于 OpenFic 构建、面向 Android 的移动小说写作工作区。",
+          "icon": "https://github.com/tioners.png?size=128",
+          "githubRepo": "tioners/OpenFicM",
+          "features": ["在 Android 设备上进行移动写作", "继承 OpenFic 的 AI 小说创作流程", "随时管理作品、章节与创作上下文"]
         }
       ]
     },
@@ -543,7 +909,7 @@ export const mockData = {
       "id": "dsh-agents",
       "icon": ">_",
       "name": "DSH类Agent",
-      "order": 4,
+      "order": 5,
       "sites": [
         {
           "id": "dscode",
@@ -596,6 +962,32 @@ export const mockData = {
             "以插件方式扩展模型、工具与界面",
             "桌面客户端自身也可作为插件组合"
           ]
+        },
+        {
+          "id": "dsh-studio",
+          "name": "DSH Studio",
+          "url": "https://github.com/euanguo/dsh-studio",
+          "description": "集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。",
+          "icon": "https://github.com/euanguo.png?size=128",
+          "githubRepo": "euanguo/dsh-studio",
+          "features": [
+            "整合项目文件树、终端和开发会话",
+            "提供 Git 差异审查与版本管理工具",
+            "支持 Desktop、Web 与插件市场扩展"
+          ]
+        },
+        {
+          "id": "hongfeiyu-dsh-desktop",
+          "name": "DeepSeek Harness Desktop",
+          "url": "https://github.com/hongfeiyucode/deepseek-harness-desktop",
+          "description": "无需终端和 Node.js、双击即可使用完整 DSH Web GUI 的桌面外壳。",
+          "icon": "https://github.com/hongfeiyucode.png?size=128",
+          "githubRepo": "hongfeiyucode/deepseek-harness-desktop",
+          "features": [
+            "双击启动完整 DeepSeek Harness Web GUI",
+            "无需预装终端工具或 Node.js 环境",
+            "提供 Windows、macOS 与 Linux 发行版本"
+          ]
         }
       ]
     },
@@ -603,7 +995,7 @@ export const mockData = {
       "id": "category-1784791842398",
       "icon": "🛠️",
       "name": "自建工具",
-      "order": 5,
+      "order": 6,
       "sites": [
         {
           "id": "site-1784791896095",

@@ -20,9 +20,7 @@ export const useThemeStore = defineStore('theme', () => {
   if (savedTheme) {
     isDarkMode.value = savedTheme === 'dark'
   } else {
-    // 检测系统主题偏好
-    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches
-    isDarkMode.value = prefersDark
+    isDarkMode.value = false
   }
 
   // 切换主题

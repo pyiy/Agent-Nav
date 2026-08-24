@@ -187,6 +187,32 @@
                 <option value="updated">最近更新</option>
               </select>
             </label>
+            <div class="directory-view-toggle" role="group" aria-label="查看方式">
+              <button
+                type="button"
+                :class="{ 'is-active': viewMode === 'grid' }"
+                :aria-pressed="viewMode === 'grid'"
+                aria-label="网格查看"
+                title="网格查看"
+                @click="setViewMode('grid')"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path :d="gridViewIcon" />
+                </svg>
+              </button>
+              <button
+                type="button"
+                :class="{ 'is-active': viewMode === 'list' }"
+                :aria-pressed="viewMode === 'list'"
+                aria-label="列表查看"
+                title="列表查看"
+                @click="setViewMode('list')"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path :d="listViewIcon" />
+                </svg>
+              </button>
+            </div>
           </section>
 
           <p v-if="!filteredSiteCount" class="directory-empty">没有找到匹配的工具。</p>
@@ -201,7 +227,7 @@
               <span class="category-name">{{ category.name }}</span>
             </h2>
 
-            <div class="sites-grid">
+            <div class="sites-grid" :class="{ 'is-list-view': viewMode === 'list' }">
               <article v-for="site in category.sites" :key="site.id" class="site-card">
                 <div class="site-card-preview">
                   <span class="preview-category">{{ category.icon }} {{ category.name }}</span>
@@ -271,6 +297,7 @@ import { useNavigation } from '@/apis/useNavigation.js'
 import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { useThemeStore } from '@/stores/counter.js'
+import { mdiViewGridOutline, mdiViewList } from '@mdi/js'
 import PlatformSupport from '@/components/PlatformSupport.vue'
 // 导入搜索引擎logo图片
 import googleLogo from '@/assets/goolge.png'
@@ -293,6 +320,9 @@ const searchQuery = ref('') // 搜索查询
 const directoryQuery = ref('')
 const activeCategoryId = ref('all')
 const sortMode = ref('default')
+const viewMode = ref('list')
+const gridViewIcon = mdiViewGridOutline
+const listViewIcon = mdiViewList
 const selectedEngine = ref('bing') // 选中的搜索引擎，初始值会在组件挂载后更新
 const showMobileMenu = ref(false) // 移动端菜单显示状态
 const repositoryUpdates = ref({})
@@ -342,6 +372,13 @@ const getDomain = (url) => {
   } catch {
     return url.replace(/^https?:\/\//, '').split('/')[0]
   }
+}
+
+const setViewMode = (mode) => {
+  if (!['grid', 'list'].includes(mode)) return
+
+  viewMode.value = mode
+  localStorage.setItem('nav_view_mode', mode)
 }
 
 const displayedCategories = computed(() => {
@@ -680,6 +717,8 @@ const openGitHub = () => {
 // 组件挂载时获取数据
 onMounted(async () => {
   checkLockStatus() // 检查锁定状态
+  const savedViewMode = localStorage.getItem('nav_view_mode')
+  if (['grid', 'list'].includes(savedViewMode)) viewMode.value = savedViewMode
   await fetchCategories()
   // 设置默认搜索引擎
   selectedEngine.value = defaultSearchEngine.value
@@ -1992,6 +2031,50 @@ onUnmounted(() => {
   font-size: 13px;
 }
 
+.directory-view-toggle {
+  display: inline-flex;
+  min-height: 42px;
+  padding: 3px;
+  border: 1px solid #dfe3e7;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.directory-view-toggle button {
+  width: 34px;
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: #7a828c;
+  cursor: pointer;
+}
+
+.directory-view-toggle button:hover {
+  background: #f0f2f4;
+  color: #343a40;
+}
+
+.directory-view-toggle button.is-active {
+  background: #e9eef5;
+  color: #285a9f;
+}
+
+.directory-view-toggle button:focus-visible {
+  outline: 2px solid #1d66d1;
+  outline-offset: 1px;
+}
+
+.directory-view-toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
 .directory-empty {
   padding: 56px 0;
   color: #7a828c;
@@ -2126,6 +2209,62 @@ onUnmounted(() => {
   display: none;
 }
 
+.sites-grid.is-list-view {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px;
+}
+
+.is-list-view .site-card {
+  display: grid;
+  grid-template-columns: 152px minmax(0, 1fr) 190px;
+  align-items: stretch;
+}
+
+.is-list-view .site-card:hover {
+  transform: none;
+}
+
+.is-list-view .site-card-preview {
+  min-height: 104px;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px 16px;
+  border-right: 1px solid #edf0f2;
+  border-bottom: 0;
+}
+
+.is-list-view .site-card-preview strong {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.is-list-view .site-detail-trigger {
+  min-height: 104px;
+  align-items: center;
+  padding: 14px 18px;
+}
+
+.is-list-view .site-description {
+  -webkit-line-clamp: 1;
+}
+
+.is-list-view .site-card-footer {
+  min-height: 104px;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: center;
+  padding: 14px 18px;
+  border-top: 0;
+  border-left: 1px solid #edf0f2;
+}
+
+.is-list-view .site-update {
+  justify-content: flex-start;
+  text-align: left;
+}
+
 .icp-footer {
   background: transparent;
   border-top-color: #e5e7eb;
@@ -2167,9 +2306,24 @@ onUnmounted(() => {
 
 .dark .site-card,
 .dark .directory-search,
-.dark .directory-select {
+.dark .directory-select,
+.dark .directory-view-toggle {
   border-color: #30363d;
   background: #1b1f23;
+}
+
+.dark .directory-view-toggle button {
+  color: #aab2bb;
+}
+
+.dark .directory-view-toggle button:hover {
+  background: #272c31;
+  color: #f1f3f5;
+}
+
+.dark .directory-view-toggle button.is-active {
+  background: #303944;
+  color: #9fc5ff;
 }
 
 .dark .site-card-preview {
@@ -2178,6 +2332,10 @@ onUnmounted(() => {
 }
 
 .dark .site-card-footer {
+  border-color: #30363d;
+}
+
+.dark .is-list-view .site-card-preview {
   border-color: #30363d;
 }
 
@@ -2235,6 +2393,10 @@ onUnmounted(() => {
     justify-content: space-between;
   }
 
+  .directory-view-toggle {
+    flex: 0 0 auto;
+  }
+
   .sites-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
@@ -2274,6 +2436,42 @@ onUnmounted(() => {
   .site-update {
     justify-content: flex-start;
     text-align: left;
+  }
+
+  .is-list-view .site-card {
+    display: block;
+  }
+
+  .is-list-view .site-card-preview {
+    display: none;
+  }
+
+  .is-list-view .site-detail-trigger {
+    min-height: 106px;
+    align-items: center;
+    flex-direction: row;
+    gap: 12px;
+    padding: 13px 14px;
+    text-align: left;
+  }
+
+  .is-list-view .site-description {
+    -webkit-line-clamp: 2;
+  }
+
+  .is-list-view .site-card-footer {
+    min-height: 48px;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 10px 14px;
+    border-top: 1px solid #edf0f2;
+    border-left: 0;
+  }
+
+  .dark .is-list-view .site-card-footer {
+    border-color: #30363d;
   }
 }
 
