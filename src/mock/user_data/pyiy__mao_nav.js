@@ -774,7 +774,11 @@ export const mockData = {
           "description": "覆盖设定、正文版本、审稿与交付的长篇小说 AI 写作工作室。",
           "icon": "https://github.com/abligail.png?size=128",
           "githubRepo": "abligail/narralume",
-          "features": ["管理世界观、角色与长篇故事设定", "保留正文版本并支持 AI 协作修订", "整合审稿、润色与作品交付流程"]
+          "features": [
+            "管理世界观、角色与长篇故事设定",
+            "保留正文版本并支持 AI 协作修订",
+            "整合审稿、润色与作品交付流程"
+          ]
         },
         {
           "id": "vlaina",
@@ -783,7 +787,11 @@ export const mockData = {
           "description": "强调现代编辑体验与知识整理的开源笔记应用。",
           "icon": "https://github.com/vladelaina.png?size=128",
           "githubRepo": "vladelaina/vlaina",
-          "features": ["通过现代编辑器记录和组织笔记", "集中管理个人知识与创作素材", "提供面向日常写作的清晰工作区"]
+          "features": [
+            "通过现代编辑器记录和组织笔记",
+            "集中管理个人知识与创作素材",
+            "提供面向日常写作的清晰工作区"
+          ]
         },
         {
           "id": "ai-novel-writer",
@@ -792,7 +800,11 @@ export const mockData = {
           "description": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。",
           "icon": "https://github.com/EthanYoQ.png?size=128",
           "githubRepo": "EthanYoQ/AI-Novel-Writer",
-          "features": ["逐步构建角色、世界观与故事大纲", "根据结构生成和续写章节内容", "通过审稿环节检查一致性与质量"]
+          "features": [
+            "逐步构建角色、世界观与故事大纲",
+            "根据结构生成和续写章节内容",
+            "通过审稿环节检查一致性与质量"
+          ]
         },
         {
           "id": "openfic",
@@ -801,7 +813,11 @@ export const mockData = {
           "description": "面向跨平台体验的 AI Native 一站式小说创作应用。",
           "icon": "https://github.com/syrizelink.png?size=128",
           "githubRepo": "syrizelink/OpenFic",
-          "features": ["在统一工作区完成小说规划与正文创作", "使用 AI 辅助续写、改写和内容管理", "提供跨平台的原生创作体验"]
+          "features": [
+            "在统一工作区完成小说规划与正文创作",
+            "使用 AI 辅助续写、改写和内容管理",
+            "提供跨平台的原生创作体验"
+          ]
         },
         {
           "id": "qmai",
@@ -810,7 +826,11 @@ export const mockData = {
           "description": "关注角色性格和人设一致性的长篇小说 AI 写作工具。",
           "icon": "https://github.com/Mochocyang.png?size=128",
           "githubRepo": "Mochocyang/QMAI",
-          "features": ["记录角色档案与人物关系", "在长篇生成中维持角色性格一致", "辅助规划大纲并持续创作章节"]
+          "features": [
+            "记录角色档案与人物关系",
+            "在长篇生成中维持角色性格一致",
+            "辅助规划大纲并持续创作章节"
+          ]
         },
         {
           "id": "agentic-writing-workbench",
@@ -819,7 +839,11 @@ export const mockData = {
           "description": "本地优先、过程可审计的长篇创作 Agent 工作台。",
           "icon": "https://github.com/Peter-So.png?size=128",
           "githubRepo": "Peter-So/Agentic-Writing-Workbench",
-          "features": ["使用多个写作 Agent 分工完成长篇内容", "保留创作过程与修改依据以供审查", "采用本地优先方式管理作品资料"]
+          "features": [
+            "使用多个写作 Agent 分工完成长篇内容",
+            "保留创作过程与修改依据以供审查",
+            "采用本地优先方式管理作品资料"
+          ]
         },
         {
           "id": "ainovel-cli",
@@ -828,7 +852,11 @@ export const mockData = {
           "description": "使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。",
           "icon": "https://github.com/voocel.png?size=128",
           "githubRepo": "voocel/ainovel-cli",
-          "features": ["由多个专业 Agent 协作生成小说", "自动推进从规划到章节成稿的流程", "以 Go 实现便于部署的命令行体验"]
+          "features": [
+            "由多个专业 Agent 协作生成小说",
+            "自动推进从规划到章节成稿的流程",
+            "以 Go 实现便于部署的命令行体验"
+          ]
         },
         {
           "id": "tolaria",
@@ -837,7 +865,11 @@ export const mockData = {
           "description": "用于管理 Markdown 知识库与写作资料的桌面应用。",
           "icon": "https://github.com/refactoringhq.png?size=128",
           "githubRepo": "refactoringhq/tolaria",
-          "features": ["以 Markdown 文件组织知识与文本", "在桌面界面中浏览、编辑和关联内容", "保留开放文件格式便于迁移与版本管理"]
+          "features": [
+            "以 Markdown 文件组织知识与文本",
+            "在桌面界面中浏览、编辑和关联内容",
+            "保留开放文件格式便于迁移与版本管理"
+          ]
         },
         {
           "id": "inkos",
@@ -846,7 +878,11 @@ export const mockData = {
           "description": "覆盖小说、剧本、翻译、互动游戏与 IP 内容的创作 Agent。",
           "icon": "https://github.com/Narcooo.png?size=128",
           "githubRepo": "Narcooo/inkos",
-          "features": ["为小说和剧本提供结构化 AI 创作", "支持翻译、互动叙事与游戏内容生产", "围绕角色和世界观复用 IP 资产"]
+          "features": [
+            "为小说和剧本提供结构化 AI 创作",
+            "支持翻译、互动叙事与游戏内容生产",
+            "围绕角色和世界观复用 IP 资产"
+          ]
         },
         {
           "id": "author",
@@ -855,7 +891,11 @@ export const mockData = {
           "description": "为小说家与编剧设计的 AI 辅助写作平台。",
           "icon": "https://github.com/YuanShiJiLoong.png?size=128",
           "githubRepo": "YuanShiJiLoong/author",
-          "features": ["组织角色、剧情与创作素材", "辅助小说和剧本的规划与成稿", "在长篇项目中管理章节和上下文"]
+          "features": [
+            "组织角色、剧情与创作素材",
+            "辅助小说和剧本的规划与成稿",
+            "在长篇项目中管理章节和上下文"
+          ]
         },
         {
           "id": "novelforge",
@@ -864,7 +904,11 @@ export const mockData = {
           "description": "采用卡片、结构化生成和上下文引用的长篇创作工作台。",
           "icon": "https://github.com/RhythmicWave.png?size=128",
           "githubRepo": "RhythmicWave/NovelForge",
-          "features": ["用卡片拆分和组织长篇创作要素", "通过 JSON Schema 约束结构化生成", "精确引用已有内容以维持上下文一致"]
+          "features": [
+            "用卡片拆分和组织长篇创作要素",
+            "通过 JSON Schema 约束结构化生成",
+            "精确引用已有内容以维持上下文一致"
+          ]
         },
         {
           "id": "ai-novelcraft",
@@ -873,7 +917,11 @@ export const mockData = {
           "description": "支持大纲、分卷、多章节续写和自然语言优化的长篇创作工具。",
           "icon": "https://github.com/15673312611.png?size=128",
           "githubRepo": "15673312611/AI_NovelCraft-",
-          "features": ["从大纲与分卷结构生成长篇小说", "连续创作和管理多个章节", "优化生成文本的自然度与连贯性"]
+          "features": [
+            "从大纲与分卷结构生成长篇小说",
+            "连续创作和管理多个章节",
+            "优化生成文本的自然度与连贯性"
+          ]
         },
         {
           "id": "ai-paper",
@@ -882,7 +930,11 @@ export const mockData = {
           "description": "覆盖定题、出稿、润色、纠错与降 AIGC 的学术论文助手。",
           "icon": "https://github.com/Abnerla.png?size=128",
           "githubRepo": "Abnerla/AI_paper",
-          "features": ["辅助选题、结构规划与论文初稿生成", "执行语言润色、错误检查和格式优化", "提供降低生成痕迹的文本调整能力"]
+          "features": [
+            "辅助选题、结构规划与论文初稿生成",
+            "执行语言润色、错误检查和格式优化",
+            "提供降低生成痕迹的文本调整能力"
+          ]
         },
         {
           "id": "do-write",
@@ -891,7 +943,11 @@ export const mockData = {
           "description": "面向多种内容场景的开源 AI 写作平台。",
           "icon": "https://github.com/zhazhahehedian.png?size=128",
           "githubRepo": "zhazhahehedian/do-write",
-          "features": ["通过 AI 辅助生成和改写文本", "集中管理写作任务与内容成果", "为不同写作场景提供可复用流程"]
+          "features": [
+            "通过 AI 辅助生成和改写文本",
+            "集中管理写作任务与内容成果",
+            "为不同写作场景提供可复用流程"
+          ]
         },
         {
           "id": "novel-tool",
@@ -900,7 +956,11 @@ export const mockData = {
           "description": "结合项目状态、资料沉淀与 AI 协作的小说创作工具台。",
           "icon": "https://github.com/sum2yang.png?size=128",
           "githubRepo": "sum2yang/novel-tool",
-          "features": ["跟踪小说项目、章节和创作进度", "沉淀角色、设定与参考资料", "在统一上下文中与 AI 协作写作"]
+          "features": [
+            "跟踪小说项目、章节和创作进度",
+            "沉淀角色、设定与参考资料",
+            "在统一上下文中与 AI 协作写作"
+          ]
         },
         {
           "id": "mumu-ai-novel",
@@ -909,7 +969,11 @@ export const mockData = {
           "description": "用于规划、生成和完善小说内容的 AI 智能创作助手。",
           "icon": "https://github.com/xiamuceer-j.png?size=128",
           "githubRepo": "xiamuceer-j/MuMuAINovel",
-          "features": ["辅助构建小说大纲和章节结构", "根据上下文生成与续写正文", "管理创作资料并优化成稿"]
+          "features": [
+            "辅助构建小说大纲和章节结构",
+            "根据上下文生成与续写正文",
+            "管理创作资料并优化成稿"
+          ]
         },
         {
           "id": "arboris-novel",
@@ -918,7 +982,11 @@ export const mockData = {
           "description": "陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。",
           "icon": "https://github.com/t59688.png?size=128",
           "githubRepo": "t59688/arboris-novel",
-          "features": ["协助梳理故事构思与叙事结构", "围绕已有设定生成和修订章节", "管理长篇创作上下文与作品进度"]
+          "features": [
+            "协助梳理故事构思与叙事结构",
+            "围绕已有设定生成和修订章节",
+            "管理长篇创作上下文与作品进度"
+          ]
         },
         {
           "id": "openficm",
@@ -927,7 +995,11 @@ export const mockData = {
           "description": "基于 OpenFic 构建、面向 Android 的移动小说写作工作区。",
           "icon": "https://github.com/tioners.png?size=128",
           "githubRepo": "tioners/OpenFicM",
-          "features": ["在 Android 设备上进行移动写作", "继承 OpenFic 的 AI 小说创作流程", "随时管理作品、章节与创作上下文"]
+          "features": [
+            "在 Android 设备上进行移动写作",
+            "继承 OpenFic 的 AI 小说创作流程",
+            "随时管理作品、章节与创作上下文"
+          ]
         }
       ]
     },
@@ -1082,7 +1154,7 @@ export const mockData = {
       ]
     }
   ],
-  "title": "away导航",
+  "title": "AI Agent 导航",
   "search": "duckduckgo",
   "icp": ""
 }
