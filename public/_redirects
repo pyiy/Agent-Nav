@@ -1,1 +1,7 @@
-/* /index.html 200 
+# 预渲染的静态文件优先命中，这里只兜底真实存在的 SPA 路由。
+# 后台新增的条目在下次构建前没有静态页，靠 /product/* 兜底。
+/product/* /index.html 200
+/admin /index.html 200
+/admin/* /index.html 200
+/test /index.html 200
+# 其余未知路径不再返回 200，交给 404.html 得到真实 404。

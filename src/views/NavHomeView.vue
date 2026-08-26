@@ -2,7 +2,7 @@
   <!-- 锁定界面 -->
   <div v-if="isLocked && !isUnlocked" class="lock-container">
     <div class="lock-box">
-      <h1>🔐 访问验证</h1>
+      <p class="lock-title">🔐 访问验证</p>
       <p class="lock-description">此导航站已启用访问保护</p>
       <form @submit.prevent="handleUnlock">
         <div class="form-group">
@@ -33,7 +33,7 @@
       <!-- Logo区域 -->
       <div class="logo-section">
         <img src="/logo.png" alt="logo" class="logo" />
-        <h1 class="site-title">{{ title || 'away Nav' }}</h1>
+        <p class="site-title">{{ title || 'away Nav' }}</p>
       </div>
 
       <!-- 分类导航 -->
@@ -163,7 +163,7 @@
         <div v-else class="categories-container">
           <section class="directory-hero" aria-labelledby="directory-title">
             <p class="directory-eyebrow">{{ filteredSiteCount }} tools across {{ visibleCategoryCount }} categories</p>
-            <h2 id="directory-title">发现值得收藏的工具与网站。</h2>
+            <h1 id="directory-title">发现值得收藏的 AI Agent 与开源工具</h1>
             <p class="directory-intro">按分类浏览你的数字工作台，快速找到下一件趁手的工具。</p>
           </section>
 
@@ -777,7 +777,7 @@ onUnmounted(() => {
   text-align: center;
 }
 
-.lock-box h1 {
+.lock-box .lock-title {
   color: #2d3748;
   margin-bottom: 8px;
   font-size: 28px;
@@ -809,7 +809,7 @@ onUnmounted(() => {
   border: 2px solid #e2e8f0;
   border-radius: 8px;
   font-size: 16px;
-  transition: all 0.3s ease;
+  transition: border-color 200ms ease, box-shadow 200ms ease;
   background: #fff;
 }
 
@@ -829,7 +829,7 @@ onUnmounted(() => {
   font-size: 16px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: box-shadow 200ms ease, transform 200ms ease, opacity 200ms ease;
   margin-top: 10px;
 }
 
@@ -921,13 +921,13 @@ onUnmounted(() => {
   align-items: center;
   padding: 12px 20px;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease, box-shadow 200ms ease, color 200ms ease;
   position: relative;
 }
 
 .category-item:hover {
   background-color: rgba(255, 255, 255, 0.1);
-  box-shadow: inset 4px 0 0 #3498db;
+  box-shadow: inset 4px 0 0 var(--color-accent);
 }
 
 .category-icon {
@@ -956,7 +956,7 @@ onUnmounted(() => {
   text-decoration: none;
   padding: 8px 12px;
   border-radius: 6px;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
   font-size: 14px;
 }
 
@@ -1029,7 +1029,7 @@ onUnmounted(() => {
 }
 
 .catalog-status.is-pending .catalog-status-dot {
-  background: #9aa1a9;
+  background: var(--color-text-subtle);
   box-shadow: none;
 }
 
@@ -1165,7 +1165,7 @@ onUnmounted(() => {
   height: 30px;
   cursor: pointer;
   border-radius: 4px;
-  transition: all 0.3s ease;
+  transition: opacity 200ms ease, transform 200ms ease;
   opacity: 0.8;
 }
 
@@ -1264,14 +1264,14 @@ onUnmounted(() => {
   align-items: center;
   justify-content: center;
   min-height: 200px;
-  color: #7f8c8d;
+  color: var(--color-text-meta);
 }
 
 .loading-spinner {
   width: 40px;
   height: 40px;
   border: 4px solid #ecf0f1;
-  border-top: 4px solid #3498db;
+  border-top: 4px solid var(--color-accent);
   border-radius: 50%;
   animation: spin 1s linear infinite;
 }
@@ -1284,7 +1284,7 @@ onUnmounted(() => {
 .retry-btn {
   margin-top: 10px;
   padding: 8px 16px;
-  background: #3498db;
+  background: var(--color-accent-fill);
   color: white;
   border: none;
   border-radius: 4px;
@@ -1358,7 +1358,7 @@ onUnmounted(() => {
 
 .site-detail-trigger:focus-visible,
 .product-home-link:focus-visible {
-  outline: 2px solid #1d66d1;
+  outline: 2px solid var(--color-accent);
   outline-offset: -2px;
 }
 
@@ -1399,7 +1399,7 @@ onUnmounted(() => {
 
 .site-description {
   font-size: 14px;
-  color: #7f8c8d;
+  color: var(--color-text-body);
   margin: 0;
   line-height: 1.4;
   display: -webkit-box;
@@ -1422,7 +1422,7 @@ onUnmounted(() => {
 }
 
 .product-home-link {
-  color: #1d66d1;
+  color: var(--color-accent);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
@@ -1468,13 +1468,13 @@ onUnmounted(() => {
 }
 
 .icp-footer a {
-  color: #7f8c8d;
+  color: var(--color-text-meta);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .icp-footer a:hover {
-  color: #3498db;
+  color: var(--color-accent);
 }
 
 /* 响应式设计 */
@@ -1594,7 +1594,7 @@ onUnmounted(() => {
   cursor: pointer;
   padding: 8px;
   border-radius: 6px;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease, transform 200ms ease;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1657,7 +1657,7 @@ onUnmounted(() => {
 }
 
 .dark .search-input::placeholder {
-  color: #9ca3af;
+  color: var(--color-text-meta);
 }
 
 .dark .engine-select {
@@ -1688,28 +1688,12 @@ onUnmounted(() => {
   color: #e2e8f0;
 }
 
-.dark .site-description {
-  color: #9ca3af;
-}
-
 .dark .site-icon {
   background: #4b5563;
 }
 
 .dark .site-card-footer {
   border-color: #4b5563;
-}
-
-.dark .site-update {
-  color: #b5c0ce;
-}
-
-.dark .site-update time {
-  color: #eef4fa;
-}
-
-.dark .product-home-link {
-  color: #8bbcff;
 }
 
 .dark .category-title {
@@ -1739,7 +1723,7 @@ onUnmounted(() => {
 }
 
 .dark .icp-footer a {
-  color: #9ca3af;
+  color: var(--color-text-meta);
 }
 
 .dark .icp-footer a:hover {
@@ -1748,11 +1732,11 @@ onUnmounted(() => {
 
 .dark .loading,
 .dark .error {
-  color: #9ca3af;
+  color: var(--color-text-meta);
 }
 
 .dark .retry-btn {
-  background: #3b82f6;
+  background: var(--color-accent-fill);
   color: white;
 }
 
@@ -1770,7 +1754,7 @@ onUnmounted(() => {
   color: #e2e8f0;
 }
 
-.dark .lock-box h1 {
+.dark .lock-box .lock-title {
   color: #e2e8f0;
 }
 
@@ -1954,7 +1938,7 @@ onUnmounted(() => {
 
 .directory-eyebrow {
   margin: 0 0 14px;
-  color: #7a828c;
+  color: var(--color-text-subtle);
   font-size: 13px;
   font-weight: 600;
   letter-spacing: 0.02em;
@@ -2018,7 +2002,7 @@ onUnmounted(() => {
   border: 1px solid #dfe3e7;
   border-radius: 6px;
   background: #ffffff;
-  color: #7a828c;
+  color: var(--color-text-subtle);
   font-size: 12px;
 }
 
@@ -2036,7 +2020,7 @@ onUnmounted(() => {
   min-height: 42px;
   padding: 3px;
   border: 1px solid #dfe3e7;
-  border-radius: 6px;
+  border-radius: 7px;
   background: #ffffff;
 }
 
@@ -2050,7 +2034,7 @@ onUnmounted(() => {
   border: 0;
   border-radius: 4px;
   background: transparent;
-  color: #7a828c;
+  color: var(--color-text-subtle);
   cursor: pointer;
 }
 
@@ -2061,11 +2045,11 @@ onUnmounted(() => {
 
 .directory-view-toggle button.is-active {
   background: #e9eef5;
-  color: #285a9f;
+  color: var(--color-accent);
 }
 
 .directory-view-toggle button:focus-visible {
-  outline: 2px solid #1d66d1;
+  outline: 2px solid var(--color-accent);
   outline-offset: 1px;
 }
 
@@ -2077,7 +2061,7 @@ onUnmounted(() => {
 
 .directory-empty {
   padding: 56px 0;
-  color: #7a828c;
+  color: var(--color-text-subtle);
   text-align: center;
 }
 
@@ -2130,7 +2114,7 @@ onUnmounted(() => {
   padding: 14px 16px;
   border-bottom: 1px solid #edf0f2;
   background: #f5f7f8;
-  color: #7a828c;
+  color: var(--color-text-subtle);
 }
 
 .site-card-preview .preview-category {
@@ -2141,7 +2125,7 @@ onUnmounted(() => {
 }
 
 .site-card-preview strong {
-  color: #9aa1a9;
+  color: var(--color-text-subtle);
   font-size: 11px;
   font-weight: 600;
   white-space: nowrap;
@@ -2180,7 +2164,7 @@ onUnmounted(() => {
 }
 
 .site-description {
-  color: #737b85;
+  color: var(--color-text-body);
   font-size: 13px;
   line-height: 1.55;
 }
@@ -2192,17 +2176,17 @@ onUnmounted(() => {
 }
 
 .product-home-link {
-  color: #3d6fbd;
+  color: var(--color-accent);
   font-size: 12px;
 }
 
 .site-update {
-  color: #8a929b;
+  color: var(--color-text-meta);
   font-size: 11px;
 }
 
 .site-update time {
-  color: #59616a;
+  color: var(--color-text-body);
 }
 
 .site-domain {
@@ -2294,8 +2278,7 @@ onUnmounted(() => {
 }
 
 .dark .category-item,
-.dark .directory-intro,
-.dark .site-description {
+.dark .directory-intro {
   color: #aab2bb;
 }
 
@@ -2313,7 +2296,7 @@ onUnmounted(() => {
 }
 
 .dark .directory-view-toggle button {
-  color: #aab2bb;
+  color: var(--color-text-subtle);
 }
 
 .dark .directory-view-toggle button:hover {
@@ -2323,7 +2306,7 @@ onUnmounted(() => {
 
 .dark .directory-view-toggle button.is-active {
   background: #303944;
-  color: #9fc5ff;
+  color: var(--color-accent);
 }
 
 .dark .site-card-preview {
@@ -2491,6 +2474,54 @@ onUnmounted(() => {
     flex: 1 0 100%;
     width: 100%;
     max-width: none;
+  }
+}
+
+/* 图标描边：纯黑 / 纯白 10%，不用带色中性色以免边缘发脏 */
+.site-icon img {
+  outline: 1px solid rgba(0, 0, 0, 0.1);
+  outline-offset: -1px;
+}
+
+.dark .site-icon img {
+  outline-color: rgba(255, 255, 255, 0.1);
+}
+
+/* 按压反馈：统一 0.96，且颜色或背景变化始终同时存在 */
+.site-detail-trigger,
+.directory-view-toggle button,
+.theme-toggle-btn,
+.retry-btn {
+  transition: background-color 160ms ease, color 160ms ease, scale 160ms ease;
+}
+
+.site-detail-trigger:active,
+.directory-view-toggle button:active,
+.theme-toggle-btn:active,
+.retry-btn:active {
+  scale: 0.96;
+}
+
+/* 降低动效：去掉位移与缩放，颜色反馈保留 */
+@media (prefers-reduced-motion: reduce) {
+  .site-card,
+  .site-card:hover,
+  .github-link:hover,
+  .header-github-icon:hover,
+  .theme-toggle-btn:hover,
+  .unlock-btn:hover:not(:disabled) {
+    transform: none;
+  }
+
+  .site-detail-trigger:active,
+  .directory-view-toggle button:active,
+  .theme-toggle-btn:active,
+  .retry-btn:active {
+    scale: 1;
+  }
+
+  .loading-spinner {
+    animation-duration: 2.4s;
   }
 }
 </style>

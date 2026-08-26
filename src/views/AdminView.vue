@@ -668,7 +668,7 @@ onMounted(() => {
   font-weight: 500;
   color: #7f8c8d;
   border-radius: 4px;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease, color 200ms ease;
 }
 
 .tab-btn.active {

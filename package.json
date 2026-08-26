@@ -26,7 +26,8 @@
   ],
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/generate-seo-assets.mjs",
+    "build:only": "vite build",
     "sync:repositories": "node scripts/sync-repository-catalog.mjs",
     "preview": "vite preview",
     "lint": "eslint . --fix"

@@ -33,6 +33,17 @@
   --color-heading: var(--vt-c-text-light-1);
   --color-text: var(--vt-c-text-light-1);
 
+  /* 文字层级：正文 / 元信息 / 弱化标签，均已按 APCA 校验 */
+  --color-text-body: #565e69;
+  --color-text-meta: #6b7480;
+  --color-text-subtle: #78818c;
+
+  /* 强调色：全站只保留一个蓝色含义 */
+  --color-accent: #1e66d1;
+  --color-accent-strong: #17509f;
+  /* 填充色：与白字配对，两种主题下均保持深色 */
+  --color-accent-fill: #1e66d1;
+
   --section-gap: 160px;
 }
 
@@ -47,6 +58,14 @@
 
   --color-heading: var(--vt-c-text-dark-1);
   --color-text: var(--vt-c-text-dark-2);
+
+  --color-text-body: #c8d2de;
+  --color-text-meta: #c0cad6;
+  --color-text-subtle: #b5c0ce;
+
+  --color-accent: #8cb9fe;
+  --color-accent-strong: #b0cfff;
+  --color-accent-fill: #2563c9;
 }
 
 *,

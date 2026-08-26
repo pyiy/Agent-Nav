@@ -996,7 +996,7 @@ onMounted(() => {
   border-radius: 6px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease;
   white-space: nowrap;
 }
 
@@ -1040,7 +1040,7 @@ onMounted(() => {
   border-radius: 6px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease;
   white-space: nowrap;
 }
 
@@ -1108,7 +1108,7 @@ onMounted(() => {
   border-radius: 6px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease;
   white-space: nowrap;
 }
 

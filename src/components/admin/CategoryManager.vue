@@ -320,7 +320,7 @@ const handleImageError = (event) => {
   border-radius: 6px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease;
 }
 
 .add-btn {
@@ -363,7 +363,7 @@ const handleImageError = (event) => {
   border-radius: 8px;
   padding: 20px;
   border: 1px solid #e9ecef;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 
 .category-item.clickable {
@@ -439,7 +439,7 @@ const handleImageError = (event) => {
   border-radius: 4px;
   cursor: pointer;
   font-size: 12px;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease;
 }
 
 .drag-handle {
@@ -449,7 +449,7 @@ const handleImageError = (event) => {
   user-select: none;
   padding: 5px 8px;
   border-radius: 4px;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease, color 200ms ease;
   line-height: 1;
 }
 

@@ -945,7 +945,7 @@ watch(selectedCategoryId, () => {
   border-radius: 6px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease;
 }
 
 .add-btn {
@@ -1068,7 +1068,7 @@ watch(selectedCategoryId, () => {
   background: #f8f9fa;
   border-radius: 8px;
   border: 1px solid #e9ecef;
-  transition: all 0.3s ease;
+  transition: box-shadow 200ms ease, border-color 200ms ease;
 }
 
 .site-item:hover {
@@ -1110,7 +1110,7 @@ watch(selectedCategoryId, () => {
   cursor: grab;
   padding: 8px 4px;
   border-radius: 4px;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease, color 200ms ease;
   user-select: none;
 }
 
@@ -1202,7 +1202,7 @@ watch(selectedCategoryId, () => {
   border-radius: 4px;
   cursor: pointer;
   font-size: 12px;
-  transition: all 0.3s ease;
+  transition: background-color 200ms ease;
 }
 
 .edit-btn {

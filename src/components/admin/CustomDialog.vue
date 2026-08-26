@@ -275,7 +275,7 @@ watch(() => props.visible, (newValue) => {
   font-size: 14px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease, transform 200ms ease, opacity 200ms ease;
   border: none;
   outline: none;
   position: relative;
