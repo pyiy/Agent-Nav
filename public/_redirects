@@ -1,7 +1,11 @@
-# 预渲染的静态文件优先命中，这里只兜底真实存在的 SPA 路由。
-# 后台新增的条目在下次构建前没有静态页，靠 /product/* 兜底。
-/product/* /index.html 200
-/admin /index.html 200
-/admin/* /index.html 200
-/test /index.html 200
-# 其余未知路径不再返回 200，交给 404.html 得到真实 404。
+# 这里刻意不写任何规则。
+#
+# 构建期已为每个路由生成真实静态文件：
+#   /                  -> index.html
+#   /product/<分类>/<条目> -> product/<分类>/<条目>/index.html
+#   /admin, /test      -> admin|test/index.html（空壳，交给客户端路由）
+#   未匹配路径          -> 404.html，返回真实 404 状态码
+#
+# 实测结论：Cloudflare Pages 的 404.html 优先于带通配符的 200 重写，
+# 所以 /product/* 之类的规则不会生效，写了反而误导。
+# 更要避免 /admin /index.html 200：它会把后台重写成预渲染首页。

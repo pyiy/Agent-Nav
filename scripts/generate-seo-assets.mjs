@@ -243,6 +243,25 @@ const sitemapXml = [
 
 await writeFile(resolve(distDirectory, 'sitemap.xml'), sitemapXml)
 
+// 后台与调试页必须拿到空壳：它们是纯客户端应用，
+// 若回退到预渲染后的首页，用户在 JS 执行前会看到目录页而不是登录界面。
+const appShellRoutes = [
+  { path: '/admin', title: `管理后台 - ${siteTitle}` },
+  { path: '/test', title: `环境变量测试 - ${siteTitle}` },
+]
+
+for (const { path, title } of appShellRoutes) {
+  await writePage(path, renderPage({
+    head: buildHead({
+      title,
+      description: '站点内部页面，不对外公开。',
+      canonicalPath: '',
+      noindex: true,
+    }),
+    body: '',
+  }))
+}
+
 // 真实 404：Cloudflare Pages 在找不到文件时会用它并返回 404 状态码。
 await writeFile(resolve(distDirectory, '404.html'), renderPage({
   head: buildHead({
@@ -255,6 +274,7 @@ await writeFile(resolve(distDirectory, '404.html'), renderPage({
 }))
 
 console.log(`预渲染页面：${allSites.length + 1}（首页 1 + 产品页 ${allSites.length}）`)
+console.log(`应用壳页：${appShellRoutes.length}（${appShellRoutes.map((item) => item.path).join('、')}）`)
 console.log(`sitemap 收录：${sitemapEntries.length} 条`)
 console.log(`薄内容标 noindex：${thinCount} 页（阈值 ${THIN_CONTENT_THRESHOLD} 字）`)
 console.log(`站点域名：${siteUrl}`)
