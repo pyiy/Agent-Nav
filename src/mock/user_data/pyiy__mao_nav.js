@@ -594,6 +594,58 @@ export const mockData = {
             "提供接近 Claude Code 的桌面编码体验",
             "支持跨平台安装与项目操作"
           ]
+        },
+        {
+          "id": "chasen-pi-agent-desktop",
+          "name": "Pi Agent Desktop (Chasen)",
+          "url": "https://chasen-liao.github.io/pi-agent-desktop/",
+          "description": "以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。",
+          "icon": "https://github.com/Chasen-Liao.png?size=128",
+          "githubRepo": "Chasen-Liao/pi-agent-desktop",
+          "features": [
+            "提供 Plan、Ask 与 Full 三种 Agent 安全模式",
+            "集成长期记忆、会话分支及模型切换",
+            "通过界面管理 MCP、扩展、Skill 与工具权限"
+          ]
+        },
+        {
+          "id": "gooey-pi",
+          "name": "GooeyPi",
+          "url": "https://github.com/am-will/gooey-pi",
+          "description": "将 Pi、OMP 与 Prime Agent 汇集到同一界面的跨平台桌面编码工作区。",
+          "icon": "https://github.com/am-will.png?size=128",
+          "githubRepo": "am-will/gooey-pi",
+          "features": [
+            "在同一工作区切换 Pi、OMP 与 Prime Agent",
+            "整合项目、Git、终端、浏览器与并行会话",
+            "支持定时任务、MCP、技能及语音输入"
+          ]
+        },
+        {
+          "id": "frontier-agent",
+          "name": "FrontierAgent",
+          "url": "https://www.apodex.ai",
+          "description": "面向长周期研究与文件工作的开源 Agent 运行时、终端产品及评估套件。",
+          "icon": "https://github.com/ApodexAI.png?size=128",
+          "githubRepo": "ApodexAI/FrontierAgent",
+          "features": [
+            "提供单 Agent ReAct 与并行 Agent Team 工作流",
+            "在任务级沙箱中完成研究、文件处理与交付",
+            "内置任务看板、操作审批、运行追踪与评估工具"
+          ]
+        },
+        {
+          "id": "apache-maka",
+          "name": "Apache Maka",
+          "url": "https://github.com/apache/maka",
+          "description": "以可恢复事件记录为核心、覆盖桌面与终端入口的本地优先 Agent 工作区。",
+          "icon": "https://github.com/apache.png?size=128",
+          "githubRepo": "apache/maka",
+          "features": [
+            "以追加式日志保存消息、工具调用与权限决策",
+            "统一桌面、TUI、CLI 与评估的 Agent 运行时",
+            "支持本地数据、沙箱权限、崩溃恢复与会话分支"
+          ]
         }
       ]
     },
@@ -614,6 +666,32 @@ export const mockData = {
             "统一连接数据源、知识库与分析工具",
             "通过 Agent 运行时完成交互式数据分析",
             "在受控工作区中管理分析流程"
+          ]
+        },
+        {
+          "id": "luvus",
+          "name": "Luvus",
+          "url": "https://luvus.dev",
+          "description": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
+          "icon": "https://github.com/RizRiyz.png?size=128",
+          "githubRepo": "RizRiyz/luvus",
+          "features": [
+            "检测多种编码 Agent 的运行、等待与完成状态",
+            "通过持久工作区管理终端、文件、Git 与 GitHub",
+            "使用 worktree、任务依赖与质量门禁编排 Agent"
+          ]
+        },
+        {
+          "id": "personacli",
+          "name": "Persona",
+          "url": "https://jayamitkatariya.github.io/personacli/",
+          "description": "用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。",
+          "icon": "https://github.com/jayamitkatariya.png?size=128",
+          "githubRepo": "jayamitkatariya/personacli",
+          "features": [
+            "以普通 Markdown 文件保存笔记、任务与项目资料",
+            "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
+            "内置看板、语音输入及可供其他 Agent 使用的 MCP 服务"
           ]
         },
         {
