@@ -67,7 +67,7 @@ const buildFallbackContent = (site, existingRecord, metadata) => {
 const featureRules = [
   { pattern: /multi[- ]agent|agent team|agent fleet|parallel agent|agent orchestrat/i, feature: '支持多 Agent 并行协作与任务编排' },
   { pattern: /local[- ]first|local memory|offline/i, feature: '采用本地优先设计并保留用户数据控制权' },
-  { pattern: /desktop|electron|tauri|macos|windows|linux/i, feature: '提供跨平台桌面应用体验' },
+  { pattern: /desktop (?:app|application|client)|electron|tauri|cross[- ]platform desktop/i, feature: '提供跨平台桌面应用体验' },
   { pattern: /mobile|android|ios|phone/i, feature: '支持移动端访问与跨设备协同' },
   { pattern: /webui|web ui|browser interface|web interface/i, feature: '提供可从浏览器访问的 Web 界面' },
   { pattern: /terminal|\btui\b|\bcli\b|command line/i, feature: '支持终端与命令行工作流' },
@@ -161,6 +161,8 @@ const hasPlatformContext = (id, value, sourceLabel) => {
 
   if (['windows', 'macos'].includes(id)) {
     if (/remote desktop|remote machines?|target machines?|connected machines?/i.test(value)) return false
+    if (/calendar|integration|connector|provider|environment variable/i.test(value)
+      && !/desktop (?:app|application|client)|native (?:app|install)|platform|download|release/i.test(value)) return false
     return /^(?:windows|macos|mac os)(?:\s*\([^)]*\))?:?$/i.test(value)
       || /support|platform|desktop (?:app|application|client)|native (?:app|install)|cross[- ]platform|download|install|setup|release|requirement|available|runs? on|builds?|homebrew|winget|scoop|powershell|\.dmg|\.exe|\.msi|arm64|aarch64|x64|universal|manual npm/i.test(value)
   }
@@ -235,7 +237,7 @@ const getPlatformEvidence = (item) => {
 }
 
 const buildReadmeContent = (item) => {
-  const site = sitesByRepository.get(item.repository.toLowerCase())
+  const site = item.site || sitesByRepository.get(item.repository.toLowerCase())
   const evidenceText = [
     item.metadata.description || '',
     ...(item.metadata.topics || []),
@@ -246,11 +248,13 @@ const buildReadmeContent = (item) => {
     .filter((rule) => rule.pattern.test(evidenceText))
     .map((rule) => rule.feature)
 
-  const features = [...new Set([
+  const refreshedFeatures = [
     ...(site.features || []),
     ...detectedFeatures,
-    ...(item.existingRecord?.features || []),
-  ])].slice(0, 5)
+  ]
+  const features = [...new Set(refreshedFeatures.length
+    ? refreshedFeatures
+    : (item.existingRecord?.features || []))].slice(0, 5)
 
   const shortDescription = site.description || item.existingRecord?.shortDescription || '开源 AI Agent 项目。'
   const detailedDescription = [
@@ -287,6 +291,8 @@ const fetchRepositoryEvidence = async (repository, existingRecord) => {
 
   return {
     repository: metadata.full_name,
+    requestedRepository: repository,
+    site,
     metadata,
     readme,
     latestRelease,
@@ -334,7 +340,9 @@ const fetchedAt = new Date().toISOString()
 const nextRepositories = { ...(existingCatalog.repositories || {}) }
 
 for (const item of evidence) {
-  const repositoryKey = item.repository
+  // Preserve the navigation source key so renamed repositories remain addressable
+  // by the frontend while still recording GitHub's canonical name in the value.
+  const repositoryKey = item.requestedRepository
   const content = buildReadmeContent(item)
   const platformEvidence = getPlatformEvidence(item)
   const platforms = platformDefinitions
@@ -342,7 +350,7 @@ for (const item of evidence) {
     .filter((id) => platformEvidence[id].length)
 
   nextRepositories[repositoryKey] = {
-    repository: repositoryKey,
+    repository: item.repository,
     htmlUrl: item.metadata.html_url,
     homepage: item.metadata.homepage || '',
     pushedAt: item.metadata.pushed_at,

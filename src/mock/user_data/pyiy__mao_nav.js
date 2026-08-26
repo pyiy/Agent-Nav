@@ -158,6 +158,32 @@ export const mockData = {
           ]
         },
         {
+          "id": "waku-agent",
+          "name": "Waku Agent",
+          "url": "https://github.com/ShenSeanChen/waku-agent",
+          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
+          "icon": "https://github.com/ShenSeanChen.png?size=128",
+          "githubRepo": "ShenSeanChen/waku-agent",
+          "features": [
+            "内置可读、可扩展的 Agent Loop",
+            "结合 SQLite 管理本地记忆与运行状态",
+            "提供评估机制，便于持续验证 Agent 行为"
+          ]
+        },
+        {
+          "id": "aqbot",
+          "name": "AQBot",
+          "url": "https://app.aqbot.top",
+          "description": "融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。",
+          "icon": "https://github.com/AQBot-Desktop.png?size=128",
+          "githubRepo": "AQBot-Desktop/AQBot",
+          "features": [
+            "统一提供 AI 对话、Agent 与模型网关能力",
+            "采用 Rust 与 Tauri 构建轻量桌面体验",
+            "支持跨平台使用及 OpenClaw 生态"
+          ]
+        },
+        {
           "id": "desktop-cc-gui",
           "name": "MossX",
           "url": "https://www.mossx.ai/download",
