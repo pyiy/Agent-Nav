@@ -152,6 +152,7 @@ const verifiedPlatformEvidence = {
   },
 }
 
+const verifiedPlatformEvidenceRakazo = { windows: ['README：提供 Electron Windows 桌面应用'], macos: ['README：提供 Electron macOS 桌面应用'], android: ['README：提供 Expo Android 移动应用'], ios: ['README：提供 Expo iOS 移动应用'], web: ['README：提供 Web 应用访问'] }
 const verifiedUnsupportedPlatforms = {
   // Windows and Web are listed under Termio's roadmap, not current releases.
   'termio-sh/termio': ['windows', 'web'],
@@ -262,7 +263,7 @@ const getPlatformEvidence = (item) => {
     .map((repository) => repository.toLowerCase()))]
   const verifiedEvidence = Object.assign(
     {},
-    ...repositoryKeys.map((repository) => verifiedPlatformEvidence[repository] || {})
+    ...repositoryKeys.map((repository) => repository === 'elie222/rakazo' ? verifiedPlatformEvidenceRakazo : (verifiedPlatformEvidence[repository] || {}))
   )
   for (const [id, matches] of Object.entries(verifiedEvidence)) {
     evidence[id] = [...new Set([...(evidence[id] || []), ...matches])].slice(0, 2)

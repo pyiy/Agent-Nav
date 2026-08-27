@@ -212,6 +212,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "rakazo",
+          "name": "Rakazo",
+          "url": "https://rakazo.com",
+          "description": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
+          "icon": "https://github.com/elie222.png?size=128",
+          "githubRepo": "elie222/rakazo",
+          "features": [
+            "为每个 AI Teammate 保留对话、记忆、例程与历史",
+            "支持浏览器、终端、文件与图形桌面操作",
+            "提供 Web、Electron 桌面与 Expo 移动端",
+            "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
           "id": "desktop-cc-gui",
           "name": "MossX",
           "url": "https://www.mossx.ai/download",
@@ -1434,4 +1448,6 @@ export const mockData = {
   "title": "AI Agent 导航",
   "search": "duckduckgo",
   "icp": ""
+}
+        {
 }
