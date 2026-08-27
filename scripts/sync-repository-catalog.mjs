@@ -67,7 +67,7 @@ const buildFallbackContent = (site, existingRecord, metadata) => {
 const featureRules = [
   { pattern: /multi[- ]agent|agent team|agent fleet|parallel agent|agent orchestrat/i, feature: '支持多 Agent 并行协作与任务编排' },
   { pattern: /local[- ]first|local memory|offline/i, feature: '采用本地优先设计并保留用户数据控制权' },
-  { pattern: /desktop (?:app|application|client)|electron|tauri|cross[- ]platform desktop/i, feature: '提供跨平台桌面应用体验' },
+  { pattern: /desktop (?:app|application|client)|electron|tauri|cross[- ]platform desktop/i, feature: '提供桌面应用体验' },
   { pattern: /mobile|android|ios|phone/i, feature: '支持移动端访问与跨设备协同' },
   { pattern: /webui|web ui|browser interface|web interface/i, feature: '提供可从浏览器访问的 Web 界面' },
   { pattern: /terminal|\btui\b|\bcli\b|command line/i, feature: '支持终端与命令行工作流' },
@@ -136,6 +136,11 @@ const verifiedPlatformEvidence = {
   'tioners/openficm': {
     android: ['README：提供 Android 移动写作工作区'],
   },
+}
+
+const verifiedUnsupportedPlatforms = {
+  // Windows and Web are listed under Termio's roadmap, not current releases.
+  'termio-sh/termio': ['windows', 'web'],
 }
 
 const cleanEvidence = (value) => value
@@ -231,6 +236,10 @@ const getPlatformEvidence = (item) => {
   const verifiedEvidence = verifiedPlatformEvidence[item.repository.toLowerCase()] || {}
   for (const [id, matches] of Object.entries(verifiedEvidence)) {
     evidence[id] = [...new Set([...(evidence[id] || []), ...matches])].slice(0, 2)
+  }
+
+  for (const id of verifiedUnsupportedPlatforms[item.repository.toLowerCase()] || []) {
+    evidence[id] = []
   }
 
   return evidence

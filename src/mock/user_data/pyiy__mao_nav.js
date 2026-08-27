@@ -695,6 +695,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "termio",
+          "name": "Termio",
+          "url": "https://termio.sh",
+          "description": "让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。",
+          "icon": "https://github.com/termio-sh.png?size=128",
+          "githubRepo": "termio-sh/termio",
+          "features": [
+            "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
+            "集中显示 Agent 状态并管理项目、会话与 Git worktree",
+            "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
+          ]
+        },
+        {
           "id": "open-notebook",
           "name": "Open Notebook",
           "url": "https://www.open-notebook.ai",
