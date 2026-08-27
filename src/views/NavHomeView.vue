@@ -225,14 +225,11 @@
             <h2 class="category-title">
               <span class="category-icon">{{ category.icon }}</span>
               <span class="category-name">{{ category.name }}</span>
+              <span class="category-count-label">{{ category.sites.length }} 个工具</span>
             </h2>
 
             <div class="sites-grid" :class="{ 'is-list-view': viewMode === 'list' }">
               <article v-for="site in category.sites" :key="site.id" class="site-card">
-                <div class="site-card-preview">
-                  <span class="preview-category">{{ category.icon }} {{ category.name }}</span>
-                  <strong>{{ getDomain(site.url) }}</strong>
-                </div>
                 <button
                   type="button"
                   class="site-detail-trigger"
@@ -270,7 +267,6 @@
                     </time>
                     <span v-else>{{ getLastUpdateLabel(site) }}</span>
                   </p>
-                  <span class="site-domain">{{ getDomain(site.url) }}</span>
                 </footer>
               </article>
             </div>
@@ -2525,3 +2521,50 @@ onUnmounted(() => {
   }
 }
 </style>
+/* Comfort pass: compact scanning, calmer cards, and touch-friendly mobile layout. */},{
+.category-count-label {
+  margin-left: 10px;
+  color: var(--color-text-meta);
+  font-size: 12px;
+  font-weight: 500;
+}
+.site-card:focus-within {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 16%, transparent);
+}
+.is-list-view .site-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 190px;
+  align-items: stretch;
+}
+.is-list-view .site-card-footer {
+  min-height: 104px;
+  align-items: flex-start;
+  justify-content: center;
+  flex-direction: column;
+  padding: 14px 18px;
+  border-top: 0;
+  border-left: 1px solid #edf0f2;
+}
+@media (max-width: 768px) {
+  .sites-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .is-list-view .site-card {
+    display: block;
+  }
+  .is-list-view .site-card-footer {
+    min-height: 48px;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-between;
+    border-top: 1px solid #edf0f2;
+    border-left: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-card,
+  .site-detail-trigger {
+    transition: none;
+  }
+}
