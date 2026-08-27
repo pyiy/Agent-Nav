@@ -982,6 +982,15 @@ export const mockData = {
             "辅助提取、检索和引用论文内容",
             "连接研究资料与智能工作流"
           ]
+        },
+        {
+          "id": "finch-agent",
+          "name": "Finch Agent",
+          "url": "https://www.finchwork.app",
+          "description": "基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。",
+          "icon": "https://github.com/finchtoys.png?size=128",
+          "githubRepo": "finchtoys/finch-releases",
+          "features": ["支持 macOS 与 Windows 桌面应用", "读取授权的本地文件并跨会话记忆上下文", "通过 mini tools、Skills 与 MCP 扩展能力", "支持 13+ 云模型提供商及本地模型"]
         }
       ]
     },
