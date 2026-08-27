@@ -136,11 +136,24 @@ const verifiedPlatformEvidence = {
   'tioners/openficm': {
     android: ['README：提供 Android 移动写作工作区'],
   },
+  'multica-ai/multica': {
+    web: ['README：提供 multica.ai 托管 Web 工作区与自托管部署'],
+  },
+  'hpbrn/creed': {
+    web: ['README：自托管 Next.js 应用，通过浏览器访问编辑器'],
+  },
+  'caicaicai/agentpod': {
+    web: ['README：内置 Vue 3 对话界面，通过浏览器访问服务'],
+  },
 }
 
 const verifiedUnsupportedPlatforms = {
   // Windows and Web are listed under Termio's roadmap, not current releases.
   'termio-sh/termio': ['windows', 'web'],
+  // The web mention only points at a parity matrix comparing against the web client.
+  'luochenw/deepseek-harness-macos': ['web'],
+  // Mobile remote control is badged 即将推出 in the README, not shipped.
+  'anywhere-labs/deepseek-harness-desktop': ['android', 'ios'],
 }
 
 const cleanEvidence = (value) => value
@@ -233,12 +246,20 @@ const getPlatformEvidence = (item) => {
     }
   }
 
-  const verifiedEvidence = verifiedPlatformEvidence[item.repository.toLowerCase()] || {}
+  const repositoryKeys = [...new Set([item.repository, item.requestedRepository]
+    .filter(Boolean)
+    .map((repository) => repository.toLowerCase()))]
+  const verifiedEvidence = Object.assign(
+    {},
+    ...repositoryKeys.map((repository) => verifiedPlatformEvidence[repository] || {})
+  )
   for (const [id, matches] of Object.entries(verifiedEvidence)) {
     evidence[id] = [...new Set([...(evidence[id] || []), ...matches])].slice(0, 2)
   }
 
-  for (const id of verifiedUnsupportedPlatforms[item.repository.toLowerCase()] || []) {
+  const unsupportedPlatforms = new Set(repositoryKeys
+    .flatMap((repository) => verifiedUnsupportedPlatforms[repository] || []))
+  for (const id of unsupportedPlatforms) {
     evidence[id] = []
   }
 

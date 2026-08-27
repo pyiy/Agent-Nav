@@ -495,6 +495,45 @@ export const mockData = {
             "自动处理 CI 修复、合并冲突与代码审查",
             "基于 Git worktree 隔离并行任务"
           ]
+        },
+        {
+          "id": "aipyapp",
+          "name": "AiPy",
+          "url": "https://aipy.app",
+          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
+          "icon": "https://github.com/knownsec.png?size=128",
+          "githubRepo": "knownsec/aipyapp",
+          "features": [
+            "将任务拆解为计划、代码、执行与反馈闭环",
+            "直接调用 Python API 与生态包完成复杂操作",
+            "提供任务模式和 Python 模式两种使用方式"
+          ]
+        },
+        {
+          "id": "multica",
+          "name": "Multica",
+          "url": "https://multica.ai",
+          "description": "把 AI 编码 Agent 当作团队成员协作管理的开源、可自托管工作区。",
+          "icon": "https://github.com/multica-ai.png?size=128",
+          "githubRepo": "multica-ai/multica",
+          "features": [
+            "通过看板分配任务并跟踪 Agent 进度与阻塞",
+            "兼容多种 Agent CLI，支持团队、项目与技能管理",
+            "支持自托管及 Web、桌面和移动端协作"
+          ]
+        },
+        {
+          "id": "orbital",
+          "name": "Orbital",
+          "url": "https://github.com/zqiren/Orbital",
+          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
+          "icon": "https://github.com/zqiren.png?size=128",
+          "githubRepo": "zqiren/Orbital",
+          "features": [
+            "在项目文件中维护状态、决策、经验、队列与产物",
+            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
+            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
         }
       ]
     },
@@ -646,6 +685,19 @@ export const mockData = {
             "统一桌面、TUI、CLI 与评估的 Agent 运行时",
             "支持本地数据、沙箱权限、崩溃恢复与会话分支"
           ]
+        },
+        {
+          "id": "agentpod",
+          "name": "AgentPod",
+          "url": "https://github.com/caicaicai/AgentPod",
+          "description": "基于 Pi 引擎的可自托管多租户 AI Agent 服务，提供沙盒代码执行。",
+          "icon": "https://github.com/caicaicai.png?size=128",
+          "githubRepo": "caicaicai/AgentPod",
+          "features": [
+            "按用户隔离会话、记忆与工作区",
+            "在隔离 Linux 命名空间和 cgroup 中执行代码",
+            "提供 Vue 对话界面、SSE 流式输出与可分享产物"
+          ]
         }
       ]
     },
@@ -705,6 +757,45 @@ export const mockData = {
             "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
             "集中显示 Agent 状态并管理项目、会话与 Git worktree",
             "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
+          ]
+        },
+        {
+          "id": "fx",
+          "name": "fx",
+          "url": "https://fx.sh",
+          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
+          "icon": "https://github.com/vercel-labs.png?size=128",
+          "githubRepo": "vercel-labs/fx",
+          "features": [
+            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
+            "以终端和命令行为核心完成编码任务",
+            "面向研究、性能和嵌入式集成优化"
+          ]
+        },
+        {
+          "id": "ship-studio",
+          "name": "Ship Studio",
+          "url": "https://www.ship.studio",
+          "description": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
+          "icon": "https://github.com/ship-studio.png?size=128",
+          "githubRepo": "ship-studio/ship-studio",
+          "features": [
+            "在同一窗口使用 Claude Code、Codex 或 OpenCode",
+            "提供实时预览、响应式断点与可视化元素编辑",
+            "集成 GitHub、分支、PR、快照及一键部署"
+          ]
+        },
+        {
+          "id": "creed",
+          "name": "Creed",
+          "url": "https://creed.md",
+          "description": "用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。",
+          "icon": "https://github.com/hpbrn.png?size=128",
+          "githubRepo": "hpbrn/creed",
+          "features": [
+            "以 Markdown 保存个人背景、目标和偏好",
+            "通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑",
+            "支持 GitHub 版本控制、BYOK 模型及导入导出"
           ]
         },
         {
@@ -1141,15 +1232,15 @@ export const mockData = {
         },
         {
           "id": "anywhere-dsh-desktop",
-          "name": "DSH Desktop Plugin",
+          "name": "DSH Desktop (Anywhere Labs)",
           "url": "https://dshdesktop.cn",
-          "description": "为 DeepSeek Harness 插件生态打造的现代桌面端方案。",
+          "description": "基于 DeepSeek Harness 构建的 Windows 和 macOS 原生开源桌面客户端。",
           "icon": "https://github.com/anywhere-labs.png?size=128",
           "githubRepo": "anywhere-labs/deepseek-harness-desktop",
           "features": [
-            "围绕 DSH 插件生态组织桌面能力",
-            "以插件方式扩展模型、工具与界面",
-            "桌面客户端自身也可作为插件组合"
+            "自动管理本地 DeepSeek Harness Web UI 与 Host 服务",
+            "提供桌面窗口、系统托盘、终端与工作区管理",
+            "通过公开插件机制扩展模型、工具和界面"
           ]
         },
         {
@@ -1176,6 +1267,45 @@ export const mockData = {
             "双击启动完整 DeepSeek Harness Web GUI",
             "无需预装终端工具或 Node.js 环境",
             "提供 Windows、macOS 与 Linux 发行版本"
+          ]
+        },
+        {
+          "id": "dsh-im",
+          "name": "DSH-IM",
+          "url": "https://github.com/xmanrui/dsh-im",
+          "description": "将飞书、微信、钉钉等九种 IM 渠道连接到 DeepSeek Harness 的插件。",
+          "icon": "https://github.com/xmanrui.png?size=128",
+          "githubRepo": "xmanrui/dsh-im",
+          "features": [
+            "通过扫码、App Manifest 或凭据接入多个 IM 机器人",
+            "支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 与 WhatsApp",
+            "提供 AI Office Connector、流式回复与文件回传"
+          ]
+        },
+        {
+          "id": "deepseek-harness-macos",
+          "name": "DeepSeek Harness Native macOS",
+          "url": "https://github.com/luochenw/deepseek-harness-macos",
+          "description": "非官方原生 SwiftUI/AppKit DeepSeek Harness macOS 客户端，不使用 WebView 或 Electron。",
+          "icon": "https://github.com/luochenw.png?size=128",
+          "githubRepo": "luochenw/deepseek-harness-macos",
+          "features": [
+            "提供原生三栏界面、流式会话与工作区选择",
+            "内置菜单栏、系统通知、Finder 集成与运行诊断",
+            "随应用打包 Node.js 与 DSH 运行时，专注 macOS 使用"
+          ]
+        },
+        {
+          "id": "pilot-harness",
+          "name": "Pilot Harness",
+          "url": "https://github.com/op7418/pilot-harness",
+          "description": "受 CodePilot 启发的 DeepSeek Harness 桌面客户端与插件套件。",
+          "icon": "https://github.com/op7418.png?size=128",
+          "githubRepo": "op7418/pilot-harness",
+          "features": [
+            "以 Electron 封装 DeepSeek Harness 并管理本地运行时",
+            "提供供应商、模型、工作区与会话的可视化管理",
+            "通过插件扩展主题、文件侧栏、计划摘要与会话导出"
           ]
         }
       ]
