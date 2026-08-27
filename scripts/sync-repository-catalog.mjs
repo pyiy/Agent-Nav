@@ -145,6 +145,11 @@ const verifiedPlatformEvidence = {
   'caicaicai/agentpod': {
     web: ['README：内置 Vue 3 对话界面，通过浏览器访问服务'],
   },
+  'wibus-wee/cradle-app': {
+    windows: ['README：提供 Windows 桌面版下载'],
+    macos: ['README：提供 macOS 桌面版下载'],
+    web: ['README：提供公开 Web 应用入口'],
+  },
 }
 
 const verifiedUnsupportedPlatforms = {
@@ -154,6 +159,12 @@ const verifiedUnsupportedPlatforms = {
   'luochenw/deepseek-harness-macos': ['web'],
   // Mobile remote control is badged 即将推出 in the README, not shipped.
   'anywhere-labs/deepseek-harness-desktop': ['android', 'ios'],
+  // Cradle documents a mobile controller package, but its public downloads currently cover desktop and Web only.
+  'wibus-wee/cradle-app': ['android', 'ios'],
+  // The Windows executable is built but not yet uploaded or release-verified; the current preview is macOS-only.
+  'aitabby/dockyard-dsh': ['windows', 'android', 'ios', 'web'],
+  // Minke's phone and tablet experience is its responsive Web client/PWA, not a native mobile release.
+  'lencx/minke': ['android', 'ios'],
 }
 
 const cleanEvidence = (value) => value

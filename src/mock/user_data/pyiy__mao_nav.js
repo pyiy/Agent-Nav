@@ -184,6 +184,34 @@ export const mockData = {
           ]
         },
         {
+          "id": "cradle",
+          "name": "Cradle",
+          "url": "https://cradle.wibus.ren",
+          "description": "统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。",
+          "icon": "https://github.com/wibus-wee.png?size=128",
+          "githubRepo": "wibus-wee/cradle-app",
+          "features": [
+            "统一运行和管理多模型 Agent、会话、技能与工具",
+            "整合工作区、终端、编辑器、Git worktree 与差异审查",
+            "提供看板、Agent 委派、定时自动化及插件市场",
+            "数据保留在本机，不依赖云端遥测"
+          ]
+        },
+        {
+          "id": "grok-app",
+          "name": "Grok App",
+          "url": "https://grok-app.com",
+          "description": "围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。",
+          "icon": "https://github.com/RongleCat.png?size=128",
+          "githubRepo": "RongleCat/grok-app",
+          "features": [
+            "通过 ACP 协议运行 Grok Build 会话并精细控制工具权限",
+            "整合多项目、Git worktree、代码编辑、差异审查与媒体预览",
+            "支持多个并行会话、自动化任务和 MCP、技能及插件扩展",
+            "可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent"
+          ]
+        },
+        {
           "id": "desktop-cc-gui",
           "name": "MossX",
           "url": "https://www.mossx.ai/download",
@@ -1306,6 +1334,34 @@ export const mockData = {
             "以 Electron 封装 DeepSeek Harness 并管理本地运行时",
             "提供供应商、模型、工作区与会话的可视化管理",
             "通过插件扩展主题、文件侧栏、计划摘要与会话导出"
+          ]
+        },
+        {
+          "id": "dockyard-dsh",
+          "name": "Dockyard DSH",
+          "url": "https://github.com/AITabby/dockyard-dsh",
+          "description": "为 DeepSeek Harness 提供统一账号池、模型目录与原生 Provider 接入的插件。",
+          "icon": "https://github.com/AITabby.png?size=128",
+          "githubRepo": "AITabby/dockyard-dsh",
+          "features": [
+            "统一接入 Codex、Grok、Claude、Cursor 与 Antigravity 官方会话",
+            "支持手动、粘性会话、轮询和故障转移账号策略",
+            "读取实时模型目录、推理档位、套餐与额度状态",
+            "通过 macOS Keychain 安全保存凭据并提供独立 DMG"
+          ]
+        },
+        {
+          "id": "minke",
+          "name": "Minke",
+          "url": "https://github.com/lencx/Minke",
+          "description": "面向 DeepSeek Harness 的本地优先跨平台原生桌面工作区。",
+          "icon": "https://github.com/lencx.png?size=128",
+          "githubRepo": "lencx/Minke",
+          "features": [
+            "在同一界面组织对话、项目文件、终端、浏览器与插件",
+            "内置可由用户随时接管的 Agent Browser 与元素标注",
+            "支持通过微信、Telegram、Discord 及响应式 Web 页面远程控制",
+            "可发现本地模型服务，并安全迁移会话、插件与设置数据"
           ]
         }
       ]
