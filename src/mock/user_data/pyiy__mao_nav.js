@@ -576,6 +576,32 @@ export const mockData = {
             "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
             "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
           ]
+        },
+        {
+          "id": "openwork",
+          "name": "OpenWork",
+          "url": "https://openworklabs.com",
+          "description": "开源的 Claude Cowork 替代方案，将 AI 工作流、技能与 MCP 服务汇聚到可共享的桌面工作区。",
+          "icon": "https://github.com/different-ai.png?size=128",
+          "githubRepo": "different-ai/openwork",
+          "features": [
+            "提供 macOS、Windows 和 Linux 桌面应用",
+            "通过 MCP 复用技能、插件与已连接服务",
+            "支持团队工作区、能力发布和组织权限管理"
+          ]
+        },
+        {
+          "id": "monkeycode",
+          "name": "MonkeyCode",
+          "url": "https://monkeycode-ai.net/",
+          "description": "面向团队的开源企业级 AI 开发平台，覆盖环境、模型、任务与项目需求管理。",
+          "icon": "https://github.com/chaitin.png?size=128",
+          "githubRepo": "chaitin/MonkeyCode",
+          "features": [
+            "提供云端开发环境、构建测试与预览流程",
+            "接入 GLM、Kimi、MiniMax、Qwen、DeepSeek 等模型",
+            "支持 Web、iOS、Android 与企业内网私有化部署"
+          ]
         }
       ]
     },
@@ -739,6 +765,19 @@ export const mockData = {
             "按用户隔离会话、记忆与工作区",
             "在隔离 Linux 命名空间和 cgroup 中执行代码",
             "提供 Vue 对话界面、SSE 流式输出与可分享产物"
+          ]
+        },
+        {
+          "id": "hermes-studio",
+          "name": "Hermes Studio",
+          "url": "https://hermes-studio.ai",
+          "description": "围绕 Hermes、Claude Code、Codex 与 Pi 的多 Agent 桌面应用和 Web 控制台。",
+          "icon": "https://github.com/EKKOLearnAI.png?size=128",
+          "githubRepo": "EKKOLearnAI/hermes-studio",
+          "features": [
+            "统一运行聊天、群聊、工作流、编码任务、语音与文件",
+            "提供本地优先会话、工具调用追踪和生成文件预览",
+            "支持 Windows、macOS、Linux、npm CLI 与 Docker 分发"
           ]
         }
       ]
@@ -991,6 +1030,34 @@ export const mockData = {
           "icon": "https://github.com/finchtoys.png?size=128",
           "githubRepo": "finchtoys/finch-releases",
           "features": ["支持 macOS 与 Windows 桌面应用", "读取授权的本地文件并跨会话记忆上下文", "通过 mini tools、Skills 与 MCP 扩展能力", "支持 13+ 云模型提供商及本地模型"]
+        },
+        {
+          "id": "flowix",
+          "name": "Flowix",
+          "url": "https://flowix-memo.com/",
+          "description": "把 Markdown 笔记变成 Agent 可持续使用的工作记忆，连接写作、办公、研究与 Coding。",
+          "icon": "https://github.com/text2future.png?size=128",
+          "githubRepo": "text2future/flowix",
+          "features": [
+            "以纯 Markdown 笔记沉淀需求、决策、研究资料与个人知识",
+            "通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文",
+            "支持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文",
+            "内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记"
+          ]
+        },
+        {
+          "id": "openviking",
+          "name": "OpenViking",
+          "url": "https://openviking.ai/",
+          "description": "火山引擎开源的 Agent 上下文数据库，将记忆、知识和技能统一组织为可浏览的长期记忆系统。",
+          "icon": "https://github.com/volcengine.png?size=128",
+          "githubRepo": "volcengine/OpenViking",
+          "features": [
+            "以 viking:// 虚拟文件系统统一管理 Agent 记忆、资源与技能",
+            "通过 L0 摘要、L1 概览、L2 详情分层加载，降低上下文与 Token 消耗",
+            "采用目录递归检索并记录可观测的检索轨迹，便于调试记忆召回",
+            "会话提交后自动提取用户偏好与 Agent 经验，持续形成长期记忆"
+          ]
         }
       ]
     },

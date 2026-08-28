@@ -145,6 +145,10 @@ const verifiedPlatformEvidence = {
   'caicaicai/agentpod': {
     web: ['README：内置 Vue 3 对话界面，通过浏览器访问服务'],
   },
+  'different-ai/openwork': {
+    // The README's web references describe local browser callbacks, not a user-facing Web product.
+    web: [],
+  },
   'wibus-wee/cradle-app': {
     windows: ['README：提供 Windows 桌面版下载'],
     macos: ['README：提供 macOS 桌面版下载'],
@@ -166,6 +170,8 @@ const verifiedUnsupportedPlatforms = {
   'aitabby/dockyard-dsh': ['windows', 'android', 'ios', 'web'],
   // Minke's phone and tablet experience is its responsive Web client/PWA, not a native mobile release.
   'lencx/minke': ['android', 'ios'],
+  // OpenWork's Web references describe local OAuth and MCP browser callbacks rather than a standalone Web client.
+  'different-ai/openwork': ['web'],
 }
 
 const cleanEvidence = (value) => value
