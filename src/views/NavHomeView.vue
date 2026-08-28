@@ -146,7 +146,7 @@
       </header>
 
       <!-- 导航内容区 -->
-      <div class="content-area">
+      <div ref="contentAreaRef" class="content-area">
         <!-- 加载状态 -->
         <div v-if="loading" class="loading">
           <div class="loading-spinner"></div>
@@ -168,6 +168,18 @@
           </section>
 
           <section class="directory-toolbar" aria-label="工具筛选">
+            <div class="directory-quick-filters" role="group" aria-label="快捷筛选">
+              <button
+                v-for="filter in quickFilters"
+                :key="filter.id"
+                type="button"
+                :class="{ 'is-active': activeQuickFilter === filter.id }"
+                :aria-pressed="activeQuickFilter === filter.id"
+                @click="activeQuickFilter = filter.id"
+              >
+                {{ filter.label }}
+              </button>
+            </div>
             <label class="directory-search">
               <span aria-hidden="true">⌕</span>
               <input v-model="directoryQuery" type="search" placeholder="Search tools..." />
@@ -213,6 +225,9 @@
                 </svg>
               </button>
             </div>
+            <button v-if="hasActiveFilters" type="button" class="clear-filters-button" @click="clearFilters">
+              清除筛选
+            </button>
           </section>
 
           <p v-if="!filteredSiteCount" class="directory-empty">没有找到匹配的工具。</p>
@@ -228,8 +243,8 @@
               <span class="category-count-label">{{ category.sites.length }} 个工具</span>
             </h2>
 
-            <div class="sites-grid" :class="{ 'is-list-view': viewMode === 'list' }">
-              <article v-for="site in category.sites" :key="site.id" class="site-card">
+            <div :id="`category-sites-${category.id}`" class="sites-grid" :class="{ 'is-list-view': viewMode === 'list' }">
+              <article v-for="site in getVisibleCategorySites(category)" :key="site.id" class="site-card">
                 <button
                   type="button"
                   class="site-detail-trigger"
@@ -238,11 +253,27 @@
                   @click="openProductDetails(site, category)"
                 >
                   <div class="site-icon" :style="getSharedElementStyle('product-icon', category, site)">
-                    <img :src="site.icon" :alt="site.name" @error="handleImageError" />
+                    <img :src="site.icon" :alt="site.name" width="28" height="28" loading="lazy" decoding="async" @error="handleImageError" />
                   </div>
                   <div class="site-info">
-                    <h3 class="site-name" :style="getSharedElementStyle('product-title', category, site)">{{ site.name }}</h3>
-                    <p class="site-description">{{ getSiteDescription(site) }}</p>
+                    <h3 class="site-name" :style="getSharedElementStyle('product-title', category, site)">
+                      <template v-for="(segment, index) in getHighlightedTextSegments(site.name)" :key="index">
+                        <mark v-if="segment.match">{{ segment.text }}</mark>
+                        <template v-else>{{ segment.text }}</template>
+                      </template>
+                    </h3>
+                    <p class="site-description">
+                      <template v-for="(segment, index) in getHighlightedTextSegments(getSiteDescription(site))" :key="index">
+                        <mark v-if="segment.match">{{ segment.text }}</mark>
+                        <template v-else>{{ segment.text }}</template>
+                      </template>
+                    </p>
+                    <p v-if="getSiteMatchLabel(category, site)" class="site-search-match">
+                      <template v-for="(segment, index) in getHighlightedTextSegments(getSiteMatchLabel(category, site))" :key="index">
+                        <mark v-if="segment.match">{{ segment.text }}</mark>
+                        <template v-else>{{ segment.text }}</template>
+                      </template>
+                    </p>
                     <PlatformSupport
                       class="site-platforms"
                       :platforms="getSitePlatforms(site)"
@@ -270,6 +301,16 @@
                 </footer>
               </article>
             </div>
+            <button
+              v-if="shouldShowCategoryToggle(category)"
+              type="button"
+              class="category-expand-button"
+              :aria-expanded="isCategoryExpanded(category)"
+              :aria-controls="`category-sites-${category.id}`"
+              @click="toggleCategoryExpanded(category)"
+            >
+              {{ isCategoryExpanded(category) ? '收起' : `展开其余 ${category.sites.length - CATEGORY_INITIAL_LIMIT} 项` }}
+            </button>
           </section>
 
         </div>
@@ -287,7 +328,7 @@
 </template>
 
 <script setup>
-import { computed, ref, nextTick, onMounted, onUnmounted } from 'vue'
+import { computed, ref, nextTick, onMounted, onUnmounted, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useNavigation } from '@/apis/useNavigation.js'
 import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
@@ -317,8 +358,48 @@ const directoryQuery = ref('')
 const activeCategoryId = ref('all')
 const sortMode = ref('default')
 const viewMode = ref('list')
+const activeQuickFilter = ref('all')
+const contentAreaRef = ref(null)
+const expandedCategoryIds = ref([])
 const gridViewIcon = mdiViewGridOutline
 const listViewIcon = mdiViewList
+const quickFilters = [
+  { id: 'all', label: '全部' },
+  { id: 'recent', label: '近 7 天' },
+  { id: 'web', label: 'Web' },
+  { id: 'windows', label: 'Windows' },
+  { id: 'macos', label: 'macOS' },
+  { id: 'mobile', label: '移动端' },
+]
+const CATEGORY_INITIAL_LIMIT = 12
+const DIRECTORY_RETURN_KEY = 'product-detail-return'
+const FILTER_QUERY_KEYS = ['q', 'category', 'filter', 'sort']
+const platformSearchLabels = {
+  windows: 'Windows',
+  macos: 'macOS 苹果电脑',
+  android: 'Android 安卓',
+  ios: 'iOS iPhone iPad 苹果移动端',
+  web: 'Web 网页 浏览器',
+}
+const searchAliases = {
+  安卓: ['android'],
+  手机: ['android', 'ios', 'mobile'],
+  移动端: ['android', 'ios', 'mobile'],
+  苹果: ['macos', 'ios', 'iphone', 'ipad'],
+  网页: ['web', 'browser'],
+  浏览器: ['web', 'browser'],
+  终端: ['terminal', 'cli', 'tui'],
+  命令行: ['terminal', 'cli', 'tui'],
+  写作: ['writing', 'writer', 'novel', 'note'],
+  笔记: ['note', 'notebook', 'knowledge'],
+  演示: ['ppt', 'presentation', 'slides'],
+  幻灯片: ['ppt', 'presentation', 'slides'],
+}
+let filterUrlSyncTimer = null
+let filterUrlSyncMode = 'replace'
+let filterUrlStateReady = false
+let isWritingFilterUrl = false
+let isApplyingFilterUrl = false
 const selectedEngine = ref('bing') // 选中的搜索引擎，初始值会在组件挂载后更新
 const showMobileMenu = ref(false) // 移动端菜单显示状态
 const repositoryUpdates = ref({})
@@ -360,16 +441,6 @@ const searchEngines = {
   }
 }
 
-const getDomain = (url) => {
-  if (!url) return '未设置主页'
-
-  try {
-    return new URL(url).hostname.replace(/^www\./, '')
-  } catch {
-    return url.replace(/^https?:\/\//, '').split('/')[0]
-  }
-}
-
 const setViewMode = (mode) => {
   if (!['grid', 'list'].includes(mode)) return
 
@@ -377,29 +448,116 @@ const setViewMode = (mode) => {
   localStorage.setItem('nav_view_mode', mode)
 }
 
+const matchesQuickFilter = (site) => {
+  if (activeQuickFilter.value === 'all') return true
+
+  const platforms = getSitePlatforms(site)
+  if (activeQuickFilter.value === 'mobile') return platforms.includes('android') || platforms.includes('ios')
+  if (['web', 'windows', 'macos'].includes(activeQuickFilter.value)) return platforms.includes(activeQuickFilter.value)
+
+  if (activeQuickFilter.value === 'recent') {
+    const pushedAt = getSiteCatalogInfo(site)?.pushedAt
+    if (!pushedAt) return false
+    const updatedAt = new Date(pushedAt).getTime()
+    const sevenDaysAgo = Date.now() - (7 * 24 * 60 * 60 * 1000)
+    return Number.isFinite(updatedAt) && updatedAt >= sevenDaysAgo
+  }
+
+  return true
+}
+
+const normalizeQueryValue = (value) => String(Array.isArray(value) ? (value[0] || '') : (value || ''))
+
+const getSearchTerms = () => directoryQuery.value
+  .trim()
+  .toLowerCase()
+  .split(/\s+/)
+  .filter(Boolean)
+
+const getExpandedSearchTerms = (term) => [term, ...(searchAliases[term] || [])]
+
+const getSiteSearchEntries = (category, site) => {
+  const catalogInfo = getSiteCatalogInfo(site) || {}
+  const platforms = getSitePlatforms(site)
+  return [
+    { label: site.name, value: site.name },
+    { label: getSiteDescription(site), value: getSiteDescription(site) },
+    { label: `分类：${category.name}`, value: category.name },
+    { label: `技术栈：${catalogInfo.language}`, value: catalogInfo.language },
+    ...platforms.map((platform) => ({
+      label: `适用平台：${platformSearchLabels[platform] || platform}`,
+      value: `${platform} ${platformSearchLabels[platform] || ''}`,
+    })),
+    ...(catalogInfo.features || []).map((feature) => ({ label: `主要特性：${feature}`, value: feature })),
+    ...(catalogInfo.topics || []).map((topic) => ({ label: `GitHub Topic：${topic}`, value: topic })),
+    { label: catalogInfo.detailedDescription, value: catalogInfo.detailedDescription },
+    { label: site.url, value: site.url },
+    { label: site.githubRepo, value: site.githubRepo },
+  ].filter((entry) => entry.value)
+}
+
+const entryMatchesTerm = (entry, term) => {
+  const value = String(entry.value).toLowerCase()
+  return getExpandedSearchTerms(term).some((candidate) => value.includes(candidate))
+}
+
+const matchesSiteSearch = (category, site) => {
+  const terms = getSearchTerms()
+  if (!terms.length) return true
+  const entries = getSiteSearchEntries(category, site)
+  return terms.every((term) => entries.some((entry) => entryMatchesTerm(entry, term)))
+}
+
+const getSiteMatchLabel = (category, site) => {
+  const terms = getSearchTerms()
+  if (!terms.length) return ''
+
+  const visibleValues = [site.name, getSiteDescription(site)]
+    .filter(Boolean)
+    .map((value) => String(value).toLowerCase())
+  if (terms.every((term) => visibleValues.some((value) => getExpandedSearchTerms(term).some((candidate) => value.includes(candidate))))) return ''
+
+  return getSiteSearchEntries(category, site)
+    .slice(2)
+    .find((entry) => terms.some((term) => entryMatchesTerm(entry, term)))?.label || ''
+}
+
+const getHighlightedTextSegments = (value) => {
+  const text = String(value || '')
+  const terms = getSearchTerms().filter((term) => text.toLowerCase().includes(term))
+  if (!terms.length) {
+    const aliasMatch = getSearchTerms().some((term) => (searchAliases[term] || [])
+      .some((candidate) => text.toLowerCase().includes(candidate)))
+    return [{ text, match: aliasMatch }]
+  }
+
+  const pattern = new RegExp(`(${terms
+    .sort((a, b) => b.length - a.length)
+    .map((term) => term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
+    .join('|')})`, 'ig')
+  return text.split(pattern).filter(Boolean).map((segment) => ({
+    text: segment,
+    match: terms.includes(segment.toLowerCase()),
+  }))
+}
+
 const displayedCategories = computed(() => {
-  const query = directoryQuery.value.trim().toLowerCase()
   const categoryId = String(activeCategoryId.value)
 
   return categories.value
     .filter((category) => categoryId === 'all' || String(category.id) === categoryId)
     .map((category) => {
       const sites = (category.sites || [])
-        .filter((site) => {
-          if (!query) return true
-          return [site.name, site.description, site.url, site.githubRepo]
-            .filter(Boolean)
-            .some((value) => String(value).toLowerCase().includes(query))
-        })
+        .filter((site) => matchesSiteSearch(category, site) && matchesQuickFilter(site))
         .slice()
 
       if (sortMode.value === 'name') {
         sites.sort((a, b) => String(a.name).localeCompare(String(b.name), 'zh-CN'))
-      } else if (sortMode.value === 'updated') {
+      } else if (sortMode.value === 'updated' || activeQuickFilter.value === 'recent') {
         sites.sort((a, b) => {
-          const aInfo = getUpdateInfo(a)
-          const bInfo = getUpdateInfo(b)
-          return new Date(bInfo.pushedAt || 0).getTime() - new Date(aInfo.pushedAt || 0).getTime()
+          const aPushedAt = getSiteCatalogInfo(a)?.pushedAt || getUpdateInfo(a).pushedAt
+          const bPushedAt = getSiteCatalogInfo(b)?.pushedAt || getUpdateInfo(b).pushedAt
+          return new Date(bPushedAt || 0).getTime() - new Date(aPushedAt || 0).getTime()
         })
       }
 
@@ -410,6 +568,97 @@ const displayedCategories = computed(() => {
 
 const filteredSiteCount = computed(() => displayedCategories.value.reduce((total, category) => total + category.sites.length, 0))
 const visibleCategoryCount = computed(() => displayedCategories.value.length)
+const hasActiveFilters = computed(() => Boolean(
+  directoryQuery.value.trim()
+  || activeCategoryId.value !== 'all'
+  || sortMode.value !== 'default'
+  || activeQuickFilter.value !== 'all'
+))
+
+const clearFilters = () => {
+  directoryQuery.value = ''
+  activeCategoryId.value = 'all'
+  sortMode.value = 'default'
+  activeQuickFilter.value = 'all'
+  expandedCategoryIds.value = []
+}
+
+const getFilterQuery = () => ({
+  ...(directoryQuery.value.trim() ? { q: directoryQuery.value.trim() } : {}),
+  ...(activeCategoryId.value !== 'all' ? { category: activeCategoryId.value } : {}),
+  ...(activeQuickFilter.value !== 'all' ? { filter: activeQuickFilter.value } : {}),
+  ...(sortMode.value !== 'default' ? { sort: sortMode.value } : {}),
+})
+
+const getComparableFilterQuery = (query) => FILTER_QUERY_KEYS
+  .map((key) => `${key}=${normalizeQueryValue(query[key])}`)
+  .join('&')
+
+const applyFilterQuery = (query) => {
+  isApplyingFilterUrl = true
+  directoryQuery.value = normalizeQueryValue(query.q)
+
+  const categoryId = normalizeQueryValue(query.category)
+  activeCategoryId.value = categories.value.some((category) => String(category.id) === categoryId)
+    ? categoryId
+    : 'all'
+
+  const quickFilter = normalizeQueryValue(query.filter)
+  activeQuickFilter.value = quickFilters.some((filter) => filter.id === quickFilter) ? quickFilter : 'all'
+
+  const nextSortMode = normalizeQueryValue(query.sort)
+  sortMode.value = ['name', 'updated'].includes(nextSortMode) ? nextSortMode : 'default'
+  expandedCategoryIds.value = []
+  isApplyingFilterUrl = false
+}
+
+const syncFiltersToUrl = async (mode = 'replace') => {
+  if (!filterUrlStateReady || isApplyingFilterUrl || route.name !== 'home') return
+  const filterQuery = getFilterQuery()
+  if (getComparableFilterQuery(route.query) === getComparableFilterQuery(filterQuery)) return
+
+  isWritingFilterUrl = true
+  const preservedQuery = Object.fromEntries(
+    Object.entries(route.query).filter(([key]) => !FILTER_QUERY_KEYS.includes(key))
+  )
+  try {
+    await router[mode]({ name: 'home', query: { ...preservedQuery, ...filterQuery } })
+  } finally {
+    isWritingFilterUrl = false
+  }
+}
+
+const scheduleFilterUrlSync = (mode = 'replace') => {
+  if (!filterUrlStateReady || isApplyingFilterUrl) return
+  if (mode === 'push') filterUrlSyncMode = 'push'
+  if (filterUrlSyncTimer !== null) window.clearTimeout(filterUrlSyncTimer)
+  filterUrlSyncTimer = window.setTimeout(() => {
+    filterUrlSyncTimer = null
+    const navigationMode = filterUrlSyncMode
+    filterUrlSyncMode = 'replace'
+    syncFiltersToUrl(navigationMode)
+  }, 180)
+}
+
+const isCategoryExpanded = (category) => expandedCategoryIds.value.includes(String(category.id))
+
+const toggleCategoryExpanded = (category) => {
+  const categoryId = String(category.id)
+  expandedCategoryIds.value = isCategoryExpanded(category)
+    ? expandedCategoryIds.value.filter((id) => id !== categoryId)
+    : [...expandedCategoryIds.value, categoryId]
+}
+
+const shouldShowCategoryToggle = (category) => (
+  !directoryQuery.value.trim()
+  && activeCategoryId.value === 'all'
+  && category.sites.length > CATEGORY_INITIAL_LIMIT
+)
+
+const getVisibleCategorySites = (category) => {
+  if (!shouldShowCategoryToggle(category) || isCategoryExpanded(category)) return category.sites
+  return category.sites.slice(0, CATEGORY_INITIAL_LIMIT)
+}
 
 const getRepositoryForSite = (site) => normalizeGitHubRepository(site.githubRepo || site.github || site.url)
 
@@ -516,16 +765,51 @@ const getSharedElementStyle = (part, category, site) => ({
   '--shared-element-transition-name': createSharedElementName(part, category, site),
 })
 
+const saveDirectoryState = (category, site) => {
+  sessionStorage.setItem(DIRECTORY_RETURN_KEY, JSON.stringify({
+    categoryId: category.id,
+    siteId: site.id,
+    scrollTop: contentAreaRef.value?.scrollTop ?? 0,
+    directoryQuery: directoryQuery.value,
+    activeCategoryId: activeCategoryId.value,
+    sortMode: sortMode.value,
+    viewMode: viewMode.value,
+    activeQuickFilter: activeQuickFilter.value,
+    expandedCategoryIds: expandedCategoryIds.value,
+  }))
+}
+
 const restoreProductPosition = async () => {
-  const restoreData = sessionStorage.getItem('product-detail-return')
+  const restoreData = sessionStorage.getItem(DIRECTORY_RETURN_KEY)
   if (!restoreData) return
 
-  sessionStorage.removeItem('product-detail-return')
+  sessionStorage.removeItem(DIRECTORY_RETURN_KEY)
 
   try {
-    const { categoryId, siteId, scrollTop } = JSON.parse(restoreData)
+    const {
+      categoryId,
+      siteId,
+      scrollTop,
+      directoryQuery: savedQuery,
+      activeCategoryId: savedCategoryId,
+      sortMode: savedSortMode,
+      viewMode: savedViewMode,
+      activeQuickFilter: savedQuickFilter,
+      expandedCategoryIds: savedExpandedCategoryIds,
+    } = JSON.parse(restoreData)
+
+    directoryQuery.value = typeof savedQuery === 'string' ? savedQuery : ''
+    activeCategoryId.value = typeof savedCategoryId === 'string' ? savedCategoryId : 'all'
+    if (['default', 'name', 'updated'].includes(savedSortMode)) sortMode.value = savedSortMode
+    if (['grid', 'list'].includes(savedViewMode)) viewMode.value = savedViewMode
+    if (quickFilters.some((filter) => filter.id === savedQuickFilter)) activeQuickFilter.value = savedQuickFilter
+    expandedCategoryIds.value = Array.isArray(savedExpandedCategoryIds)
+      ? savedExpandedCategoryIds.filter((id) => typeof id === 'string')
+      : []
+
+    await nextTick()
     const productKey = `${categoryId}:${siteId}`
-    const contentArea = document.querySelector('.content-area')
+    const contentArea = contentAreaRef.value
     const trigger = document.querySelector(`[data-product-key="${productKey}"]`)
 
     if (contentArea && Number.isFinite(scrollTop)) contentArea.scrollTop = scrollTop
@@ -536,12 +820,13 @@ const restoreProductPosition = async () => {
 }
 
 const openProductDetails = async (site, category) => {
-  const contentArea = document.querySelector('.content-area')
-  sessionStorage.setItem('product-detail-return', JSON.stringify({
-    categoryId: category.id,
-    siteId: site.id,
-    scrollTop: contentArea?.scrollTop ?? 0,
-  }))
+  if (filterUrlSyncTimer !== null) {
+    window.clearTimeout(filterUrlSyncTimer)
+    filterUrlSyncTimer = null
+  }
+  filterUrlSyncMode = 'replace'
+  await syncFiltersToUrl('replace')
+  saveDirectoryState(category, site)
 
   const navigateToDetail = async () => {
     await router.push({
@@ -710,16 +995,28 @@ const openGitHub = () => {
   window.open('https://github.com/maodeyu180/mao_nav', '_blank')
 }
 
+watch(directoryQuery, () => scheduleFilterUrlSync('replace'))
+watch([activeCategoryId, activeQuickFilter, sortMode], () => scheduleFilterUrlSync('push'))
+watch(() => route.query, (query) => {
+  if (!filterUrlStateReady || isWritingFilterUrl || route.name !== 'home') return
+  if (getComparableFilterQuery(query) === getComparableFilterQuery(getFilterQuery())) return
+  applyFilterQuery(query)
+}, { deep: true })
+
 // 组件挂载时获取数据
 onMounted(async () => {
   checkLockStatus() // 检查锁定状态
   const savedViewMode = localStorage.getItem('nav_view_mode')
   if (['grid', 'list'].includes(savedViewMode)) viewMode.value = savedViewMode
   await fetchCategories()
+  await fetchRepositoryCatalog()
+  applyFilterQuery(route.query)
+  filterUrlStateReady = true
   // 设置默认搜索引擎
   selectedEngine.value = defaultSearchEngine.value
   await nextTick()
   await restoreProductPosition()
+  await syncFiltersToUrl()
 
   const refreshRepositoryUpdates = () => {
     repositoryUpdateTimer = null
@@ -734,6 +1031,12 @@ onMounted(async () => {
 })
 
 onUnmounted(() => {
+  if (filterUrlSyncTimer !== null) {
+    window.clearTimeout(filterUrlSyncTimer)
+    filterUrlSyncTimer = null
+  }
+  filterUrlStateReady = false
+
   if (repositoryUpdateTimer !== null) {
     if (typeof window.cancelIdleCallback === 'function' && typeof repositoryUpdateTimer === 'number') {
       window.cancelIdleCallback(repositoryUpdateTimer)
@@ -743,7 +1046,7 @@ onUnmounted(() => {
     repositoryUpdateTimer = null
   }
 
-  if (route.name !== 'product-detail') sessionStorage.removeItem('product-detail-return')
+  if (route.name !== 'product-detail') sessionStorage.removeItem(DIRECTORY_RETURN_KEY)
 })
 </script>
 
@@ -2063,6 +2366,8 @@ onUnmounted(() => {
 
 .category-section {
   margin-bottom: 56px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
 }
 
 .category-title {
@@ -2163,6 +2468,25 @@ onUnmounted(() => {
   color: var(--color-text-body);
   font-size: 13px;
   line-height: 1.55;
+}
+
+.site-name mark,
+.site-description mark,
+.site-search-match mark {
+  padding: 0 1px;
+  border-radius: 2px;
+  background: #fff0a8;
+  color: inherit;
+}
+
+.site-search-match {
+  margin: 7px 0 0;
+  overflow: hidden;
+  color: var(--color-text-meta);
+  font-size: 11px;
+  line-height: 1.45;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .site-card-footer {
@@ -2321,6 +2645,13 @@ onUnmounted(() => {
 .dark .directory-search input,
 .dark .directory-select select {
   color: #eef1f4;
+}
+
+.dark .site-name mark,
+.dark .site-description mark,
+.dark .site-search-match mark {
+  background: #66551c;
+  color: #fff4bd;
 }
 
 @media (max-width: 768px) {
@@ -2520,8 +2851,7 @@ onUnmounted(() => {
     animation-duration: 2.4s;
   }
 }
-</style>
-/* Comfort pass: compact scanning, calmer cards, and touch-friendly mobile layout. */},{
+/* Comfort pass: compact scanning, calmer cards, and touch-friendly mobile layout. */
 .category-count-label {
   margin-left: 10px;
   color: var(--color-text-meta);
@@ -2568,3 +2898,178 @@ onUnmounted(() => {
     transition: none;
   }
 }
+
+/* Local discovery controls: platform filters, reset, and progressive disclosure. */
+.directory-quick-filters button:focus-visible,
+.clear-filters-button:focus-visible,
+.category-expand-button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+.directory-quick-filters {
+  display: flex;
+  flex: 1 0 100%;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 0 0 4px;
+  scrollbar-width: thin;
+}
+
+.directory-quick-filters button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  flex: 0 0 auto;
+  gap: 6px;
+  padding: 0 12px;
+  border: 1px solid #dfe3e7;
+  border-radius: 17px;
+  background: #fff;
+  color: #59616b;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, scale 150ms ease;
+}
+
+.directory-quick-filters button:hover {
+  border-color: #c5ccd3;
+  color: #20242a;
+}
+
+.directory-quick-filters button.is-active {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: #fff;
+}
+
+.directory-quick-filters button:active {
+  scale: 0.96;
+}
+
+.clear-filters-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 0 13px;
+  border: 1px solid #dfe3e7;
+  border-radius: 6px;
+  background: #fff;
+  color: var(--color-accent);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, scale 150ms ease;
+}
+
+.clear-filters-button:hover {
+  border-color: #c5ccd3;
+  background: #f5f7f8;
+}
+
+.clear-filters-button:active,
+.category-expand-button:active {
+  scale: 0.96;
+}
+
+.category-expand-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 40px;
+  margin: 12px auto 0;
+  padding: 0 16px;
+  border: 1px solid #dfe3e7;
+  border-radius: 6px;
+  background: #fff;
+  color: #4d5660;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, scale 150ms ease;
+}
+
+.category-expand-button:hover {
+  border-color: #c5ccd3;
+  background: #f5f7f8;
+  color: #20242a;
+}
+
+.site-icon {
+  position: relative;
+  overflow: hidden;
+}
+
+.site-icon::before {
+  position: absolute;
+  inset: 7px;
+  border-radius: 5px;
+  background: #edf0f2;
+  content: '';
+}
+
+.site-icon img {
+  position: relative;
+  z-index: 1;
+}
+
+.dark .directory-quick-filters button,
+.dark .clear-filters-button,
+.dark .category-expand-button {
+  border-color: #30363d;
+  background: #1b1f23;
+  color: #e7eaed;
+}
+
+.dark .clear-filters-button:hover,
+.dark .category-expand-button:hover {
+  border-color: #444b53;
+  background: #272c31;
+}
+
+.dark .site-icon::before {
+  background: #2a3036;
+}
+
+.dark .directory-quick-filters button.is-active {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .directory-quick-filters {
+    margin-inline: -15px;
+    padding-inline: 15px 31px;
+    scrollbar-width: none;
+  }
+
+  .directory-quick-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .clear-filters-button {
+    flex: 1 1 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .directory-quick-filters button,
+  .clear-filters-button,
+  .category-expand-button {
+    transition: none;
+  }
+
+  .directory-quick-filters button:active,
+  .clear-filters-button:active,
+  .category-expand-button:active {
+    scale: 1;
+  }
+}
+</style>

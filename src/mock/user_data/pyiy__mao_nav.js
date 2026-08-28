@@ -1457,6 +1457,5 @@ export const mockData = {
   "title": "AI Agent 导航",
   "search": "duckduckgo",
   "icp": ""
-}
-        {
+
 }

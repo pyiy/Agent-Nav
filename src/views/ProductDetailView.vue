@@ -86,6 +86,28 @@
                   <PlatformSupport :platforms="displayPlatforms" />
                 </dd>
               </div>
+              <div v-if="displayLanguage">
+                <dt>技术栈</dt>
+                <dd>{{ displayLanguage }}</dd>
+              </div>
+              <div v-if="latestRelease">
+                <dt>最新 Release</dt>
+                <dd class="product-detail-release">
+                  <a v-if="latestRelease.htmlUrl" :href="latestRelease.htmlUrl" target="_blank" rel="noopener noreferrer">
+                    {{ latestRelease.name || latestRelease.tagName }} <span aria-hidden="true">↗</span>
+                  </a>
+                  <span v-else>{{ latestRelease.name || latestRelease.tagName }}</span>
+                  <time v-if="latestRelease.publishedAt" :datetime="latestRelease.publishedAt">
+                    {{ formatLastUpdate(latestRelease.publishedAt) }}
+                  </time>
+                </dd>
+              </div>
+              <div v-if="repository">
+                <dt>仓库状态</dt>
+                <dd>
+                  <span class="repository-status" :class="`is-${repositoryStatus.id}`">{{ repositoryStatus.label }}</span>
+                </dd>
+              </div>
               <div v-if="updateInfo.htmlUrl">
                 <dt>代码仓库</dt>
                 <dd>
@@ -94,7 +116,25 @@
                   </a>
                 </dd>
               </div>
+              <div v-if="catalogInfo?.fetchedAt">
+                <dt>数据来源</dt>
+                <dd class="product-detail-source">
+                  <span>{{ contentSourceLabel }}</span>
+                  <time :datetime="catalogInfo.fetchedAt">抓取于 {{ formatLastUpdate(catalogInfo.fetchedAt) }}</time>
+                </dd>
+              </div>
             </dl>
+            <div v-if="platformEvidenceRows.length" class="platform-evidence">
+              <p class="product-detail-eyebrow">平台判断依据</p>
+              <dl>
+                <div v-for="item in platformEvidenceRows" :key="item.id">
+                  <dt>{{ item.label }}</dt>
+                  <dd>
+                    <span v-for="evidence in item.evidence" :key="evidence">{{ evidence }}</span>
+                  </dd>
+                </div>
+              </dl>
+            </div>
           </section>
         </div>
       </div>
@@ -148,6 +188,37 @@ const displayPlatforms = computed(() => {
   if (Array.isArray(platforms)) return platforms
   return repository.value ? [] : ['web']
 })
+const displayLanguage = computed(() => catalogInfo.value?.language || '')
+const latestRelease = computed(() => {
+  const release = catalogInfo.value?.latestRelease
+  if (!release || (!release.name && !release.tagName)) return null
+  return release
+})
+const repositoryStatus = computed(() => {
+  if (catalogInfo.value?.archived || catalogInfo.value?.repositoryStatus === 'archived') {
+    return { id: 'archived', label: '已归档' }
+  }
+  if (catalogInfo.value?.disabled || catalogInfo.value?.repositoryStatus === 'disabled') {
+    return { id: 'disabled', label: '已停用' }
+  }
+  if (updateInfo.value.state === 'error') return { id: 'unknown', label: '暂时无法确认' }
+  return { id: 'active', label: '活跃维护' }
+})
+const contentSourceLabel = computed(() => {
+  const labels = {
+    'github-readme': 'GitHub README、仓库信息与 Release',
+    'navigation-data': '导航数据',
+  }
+  return labels[catalogInfo.value?.contentSource] || 'GitHub 仓库信息'
+})
+const platformLabels = { windows: 'Windows', macos: 'macOS', android: 'Android', ios: 'iOS', web: 'Web' }
+const platformEvidenceRows = computed(() => displayPlatforms.value
+  .map((platform) => ({
+    id: platform,
+    label: platformLabels[platform] || platform,
+    evidence: (catalogInfo.value?.platformEvidence?.[platform] || []).filter(Boolean),
+  }))
+  .filter((item) => item.evidence.length))
 
 const sharedElementStyle = (part) => ({
   '--shared-element-transition-name': `${part}-${productKey.value}`,
@@ -480,6 +551,78 @@ watch([product, catalogLastFetchedAt], ([site]) => {
   text-decoration: underline;
 }
 
+.product-detail-release,
+.product-detail-source {
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.product-detail-release time,
+.product-detail-source time {
+  color: #66727f;
+  font-size: 12px;
+}
+
+.repository-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 2px 9px;
+  border-radius: 13px;
+  background: #e7f5ec;
+  color: #247340;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.repository-status.is-archived,
+.repository-status.is-disabled {
+  background: #fff0e0;
+  color: #9b5318;
+}
+
+.repository-status.is-unknown {
+  background: #edf0f3;
+  color: #66727f;
+}
+
+.platform-evidence {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.platform-evidence dl {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+}
+
+.platform-evidence dl > div {
+  display: grid;
+  grid-template-columns: 76px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.platform-evidence dt {
+  color: #66727f;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.platform-evidence dd {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  color: #4b5b6a;
+  font-size: 12px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
 .product-detail-footer {
   position: sticky;
   bottom: 0;
@@ -616,6 +759,32 @@ watch([product, catalogLastFetchedAt], ([site]) => {
   color: #8bbcff;
 }
 
+.dark .product-detail-release time,
+.dark .product-detail-source time,
+.dark .platform-evidence dt {
+  color: #b5c0ce;
+}
+
+.dark .platform-evidence dd {
+  color: #c5d0dd;
+}
+
+.dark .repository-status {
+  background: #173c28;
+  color: #9ae6b4;
+}
+
+.dark .repository-status.is-archived,
+.dark .repository-status.is-disabled {
+  background: #4a2b16;
+  color: #fdba74;
+}
+
+.dark .repository-status.is-unknown {
+  background: #374151;
+  color: #cbd5e1;
+}
+
 @media (max-width: 760px) {
   .product-detail-header {
     min-height: 64px;
@@ -651,6 +820,10 @@ watch([product, catalogLastFetchedAt], ([site]) => {
   .product-detail-facts > div {
     grid-template-columns: minmax(88px, 0.45fr) minmax(0, 1fr);
     gap: 14px;
+  }
+
+  .platform-evidence dl > div {
+    grid-template-columns: 66px minmax(0, 1fr);
   }
 }
 
