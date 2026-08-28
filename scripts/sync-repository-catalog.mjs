@@ -172,6 +172,8 @@ const verifiedUnsupportedPlatforms = {
   'lencx/minke': ['android', 'ios'],
   // OpenWork's Web references describe local OAuth and MCP browser callbacks rather than a standalone Web client.
   'different-ai/openwork': ['web'],
+  // Agency Agents mentions mobile roles in its prompt roster; the repository's shipped app is desktop-only.
+  'msitarzewski/agency-agents': ['android', 'ios'],
 }
 
 const cleanEvidence = (value) => value

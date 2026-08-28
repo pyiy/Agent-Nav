@@ -44,6 +44,19 @@ export const mockData = {
             "支持自有订阅及多种 Agent CLI",
             "覆盖桌面、移动设备与 VPS"
           ]
+        },
+        {
+          "id": "agentscope",
+          "name": "AgentScope",
+          "url": "https://docs.agentscope.io/",
+          "description": "阿里巴巴开源的可观测多智能体开发框架，帮助构建、运行并理解可信 Agent。",
+          "icon": "https://github.com/agentscope-ai.png?size=128",
+          "githubRepo": "agentscope-ai/agentscope",
+          "features": [
+            "提供面向生产的 Agent、工具调用与多 Agent 抽象",
+            "支持多模态、MCP、ReAct 与可观测运行过程",
+            "提供 Python SDK、中文文档与可扩展的智能体组件"
+          ]
         }
       ]
     },
@@ -601,6 +614,58 @@ export const mockData = {
             "提供云端开发环境、构建测试与预览流程",
             "接入 GLM、Kimi、MiniMax、Qwen、DeepSeek 等模型",
             "支持 Web、iOS、Android 与企业内网私有化部署"
+          ]
+        },
+        {
+          "id": "omnigent",
+          "name": "Omnigent",
+          "url": "https://omnigent.ai",
+          "description": "面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。",
+          "icon": "https://github.com/omnigent-ai.png?size=128",
+          "githubRepo": "omnigent-ai/omnigent",
+          "features": [
+            "在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent",
+            "支持策略审批、权限治理、沙箱与云端执行环境",
+            "可从终端、浏览器、手机和桌面端实时协作"
+          ]
+        },
+        {
+          "id": "agency-agents",
+          "name": "Agency Agents",
+          "url": "https://agencyagents.app",
+          "description": "由大量专业化 AI 角色组成的开源智能机构，提供人格、流程和可交付成果。",
+          "icon": "https://github.com/msitarzewski.png?size=128",
+          "githubRepo": "msitarzewski/agency-agents",
+          "features": [
+            "按前端、工程、营销、社区等领域提供专业 Agent 角色",
+            "每个角色包含人格设定、工作流程、交付物和成功指标",
+            "可通过桌面应用一键浏览并安装到多种编码 Agent"
+          ]
+        },
+        {
+          "id": "workwit-ai-agent",
+          "name": "WorkWit",
+          "url": "https://github.com/crane-in-clear-sky/WorkWit-AI-Agent",
+          "description": "可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。",
+          "icon": "https://github.com/crane-in-clear-sky.png?size=128",
+          "githubRepo": "crane-in-clear-sky/WorkWit-AI-Agent",
+          "features": [
+            "提供合同审查、简历筛选等开箱即用的办公场景",
+            "集成 Skills、工具、MCP 连接器、定时自动化和长期记忆",
+            "支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署"
+          ]
+        },
+        {
+          "id": "gold-band",
+          "name": "Gold Band",
+          "url": "https://github.com/diodeme/Gold-Band",
+          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
+          "icon": "https://github.com/diodeme.png?size=128",
+          "githubRepo": "diodeme/Gold-Band",
+          "features": [
+            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
+            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
+            "支持可恢复会话、附件产物、权限管理与运行时观测"
           ]
         }
       ]
