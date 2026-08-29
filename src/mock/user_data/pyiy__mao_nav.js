@@ -57,6 +57,19 @@ export const mockData = {
             "支持多模态、MCP、ReAct 与可观测运行过程",
             "提供 Python SDK、中文文档与可扩展的智能体组件"
           ]
+        },
+        {
+          "id": "octop-featured",
+          "name": "Octop",
+          "url": "https://tencentcloud.github.io/Octop/",
+          "description": "腾讯云开源的自托管多用户、多 Agent AI 助手，融合长期记忆、工具审批与多平台协作。",
+          "icon": "https://github.com/TencentCloud.png?size=128",
+          "githubRepo": "TencentCloud/Octop",
+          "features": [
+            "以单进程提供 Web 控制台、CLI、IM 渠道与定时自动化",
+            "支持多用户隔离、专家库、MBTI 人格与多 Agent 协同",
+            "内置长期记忆、MCP/ACP 连接器、浏览器自动化与远程桌面能力"
+          ]
         }
       ]
     },
@@ -435,19 +448,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "octop",
-          "name": "Octop",
-          "url": "https://tencentcloud.github.io/Octop/",
-          "description": "支持多用户、多 Agent 与长期记忆的自托管 AI 助手。",
-          "icon": "https://github.com/TencentCloud.png?size=128",
-          "githubRepo": "TencentCloud/Octop",
-          "features": [
-            "为多个用户提供独立使用空间",
-            "支持多 Agent 协同执行任务",
-            "以本地优先方式维护长期记忆"
-          ]
-        },
-        {
           "id": "agentspace",
           "name": "AgentSpace",
           "url": "https://hire-an-agent.online/",
@@ -666,6 +666,58 @@ export const mockData = {
             "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
             "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
             "支持可恢复会话、附件产物、权限管理与运行时观测"
+          ]
+        },
+        {
+          "id": "open-session",
+          "name": "Open Session",
+          "url": "https://opensession.com",
+          "description": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
+          "icon": "https://github.com/tellahq.png?size=128",
+          "githubRepo": "tellahq/opensession",
+          "features": [
+            "通过 Web 界面在独立 Git worktree 中管理编码会话",
+            "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
+            "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
+          ]
+        },
+        {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
+          "id": "strado",
+          "name": "Strado",
+          "url": "https://strado.io",
+          "description": "在独立 Git worktree 中并行运行编码 Agent，并用内置 IDE 与浏览器实时验证改动。",
+          "icon": "https://github.com/strado-io.png?size=128",
+          "githubRepo": "strado-io/strado",
+          "features": [
+            "并行运行 Claude Code、Codex 与 OpenCode，每个任务使用独立 worktree",
+            "为每个工作区提供持久会话、终端、内置 IDE 和隔离浏览器预览",
+            "支持逐块暂存或丢弃、提交图、推送拉取与合并请求创建"
           ]
         }
       ]
@@ -1122,6 +1174,32 @@ export const mockData = {
             "通过 L0 摘要、L1 概览、L2 详情分层加载，降低上下文与 Token 消耗",
             "采用目录递归检索并记录可观测的检索轨迹，便于调试记忆召回",
             "会话提交后自动提取用户偏好与 Agent 经验，持续形成长期记忆"
+          ]
+        },
+        {
+          "id": "openbb",
+          "name": "OpenBB",
+          "url": "https://openbb.co",
+          "description": "面向分析师、量化研究与 AI Agent 的开放金融数据平台，统一连接并分发多源数据。",
+          "icon": "https://github.com/OpenBB-finance.png?size=128",
+          "githubRepo": "OpenBB-finance/OpenBB",
+          "features": [
+            "统一接入专有、授权及公开的股票、期权、加密资产和宏观金融数据",
+            "通过 Python、REST API、Excel、Workspace 与 MCP 向下游应用提供数据",
+            "支持量化分析、研究仪表盘以及金融 AI Copilot 和 Agent 工作流"
+          ]
+        },
+        {
+          "id": "memmy-agent",
+          "name": "Memmy Agent",
+          "url": "https://memmy.bot",
+          "description": "为不同 AI Agent 提供同一份可控本地长期记忆，让任务上下文跨工具持续衔接。",
+          "icon": "https://github.com/MemTensor.png?size=128",
+          "githubRepo": "MemTensor/memmy-agent",
+          "features": [
+            "在 Claude Code、Codex、DeepSeek Harness、Hermes、OpenCode 与 Pi 之间共享记忆",
+            "从本地协作历史提取项目背景、用户偏好、进度和结构化长期记忆",
+            "提供桌面应用、CLI/TUI 和 Agent 运行时，并支持由用户控制的数据与模型配置"
           ]
         }
       ]

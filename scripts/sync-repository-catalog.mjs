@@ -149,6 +149,9 @@ const verifiedPlatformEvidence = {
     // The README's web references describe local browser callbacks, not a user-facing Web product.
     web: [],
   },
+  'jetbrains/thinkrail': {
+    web: ['README：CLI 可在浏览器中打开与桌面版相同的 Pi Worktree IDE'],
+  },
   'wibus-wee/cradle-app': {
     windows: ['README：提供 Windows 桌面版下载'],
     macos: ['README：提供 macOS 桌面版下载'],
