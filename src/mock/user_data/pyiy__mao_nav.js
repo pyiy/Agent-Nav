@@ -503,13 +503,13 @@ export const mockData = {
           "id": "openchamber",
           "name": "OpenChamber",
           "url": "https://openchamber.dev/",
-          "description": "面向 OpenCode AI Agent 的桌面端与 Web 图形界面。",
+          "description": "基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。",
           "icon": "https://github.com/openchamber.png?size=128",
           "githubRepo": "openchamber/openchamber",
           "features": [
-            "为 OpenCode 提供图形化交互界面",
-            "同时支持桌面与浏览器使用",
-            "集中管理聊天、项目与 Agent 会话"
+            "用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务",
+            "在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent",
+            "支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务"
           ]
         },
         {
@@ -718,6 +718,19 @@ export const mockData = {
             "并行运行 Claude Code、Codex 与 OpenCode，每个任务使用独立 worktree",
             "为每个工作区提供持久会话、终端、内置 IDE 和隔离浏览器预览",
             "支持逐块暂存或丢弃、提交图、推送拉取与合并请求创建"
+          ]
+        },
+        {
+          "id": "jcode",
+          "name": "jcode",
+          "url": "https://jcode.sh",
+          "description": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。",
+          "icon": "https://github.com/1jehuang.png?size=128",
+          "githubRepo": "1jehuang/jcode",
+          "features": [
+            "以极低内存占用运行多会话 Agent 工作流",
+            "支持 Claude、OpenAI 等模型与 MCP 扩展",
+            "提供终端/TUI 使用方式，并覆盖 macOS、Linux、Windows"
           ]
         }
       ]
