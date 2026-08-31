@@ -70,6 +70,19 @@ export const mockData = {
             "支持多用户隔离、专家库、MBTI 人格与多 Agent 协同",
             "内置长期记忆、MCP/ACP 连接器、浏览器自动化与远程桌面能力"
           ]
+        },
+        {
+          "id": "prime-agent",
+          "name": "Prime Agent",
+          "url": "https://primeintellect.ai/",
+          "description": "面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。",
+          "icon": "https://github.com/PrimeIntellect-ai.png?size=128",
+          "githubRepo": "PrimeIntellect-ai/prime-agent",
+          "features": [
+            "以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流",
+            "内置子 Agent、并行任务与后台会话，支持长时间运行",
+            "通过可回滚的 Harness 状态持续沉淀记忆、技能与工作方式"
+          ]
         }
       ]
     },
@@ -1213,6 +1226,32 @@ export const mockData = {
             "在 Claude Code、Codex、DeepSeek Harness、Hermes、OpenCode 与 Pi 之间共享记忆",
             "从本地协作历史提取项目背景、用户偏好、进度和结构化长期记忆",
             "提供桌面应用、CLI/TUI 和 Agent 运行时，并支持由用户控制的数据与模型配置"
+          ]
+        },
+        {
+          "id": "lody",
+          "name": "Lody",
+          "url": "https://lody.ai",
+          "description": "半开源的团队编码 Agent 工作区，连接桌面、移动端、Web 与 CLI，共享并调度真实开发会话。",
+          "icon": "https://github.com/LodyAI.png?size=128",
+          "githubRepo": "LodyAI/Lody",
+          "features": [
+            "兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent",
+            "从桌面、手机、Web 或 CLI 调度连接的机器执行任务",
+            "共享完整对话、运行状态、文件和代码变更，并保留机器私有边界"
+          ]
+        },
+        {
+          "id": "lingtai",
+          "name": "LingTai",
+          "url": "https://lingtai.ai",
+          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
+          "icon": "https://github.com/Lingtai-AI.png?size=128",
+          "githubRepo": "Lingtai-AI/lingtai",
+          "features": [
+            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
+            "围绕证据、工具和实验持续推进研究问题与工程任务",
+            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
           ]
         }
       ]
