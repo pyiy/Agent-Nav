@@ -1622,57 +1622,57 @@ export const mockData = {
           "id": "site-1784791896095",
           "name": "away's API",
           "url": "https://api.hiing.net/",
-          "description": "不开放",
+          "description": "个人专属 AI 与工具 API 中转路由服务",
           "icon": "https://www.faviconextractor.com/favicon/api.hiing.net"
         },
         {
           "id": "site-1784791930795",
           "name": "umami站点统计",
           "url": "https://umami.hiing.net/",
-          "description": "不开放",
+          "description": "自托管轻量级隐私友好的网站访问分析平台",
           "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net"
         },
         {
           "id": "site-1784791955305",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
-          "description": "",
+          "description": "多节点服务器运行状态与性能监控探针",
           "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io"
         },
         {
           "id": "site-1784792072434",
           "name": "Sublink Worker",
           "url": "https://sublink1.away.nyc.mn/",
-          "description": "格式互转/规则定制",
+          "description": "订阅转换与规则定制处理服务",
           "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn"
         },
         {
           "id": "site-1784792103605",
           "name": "深度研究",
           "url": "https://research.away.nyc.mn/",
-          "description": "",
+          "description": "AI 深度研究分析与自动化检索工作区",
           "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn"
         },
         {
           "id": "site-1784792128776",
           "name": "在线画图",
           "url": "https://draw.away.nyc.mn/",
-          "description": "开放，不限制使用",
+          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
           "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn"
         },
         {
           "id": "site-1785303472171",
           "name": "4K壁纸",
           "url": "https://wallpaper.step.qzz.io/",
-          "description": "",
+          "description": "精选超清 4K 壁纸图库与视觉灵感画廊",
           "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io"
         },
         {
           "id": "site-1785728802288",
           "name": "模拟黑洞",
           "url": "https://blackhole.pull.eu.org/",
-          "description": "by Hy3",
-          "icon": ""
+          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
+          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org"
         }
       ]
     }

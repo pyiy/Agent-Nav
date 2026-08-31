@@ -1,22 +1,57 @@
 <template>
   <main class="product-detail-view" :data-transition-mode="supportsViewTransition ? 'native' : 'fallback'">
+    <!-- 加载中 -->
     <div v-if="loading" class="product-detail-state">
       <div class="product-detail-spinner" aria-hidden="true"></div>
       <p>正在加载产品详情...</p>
     </div>
 
+    <!-- 404状态 -->
     <div v-else-if="!product || !category" class="product-detail-state">
-      <p>找不到这个产品。</p>
-      <button type="button" class="product-detail-back-button" @click="goHome">返回导航</button>
+      <div class="error-icon">🔍</div>
+      <p>找不到该产品或分类已不存在。</p>
+      <button type="button" class="product-detail-back-button" @click="goHome">返回导航首页</button>
     </div>
 
+    <!-- 详情主内容 -->
     <template v-else>
       <header class="product-detail-header">
-        <button type="button" class="product-detail-back-button" aria-label="返回导航" title="返回导航" @click="goBack">
-          <span aria-hidden="true">←</span>
-          <span>返回导航</span>
-        </button>
+        <div class="header-left">
+          <button type="button" class="product-detail-back-button" aria-label="返回导航" title="返回导航" @click="goBack">
+            <span aria-hidden="true">←</span>
+            <span>返回导航</span>
+          </button>
+          <nav class="detail-breadcrumb" aria-label="面包屑导航">
+            <span class="crumb-category">{{ category.name }}</span>
+            <span class="crumb-separator">/</span>
+            <span class="crumb-product">{{ product.name }}</span>
+          </nav>
+        </div>
+
         <div class="product-detail-header-actions">
+          <!-- 收藏按钮 -->
+          <button
+            type="button"
+            class="product-detail-action-button"
+            :class="{ 'is-pinned': isProductPinned }"
+            :title="isProductPinned ? '取消置顶收藏' : '置顶收藏到首页'"
+            @click="toggleProductPin"
+          >
+            <span class="star-icon">{{ isProductPinned ? '★' : '☆' }}</span>
+            <span>{{ isProductPinned ? '已收藏' : '收藏' }}</span>
+          </button>
+
+          <!-- 复制链接按钮 -->
+          <button
+            type="button"
+            class="product-detail-action-button"
+            title="复制本页链接"
+            @click="copyCurrentUrl"
+          >
+            <span>{{ copied ? '已复制 ✓' : '分享 🔗' }}</span>
+          </button>
+
+          <!-- 主题切换 -->
           <button
             type="button"
             class="product-detail-icon-button"
@@ -26,124 +61,135 @@
           >
             <span aria-hidden="true">{{ themeStore.isDarkMode ? '☀' : '☾' }}</span>
           </button>
+
+          <!-- 直达官网 -->
           <a
-            class="product-detail-icon-button"
+            class="product-detail-primary-btn"
             :href="product.url"
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="打开产品主页"
-            title="打开产品主页"
+            aria-label="打开产品官网"
+            title="打开产品官网"
           >
+            <span>访问官网</span>
             <span aria-hidden="true">↗</span>
           </a>
         </div>
       </header>
 
       <div class="product-detail-scroll">
+        <!-- Hero 区域 -->
         <section class="product-detail-hero" aria-labelledby="product-detail-title">
-          <div
-            class="product-detail-icon"
-            :style="sharedElementStyle('product-icon')"
-          >
+          <div class="product-detail-icon">
             <img :src="product.icon" :alt="product.name" @error="handleImageError" />
           </div>
-          <p class="product-detail-category">{{ category.icon }} {{ category.name }}</p>
-          <h1 id="product-detail-title" :style="sharedElementStyle('product-title')">{{ product.name }}</h1>
+          <p class="product-detail-category">
+            <span>{{ category.icon }}</span>
+            <span>{{ category.name }}</span>
+          </p>
+          <h1 id="product-detail-title">{{ product.name }}</h1>
           <p class="product-detail-summary">{{ displayDescription }}</p>
+
+          <div class="hero-actions">
+            <a :href="product.url" target="_blank" rel="noopener noreferrer" class="hero-primary-link">
+              访问产品官网 ↗
+            </a>
+            <a v-if="updateInfo.htmlUrl || repository" :href="updateInfo.htmlUrl || `https://github.com/${repository}`" target="_blank" rel="noopener noreferrer" class="hero-github-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+              </svg>
+              <span>GitHub 仓库 ↗</span>
+            </a>
+          </div>
         </section>
 
+        <!-- 左右分栏内容 -->
         <div class="product-detail-content">
-          <section class="product-detail-section" aria-labelledby="product-introduction-title">
-            <p class="product-detail-eyebrow" id="product-introduction-title">产品介绍</p>
-            <p class="product-detail-description">{{ detailedDescription }}</p>
-            <template v-if="displayFeatures.length">
-              <p class="product-detail-eyebrow product-detail-feature-title">主要特性</p>
-              <ul class="product-detail-features">
-                <li v-for="feature in displayFeatures" :key="feature">{{ feature }}</li>
-              </ul>
-            </template>
-          </section>
+          <!-- 左侧：产品介绍与特性 -->
+          <div class="detail-left-column">
+            <section class="detail-card-box" aria-labelledby="product-intro-title">
+              <h2 id="product-intro-title" class="section-card-title">📖 产品介绍</h2>
+              <p class="product-detail-description">{{ detailedDescription }}</p>
+            </section>
 
-          <section class="product-detail-section" aria-labelledby="product-facts-title">
-            <p class="product-detail-eyebrow" id="product-facts-title">产品信息</p>
-            <dl class="product-detail-facts">
-              <div>
-                <dt>所属分类</dt>
-                <dd>{{ category.name }}</dd>
-              </div>
-              <div>
-                <dt>Last Update</dt>
-                <dd>
-                  <time v-if="updateInfo.state === 'ready'" :datetime="updateInfo.pushedAt">
-                    {{ formatLastUpdate(updateInfo.pushedAt) }}
-                  </time>
-                  <span v-else>{{ lastUpdateLabel }}</span>
-                </dd>
-              </div>
-              <div>
-                <dt>适用平台</dt>
-                <dd>
-                  <PlatformSupport :platforms="displayPlatforms" />
-                </dd>
-              </div>
-              <div v-if="displayLanguage">
-                <dt>技术栈</dt>
-                <dd>{{ displayLanguage }}</dd>
-              </div>
-              <div v-if="latestRelease">
-                <dt>最新 Release</dt>
-                <dd class="product-detail-release">
-                  <a v-if="latestRelease.htmlUrl" :href="latestRelease.htmlUrl" target="_blank" rel="noopener noreferrer">
-                    {{ latestRelease.name || latestRelease.tagName }} <span aria-hidden="true">↗</span>
-                  </a>
-                  <span v-else>{{ latestRelease.name || latestRelease.tagName }}</span>
-                  <time v-if="latestRelease.publishedAt" :datetime="latestRelease.publishedAt">
-                    {{ formatLastUpdate(latestRelease.publishedAt) }}
-                  </time>
-                </dd>
-              </div>
-              <div v-if="repository">
-                <dt>仓库状态</dt>
-                <dd>
-                  <span class="repository-status" :class="`is-${repositoryStatus.id}`">{{ repositoryStatus.label }}</span>
-                </dd>
-              </div>
-              <div v-if="updateInfo.htmlUrl">
-                <dt>代码仓库</dt>
-                <dd>
-                  <a :href="updateInfo.htmlUrl" target="_blank" rel="noopener noreferrer">
-                    在 GitHub 查看 <span aria-hidden="true">↗</span>
-                  </a>
-                </dd>
-              </div>
-              <div v-if="catalogInfo?.fetchedAt">
-                <dt>数据来源</dt>
-                <dd class="product-detail-source">
-                  <span>{{ contentSourceLabel }}</span>
-                  <time :datetime="catalogInfo.fetchedAt">抓取于 {{ formatLastUpdate(catalogInfo.fetchedAt) }}</time>
-                </dd>
-              </div>
-            </dl>
-            <div v-if="platformEvidenceRows.length" class="platform-evidence">
-              <p class="product-detail-eyebrow">平台判断依据</p>
-              <dl>
-                <div v-for="item in platformEvidenceRows" :key="item.id">
-                  <dt>{{ item.label }}</dt>
+            <section v-if="displayFeatures.length" class="detail-card-box" aria-labelledby="product-features-title">
+              <h2 id="product-features-title" class="section-card-title">⚡ 主要特性</h2>
+              <ul class="product-detail-features">
+                <li v-for="feature in displayFeatures" :key="feature">
+                  <span class="feature-bullet">✓</span>
+                  <span>{{ feature }}</span>
+                </li>
+              </ul>
+            </section>
+          </div>
+
+          <!-- 右侧：产品信息卡 -->
+          <aside class="detail-right-column" aria-labelledby="product-facts-title">
+            <div class="detail-card-box facts-card">
+              <h2 id="product-facts-title" class="section-card-title">ℹ️ 产品信息</h2>
+              <dl class="product-detail-facts">
+                <div class="fact-row">
+                  <dt>所属分类</dt>
+                  <dd>{{ category.name }}</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Last Update</dt>
                   <dd>
-                    <span v-for="evidence in item.evidence" :key="evidence">{{ evidence }}</span>
+                    <time v-if="updateInfo.state === 'ready'" :datetime="updateInfo.pushedAt">
+                      {{ formatLastUpdate(updateInfo.pushedAt) }}
+                    </time>
+                    <span v-else>{{ lastUpdateLabel }}</span>
                   </dd>
                 </div>
+                <div class="fact-row">
+                  <dt>适用平台</dt>
+                  <dd>
+                    <PlatformSupport :platforms="displayPlatforms" />
+                  </dd>
+                </div>
+                <div v-if="displayLanguage" class="fact-row">
+                  <dt>技术栈</dt>
+                  <dd><span class="lang-badge">{{ displayLanguage }}</span></dd>
+                </div>
+                <div v-if="latestRelease" class="fact-row">
+                  <dt>最新 Release</dt>
+                  <dd class="product-detail-release">
+                    <a v-if="latestRelease.htmlUrl" :href="latestRelease.htmlUrl" target="_blank" rel="noopener noreferrer">
+                      {{ latestRelease.name || latestRelease.tagName }} ↗
+                    </a>
+                    <span v-else>{{ latestRelease.name || latestRelease.tagName }}</span>
+                  </dd>
+                </div>
+                <div v-if="repository" class="fact-row">
+                  <dt>维护状态</dt>
+                  <dd>
+                    <span class="repository-status" :class="`is-${repositoryStatus.id}`">
+                      {{ repositoryStatus.label }}
+                    </span>
+                  </dd>
+                </div>
+                <div v-if="catalogInfo?.fetchedAt" class="fact-row">
+                  <dt>数据来源</dt>
+                  <dd class="source-hint">{{ contentSourceLabel }}</dd>
+                </div>
               </dl>
+
+              <!-- 平台判定依据 -->
+              <div v-if="platformEvidenceRows.length" class="platform-evidence-box">
+                <h3 class="evidence-title">平台判断依据</h3>
+                <dl class="evidence-list">
+                  <div v-for="item in platformEvidenceRows" :key="item.id" class="evidence-row">
+                    <dt>{{ item.label }}</dt>
+                    <dd>
+                      <span v-for="ev in item.evidence" :key="ev" class="evidence-tag">{{ ev }}</span>
+                    </dd>
+                  </div>
+                </dl>
+              </div>
             </div>
-          </section>
+          </aside>
         </div>
       </div>
-
-      <footer class="product-detail-footer">
-        <a :href="product.url" target="_blank" rel="noopener noreferrer" class="product-detail-primary-action">
-          打开产品主页 <span aria-hidden="true">↗</span>
-        </a>
-      </footer>
     </template>
   </main>
 </template>
@@ -151,10 +197,11 @@
 <script setup>
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { useThemeStore } from '@/stores/counter.js'
+import { useThemeStore } from '@/stores/theme.js'
 import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { useNavigation } from '@/apis/useNavigation.js'
+import { usePinnedFavorites } from '@/composables/usePinnedFavorites.js'
 import PlatformSupport from '@/components/PlatformSupport.vue'
 
 const route = useRoute()
@@ -166,23 +213,25 @@ const {
   fetchRepositoryCatalog,
   getRepositoryRecord,
 } = useRepositoryCatalog()
+const { isPinned, togglePin } = usePinnedFavorites()
 
 const loading = ref(!categories.value.length)
 const updateInfo = ref({ state: 'unavailable' })
 const isLeaving = ref(false)
-const supportsViewTransition = typeof document.startViewTransition === 'function'
+const copied = ref(false)
+const supportsViewTransition = typeof document !== 'undefined' && typeof document.startViewTransition === 'function'
 
 const routeCategoryId = computed(() => String(route.params.categoryId || ''))
 const routeSiteId = computed(() => String(route.params.siteId || ''))
 const productKey = computed(() => `${routeCategoryId.value}:${routeSiteId.value}`)
 
-const category = computed(() => categories.value.find((item) => item.id === routeCategoryId.value) || null)
-const product = computed(() => category.value?.sites?.find((item) => item.id === routeSiteId.value) || null)
+const category = computed(() => categories.value.find((item) => String(item.id) === routeCategoryId.value) || null)
+const product = computed(() => category.value?.sites?.find((item) => String(item.id) === routeSiteId.value) || null)
 const repository = computed(() => normalizeGitHubRepository(product.value?.githubRepo || product.value?.github || product.value?.url))
 const catalogInfo = computed(() => getRepositoryRecord(repository.value))
 const displayDescription = computed(() => catalogInfo.value?.shortDescription || product.value?.description || '暂未提供产品介绍。')
 const detailedDescription = computed(() => catalogInfo.value?.detailedDescription || displayDescription.value)
-const displayFeatures = computed(() => catalogInfo.value?.features?.length ? catalogInfo.value.features : (product.value?.features || []))
+const displayFeatures = computed(() => (catalogInfo.value?.features?.length ? catalogInfo.value.features : (product.value?.features || [])))
 const displayPlatforms = computed(() => {
   const platforms = catalogInfo.value?.platforms
   if (Array.isArray(platforms)) return platforms
@@ -194,6 +243,23 @@ const latestRelease = computed(() => {
   if (!release || (!release.name && !release.tagName)) return null
   return release
 })
+
+const isProductPinned = computed(() => isPinned(productKey.value))
+
+const toggleProductPin = () => {
+  togglePin(productKey.value)
+}
+
+const copyCurrentUrl = async () => {
+  try {
+    await navigator.clipboard.writeText(window.location.href)
+    copied.value = true
+    setTimeout(() => { copied.value = false }, 2000)
+  } catch {
+    copied.value = false
+  }
+}
+
 const repositoryStatus = computed(() => {
   if (catalogInfo.value?.archived || catalogInfo.value?.repositoryStatus === 'archived') {
     return { id: 'archived', label: '已归档' }
@@ -204,6 +270,7 @@ const repositoryStatus = computed(() => {
   if (updateInfo.value.state === 'error') return { id: 'unknown', label: '暂时无法确认' }
   return { id: 'active', label: '活跃维护' }
 })
+
 const contentSourceLabel = computed(() => {
   const labels = {
     'github-readme': 'GitHub README、仓库信息与 Release',
@@ -211,18 +278,17 @@ const contentSourceLabel = computed(() => {
   }
   return labels[catalogInfo.value?.contentSource] || 'GitHub 仓库信息'
 })
-const platformLabels = { windows: 'Windows', macos: 'macOS', android: 'Android', ios: 'iOS', web: 'Web' }
-const platformEvidenceRows = computed(() => displayPlatforms.value
-  .map((platform) => ({
-    id: platform,
-    label: platformLabels[platform] || platform,
-    evidence: (catalogInfo.value?.platformEvidence?.[platform] || []).filter(Boolean),
-  }))
-  .filter((item) => item.evidence.length))
 
-const sharedElementStyle = (part) => ({
-  '--shared-element-transition-name': `${part}-${productKey.value}`,
-})
+const platformLabels = { windows: 'Windows', macos: 'macOS', android: 'Android', ios: 'iOS', web: 'Web' }
+const platformEvidenceRows = computed(() =>
+  displayPlatforms.value
+    .map((platform) => ({
+      id: platform,
+      label: platformLabels[platform] || platform,
+      evidence: (catalogInfo.value?.platformEvidence?.[platform] || []).filter(Boolean),
+    }))
+    .filter((item) => item.evidence.length)
+)
 
 const lastUpdateLabel = computed(() => {
   if (updateInfo.value.state === 'loading') return '读取中'
@@ -234,12 +300,7 @@ const formatLastUpdate = (value) => {
   if (!value) return '暂无记录'
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return '暂无记录'
-
-  const day = String(date.getUTCDate()).padStart(2, '0')
-  const month = String(date.getUTCMonth() + 1).padStart(2, '0')
-  const year = String(date.getUTCFullYear())
-
-  return `${day}/${month}/${year}`
+  return `${String(date.getDate()).padStart(2, '0')}/${String(date.getMonth() + 1).padStart(2, '0')}/${date.getFullYear()}`
 }
 
 const handleImageError = (event) => {
@@ -283,7 +344,9 @@ const loadProduct = async () => {
 
 const goHome = () => router.push({ name: 'home' })
 
-const navigateBack = () => {
+const goBack = () => {
+  if (isLeaving.value) return
+  isLeaving.value = true
   if (window.history.state?.back) {
     router.back()
   } else {
@@ -291,95 +354,87 @@ const navigateBack = () => {
   }
 }
 
-const goBack = () => {
-  if (isLeaving.value) return
-  isLeaving.value = true
-  navigateBack()
-}
-
 onMounted(loadProduct)
 watch(productKey, loadProduct)
-watch([product, catalogLastFetchedAt], ([site]) => {
-  if (!site) return
-  document.title = `${site.name} - 猫猫导航`
-  loadUpdateInfo(site)
-}, { immediate: true })
+watch(
+  [product, catalogLastFetchedAt],
+  ([site]) => {
+    if (!site) return
+    document.title = `${site.name} - 猫猫导航`
+    loadUpdateInfo(site)
+  },
+  { immediate: true }
+)
 </script>
 
-<style>
+<style scoped>
 .product-detail-view {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: #f5f7fa;
-  color: #17212b;
+  background: var(--color-background);
+  color: var(--color-text);
 }
 
-.product-detail-view[data-transition-mode='fallback'] {
-  animation: product-detail-enter 240ms cubic-bezier(0.2, 0, 0, 1);
+.product-detail-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 60vh;
+  gap: 16px;
+  color: var(--color-text-meta);
+}
+
+.product-detail-spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
 }
 
 .product-detail-header {
   position: sticky;
   top: 0;
-  z-index: 5;
+  z-index: 20;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-height: 72px;
-  padding: 14px clamp(20px, 5vw, 72px);
-  border-bottom: 1px solid #e1e7ed;
-  background: color-mix(in srgb, #f5f7fa 88%, transparent);
-  backdrop-filter: blur(18px);
+  min-height: 64px;
+  padding: 10px 24px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-background-soft);
+  backdrop-filter: blur(16px);
 }
 
-.product-detail-back-button,
-.product-detail-icon-button {
-  display: inline-flex;
+.header-left {
+  display: flex;
   align-items: center;
-  justify-content: center;
-  min-height: 42px;
-  border: 1px solid #dce3ea;
-  border-radius: 6px;
-  background: #ffffff;
-  color: #344454;
-  cursor: pointer;
-  font: inherit;
-  font-size: 14px;
-  text-decoration: none;
-  transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+  gap: 16px;
 }
 
-.product-detail-back-button {
-  gap: 10px;
-  padding: 0 14px;
+.detail-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-text-meta);
 }
 
-.product-detail-icon-button {
-  width: 42px;
-  padding: 0;
-  font-size: 19px;
+.crumb-separator {
+  color: var(--color-border);
 }
 
-.product-detail-back-button:hover,
-.product-detail-icon-button:hover {
-  border-color: #b9c7d5;
-  background: #eef3f7;
-}
-
-.product-detail-back-button:active,
-.product-detail-icon-button:active,
-.product-detail-primary-action:active {
-  transform: scale(0.96);
-}
-
-.product-detail-back-button:focus-visible,
-.product-detail-icon-button:focus-visible,
-.product-detail-primary-action:focus-visible,
-.product-detail-facts a:focus-visible {
-  outline: 2px solid #1d66d1;
-  outline-offset: 2px;
+.crumb-product {
+  color: var(--color-heading);
+  font-weight: 600;
 }
 
 .product-detail-header-actions {
@@ -388,451 +443,309 @@ watch([product, catalogLastFetchedAt], ([site]) => {
   gap: 10px;
 }
 
+.product-detail-back-button,
+.product-detail-action-button,
+.product-detail-icon-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  background: var(--color-background);
+  color: var(--color-text);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.product-detail-action-button.is-pinned {
+  border-color: #fadb14;
+  color: #d48806;
+  background: rgba(250, 219, 20, 0.1);
+}
+
+.product-detail-back-button:hover,
+.product-detail-action-button:hover,
+.product-detail-icon-button:hover {
+  background: var(--color-background-mute);
+  color: var(--color-heading);
+}
+
+.product-detail-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 16px;
+  border-radius: 8px;
+  background: var(--color-accent-fill);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.product-detail-primary-btn:hover {
+  opacity: 0.9;
+}
+
 .product-detail-scroll {
   flex: 1;
   overflow-y: auto;
 }
 
 .product-detail-hero {
-  display: grid;
-  justify-items: center;
-  max-width: 880px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
   margin: 0 auto;
-  padding: clamp(60px, 12vh, 140px) 24px 72px;
+  padding: 50px 20px 40px;
   text-align: center;
 }
 
 .product-detail-icon {
-  display: grid;
-  width: clamp(96px, 13vw, 144px);
-  height: clamp(96px, 13vw, 144px);
-  place-items: center;
-  margin-bottom: 28px;
+  width: 90px;
+  height: 90px;
+  border-radius: 22px;
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
   overflow: hidden;
-  border: 1px solid rgba(0, 0, 0, 0.1);
-  border-radius: 24px;
-  background: #ffffff;
-  box-shadow: 0 18px 42px rgba(12, 20, 29, 0.14);
-  view-transition-name: var(--shared-element-transition-name, none);
 }
 
 .product-detail-icon img {
-  width: 68%;
-  height: 68%;
+  width: 58px;
+  height: 58px;
   object-fit: contain;
 }
 
 .product-detail-category {
-  margin: 0 0 10px;
-  color: #66727f;
-  font-size: 15px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--color-text-meta);
+  background: var(--color-background-soft);
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--color-border);
 }
 
 .product-detail-hero h1 {
-  max-width: 100%;
-  margin: 0;
-  overflow-wrap: anywhere;
-  color: #17212b;
-  font-size: clamp(34px, 6vw, 68px);
-  font-weight: 700;
-  letter-spacing: 0;
-  line-height: 1.08;
-  view-transition-name: var(--shared-element-transition-name, none);
+  margin: 0 0 12px;
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--color-heading);
+  letter-spacing: -0.02em;
 }
 
 .product-detail-summary {
-  max-width: 620px;
-  margin: 22px 0 0;
-  color: #4b5b6a;
-  font-size: 18px;
-  line-height: 1.65;
+  margin: 0 0 24px;
+  font-size: 16px;
+  color: var(--color-text-body);
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-primary-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 22px;
+  border-radius: 10px;
+  background: var(--color-accent-fill);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.hero-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background-soft);
+  color: var(--color-heading);
+  font-weight: 500;
+  font-size: 14px;
+  text-decoration: none;
 }
 
 .product-detail-content {
   display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(300px, 0.85fr);
-  gap: clamp(40px, 8vw, 120px);
-  max-width: 1120px;
+  grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
+  gap: 28px;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 0 24px 110px;
+  padding: 0 24px 80px;
 }
 
-.product-detail-section {
-  display: grid;
-  align-content: start;
-  gap: 14px;
+.detail-card-box {
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 20px;
 }
 
-.product-detail-eyebrow {
-  margin: 0;
-  color: #66727f;
-  font-size: 12px;
+.section-card-title {
+  margin: 0 0 16px;
+  font-size: 16px;
   font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  color: var(--color-heading);
 }
 
 .product-detail-description {
   margin: 0;
-  color: #344454;
-  font-size: 18px;
+  font-size: 15px;
   line-height: 1.8;
+  color: var(--color-text-body);
   white-space: pre-wrap;
 }
 
-.product-detail-feature-title {
-  margin-top: 18px;
-}
-
 .product-detail-features {
-  display: grid;
-  gap: 12px;
-  margin: 0;
-  padding: 0;
   list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
 .product-detail-features li {
-  position: relative;
-  padding-inline-start: 22px;
-  color: #344454;
-  font-size: 16px;
-  line-height: 1.65;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14.5px;
+  color: var(--color-text-body);
+  line-height: 1.6;
 }
 
-.product-detail-features li::before {
-  position: absolute;
-  inset-inline-start: 0;
-  top: 0.72em;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #1d66d1;
-  content: '';
+.feature-bullet {
+  color: #52c41a;
+  font-weight: 700;
 }
 
 .product-detail-facts {
-  margin: 0;
-  border-top: 1px solid #dce3ea;
-}
-
-.product-detail-facts > div {
-  display: grid;
-  grid-template-columns: 120px minmax(0, 1fr);
-  gap: 20px;
-  align-items: baseline;
-  padding: 16px 0;
-  border-bottom: 1px solid #dce3ea;
-}
-
-.product-detail-facts dt,
-.product-detail-facts dd {
-  margin: 0;
-}
-
-.product-detail-facts dt {
-  color: #66727f;
-  font-size: 13px;
-}
-
-.product-detail-facts dd {
-  color: #17212b;
-  font-size: 15px;
-  overflow-wrap: anywhere;
-}
-
-.product-detail-facts a {
-  color: #1d66d1;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.product-detail-facts a:hover {
-  text-decoration: underline;
-}
-
-.product-detail-release,
-.product-detail-source {
   display: flex;
-  align-items: flex-start;
   flex-direction: column;
-  gap: 4px;
+  gap: 12px;
+  margin: 0;
 }
 
-.product-detail-release time,
-.product-detail-source time {
-  color: #66727f;
+.fact-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 13.5px;
+}
+
+.fact-row dt {
+  color: var(--color-text-meta);
+  font-weight: 500;
+}
+
+.fact-row dd {
+  margin: 0;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.lang-badge {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: var(--color-background-mute);
   font-size: 12px;
 }
 
 .repository-status {
-  display: inline-flex;
-  align-items: center;
-  min-height: 26px;
-  padding: 2px 9px;
-  border-radius: 13px;
-  background: #e7f5ec;
-  color: #247340;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.repository-status.is-archived,
-.repository-status.is-disabled {
-  background: #fff0e0;
-  color: #9b5318;
-}
-
-.repository-status.is-unknown {
-  background: #edf0f3;
-  color: #66727f;
-}
-
-.platform-evidence {
-  display: grid;
-  gap: 12px;
-  margin-top: 20px;
-}
-
-.platform-evidence dl {
-  display: grid;
-  gap: 12px;
-  margin: 0;
-}
-
-.platform-evidence dl > div {
-  display: grid;
-  grid-template-columns: 76px minmax(0, 1fr);
-  gap: 14px;
-  align-items: start;
-}
-
-.platform-evidence dt {
-  color: #66727f;
-  font-size: 12px;
-  font-weight: 700;
-}
-
-.platform-evidence dd {
-  display: grid;
-  gap: 5px;
-  margin: 0;
-  color: #4b5b6a;
-  font-size: 12px;
-  line-height: 1.55;
-  overflow-wrap: anywhere;
-}
-
-.product-detail-footer {
-  position: sticky;
-  bottom: 0;
-  z-index: 5;
-  display: flex;
-  justify-content: center;
-  padding: 16px 24px max(16px, env(safe-area-inset-bottom));
-  border-top: 1px solid #e1e7ed;
-  background: color-mix(in srgb, #f5f7fa 92%, transparent);
-  backdrop-filter: blur(18px);
-}
-
-.product-detail-primary-action {
-  display: inline-flex;
-  min-height: 48px;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  width: min(360px, 100%);
-  padding: 0 20px;
+  padding: 2px 8px;
   border-radius: 6px;
-  background: #1d66d1;
-  color: #ffffff;
-  font-size: 15px;
-  font-weight: 700;
-  text-decoration: none;
-  transition: background-color 150ms ease, transform 150ms ease;
+  font-size: 12px;
+  background: rgba(82, 196, 26, 0.1);
+  color: #52c41a;
 }
 
-.product-detail-primary-action:hover {
-  background: #1555b3;
+.repository-status.is-archived {
+  background: rgba(250, 173, 20, 0.1);
+  color: #faad14;
 }
 
-.product-detail-state {
-  display: grid;
-  min-height: 100vh;
-  place-items: center;
-  align-content: center;
-  gap: 18px;
-  padding: 24px;
-  color: #66727f;
-  text-align: center;
+.platform-evidence-box {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-border);
 }
 
-.product-detail-state p {
+.evidence-title {
+  margin: 0 0 10px;
+  font-size: 13px;
+  color: var(--color-text-meta);
+}
+
+.evidence-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
   margin: 0;
 }
 
-.product-detail-spinner {
-  width: 28px;
-  height: 28px;
-  border: 3px solid #dce3ea;
-  border-top-color: #1d66d1;
-  border-radius: 50%;
-  animation: product-detail-spin 700ms linear infinite;
+.evidence-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 12px;
 }
 
-@keyframes product-detail-spin {
-  to { transform: rotate(360deg); }
+.evidence-row dt {
+  color: var(--color-text-meta);
+  font-weight: 600;
 }
 
-@keyframes product-detail-enter {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.evidence-row dd {
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
 }
 
-::view-transition-group(*) {
-  animation-duration: 260ms;
-  animation-timing-function: cubic-bezier(0.2, 0, 0, 1);
+.evidence-tag {
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: var(--color-background-mute);
+  color: var(--color-text-subtle);
+  font-size: 11px;
 }
 
-.dark .product-detail-view {
-  background: #111827;
-  color: #eef4fa;
-}
-
-.dark .product-detail-header,
-.dark .product-detail-footer {
-  border-color: #374151;
-  background: color-mix(in srgb, #111827 92%, transparent);
-}
-
-.dark .product-detail-back-button,
-.dark .product-detail-icon-button {
-  border-color: #4b5563;
-  background: #1e293b;
-  color: #e2e8f0;
-}
-
-.dark .product-detail-back-button:hover,
-.dark .product-detail-icon-button:hover {
-  background: #374151;
-}
-
-.dark .product-detail-icon {
-  border-color: rgba(255, 255, 255, 0.1);
-  background: #1e293b;
-}
-
-.dark .product-detail-category,
-.dark .product-detail-eyebrow,
-.dark .product-detail-facts dt,
-.dark .product-detail-state {
-  color: #b5c0ce;
-}
-
-.dark .product-detail-hero h1,
-.dark .product-detail-facts dd {
-  color: #eef4fa;
-}
-
-.dark .product-detail-summary,
-.dark .product-detail-description,
-.dark .product-detail-features li {
-  color: #c5d0dd;
-}
-
-.dark .product-detail-facts {
-  border-color: #4b5563;
-}
-
-.dark .product-detail-facts > div {
-  border-color: #4b5563;
-}
-
-.dark .product-detail-facts a {
-  color: #8bbcff;
-}
-
-.dark .product-detail-release time,
-.dark .product-detail-source time,
-.dark .platform-evidence dt {
-  color: #b5c0ce;
-}
-
-.dark .platform-evidence dd {
-  color: #c5d0dd;
-}
-
-.dark .repository-status {
-  background: #173c28;
-  color: #9ae6b4;
-}
-
-.dark .repository-status.is-archived,
-.dark .repository-status.is-disabled {
-  background: #4a2b16;
-  color: #fdba74;
-}
-
-.dark .repository-status.is-unknown {
-  background: #374151;
-  color: #cbd5e1;
-}
-
-@media (max-width: 760px) {
-  .product-detail-header {
-    min-height: 64px;
-    padding-inline: 16px;
-  }
-
-  .product-detail-back-button {
-    padding-inline: 10px;
-  }
-
-  .product-detail-back-button span:last-child {
-    display: none;
-  }
-
-  .product-detail-hero {
-    padding: 56px 20px 56px;
-  }
-
-  .product-detail-summary {
-    font-size: 16px;
-  }
-
+@media (max-width: 860px) {
   .product-detail-content {
     grid-template-columns: 1fr;
-    gap: 44px;
-    padding: 0 20px 96px;
   }
-
-  .product-detail-description {
-    font-size: 16px;
-  }
-
-  .product-detail-facts > div {
-    grid-template-columns: minmax(88px, 0.45fr) minmax(0, 1fr);
-    gap: 14px;
-  }
-
-  .platform-evidence dl > div {
-    grid-template-columns: 66px minmax(0, 1fr);
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .product-detail-view *,
-  .product-detail-view *::before,
-  .product-detail-view *::after {
-    animation-duration: 1ms !important;
-    transition-duration: 1ms !important;
+  .detail-breadcrumb {
+    display: none;
   }
 }
 </style>

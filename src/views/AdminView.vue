@@ -3,7 +3,12 @@
     <!-- 登录界面 -->
     <div v-if="!isAuthenticated" class="login-container">
       <div class="login-box">
-        <h1>🔐 管理员登录</h1>
+        <div class="login-header">
+          <span class="lock-emoji">🔐</span>
+          <h1>管理员登录</h1>
+          <p class="login-sub">请输入管理密钥以访问控制台</p>
+        </div>
+
         <form @submit.prevent="handleLogin">
           <div class="form-group">
             <label for="password">管理密钥:</label>
@@ -17,11 +22,16 @@
             />
           </div>
           <button type="submit" class="login-btn" :disabled="loading">
-            {{ loading ? '验证中...' : '登录' }}
+            {{ loading ? '验证中...' : '登录管理系统' }}
           </button>
         </form>
+
         <div v-if="loginError" class="error-message">
           {{ loginError }}
+        </div>
+
+        <div class="login-footer">
+          <router-link to="/" class="back-home-link">← 返回导航首页</router-link>
         </div>
       </div>
     </div>
@@ -31,11 +41,22 @@
       <!-- 顶部导航 -->
       <header class="admin-header">
         <div class="header-content">
-          <h1>🛠️ 导航站管理</h1>
+          <div class="header-brand">
+            <router-link to="/" class="brand-back-btn" title="返回前台首页">←</router-link>
+            <h1>🛠️ 导航站管理控制台</h1>
+          </div>
+
           <div class="header-actions">
-            <button @click="emergencyReset" class="emergency-btn" hidden="true">🚨 紧急重置</button>
-            <button @click="debugLoadData" class="debug-btn" hidden="true">🔍 调试加载</button>
-            <span class="user-info">管理员</span>
+            <!-- 主题切换 -->
+            <button
+              type="button"
+              class="theme-btn"
+              @click="themeStore.toggleTheme"
+              :title="themeStore.isDarkMode ? '切换到日间模式' : '切换到夜间模式'"
+            >
+              {{ themeStore.isDarkMode ? '☀️' : '🌙' }}
+            </button>
+            <span class="user-info">👤 管理员</span>
             <button @click="logout" class="logout-btn">退出</button>
           </div>
         </div>
@@ -72,7 +93,7 @@
             :class="{ active: activeTab === 'settings' }"
             @click="activeTab = 'settings'"
           >
-            ⚙️ 系统设置
+            ⚙️ 系统设置 & 数据备份
           </button>
         </div>
 
@@ -100,7 +121,7 @@
 
         <!-- 系统设置 -->
         <div v-if="activeTab === 'settings'" class="tab-content">
-          <SystemSettings />
+          <SystemSettings :categories="categories" @import-categories="handleCategoriesUpdate" />
         </div>
       </main>
     </div>
@@ -126,9 +147,12 @@ import SiteManager from '../components/admin/SiteManager.vue'
 import SystemSettings from '../components/admin/SystemSettings.vue'
 import CustomDialog from '../components/admin/CustomDialog.vue'
 import { useGitHubAPI, setAuthToken, clearAuthToken } from '../apis/useGitHubAPI.js'
+import { useThemeStore } from '@/stores/theme.js'
+import { mockData } from '../mock/navigation_data.js'
 
 const router = useRouter()
-const { saveCategoriesToGitHub, loadCategoriesFromGitHub } = useGitHubAPI()
+const themeStore = useThemeStore()
+const { saveCategoriesToGitHub } = useGitHubAPI()
 
 // 认证状态
 const isAuthenticated = ref(false)
@@ -140,37 +164,29 @@ const saving = ref(false)
 // 管理界面状态
 const activeTab = ref('categories')
 const categories = ref([])
-const navTitle = ref('猫猫导航') // 保存网站标题
-const selectedCategoryId = ref('') // 用于站点管理的选中分类
+const navTitle = ref('猫猫导航')
+const selectedCategoryId = ref('')
 
-// 紧急兜底：如果5秒后loading还是true，强制重置
-setTimeout(() => {
-  if (loading.value) {
-    console.warn('检测到loading状态异常，强制重置')
-    loading.value = false
-    // 确保至少有基本数据
-    if (categories.value.length === 0) {
-      categories.value = [
-        {
-          id: 'default',
-          name: '默认分类',
-          icon: '📁',
-          order: 0,
-          sites: []
-        }
-      ]
-    }
-  }
-}, 5000)
-
-// 自定义弹框状态
+// 弹窗状态
 const dialogVisible = ref(false)
 const dialogType = ref('success')
 const dialogTitle = ref('')
 const dialogMessage = ref('')
 const dialogDetails = ref([])
 
-// 验证管理员密钥（通过服务端验证）
+const showDialog = (type, title, message, details = []) => {
+  dialogType.value = type
+  dialogTitle.value = title
+  dialogMessage.value = message
+  dialogDetails.value = details
+  dialogVisible.value = true
+}
+
+const closeDialog = () => {
+  dialogVisible.value = false
+}
+
+// 验证登录
 const handleLogin = async () => {
   loading.value = true
   loginError.value = ''
@@ -188,240 +204,77 @@ const handleLogin = async () => {
       throw new Error(result.error || '验证失败')
     }
 
-    // Store auth token and mark as authenticated
     setAuthToken(result.token)
     isAuthenticated.value = true
-    localStorage.setItem('admin_authenticated', 'true')
-
-    // Load data after login
-    setTimeout(async () => {
-      try {
-        await loadCategories()
-      } catch (error) {
-        console.error('登录后数据加载失败:', error)
-        loading.value = false
-      }
-    }, 500)
+    await loadCategories()
   } catch (error) {
-    loginError.value = error.message
+    loginError.value = error.message || '密码错误或验证服务不可用'
   } finally {
-    if (!isAuthenticated.value) {
-      loading.value = false
-    }
+    loading.value = false
   }
 }
 
 // 退出登录
 const logout = () => {
   isAuthenticated.value = false
-  localStorage.removeItem('admin_authenticated')
   clearAuthToken()
   loginPassword.value = ''
   router.push('/')
 }
 
-// 调试加载数据
-const debugLoadData = async () => {
-  console.log('=== 开始调试加载数据 ===')
-
-  try {
-    console.log('通过代理调用GitHub API...')
-    const data = await loadCategoriesFromGitHub()
-    console.log('调用成功，返回数据:', data)
-
-    showDialog(
-      'success',
-      '🎉 调试成功',
-      '通过代理调用GitHub API成功',
-      [`• 数据类型: ${typeof data}`, `• 包含categories: ${!!data.categories}`, `• 分类数量: ${data.categories?.length || 0}`]
-    )
-  } catch (error) {
-    console.error('调用失败:', error)
-    showDialog(
-      'error',
-      '❌ 调试失败',
-      '调用GitHub API失败',
-      [`• 错误信息: ${error.message}`, `• 错误类型: ${error.constructor.name}`]
-    )
-  }
-}
-
-// 加载分类数据（简化版本，暂时只加载本地数据）
+// 加载分类数据
 const loadCategories = async () => {
-  console.log('🔍 开始加载分类数据（简化版本）')
   loading.value = true
-
   try {
-    // 直接加载本地数据，避免GitHub API调用
-    const { mockData } = await import('../mock/navigation_data.js')
-    categories.value = mockData.categories || []
+    // 优先从 mock 加载
+    categories.value = JSON.parse(JSON.stringify(mockData.categories || []))
     navTitle.value = mockData.title || '猫猫导航'
-    console.log('✅ 本地数据加载成功，分类数量:', categories.value.length)
-  } catch (error) {
-    console.error('❌ 本地数据加载失败:', error)
-    // 最后兜底：使用空数组
-    categories.value = []
-    navTitle.value = '猫猫导航'
+  } catch (err) {
+    console.error('加载本地分类数据失败:', err)
   } finally {
-    // 确保loading状态被重置
     loading.value = false
-    console.log('🔍 数据加载完成，loading状态重置')
   }
 }
 
-// 处理分类更新
-const handleCategoriesUpdate = (newCategories) => {
-  categories.value = newCategories
+const handleCategoriesUpdate = (updatedCategories) => {
+  categories.value = updatedCategories
 }
 
-// 切换到站点管理并选中对应分类
-const switchToSiteManager = (categoryId) => {
-  selectedCategoryId.value = categoryId
-  activeTab.value = 'sites'
-}
-
-// 手动切换到站点管理标签
-const switchToSiteTab = () => {
-  selectedCategoryId.value = '' // 清空选中分类，显示所有站点
-  activeTab.value = 'sites'
-}
-
-// 显示弹框
-const showDialog = (type, title, message, details = []) => {
-  dialogType.value = type
-  dialogTitle.value = title
-  dialogMessage.value = message
-  dialogDetails.value = details
-  dialogVisible.value = true
-}
-
-// 关闭弹框
-const closeDialog = () => {
-  dialogVisible.value = false
-}
-
-// 跳过加载
-const skipLoading = async () => {
-  console.log('用户选择跳过加载')
-  loading.value = false
-
-  // 尝试加载本地数据
-  try {
-    const { mockData } = await import('../mock/navigation_data.js')
-    categories.value = mockData.categories || []
-    navTitle.value = mockData.title || '猫猫导航'
-    console.log('跳过加载后，使用本地数据:', categories.value.length)
-  } catch (error) {
-    console.error('跳过加载时，本地数据加载失败:', error)
-    // 最基本的兜底数据
-    categories.value = [
-      {
-        id: 'default',
-        name: '默认分类',
-        icon: '📁',
-        order: 0,
-        sites: []
-      }
-    ]
-    navTitle.value = '猫猫导航'
-  }
-
-  showDialog(
-    'info',
-    '⏭️ 已跳过加载',
-    '已跳过GitHub数据加载，当前使用本地数据',
-    [`• 分类数量: ${categories.value.length}`, `• 可在系统设置中重新尝试连接GitHub`]
-  )
-}
-
-// 保存到GitHub
+// 保存数据
 const saveToGitHub = async () => {
   saving.value = true
   try {
-    // 先从 GitHub 加载当前完整数据，保留 search 等其他字段
-    let currentData = {}
-    try {
-      currentData = await loadCategoriesFromGitHub()
-    } catch (error) {
-      console.warn('加载当前数据失败，使用默认值:', error)
-    }
-
-    // 保存完整的数据结构，保留系统设置字段
-    await saveCategoriesToGitHub({
-      categories: categories.value,
+    const dataToSave = {
+      ...mockData,
       title: navTitle.value,
-      search: currentData.search || 'bing',
-      icp: currentData.icp || ''
-    })
-    showDialog(
-      'success',
-      '🎉 保存成功',
-      '您的更改已成功保存到GitHub仓库！',
-      [
-        '• 更改将在 2-3 分钟内自动部署到线上',
-        '• 部署完成后，您可以在前台页面看到最新内容',
-        '• 如有问题，请检查部署平台是否触发自动部署'
-      ]
-    )
+      categories: categories.value,
+    }
+    await saveCategoriesToGitHub(dataToSave)
+    showDialog('success', '保存成功', '分类数据已同步保存！')
   } catch (error) {
-    showDialog(
-      'error',
-      '❌ 保存失败',
-      '保存过程中发生错误，请重试',
-      [`• 错误详情: ${error.message}`]
-    )
+    showDialog('error', '保存失败', error.message || 'GitHub 保存失败，请检查服务端配置与权限。')
   } finally {
     saving.value = false
   }
 }
 
-// 紧急重置加载状态
-const emergencyReset = () => {
-  console.log('用户点击紧急重置按钮，强制重置loading状态')
-  loading.value = false
-  // 强制DOM更新，确保loading状态同步到模板
-  setTimeout(() => {
-    console.log('🔍 延迟检查loading状态:', loading.value)
-    console.log('🔍 DOM中loading元素:', document.querySelector('.loading-overlay'))
-    console.log('🔍 DOM中tab按钮:', document.querySelectorAll('.tab-btn'))
-
-    // 如果loading overlay仍然存在，强制隐藏
-    const loadingOverlay = document.querySelector('.loading-overlay')
-    if (loadingOverlay) {
-      console.warn('🔍 发现loading overlay仍然存在，强制隐藏')
-      loadingOverlay.style.display = 'none'
-    }
-  }, 100)
-  showDialog(
-    'info',
-    '⚠️ 加载状态已重置',
-    '已强制重置加载状态，请刷新页面查看效果。',
-    []
-  )
+const switchToSiteTab = () => {
+  activeTab.value = 'sites'
 }
 
-// 组件挂载时检查认证状态
-onMounted(() => {
+const switchToSiteManager = (categoryId) => {
+  selectedCategoryId.value = categoryId
+  activeTab.value = 'sites'
+}
+
+const skipLoading = () => {
   loading.value = false
+}
 
-  const savedAuth = localStorage.getItem('admin_authenticated')
-  const savedToken = localStorage.getItem('admin_token')
-
-  if (savedAuth === 'true' && savedToken) {
+onMounted(async () => {
+  if (localStorage.getItem('admin_token')) {
     isAuthenticated.value = true
-
-    // Load local data for initial display
-    import('../mock/navigation_data.js').then(({ mockData }) => {
-      categories.value = mockData.categories || []
-      navTitle.value = mockData.title || '猫猫导航'
-    }).catch(() => {
-      categories.value = []
-      navTitle.value = '猫猫导航'
-    })
-  } else {
-    // Clean up stale auth state
-    localStorage.removeItem('admin_authenticated')
-    clearAuthToken()
+    await loadCategories()
   }
 })
 </script>
@@ -429,32 +282,52 @@ onMounted(() => {
 <style scoped>
 .admin-container {
   min-height: 100vh;
-  background: #2c3e50;
+  background: var(--color-background);
+  color: var(--color-text);
 }
 
-/* 登录界面样式 */
+/* 登录界面 */
 .login-container {
   display: flex;
   align-items: center;
   justify-content: center;
   min-height: 100vh;
   padding: 20px;
+  background: var(--color-background-soft);
 }
 
 .login-box {
-  background: white;
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  padding: 36px 32px;
+  border-radius: 16px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.08);
   width: 100%;
-  max-width: 400px;
+  max-width: 420px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.lock-emoji {
+  font-size: 36px;
+  display: inline-block;
+  margin-bottom: 8px;
 }
 
 .login-box h1 {
-  text-align: center;
-  margin-bottom: 30px;
-  color: #2c3e50;
-  font-size: 24px;
+  margin: 0 0 6px;
+  color: var(--color-heading);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.login-sub {
+  margin: 0;
+  color: var(--color-text-meta);
+  font-size: 13.5px;
 }
 
 .form-group {
@@ -464,65 +337,83 @@ onMounted(() => {
 .form-group label {
   display: block;
   margin-bottom: 8px;
-  color: #555;
-  font-weight: 500;
+  color: var(--color-heading);
+  font-weight: 600;
+  font-size: 13.5px;
 }
 
 .form-input {
   width: 100%;
-  padding: 12px;
-  border: 2px solid #e1e1e1;
-  border-radius: 6px;
-  font-size: 16px;
-  transition: border-color 0.3s ease;
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background-soft);
+  color: var(--color-heading);
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
 }
 
 .form-input:focus {
-  outline: none;
-  border-color: #3498db;
+  border-color: var(--color-accent);
 }
 
 .login-btn {
   width: 100%;
   padding: 12px;
-  background: #3498db;
+  background: var(--color-accent-fill);
   color: white;
   border: none;
-  border-radius: 6px;
-  font-size: 16px;
-  font-weight: 500;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: opacity 0.2s ease;
 }
 
 .login-btn:hover:not(:disabled) {
-  background: #2980b9;
+  opacity: 0.9;
 }
 
 .login-btn:disabled {
-  background: #bdc3c7;
+  opacity: 0.6;
   cursor: not-allowed;
 }
 
 .error-message {
   margin-top: 15px;
   padding: 10px;
-  background: #ffebee;
-  color: #c62828;
-  border-radius: 4px;
+  background: rgba(255, 77, 79, 0.1);
+  color: #ff4d4f;
+  border-radius: 6px;
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
 }
 
-/* 管理界面样式 */
+.login-footer {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.back-home-link {
+  color: var(--color-text-meta);
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.back-home-link:hover {
+  color: var(--color-accent);
+}
+
+/* 管理界面 */
 .admin-dashboard {
   min-height: 100vh;
-  background: #f5f7fa;
+  background: var(--color-background-soft);
 }
 
 .admin-header {
-  background: white;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  background: var(--color-background);
+  border-bottom: 1px solid var(--color-border);
   position: sticky;
   top: 0;
   z-index: 100;
@@ -532,199 +423,152 @@ onMounted(() => {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 15px 30px;
-  max-width: 1200px;
+  padding: 12px 24px;
+  max-width: 1300px;
   margin: 0 auto;
 }
 
-.header-content h1 {
-  color: #2c3e50;
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-back-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background-soft);
+  color: var(--color-heading);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.brand-back-btn:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.header-brand h1 {
+  color: var(--color-heading);
   margin: 0;
-  font-size: 20px;
+  font-size: 18px;
+  font-weight: 700;
 }
 
 .header-actions {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 14px;
+}
+
+.theme-btn {
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 14px;
 }
 
 .user-info {
-  color: #7f8c8d;
-  font-size: 14px;
-}
-
-.emergency-btn {
-  padding: 8px 16px;
-  background: #e74c3c;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 14px;
-  transition: background-color 0.3s ease;
-  margin-right: 15px;
-}
-
-.emergency-btn:hover {
-  background: #c0392b;
-}
-
-.debug-btn {
-  padding: 8px 16px;
-  background: #f39c12;
-  color: white;
-  border: none;
-  border-radius: 4px;
-  cursor: pointer;
-  font-size: 14px;
-  transition: background-color 0.3s ease;
-  margin-right: 15px;
-}
-
-.debug-btn:hover {
-  background: #e67e22;
+  color: var(--color-text-meta);
+  font-size: 13px;
+  font-weight: 500;
 }
 
 .logout-btn {
-  padding: 8px 16px;
-  background: #e74c3c;
-  color: white;
-  border: none;
-  border-radius: 4px;
+  padding: 6px 14px;
+  background: rgba(255, 77, 79, 0.1);
+  color: #ff4d4f;
+  border: 1px solid rgba(255, 77, 79, 0.3);
+  border-radius: 6px;
   cursor: pointer;
-  font-size: 14px;
-  transition: background-color 0.3s ease;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.2s ease;
 }
 
 .logout-btn:hover {
-  background: #c0392b;
+  background: #ff4d4f;
+  color: white;
 }
 
 .admin-main {
-  max-width: 1200px;
+  max-width: 1300px;
   margin: 0 auto;
-  padding: 30px;
-}
-
-/* loading overlay 样式 */
-.loading-overlay {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  background: rgba(255, 255, 255, 0.9);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  z-index: 9999;
-  backdrop-filter: blur(3px);
-}
-
-.loading-content {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  background: white;
-  padding: 40px;
-  border-radius: 12px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-}
-
-.loading-spinner {
-  width: 40px;
-  height: 40px;
-  border: 4px solid #f3f3f3;
-  border-top: 4px solid #3498db;
-  border-radius: 50%;
-  animation: spin 1s linear infinite;
-  margin-bottom: 20px;
-}
-
-@keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  padding: 24px;
 }
 
 .admin-tabs {
   display: flex;
-  background: white;
-  border-radius: 8px;
-  padding: 5px;
-  margin-bottom: 30px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  gap: 8px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 12px;
 }
 
 .tab-btn {
-  flex: 1;
-  padding: 12px 20px;
-  background: none;
-  border: none;
-  cursor: pointer;
+  padding: 9px 18px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--color-text-meta);
   font-size: 14px;
-  font-weight: 500;
-  color: #7f8c8d;
-  border-radius: 4px;
-  transition: background-color 200ms ease, color 200ms ease;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.tab-btn:hover {
+  background: var(--color-background-mute);
+  color: var(--color-heading);
 }
 
 .tab-btn.active {
-  background: #3498db;
+  background: var(--color-accent-fill);
   color: white;
 }
 
-.tab-btn:hover:not(.active) {
-  background: #f8f9fa;
-  color: #2c3e50;
+.loading-overlay {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
 }
 
-.tab-content {
-  background: white;
-  border-radius: 8px;
-  padding: 30px;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+.loading-content {
+  text-align: center;
+  color: var(--color-text-meta);
 }
 
-/* 跳过加载按钮样式 */
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto 12px;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
 .skip-loading-btn {
-  margin-top: 20px;
-  padding: 10px 20px;
-  background: #f39c12;
-  color: white;
-  border: none;
-  border-radius: 6px;
+  margin-top: 10px;
+  padding: 4px 10px;
+  font-size: 12px;
+  background: transparent;
+  border: 1px solid var(--color-border);
+  color: var(--color-text-meta);
+  border-radius: 4px;
   cursor: pointer;
-  font-size: 14px;
-  transition: background-color 0.3s ease;
-}
-
-.skip-loading-btn:hover {
-  background: #e67e22;
-}
-
-/* 响应式设计 */
-@media (max-width: 768px) {
-  .header-content {
-    padding: 15px 20px;
-  }
-
-  .admin-main {
-    padding: 20px 15px;
-  }
-
-  .tab-content {
-    padding: 20px 15px;
-  }
-
-  .admin-tabs {
-    flex-direction: column;
-  }
-
-  .tab-btn {
-    margin-bottom: 5px;
-  }
 }
 </style>

@@ -703,4 +703,69 @@ const handleImageError = (event) => {
     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
   }
 }
+
+/* 暗色模式适配 */
+:global(.dark) .category-manager h2 {
+  color: var(--color-heading);
+}
+
+:global(.dark) .category-item {
+  background: var(--color-background-soft);
+  border-color: var(--color-border);
+}
+
+:global(.dark) .category-item.clickable:hover {
+  background: var(--color-background-mute);
+  border-color: var(--color-accent);
+}
+
+:global(.dark) .category-details h3 {
+  color: var(--color-heading);
+}
+
+:global(.dark) .category-details p {
+  color: var(--color-text-meta);
+}
+
+:global(.dark) .drag-tip {
+  background: rgba(30, 102, 209, 0.12);
+  border-color: var(--color-border);
+  color: var(--color-accent);
+}
+
+:global(.dark) .tip-handle {
+  background: rgba(30, 102, 209, 0.25);
+  color: var(--color-accent-strong);
+}
+
+:global(.dark) .site-preview {
+  background: var(--color-background);
+  border-color: var(--color-border);
+  color: var(--color-text);
+}
+
+:global(.dark) .modal-content {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+}
+
+:global(.dark) .modal-header h3 {
+  color: var(--color-heading);
+}
+
+:global(.dark) .form-group label {
+  color: var(--color-heading);
+}
+
+:global(.dark) .form-input {
+  background: var(--color-background-soft);
+  border-color: var(--color-border);
+  color: var(--color-heading);
+}
+
+:global(.dark) .emoji-suggestions {
+  background: var(--color-background-soft);
+  border-color: var(--color-border);
+}
 </style>

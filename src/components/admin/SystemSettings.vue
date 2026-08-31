@@ -258,6 +258,35 @@ VITE_GITHUB_BRANCH=master</code></pre>
       </div>
     </div>
 
+    <!-- 数据备份与本地导入导出 -->
+    <div class="settings-section">
+      <h3>📦 数据备份与导入导出</h3>
+      <div class="backup-actions-grid">
+        <div class="backup-card">
+          <h4>📥 导出备份数据</h4>
+          <p>将当前导航站所有的分类和站点数据导出为 JSON 文件，用于本地存档或快速迁移。</p>
+          <button type="button" @click="exportDataAsJson" class="backup-btn export-btn">
+            💾 导出 JSON 备份文件
+          </button>
+        </div>
+
+        <div class="backup-card">
+          <h4>📤 导入备份数据</h4>
+          <p>上传先前导出的 JSON 备份文件，一键恢复分类和站点配置。</p>
+          <input
+            ref="importFileInput"
+            type="file"
+            accept=".json"
+            @change="handleJsonImport"
+            style="display: none"
+          />
+          <button type="button" @click="$refs.importFileInput.click()" class="backup-btn import-btn">
+            📂 上传并导入 JSON
+          </button>
+        </div>
+      </div>
+    </div>
+
     <!-- 系统信息 -->
     <div class="settings-section">
       <h3>ℹ️ 系统信息</h3>
@@ -301,7 +330,78 @@ import { ref, onMounted } from 'vue'
 import { useGitHubAPI } from '../../apis/useGitHubAPI.js'
 import CustomDialog from './CustomDialog.vue'
 
+const props = defineProps({
+  categories: {
+    type: Array,
+    default: () => [],
+  },
+})
+
+const emit = defineEmits(['import-categories'])
+
 const { verifyGitHubConnection, loadCategoriesFromGitHub, saveCategoriesToGitHub, uploadBinaryFile } = useGitHubAPI()
+
+const importFileInput = ref(null)
+
+// 导出 JSON 备份
+const exportDataAsJson = () => {
+  try {
+    const backupData = {
+      title: currentTitle.value || '猫猫导航',
+      search: currentSearchEngine.value || 'bing',
+      icp: currentIcpNumber.value || '',
+      exportedAt: new Date().toISOString(),
+      categories: props.categories || [],
+    }
+    const blob = new Blob([JSON.stringify(backupData, null, 2)], { type: 'application/json' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = `mao_nav_backup_${new Date().toISOString().slice(0, 10)}.json`
+    document.body.appendChild(a)
+    a.click()
+    document.body.removeChild(a)
+    URL.revokeObjectURL(url)
+
+    showDialog('success', '导出成功', '已成功导出导航站 JSON 配置文件！')
+  } catch (err) {
+    showDialog('error', '导出失败', err.message)
+  }
+}
+
+// 导入 JSON 备份
+const handleJsonImport = (e) => {
+  const file = e.target.files?.[0]
+  if (!file) return
+
+  const reader = new FileReader()
+  reader.onload = (event) => {
+    try {
+      const parsed = JSON.parse(event.target.result)
+      if (!parsed.categories || !Array.isArray(parsed.categories)) {
+        throw new Error('无效的备份文件：未包含分类数组 (categories)')
+      }
+
+      emit('import-categories', parsed.categories)
+      if (parsed.title) {
+        websiteTitle.value = parsed.title
+      }
+      if (parsed.search) {
+        searchEngine.value = parsed.search
+      }
+      if (parsed.icp) {
+        icpNumber.value = parsed.icp
+      }
+
+      showDialog('success', '导入成功', `成功读取并导入 ${parsed.categories.length} 个分类，可在分类/站点管理中查看并保存！`)
+    } catch (err) {
+      showDialog('error', '导入解析失败', err.message)
+    } finally {
+      if (importFileInput.value) importFileInput.value.value = ''
+    }
+  }
+  reader.readAsText(file)
+}
 
 // 连接状态
 const connectionStatus = ref(null)
@@ -1181,5 +1281,115 @@ onMounted(() => {
   .logo-upload-controls {
     align-items: center;
   }
+}
+
+/* 备份与导入卡片 */
+.backup-actions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.backup-card {
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.backup-card h4 {
+  margin: 0;
+  font-size: 15px;
+  color: var(--color-heading);
+}
+
+.backup-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--color-text-meta);
+  line-height: 1.5;
+  flex: 1;
+}
+
+.backup-btn {
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s ease;
+}
+
+.export-btn {
+  background: var(--color-accent-fill);
+  color: white;
+}
+
+.import-btn {
+  background: #27ae60;
+  color: white;
+}
+
+.backup-btn:hover {
+  opacity: 0.9;
+}
+
+/* 暗色模式适配 */
+:global(.dark) .system-settings h2,
+:global(.dark) .settings-section h3 {
+  color: var(--color-heading);
+}
+
+:global(.dark) .settings-section {
+  background: var(--color-background);
+  border-color: var(--color-border);
+}
+
+:global(.dark) .setting-group label,
+:global(.dark) .config-item label,
+:global(.dark) .guide-step h4 {
+  color: var(--color-heading);
+}
+
+:global(.dark) .setting-description,
+:global(.dark) .env-hint {
+  color: var(--color-text-meta);
+}
+
+:global(.dark) .title-input,
+:global(.dark) .search-engine-select {
+  background: var(--color-background-soft);
+  border-color: var(--color-border);
+  color: var(--color-heading);
+}
+
+:global(.dark) .value-display {
+  background: var(--color-background-soft);
+  border-color: var(--color-border);
+  color: var(--color-heading);
+}
+
+:global(.dark) .info-label {
+  color: var(--color-text-meta);
+}
+
+:global(.dark) .info-value {
+  color: var(--color-heading);
+}
+
+:global(.dark) .guide-step {
+  border-color: var(--color-border);
+  color: var(--color-text-body);
+}
+
+:global(.dark) .code-block pre {
+  background: var(--color-background-soft);
+  border-color: var(--color-border);
+  color: var(--color-heading);
 }
 </style>
