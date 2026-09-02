@@ -108,36 +108,46 @@
               </ul>
             </div>
 
-            <!-- 卡片底部即时操作区 (无需点开即可一键复制) -->
+            <!-- 卡片底部即时操作区 -->
             <div class="card-actions-footer" @click.stop>
-              <button
-                type="button"
-                class="action-btn action-copy-cmd"
+              <!-- 终端 CLI 安装命令条 (点击一键复制指令) -->
+              <div
+                class="cmd-snippet-bar"
                 :class="{ 'is-copied': copiedTarget === `cmd-${skill.id}` }"
-                title="一键复制 CLI 安装/调用指令"
-                @click="copyText(skill.installCommand || `agy skill install ${skill.name}`, `cmd-${skill.id}`)"
+                :title="`点击复制安装指令: ${skill.installCommand || `npx skills add ${skill.name}`}`"
+                @click="copyText(skill.installCommand || `npx skills add ${skill.name}`, `cmd-${skill.id}`)"
               >
-                <span>{{ copiedTarget === `cmd-${skill.id}` ? '✓ 已复制指令' : '⚡ 复制安装指令' }}</span>
-              </button>
+                <div class="cmd-code-content">
+                  <span class="cmd-prompt-symbol">$</span>
+                  <code class="cmd-text">{{ skill.installCommand || `npx skills add ${skill.name}` }}</code>
+                </div>
+                <span class="cmd-copy-btn">
+                  {{ copiedTarget === `cmd-${skill.id}` ? '✓ 已复制' : '复制' }}
+                </span>
+              </div>
 
-              <button
-                type="button"
-                class="action-btn action-copy-prompt"
-                :class="{ 'is-copied': copiedTarget === `prompt-${skill.id}` }"
-                title="一键复制完整 Prompt SOP 规则"
-                @click="copyText(skill.promptSnippet, `prompt-${skill.id}`)"
-              >
-                <span>{{ copiedTarget === `prompt-${skill.id}` ? '✓ 已复制规则' : '📋 复制 Prompt' }}</span>
-              </button>
+              <!-- 快捷操作按钮组 (Prompt + 详情) -->
+              <div class="footer-btn-row">
+                <button
+                  type="button"
+                  class="action-btn action-copy-prompt"
+                  :class="{ 'is-copied': copiedTarget === `prompt-${skill.id}` }"
+                  title="一键复制完整 Prompt SOP 规则"
+                  @click="copyText(skill.promptSnippet, `prompt-${skill.id}`)"
+                >
+                  <span class="btn-icon">{{ copiedTarget === `prompt-${skill.id}` ? '✓' : '📋' }}</span>
+                  <span>{{ copiedTarget === `prompt-${skill.id}` ? '已复制' : 'Prompt' }}</span>
+                </button>
 
-              <button
-                type="button"
-                class="action-btn action-view-detail"
-                title="展开查看完整 SOP 规则与参数"
-                @click="openSkillDrawer(skill)"
-              >
-                <span>SOP 详情 →</span>
-              </button>
+                <button
+                  type="button"
+                  class="action-btn action-view-detail"
+                  title="展开查看完整 SOP 规则与参数"
+                  @click="openSkillDrawer(skill)"
+                >
+                  <span>SOP 详情 →</span>
+                </button>
+              </div>
             </div>
           </article>
         </div>
@@ -911,19 +921,108 @@ onUnmounted(() => {
 /* 卡片操作区 */
 .card-actions-footer {
   display: flex;
-  align-items: center;
+  flex-direction: column;
   gap: 8px;
   padding-top: 12px;
   border-top: 1px solid var(--color-border);
   margin-top: auto;
 }
 
-.action-btn {
+/* 终端 CLI 安装命令条 */
+.cmd-snippet-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 11.5px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.cmd-snippet-bar:hover {
+  background: var(--color-background-mute);
+  border-color: rgba(139, 92, 246, 0.4);
+}
+
+.cmd-snippet-bar:active {
+  transform: scale(0.985);
+}
+
+.cmd-snippet-bar.is-copied {
+  background: rgba(16, 185, 129, 0.12);
+  border-color: #10b981;
+}
+
+.cmd-code-content {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
   flex: 1;
+  overflow: hidden;
+}
+
+.cmd-prompt-symbol {
+  color: #8b5cf6;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.cmd-snippet-bar.is-copied .cmd-prompt-symbol {
+  color: #10b981;
+}
+
+.cmd-text {
+  font-family: inherit;
+  color: var(--color-heading);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-weight: 500;
+}
+
+.cmd-copy-btn {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-text-subtle);
+  padding: 2px 7px;
+  border-radius: 4px;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+  margin-left: 8px;
+  transition: all 0.15s ease;
+}
+
+.cmd-snippet-bar:hover .cmd-copy-btn {
+  color: #8b5cf6;
+  border-color: rgba(139, 92, 246, 0.3);
+}
+
+.cmd-snippet-bar.is-copied .cmd-copy-btn {
+  color: #10b981;
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.15);
+}
+
+/* 底部操作按钮行 */
+.footer-btn-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.action-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 6px 10px;
+  gap: 5px;
+  padding: 6px 12px;
   border-radius: 7px;
   font-size: 12px;
   font-weight: 600;
@@ -944,14 +1043,18 @@ onUnmounted(() => {
   transform: scale(0.96);
 }
 
-.action-btn.is-copied {
+.action-copy-prompt {
+  flex: 1;
+}
+
+.action-copy-prompt.is-copied {
   background: rgba(16, 185, 129, 0.15);
   color: #10b981;
   border-color: #10b981;
 }
 
 .action-view-detail {
-  flex: 0 0 auto;
+  flex: 1;
   color: var(--color-text-meta);
 }
 
