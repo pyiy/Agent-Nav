@@ -135,8 +135,8 @@
                   title="一键复制完整 Prompt SOP 规则"
                   @click="copyText(skill.promptSnippet, `prompt-${skill.id}`)"
                 >
-                  <span class="btn-icon">{{ copiedTarget === `prompt-${skill.id}` ? '✓' : '📋' }}</span>
-                  <span>{{ copiedTarget === `prompt-${skill.id}` ? '已复制' : 'Prompt' }}</span>
+                  <span class="btn-icon">📋</span>
+                  <span>{{ copiedTarget === `prompt-${skill.id}` ? '✓ 已复制 Prompt' : '复制 Prompt' }}</span>
                 </button>
 
                 <button
