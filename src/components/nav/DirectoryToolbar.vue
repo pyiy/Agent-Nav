@@ -4,11 +4,34 @@
     <section class="directory-hero" aria-labelledby="directory-title">
       <div class="hero-content">
         <p class="directory-eyebrow">
-          <span class="count-highlight">{{ filteredSiteCount }}</span> tools across
+          <span class="count-highlight">{{ filteredSiteCount }}</span> agents across
           <span class="count-highlight">{{ visibleCategoryCount }}</span> categories
         </p>
-        <h1 id="directory-title" class="hero-title">发现值得收藏的 AI Agent 与开源工具</h1>
-        <p class="directory-intro">按能力与平台精准检索你的数字工作台，快速找到下一件趁手的开源神器。</p>
+        <h1 id="directory-title" class="hero-title">发现值得收藏的开源 AI Agent 与自动化神器</h1>
+        <p class="directory-intro">一站式精准检索全网开源自主智能体、多 Agent 协同框架与专业生产力工作台。</p>
+      </div>
+
+      <!-- 右侧精选专区快捷触发入口 -->
+      <div class="showcase-quick-triggers">
+        <router-link
+          to="/skills"
+          class="quick-showcase-btn skill-trigger-btn"
+          title="打开精选 Agent Skills 专区"
+        >
+          <span class="btn-icon">⚡</span>
+          <span class="btn-text">精选 Skills 专区</span>
+          <span class="badge-count skill-badge">{{ totalSkillsCount }}款</span>
+        </router-link>
+
+        <router-link
+          to="/mcp"
+          class="quick-showcase-btn mcp-trigger-btn"
+          title="打开精选 MCP Servers 协议中心"
+        >
+          <span class="btn-icon">🔌</span>
+          <span class="btn-text">精选 MCP 协议中心</span>
+          <span class="badge-count mcp-badge">{{ totalMcpCount }}款</span>
+        </router-link>
       </div>
     </section>
 
@@ -61,7 +84,7 @@
 
       <!-- 能力胶囊标签行 -->
       <div class="capability-pills-row" aria-label="能力标签">
-        <span class="pills-label">能力特性:</span>
+        <span class="pills-label">能力标签:</span>
         <div class="pills-container">
           <button
             type="button"
@@ -134,6 +157,17 @@
 </template>
 
 <script setup>
+import { computed } from 'vue'
+import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
+
+const totalSkillsCount = computed(() => {
+  return skillCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)
+})
+
+const totalMcpCount = computed(() => {
+  return mcpCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)
+})
+
 defineProps({
   filteredSiteCount: {
     type: Number,
@@ -188,6 +222,8 @@ defineEmits([
   'update:sortMode',
   'update:viewMode',
   'clear-filters',
+  'open-skills-showcase',
+  'open-mcp-showcase',
 ])
 </script>
 
@@ -197,78 +233,147 @@ defineEmits([
 }
 
 .directory-hero {
-  padding: 32px 0 20px;
+  padding: 24px 0 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 280px;
 }
 
 .directory-eyebrow {
-  margin: 0 0 8px;
   font-size: 13px;
   font-weight: 600;
-  color: var(--color-text-meta);
+  color: var(--color-accent);
+  margin: 0 0 6px;
   text-transform: uppercase;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.5px;
 }
 
 .count-highlight {
-  color: var(--color-accent);
   font-weight: 700;
 }
 
 .hero-title {
-  margin: 0 0 10px;
-  font-size: 28px;
+  font-size: 24px;
   font-weight: 800;
   color: var(--color-heading);
-  letter-spacing: -0.03em;
-  line-height: 1.25;
+  margin: 0 0 8px;
+  letter-spacing: -0.5px;
 }
 
 .directory-intro {
+  font-size: 14px;
+  color: var(--color-text-meta);
   margin: 0;
-  font-size: 15px;
-  color: var(--color-text-body);
+  line-height: 1.5;
 }
 
+/* 右侧展馆快捷入口 */
+.showcase-quick-triggers {
+  display: flex;
+  gap: 10px;
+}
+
+.quick-showcase-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+  color: var(--color-heading);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.quick-showcase-btn:hover {
+  transform: translateY(-1px);
+}
+
+.quick-showcase-btn:active {
+  transform: scale(0.96);
+}
+
+.skill-trigger-btn:hover {
+  border-color: #8b5cf6;
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.mcp-trigger-btn:hover {
+  border-color: #10b981;
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.btn-icon {
+  font-size: 15px;
+}
+
+.badge-count {
+  font-size: 10.5px;
+  padding: 1px 6px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.skill-badge {
+  background: rgba(139, 92, 246, 0.15);
+  color: #8b5cf6;
+}
+
+.mcp-badge {
+  background: rgba(16, 185, 129, 0.15);
+  color: #10b981;
+}
+
+/* 工具条主体 */
 .directory-toolbar {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 16px;
-  background: var(--color-background-soft);
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+  gap: 14px;
 }
 
 .quick-filters-row {
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  align-items: center;
   flex-wrap: wrap;
+  gap: 12px;
 }
 
 .directory-quick-filters {
   display: flex;
-  align-items: center;
-  gap: 6px;
   flex-wrap: wrap;
+  gap: 6px;
 }
 
 .filter-pill {
-  padding: 6px 14px;
+  padding: 6px 12px;
   border-radius: 20px;
-  font-size: 13px;
-  font-weight: 500;
   border: 1px solid var(--color-border);
-  background: var(--color-background);
-  color: var(--color-text);
+  background: var(--color-background-soft);
+  color: var(--color-text-body);
+  font-size: 12.5px;
+  font-weight: 500;
   cursor: pointer;
   transition: all 0.15s ease;
 }
 
 .filter-pill:hover {
-  border-color: var(--color-border-hover);
+  border-color: var(--color-accent);
   color: var(--color-heading);
 }
 
@@ -276,114 +381,115 @@ defineEmits([
   background: var(--color-accent-fill);
   border-color: var(--color-accent-fill);
   color: #ffffff;
+  font-weight: 600;
 }
 
 .directory-view-toggle {
   display: flex;
-  align-items: center;
-  gap: 2px;
-  background: var(--color-background);
+  background: var(--color-background-soft);
   border: 1px solid var(--color-border);
   border-radius: 8px;
   padding: 2px;
+  gap: 2px;
 }
 
 .view-btn {
+  padding: 5px 8px;
+  border-radius: 6px;
+  border: none;
+  background: transparent;
+  color: var(--color-text-subtle);
+  cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
-  border: none;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--color-text-meta);
-  cursor: pointer;
   transition: all 0.15s ease;
 }
 
-.view-btn.is-active {
-  background: var(--color-background-mute);
-  color: var(--color-accent);
+.view-btn:hover {
+  color: var(--color-heading);
 }
 
+.view-btn.is-active {
+  background: var(--color-background);
+  color: var(--color-heading);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* 能力标签行 */
 .capability-pills-row {
   display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  padding-top: 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border);
 }
 
 .pills-label {
-  font-size: 12.5px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
   color: var(--color-text-subtle);
-  flex-shrink: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .pills-container {
   display: flex;
-  align-items: center;
-  gap: 6px;
   flex-wrap: wrap;
+  gap: 6px;
 }
 
 .cap-pill {
   padding: 4px 10px;
   border-radius: 6px;
+  border: 1px solid transparent;
+  background: var(--color-background-soft);
+  color: var(--color-text-meta);
   font-size: 12px;
   font-weight: 500;
-  border: 1px dashed var(--color-border);
-  background: var(--color-background);
-  color: var(--color-text-body);
   cursor: pointer;
   transition: all 0.15s ease;
 }
 
 .cap-pill:hover {
-  border-style: solid;
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  color: var(--color-heading);
+  background: var(--color-background-mute);
 }
 
 .cap-pill.is-active {
-  border-style: solid;
-  border-color: var(--color-accent);
-  background: rgba(30, 102, 209, 0.08);
+  background: rgba(30, 102, 209, 0.12);
   color: var(--color-accent);
+  border-color: rgba(30, 102, 209, 0.3);
   font-weight: 600;
 }
 
+/* 下拉与排序行 */
 .filter-dropdowns-row {
   display: flex;
   align-items: center;
-  gap: 14px;
   flex-wrap: wrap;
-  padding-top: 4px;
+  gap: 12px;
+  padding-top: 10px;
   border-top: 1px solid var(--color-border);
-  margin-top: 4px;
 }
 
 .toolbar-select-label {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 13px;
-}
-
-.label-text {
+  font-size: 12.5px;
   color: var(--color-text-meta);
-  font-weight: 500;
 }
 
 .toolbar-select {
   padding: 5px 10px;
   border-radius: 6px;
   border: 1px solid var(--color-border);
-  background: var(--color-background);
-  color: var(--color-text);
-  font-size: 13px;
+  background: var(--color-background-soft);
+  color: var(--color-heading);
+  font-size: 12.5px;
+  font-weight: 500;
   outline: none;
   cursor: pointer;
 }
@@ -393,20 +499,19 @@ defineEmits([
 }
 
 .clear-filters-btn {
-  margin-left: auto;
-  padding: 5px 12px;
+  padding: 4px 10px;
   border-radius: 6px;
-  border: 1px solid rgba(255, 77, 79, 0.3);
-  background: rgba(255, 77, 79, 0.06);
-  color: #ff4d4f;
-  font-size: 12.5px;
-  font-weight: 500;
+  border: 1px dashed var(--color-border);
+  background: transparent;
+  color: var(--color-text-subtle);
+  font-size: 12px;
   cursor: pointer;
+  margin-left: auto;
   transition: all 0.15s ease;
 }
 
 .clear-filters-btn:hover {
-  background: rgba(255, 77, 79, 0.12);
+  color: #ff4d4f;
   border-color: #ff4d4f;
 }
 </style>

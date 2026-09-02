@@ -15,6 +15,8 @@
       :categories="categories"
       :active-category-id="activeCategoryId"
       @select-category="handleCategorySelect"
+      @open-skills-showcase="isSkillsModalOpen = true"
+      @open-mcp-showcase="isMcpModalOpen = true"
     />
 
     <!-- 右侧主内容区 -->
@@ -59,6 +61,8 @@
             :quick-filters="quickFilters"
             :capability-filters="capabilityFilters"
             @clear-filters="clearFilters"
+            @open-skills-showcase="isSkillsModalOpen = true"
+            @open-mcp-showcase="isMcpModalOpen = true"
           />
 
           <!-- ⭐️ 本地常用置顶栏 -->
@@ -71,18 +75,18 @@
 
           <!-- 搜索命中状态提示 -->
           <div v-if="directoryQuery.trim()" class="search-result-hint">
-            <span>找到 <strong>{{ filteredSiteCount }}</strong> 个匹配工具</span>
+            <span>找到 <strong>{{ filteredSiteCount }}</strong> 个匹配 Agent</span>
           </div>
 
           <!-- 无匹配结果空状态 -->
           <div v-if="!filteredSiteCount" class="empty-state">
             <div class="empty-icon">🔍</div>
-            <h3>未找到匹配的工具</h3>
+            <h3>未找到匹配的 Agent 工具</h3>
             <p>尝试调整搜索关键词或清除部分筛选条件</p>
             <button class="clear-btn" @click="clearFilters">清除所有筛选条件</button>
           </div>
 
-          <!-- 分类卡片列表 -->
+          <!-- AI Agents 分类卡片列表 -->
           <section
             v-for="category in displayedCategories"
             :key="category.id"
@@ -90,9 +94,11 @@
             :id="`category-${category.id}`"
           >
             <div class="category-section-header">
-              <span class="cat-icon">{{ category.icon }}</span>
-              <h2 class="cat-name">{{ category.name }}</h2>
-              <span class="cat-counter">{{ category.sites.length }} 个工具</span>
+              <div class="header-left-title">
+                <span class="cat-icon">{{ category.icon }}</span>
+                <h2 class="cat-name">{{ category.name }}</h2>
+              </div>
+              <span class="cat-counter">{{ category.sites.length }} 个 Agent</span>
             </div>
 
             <!-- 卡片网格/列表 -->
@@ -178,13 +184,13 @@ const isUnlocked = ref(false)
 const unlocking = ref(false)
 const unlockError = ref('')
 
+// 静态常量定义
 const quickFilters = [
   { id: 'all', label: '全部' },
-  { id: 'recent', label: '近 7 天' },
-  { id: 'web', label: 'Web' },
-  { id: 'windows', label: 'Windows' },
-  { id: 'macos', label: 'macOS' },
-  { id: 'mobile', label: '移动端' },
+  { id: 'mac', label: '🍎 macOS' },
+  { id: 'win', label: '🪟 Windows' },
+  { id: 'web', label: '🌐 Web/云端' },
+  { id: 'mobile', label: '📱 移动端' },
 ]
 
 const capabilityFilters = [
@@ -198,42 +204,42 @@ const capabilityFilters = [
   '工作流自动化',
 ]
 
-const platformSearchLabels = {
-  windows: 'Windows',
-  macos: 'macOS 苹果电脑',
-  android: 'Android 安卓',
-  ios: 'iOS iPhone iPad 苹果移动端',
-  web: 'Web 网页 浏览器',
+const searchAliases = {
+  macOS: ['mac', 'darwin', 'apple', 'osx'],
+  Windows: ['win', 'win10', 'win11', 'exe'],
+  Android: ['apk', '安卓'],
+  iOS: ['iphone', 'ipad', '苹果手机'],
+  Web: ['webui', '网页', 'browser', 'pwa'],
 }
 
-const searchAliases = {
-  安卓: ['android'],
-  手机: ['android', 'ios', 'mobile'],
-  移动端: ['android', 'ios', 'mobile'],
-  苹果: ['macos', 'ios', 'iphone', 'ipad'],
-  网页: ['web', 'browser'],
-  浏览器: ['web', 'browser'],
-  终端: ['terminal', 'cli', 'tui'],
-  命令行: ['terminal', 'cli', 'tui'],
-  写作: ['writing', 'writer', 'novel', 'note'],
-  笔记: ['note', 'notebook', 'knowledge'],
-  演示: ['ppt', 'presentation', 'slides'],
-  幻灯片: ['ppt', 'presentation', 'slides'],
+const platformSearchLabels = {
+  macos: 'macOS',
+  windows: 'Windows',
+  android: 'Android',
+  ios: 'iOS',
+  web: 'Web',
 }
 
 // 辅助方法
-const getProductKey = (category, site) => `${category.id}:${site.id}`
+const getProductKey = (category, site) => `${category?.id || 'unknown'}:${site.id}`
 
-const getRepositoryForSite = (site) => normalizeGitHubRepository(site.githubRepo || site.github || site.url)
+const getRepositoryForSite = (site) => normalizeGitHubRepository(site.githubRepo || site.url || '')
 
-const getSiteCatalogInfo = (site) => getRepositoryRecord(getRepositoryForSite(site))
+const getSiteCatalogInfo = (site) => {
+  const repo = getRepositoryForSite(site)
+  return repo ? getRepositoryRecord(repo) : null
+}
 
-const getSiteDescription = (site) => getSiteCatalogInfo(site)?.shortDescription || site.description || '暂无产品介绍'
+const getSiteDescription = (site) => {
+  const catalog = getSiteCatalogInfo(site)
+  return site.description || catalog?.shortDescription || ''
+}
 
 const getSitePlatforms = (site) => {
-  const platforms = getSiteCatalogInfo(site)?.platforms
-  if (Array.isArray(platforms)) return platforms
-  return getRepositoryForSite(site) ? [] : ['web']
+  const catalog = getSiteCatalogInfo(site)
+  if (Array.isArray(catalog?.platforms) && catalog.platforms.length) return catalog.platforms
+  if (Array.isArray(site.platforms) && site.platforms.length) return site.platforms
+  return ['web']
 }
 
 const getSiteCapabilities = (site) => {
@@ -274,15 +280,8 @@ const matchesQuickFilter = (site) => {
   if (activeQuickFilter.value === 'all') return true
   const platforms = getSitePlatforms(site)
   if (activeQuickFilter.value === 'mobile') return platforms.includes('android') || platforms.includes('ios')
-  if (['web', 'windows', 'macos'].includes(activeQuickFilter.value)) return platforms.includes(activeQuickFilter.value)
-  if (activeQuickFilter.value === 'recent') {
-    const pushedAt = getSiteCatalogInfo(site)?.pushedAt
-    if (!pushedAt) return false
-    const updatedAt = new Date(pushedAt).getTime()
-    const sevenDaysAgo = Date.now() - 7 * 24 * 60 * 60 * 1000
-    return Number.isFinite(updatedAt) && updatedAt >= sevenDaysAgo
-  }
-  return true
+  const target = activeQuickFilter.value === 'mac' ? 'macos' : activeQuickFilter.value === 'win' ? 'windows' : activeQuickFilter.value
+  return platforms.includes(target)
 }
 
 // 站内检索索引
@@ -349,170 +348,182 @@ const displayedCategories = computed(() => {
         })
         .slice()
 
-      if (hasQuery && sortMode.value === 'default') {
-        sites.sort(
-          (a, b) =>
-            (searchRank.get(getProductKey(category, a))?.index ?? 0) -
-            (searchRank.get(getProductKey(category, b))?.index ?? 0)
-        )
-      } else if (sortMode.value === 'name') {
-        sites.sort((a, b) => String(a.name).localeCompare(String(b.name), 'zh-CN'))
-      } else if (sortMode.value === 'updated' || activeQuickFilter.value === 'recent') {
+      if (sortMode.value === 'name') {
+        sites.sort((a, b) => a.name.localeCompare(b.name, 'zh-Hans-CN', { sensitivity: 'base' }))
+      } else if (sortMode.value === 'updated') {
         sites.sort((a, b) => {
-          const aTime = getSiteCatalogInfo(a)?.pushedAt || 0
-          const bTime = getSiteCatalogInfo(b)?.pushedAt || 0
-          return new Date(bTime).getTime() - new Date(aTime).getTime()
+          const timeA = new Date(getSiteCatalogInfo(a)?.pushedAt || 0).getTime()
+          const timeB = new Date(getSiteCatalogInfo(b)?.pushedAt || 0).getTime()
+          return timeB - timeA
+        })
+      } else if (hasQuery) {
+        sites.sort((a, b) => {
+          const rankA = searchRank.get(getProductKey(category, a))?.index ?? Number.MAX_SAFE_INTEGER
+          const rankB = searchRank.get(getProductKey(category, b))?.index ?? Number.MAX_SAFE_INTEGER
+          return rankA - rankB
         })
       }
 
       return { ...category, sites }
     })
-    .filter((category) => category.sites.length)
+    .filter((category) => category.sites.length > 0)
 })
 
 const filteredSiteCount = computed(() =>
-  displayedCategories.value.reduce((total, cat) => total + cat.sites.length, 0)
+  displayedCategories.value.reduce((total, category) => total + category.sites.length, 0)
 )
 
 const visibleCategoryCount = computed(() => displayedCategories.value.length)
 
-const hasActiveFilters = computed(() =>
-  Boolean(
-    directoryQuery.value.trim() ||
-      activeCategoryId.value !== 'all' ||
-      sortMode.value !== 'default' ||
-      activeQuickFilter.value !== 'all' ||
-      activeCapability.value !== 'all'
-  )
+const hasActiveFilters = computed(
+  () =>
+    Boolean(directoryQuery.value.trim()) ||
+    activeCategoryId.value !== 'all' ||
+    activeQuickFilter.value !== 'all' ||
+    activeCapability.value !== 'all' ||
+    sortMode.value !== 'default'
 )
 
-const clearFilters = () => {
-  directoryQuery.value = ''
-  activeCategoryId.value = 'all'
-  sortMode.value = 'default'
-  activeQuickFilter.value = 'all'
-  activeCapability.value = 'all'
-}
-
-// 常用置顶列表
+// 收藏置顶列表
 const pinnedSitesList = computed(() => {
   const result = []
-  for (const cat of categories.value) {
-    for (const site of cat.sites || []) {
-      const key = getProductKey(cat, site)
-      if (pinnedKeys.value.includes(key)) {
-        result.push({ key, site, category: cat })
+  for (const key of pinnedKeys.value) {
+    const [catId, siteId] = key.split(':')
+    const category = categories.value.find((c) => String(c.id) === catId)
+    if (category) {
+      const site = category.sites?.find((s) => String(s.id) === siteId)
+      if (site) {
+        result.push({
+          key,
+          site,
+          category,
+          catalogInfo: getSiteCatalogInfo(site),
+          updateInfo: getUpdateInfo(site),
+        })
       }
     }
   }
   return result
 })
 
-const clearAllPinned = () => {
-  pinnedKeys.value = []
-}
+// 对比清单
+const compareEntries = computed(() => {
+  const result = []
+  for (const key of compareSelection.value) {
+    const [catId, siteId] = key.split(':')
+    const category = categories.value.find((c) => String(c.id) === catId)
+    if (category) {
+      const site = category.sites?.find((s) => String(s.id) === siteId)
+      if (site) {
+        result.push({
+          key,
+          site,
+          category,
+          catalogInfo: getSiteCatalogInfo(site),
+          updateInfo: getUpdateInfo(site),
+          platforms: getSitePlatforms(site),
+          capabilities: getSiteCapabilities(site),
+        })
+      }
+    }
+  }
+  return result
+})
 
-// 搜索匹配标签
-const getSiteMatchLabel = (category, site) => {
-  const q = directoryQuery.value.trim().toLowerCase()
-  if (!q) return ''
-  const catInfo = getSiteCatalogInfo(site) || {}
-  if (catInfo.language && catInfo.language.toLowerCase().includes(q)) {
-    return `技术栈: ${catInfo.language}`
-  }
-  const matchTopic = (catInfo.topics || []).find((t) => t.toLowerCase().includes(q))
-  if (matchTopic) {
-    return `标签: ${matchTopic}`
-  }
-  const matchFeat = (catInfo.features || []).find((f) => f.toLowerCase().includes(q))
-  if (matchFeat) {
-    return `特性: ${matchFeat}`
-  }
-  return ''
-}
-
-// 多工具对比管理
-const isInCompare = (category, site) => {
-  const key = getProductKey(category, site)
-  return compareSelection.value.some((entry) => entry.key === key)
-}
+const isInCompare = (category, site) => compareSelection.value.includes(getProductKey(category, site))
 
 const toggleCompare = (category, site) => {
   const key = getProductKey(category, site)
-  const idx = compareSelection.value.findIndex((entry) => entry.key === key)
-  if (idx !== -1) {
-    compareSelection.value.splice(idx, 1)
+  if (isInCompare(category, site)) {
+    compareSelection.value = compareSelection.value.filter((k) => k !== key)
   } else {
     if (compareSelection.value.length >= 4) {
       alert('最多同时对比 4 个工具')
       return
     }
-    compareSelection.value.push({
-      key,
-      site,
-      categoryData: category,
-      platforms: getSitePlatforms(site),
-      capabilities: getSiteCapabilities(site),
-      language: getSiteCatalogInfo(site)?.language || '',
-      catalogInfo: getSiteCatalogInfo(site),
-    })
+    compareSelection.value = [...compareSelection.value, key]
   }
 }
 
 const removeCompare = (key) => {
-  const idx = compareSelection.value.findIndex((entry) => entry.key === key)
-  if (idx !== -1) {
-    compareSelection.value.splice(idx, 1)
-  }
+  compareSelection.value = compareSelection.value.filter((k) => k !== key)
 }
 
 const clearCompare = () => {
   compareSelection.value = []
 }
 
-const compareEntries = computed(() => compareSelection.value)
+const clearAllPinned = () => {
+  pinnedKeys.value.forEach((key) => removePin(key))
+}
 
-// 导航操作
-const handleCategorySelect = (categoryId) => {
+const clearFilters = () => {
+  directoryQuery.value = ''
   activeCategoryId.value = 'all'
-  const el = document.getElementById(`category-${categoryId}`)
-  if (el) {
-    el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  activeQuickFilter.value = 'all'
+  activeCapability.value = 'all'
+  sortMode.value = 'default'
+}
+
+const handleCategorySelect = (categoryId) => {
+  activeCategoryId.value = String(categoryId)
+  if (categoryId !== 'all') {
+    const el = document.getElementById(`category-${categoryId}`)
+    if (el) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    }
   }
 }
 
-const openProductDetails = (site, category) => {
-  router.push(`/product/${category.id}/${site.id}`)
+const openProductDetails = (siteOrPayload, maybeCategory) => {
+  const site = siteOrPayload?.site || siteOrPayload
+  const category = maybeCategory || siteOrPayload?.category
+  if (category?.id && site?.id) {
+    router.push(`/product/${category.id}/${site.id}`)
+  }
 }
 
-// 访问解锁
-const handleUnlock = async (password) => {
+const getSiteMatchLabel = (category, site) => {
+  if (!directoryQuery.value.trim()) return ''
+  const rank = directorySearchRank.value.get(getProductKey(category, site))
+  return rank?.matchedField ? `匹配: ${rank.matchedField}` : ''
+}
+
+const catalogLastFetchedLabel = computed(() => {
+  if (!catalogLastFetchedAt.value) return ''
+  try {
+    const date = new Date(catalogLastFetchedAt.value)
+    return date.toLocaleDateString()
+  } catch {
+    return ''
+  }
+})
+
+// 密码解锁逻辑
+const handleUnlock = async (pwd) => {
   unlocking.value = true
   unlockError.value = ''
   try {
-    const response = await fetch('/api/verify', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password }) })
-    const result = await response.json()
-    if (!response.ok || !result.success) throw new Error(result.error || '访问密钥错误')
-    isUnlocked.value = true
-    localStorage.setItem('mao_nav_unlocked', 'true')
-  } catch (error) {
-    unlockError.value = error.message || '访问密钥错误，请重试'
+    const res = await fetch('/api/verify-lock', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ password: pwd }),
+    })
+    const data = await res.json()
+    if (data.valid) {
+      isUnlocked.value = true
+    } else {
+      unlockError.value = '密码错误，请重试'
+    }
+  } catch {
+    unlockError.value = '验证服务暂时不可用'
   } finally {
     unlocking.value = false
   }
 }
 
-// 数据更新日期格式化
-const catalogLastFetchedLabel = computed(() => {
-  if (!catalogLastFetchedAt.value) return '等待更新'
-  const d = new Date(catalogLastFetchedAt.value)
-  if (Number.isNaN(d.getTime())) return '暂无记录'
-  return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`
-})
-
-// 监听视图模式变化持久化
-watch(viewMode, (newVal) => {
-  localStorage.setItem('nav_view_mode_v2', newVal)
+watch(viewMode, (newMode) => {
+  localStorage.setItem('nav_view_mode_v2', newMode)
 })
 
 onMounted(async () => {
@@ -524,14 +535,14 @@ onMounted(async () => {
 .nav-layout {
   display: flex;
   min-height: 100vh;
-  background: var(--color-background);
+  background: var(--color-background-soft);
 }
 
 .main-content {
   flex: 1;
+  min-width: 0;
   display: flex;
   flex-direction: column;
-  min-width: 0;
   height: 100vh;
   overflow: hidden;
 }
@@ -539,11 +550,11 @@ onMounted(async () => {
 .content-scroll-area {
   flex: 1;
   overflow-y: auto;
-  padding: 0 32px 60px;
+  padding: 0 32px 48px;
 }
 
 .directory-container {
-  max-width: 1400px;
+  max-width: 1380px;
   margin: 0 auto;
 }
 
@@ -552,135 +563,122 @@ onMounted(async () => {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 300px;
-  gap: 16px;
+  padding: 80px 20px;
   color: var(--color-text-meta);
 }
 
 .spinner {
-  width: 32px;
-  height: 32px;
-  border: 3px solid var(--color-border);
+  width: 36px;
+  height: 36px;
+  border: 3px solid rgba(30, 102, 209, 0.15);
   border-top-color: var(--color-accent);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
+  margin-bottom: 16px;
+}
+
+.retry-btn, .clear-btn {
+  margin-top: 16px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: none;
+  background: var(--color-accent-fill);
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.search-result-hint {
+  padding: 10px 16px;
+  background: rgba(30, 102, 209, 0.08);
+  border: 1px solid rgba(30, 102, 209, 0.2);
+  border-radius: 8px;
+  margin-bottom: 20px;
+  color: var(--color-accent-strong);
+  font-size: 13.5px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--color-background);
+  border: 1px dashed var(--color-border);
+  border-radius: 16px;
+  margin: 20px 0;
+}
+
+.empty-icon {
+  font-size: 42px;
+  margin-bottom: 12px;
+}
+
+.category-section {
+  margin-bottom: 36px;
+  scroll-margin-top: 20px;
+}
+
+.category-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.header-left-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.cat-icon {
+  font-size: 22px;
+}
+
+.cat-name {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--color-heading);
+  margin: 0;
+}
+
+.cat-counter {
+  font-size: 12.5px;
+  color: var(--color-text-subtle);
+}
+
+.sites-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.sites-container.is-list-layout {
+  grid-template-columns: 1fr;
+}
+
+.icp-footer {
+  text-align: center;
+  padding: 12px;
+  font-size: 12px;
+  color: var(--color-text-subtle);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-background);
+}
+
+.icp-footer a {
+  color: inherit;
+  text-decoration: none;
 }
 
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
 
-.retry-btn,
-.clear-btn {
-  padding: 8px 18px;
-  border-radius: 8px;
-  border: 1px solid var(--color-border);
-  background: var(--color-background-soft);
-  color: var(--color-heading);
-  cursor: pointer;
-  font-weight: 500;
-}
-
-.search-result-hint {
-  margin-bottom: 16px;
-  font-size: 13px;
-  color: var(--color-text-meta);
-}
-
-.empty-state {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 60px 20px;
-  background: var(--color-background-soft);
-  border: 1px dashed var(--color-border);
-  border-radius: 16px;
-  text-align: center;
-  margin-top: 20px;
-}
-
-.empty-icon {
-  font-size: 40px;
-  margin-bottom: 12px;
-}
-
-.empty-state h3 {
-  margin: 0 0 8px;
-  font-size: 18px;
-  color: var(--color-heading);
-}
-
-.empty-state p {
-  margin: 0 0 20px;
-  font-size: 14px;
-  color: var(--color-text-body);
-}
-
-.category-section {
-  margin-bottom: 36px;
-  scroll-margin-top: 80px;
-}
-
-.category-section-header {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin-bottom: 16px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.cat-icon {
-  font-size: 20px;
-}
-
-.cat-name {
-  margin: 0;
-  font-size: 18px;
-  font-weight: 700;
-  color: var(--color-heading);
-}
-
-.cat-counter {
-  font-size: 12px;
-  padding: 2px 8px;
-  border-radius: 12px;
-  background: var(--color-background-mute);
-  color: var(--color-text-meta);
-  font-weight: 600;
-}
-
-.sites-container {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 16px;
-}
-
-.sites-container.is-list-layout {
-  grid-template-columns: 1fr;
-  gap: 10px;
-}
-
-.icp-footer {
-  padding: 16px;
-  text-align: center;
-  font-size: 12px;
-  border-top: 1px solid var(--color-border);
-  background: var(--color-background-soft);
-}
-
-.icp-footer a {
-  color: var(--color-text-meta);
-  text-decoration: none;
-}
-
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .content-scroll-area {
-    padding: 0 16px 60px;
-  }
-  .sites-container {
-    grid-template-columns: 1fr;
+    padding: 0 16px 32px;
   }
 }
 </style>

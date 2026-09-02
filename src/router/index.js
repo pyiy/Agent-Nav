@@ -10,13 +10,32 @@ const router = createRouter({
       path: '/',
       name: 'home',
       component: NavHomeView,
+      meta: {
+        title: 'AI Agent 导航'
+      }
+    },
+    {
+      path: '/skills',
+      name: 'skills',
+      component: () => import('../views/SkillsView.vue'),
+      meta: {
+        title: '精选 Agent Skills 技能库 - AI Agent 导航'
+      }
+    },
+    {
+      path: '/mcp',
+      name: 'mcp',
+      component: () => import('../views/McpView.vue'),
+      meta: {
+        title: '精选 MCP Servers 协议中心 - AI Agent 导航'
+      }
     },
     {
       path: '/product/:categoryId/:siteId',
       name: 'product-detail',
       component: ProductDetailView,
       meta: {
-        title: '产品详情 - 猫猫导航'
+        title: '产品详情 - AI Agent 导航'
       }
     },
     {
@@ -24,7 +43,7 @@ const router = createRouter({
       name: 'admin',
       component: () => import('../views/AdminView.vue'),
       meta: {
-        title: '管理后台 - 猫猫导航',
+        title: '管理后台 - AI Agent 导航',
         requiresAuth: true
       }
     },
@@ -33,7 +52,7 @@ const router = createRouter({
       name: 'test',
       component: TestView,
       meta: {
-        title: '环境变量测试 - 猫猫导航'
+        title: '环境变量测试 - AI Agent 导航'
       }
     },
   ],
@@ -48,7 +67,7 @@ router.beforeEach((to, from, next) => {
   if (to.meta?.title) {
     document.title = to.meta.title
   } else {
-    document.title = '猫猫导航'
+    document.title = 'AI Agent 导航'
   }
 
   next()

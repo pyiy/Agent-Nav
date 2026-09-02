@@ -1,9 +1,12 @@
 <script setup>
 import { RouterView } from 'vue-router'
+import GlobalCommandPalette from '@/components/common/GlobalCommandPalette.vue'
 </script>
 
 <template>
   <RouterView />
+  <!-- 全局 Cmd+K 指令搜索面板 -->
+  <GlobalCommandPalette />
 </template>
 
 <style>

@@ -118,6 +118,15 @@
           </div>
 
           <div class="form-group">
+            <label>所属板块:</label>
+            <select v-model="formData.section" class="form-input">
+              <option value="agent">🤖 AI Agents 矩阵</option>
+              <option value="skill">⚡ Agent Skills 技能库</option>
+              <option value="mcp">🔌 MCP Servers 扩展</option>
+            </select>
+          </div>
+
+          <div class="form-group">
             <label>排序顺序:</label>
             <input
               v-model.number="formData.order"
@@ -168,6 +177,7 @@ const editingCategory = ref(null)
 const formData = ref({
   icon: '📁',
   name: '',
+  section: 'agent',
   order: 0
 })
 
@@ -214,6 +224,7 @@ const editCategory = (category) => {
   formData.value = {
     icon: category.icon,
     name: category.name,
+    section: category.section || 'agent',
     order: category.order
   }
 }

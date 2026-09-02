@@ -93,6 +93,62 @@ export const mockData = {
       "order": 1,
       "sites": [
         {
+          "id": "rovai-ai",
+          "name": "Rovai AI",
+          "url": "https://github.com/murray17/rovai-ai",
+          "description": "公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。",
+          "icon": "https://github.com/murray17.png?size=128",
+          "githubRepo": "murray17/rovai-ai",
+          "features": [
+            "公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行",
+            "长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契",
+            "营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图",
+            "跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包"
+          ]
+        },
+        {
+          "id": "mobius",
+          "name": "Mobius",
+          "url": "https://mobius.nutshellai.cn/",
+          "description": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
+          "icon": "https://github.com/mobius-system.png?size=128",
+          "githubRepo": "mobius-system/mobius",
+          "features": [
+            "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
+            "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
+            "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
+            "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
+          ]
+        },
+        {
+          "id": "wigolo",
+          "name": "wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo",
+          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
+          "icon": "https://github.com/KnockOutEZ.png?size=128",
+          "githubRepo": "KnockOutEZ/wigolo",
+          "features": [
+            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
+            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
+            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
+            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
+          ]
+        },
+        {
+          "id": "vermes",
+          "name": "Vermes",
+          "url": "https://github.com/donghzs/vermes",
+          "description": "开箱即用的中文自进化 AI Agent，融合 Skillhub 技能生态，具备经验自进化与 30+ 内置开箱即用技能。",
+          "icon": "https://github.com/donghzs.png?size=128",
+          "githubRepo": "donghzs/vermes",
+          "features": [
+            "自进化智能体：从运行经验中学习并自主创建与改进技能",
+            "30+ 内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展",
+            "深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama",
+            "全平台终端命令行与对话支持（macOS / Windows / Linux）"
+          ]
+        },
+        {
           "id": "ensoai",
           "name": "EnsoAI",
           "url": "https://enso.j3.do",
@@ -1662,62 +1718,101 @@ export const mockData = {
           "name": "away's API",
           "url": "https://api.hiing.net/",
           "description": "个人专属 AI 与工具 API 中转路由服务",
-          "icon": "https://www.faviconextractor.com/favicon/api.hiing.net"
+          "icon": "https://www.faviconextractor.com/favicon/api.hiing.net",
+          "features": [
+            "统一接入与多渠道大模型 API 负载均衡转发",
+            "提供低延迟代理、鉴权管理与安全请求过滤",
+            "支持 OpenAI、Claude、Gemini 等主流客户端协议适配"
+          ]
         },
         {
           "id": "site-1784791930795",
           "name": "umami站点统计",
           "url": "https://umami.hiing.net/",
           "description": "自托管轻量级隐私友好的网站访问分析平台",
-          "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net"
+          "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net",
+          "features": [
+            "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
+            "实时监控页面 PV/UV、来源引荐与地理分布",
+            "轻量级服务端架构，极低系统资源占用"
+          ]
         },
         {
           "id": "site-1784791955305",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
           "description": "多节点服务器运行状态与性能监控探针",
-          "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io"
+          "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io",
+          "features": [
+            "实时呈现 CPU、内存、磁盘与带宽负载曲线",
+            "多节点全球网络连通性与延迟探测",
+            "直观的 Web 状态大屏与告警提示"
+          ]
         },
         {
           "id": "site-1784792072434",
           "name": "Sublink Worker",
           "url": "https://sublink1.away.nyc.mn/",
           "description": "订阅转换与规则定制处理服务",
-          "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn"
+          "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn",
+          "features": [
+            "基于 Cloudflare Workers 的边缘无服务器订阅转换",
+            "支持自定义节点分组、过滤规则与分流策略",
+            "兼容 Clash、Sing-box、Surge 等多种主流格式"
+          ]
         },
         {
           "id": "site-1784792103605",
           "name": "深度研究",
           "url": "https://research.away.nyc.mn/",
           "description": "AI 深度研究分析与自动化检索工作区",
-          "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn"
+          "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn",
+          "features": [
+            "多阶段自主搜索、信源交叉验证与综合研报输出",
+            "支持复杂多主题深度发散探索与长文本综述",
+            "全流程可视化追踪 Agent 思考链与检索证据"
+          ]
         },
         {
           "id": "site-1784792128776",
           "name": "在线画图",
           "url": "https://draw.away.nyc.mn/",
           "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
-          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn"
+          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
+          "features": [
+            "手绘风格架构图、思维导图与流程拓扑自由绘制",
+            "支持端到端加密在线实时多端协同",
+            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
+          ]
         },
         {
           "id": "site-1785303472171",
           "name": "4K壁纸",
           "url": "https://wallpaper.step.qzz.io/",
           "description": "精选超清 4K 壁纸图库与视觉灵感画廊",
-          "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io"
+          "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io",
+          "features": [
+            "海量 4K/8K 超高清动漫、自然与极简风格壁纸",
+            "支持按色系、标签与分辨率多维筛选",
+            "无压缩原图极速下载与响应式瀑布流浏览"
+          ]
         },
         {
           "id": "site-1785728802288",
           "name": "模拟黑洞",
           "url": "https://blackhole.pull.eu.org/",
           "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
-          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org"
+          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
+          "features": [
+            "基于广义相对论测地线的光线追踪物理渲染",
+            "实时计算吸积盘多普勒效应与爱因斯坦环",
+            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
+          ]
         }
       ]
     }
   ],
   "title": "AI Agent 导航",
-  "search": "duckduckgo",
+  "search": "bing",
   "icp": ""
-
 }

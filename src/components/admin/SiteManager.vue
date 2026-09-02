@@ -112,11 +112,11 @@
         <form @submit.prevent="saveSite" class="site-form">
           <div class="form-row">
             <div class="form-group">
-              <label>站点名称 *:</label>
+              <label>条目名称 *:</label>
               <input
                 v-model="formData.name"
                 required
-                placeholder="请输入站点名称"
+                placeholder="请输入名称"
                 class="form-input"
               >
             </div>
@@ -132,15 +132,25 @@
             </div>
           </div>
 
-          <div class="form-group">
-            <label>站点地址 *:</label>
-            <input
-              v-model="formData.url"
-              type="url"
-              required
-              placeholder="https://example.com"
-              class="form-input"
-            >
+          <div class="form-row">
+            <div class="form-group">
+              <label>类型 (Type):</label>
+              <select v-model="formData.type" class="form-input">
+                <option value="agent">🤖 AI Agent 应用</option>
+                <option value="skill">⚡ Agent Skill 技能</option>
+                <option value="mcp">🔌 MCP Server 服务</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>访问/文档地址 *:</label>
+              <input
+                v-model="formData.url"
+                type="url"
+                required
+                placeholder="https://example.com"
+                class="form-input"
+              >
+            </div>
           </div>
 
           <div class="form-group">
@@ -354,6 +364,7 @@ const editSite = (site) => {
   showAddModal.value = false // 确保添加弹窗关闭
   formData.value = {
     name: site.name,
+    type: site.type || 'agent',
     url: site.url,
     githubRepo: site.githubRepo || site.github || '',
     description: site.description,
@@ -797,8 +808,10 @@ const saveSite = () => {
     )
 
     const updatedSite = {
+      ...(editingSite.value || {}),
       id: editingSite.value.id,
       name: formData.value.name,
+      type: formData.value.type || editingSite.value.type || 'agent',
       url: formData.value.url,
       description: formData.value.description,
       ...(features.length ? { features } : {}),
@@ -825,6 +838,7 @@ const saveSite = () => {
     const newSite = {
       id: `site-${Date.now()}`,
       name: formData.value.name,
+      type: formData.value.type || 'agent',
       url: formData.value.url,
       description: formData.value.description,
       ...(features.length ? { features } : {}),

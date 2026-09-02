@@ -51,6 +51,17 @@
             <span>{{ copied ? '已复制 ✓' : '分享 🔗' }}</span>
           </button>
 
+          <!-- 全局搜索 -->
+          <button
+            type="button"
+            class="product-detail-action-button"
+            title="全局指令搜索 (Cmd+K / Ctrl+K)"
+            @click="openCommandPalette"
+          >
+            <span>🔍 搜索</span>
+            <kbd class="detail-kbd">⌘K</kbd>
+          </button>
+
           <!-- 主题切换 -->
           <button
             type="button"
@@ -258,6 +269,10 @@ const copyCurrentUrl = async () => {
   } catch {
     copied.value = false
   }
+}
+
+const openCommandPalette = () => {
+  window.dispatchEvent(new CustomEvent('open-command-palette'))
 }
 
 const repositoryStatus = computed(() => {
@@ -468,11 +483,21 @@ watch(
   background: rgba(250, 219, 20, 0.1);
 }
 
-.product-detail-back-button:hover,
-.product-detail-action-button:hover,
-.product-detail-icon-button:hover {
-  background: var(--color-background-mute);
-  color: var(--color-heading);
+.product-detail-back-button:active,
+.product-detail-action-button:active,
+.product-detail-icon-button:active,
+.product-detail-primary-btn:active {
+  transform: scale(0.96);
+}
+
+.detail-kbd {
+  font-size: 10px;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-subtle);
+  font-family: monospace;
 }
 
 .product-detail-primary-btn {

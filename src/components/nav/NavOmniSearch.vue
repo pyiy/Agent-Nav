@@ -79,9 +79,14 @@
     <!-- 右侧工具栏 -->
     <div class="header-right">
       <!-- 同步状态指示 -->
-      <div class="catalog-badge" :class="{ 'is-pending': !catalogLastFetchedLabel }" :title="`数据更新日期：${catalogLastFetchedLabel}`">
+      <div
+        class="catalog-badge"
+        :class="{ 'is-pending': !catalogLastFetchedLabel }"
+        :title="`GitHub 数据拉取的最后更新时间：${catalogLastFetchedLabel}`"
+      >
         <span class="status-dot"></span>
-        <span class="catalog-date-text">{{ catalogLastFetchedLabel }}</span>
+        <span class="catalog-badge-label">拉取最后更新:</span>
+        <span class="catalog-date-text">{{ catalogLastFetchedLabel || '已同步' }}</span>
       </div>
 
       <!-- 主题切换按钮 -->
@@ -477,12 +482,23 @@ defineExpose({ focusSearch })
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 12px;
+  font-size: 11.5px;
   color: var(--color-text-meta);
   padding: 4px 10px;
   border-radius: 20px;
   background: var(--color-background-mute);
   border: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.catalog-badge-label {
+  color: var(--color-text-subtle);
+  font-size: 11px;
+}
+
+.catalog-date-text {
+  font-weight: 600;
+  color: var(--color-heading);
 }
 
 .status-dot {
