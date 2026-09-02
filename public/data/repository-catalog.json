@@ -6529,6 +6529,29 @@
         ]
       },
       "contentSource": "github-readme"
+    },
+    "yuanlang12/openpipal": {
+      "repository": "yuanlang12/OpenPipal",
+      "htmlUrl": "https://github.com/yuanlang12/OpenPipal",
+      "pushedAt": "2026-09-02T08:32:59.023Z",
+      "language": "TypeScript",
+      "shortDescription": "开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。",
+      "detailedDescription": "OpenPipal 是专为 macOS 打造的开源可视化 AI Agent 桌面应用。无需使用终端命令行，用户只需连接自己的 OpenAI 兼容模型端点即可开箱使用。支持为不同工作流定制专属 Agent（具备独立指令、记忆、技能与自动化任务），并具备屏幕录制感知、应用跟随与跨窗口聚焦粘贴等沉浸交互。请求由本地直连模型服务商，无中转服务器。",
+      "features": [
+        "开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用",
+        "独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务",
+        "屏幕与应用上下文感知：支持应用跟随、屏幕感知与跨应用聚焦粘贴交互",
+        "纯本地直连通信：所有请求直接发往自定义端点，零中转服务器保障数据隐私"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "platformEvidence": {
+        "macos": [
+          "提供 macOS 原生 .dmg 安装包，支持 Apple Silicon 与 Intel 架构"
+        ]
+      },
+      "contentSource": "github-readme"
     }
   }
 }

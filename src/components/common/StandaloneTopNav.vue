@@ -56,16 +56,6 @@
           <kbd class="kbd-badge">⌘K</kbd>
         </button>
 
-        <!-- 本地数据备份恢复入口 -->
-        <button
-          type="button"
-          class="backup-trigger-btn"
-          title="打开本地数据备份与恢复"
-          @click="isBackupModalOpen = true"
-        >
-          <span>📦 备份</span>
-        </button>
-
         <!-- 返回首页按钮 -->
         <router-link to="/" class="back-home-btn" title="返回首页 Agent 大厅">
           <span>← Agents 大厅</span>
@@ -96,16 +86,12 @@
         </a>
       </div>
     </div>
-
-    <!-- 数据备份弹窗 -->
-    <DataBackupModal :visible="isBackupModalOpen" @close="isBackupModalOpen = false" />
   </header>
 </template>
 
 <script setup>
-import { computed, ref } from 'vue'
+import { computed } from 'vue'
 import { useThemeStore } from '@/stores/theme.js'
-import DataBackupModal from '@/components/common/DataBackupModal.vue'
 import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
 
 defineProps({
@@ -120,7 +106,6 @@ defineProps({
 })
 
 const themeStore = useThemeStore()
-const isBackupModalOpen = ref(false)
 
 const totalSkillsCount = computed(() => {
   return skillCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)
@@ -306,29 +291,6 @@ const handleLogoError = (e) => {
 }
 
 /* 备份按钮 */
-.backup-trigger-btn {
-  display: inline-flex;
-  align-items: center;
-  padding: 5px 10px;
-  border-radius: 8px;
-  border: 1px solid var(--color-border);
-  background: var(--color-background-soft);
-  color: var(--color-text-meta);
-  font-size: 12px;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.backup-trigger-btn:hover {
-  color: var(--color-heading);
-  border-color: var(--color-heading);
-}
-
-.backup-trigger-btn:active {
-  transform: scale(0.96);
-}
-
 .back-home-btn {
   display: inline-flex;
   align-items: center;

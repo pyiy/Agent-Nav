@@ -811,6 +811,20 @@ export const mockData = {
       "order": 2,
       "sites": [
         {
+          "id": "openpipal",
+          "name": "OpenPipal",
+          "url": "https://github.com/yuanlang12/OpenPipal",
+          "description": "开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。",
+          "icon": "https://github.com/yuanlang12.png?size=128",
+          "githubRepo": "yuanlang12/OpenPipal",
+          "features": [
+            "开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用",
+            "独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务",
+            "屏幕与应用上下文感知：支持应用跟随、屏幕感知与跨应用聚焦粘贴交互",
+            "纯本地直连通信：所有请求直接发往自定义端点，零中转服务器保障数据隐私"
+          ]
+        },
+        {
           "id": "nexu",
           "name": "Nexu",
           "url": "https://nexu.io",
