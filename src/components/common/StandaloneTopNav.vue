@@ -42,7 +42,7 @@
         </router-link>
       </div>
 
-      <!-- 右侧：快捷操作 (Cmd+K 搜索 + 数据备份 + 返回首页 + 主题切换 + GitHub) -->
+      <!-- 右侧：快捷操作 (Cmd+K 搜索 + 返回首页 + 主题切换) -->
       <div class="nav-right-actions">
         <!-- Cmd + K 快捷搜索按钮 -->
         <button

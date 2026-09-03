@@ -97,16 +97,6 @@
         <span v-else>🌙</span>
       </button>
 
-      <!-- 本地数据备份恢复入口 -->
-      <button
-        type="button"
-        class="footer-link backup-link"
-        title="数据备份与恢复"
-        @click="isBackupModalOpen = true"
-      >
-        <span>📦</span>
-      </button>
-
       <!-- 管理后台入口 -->
       <router-link to="/admin" class="footer-link admin-link" title="管理后台">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -115,20 +105,15 @@
         </svg>
       </router-link>
     </div>
-
-    <!-- 数据备份弹窗 -->
-    <DataBackupModal :visible="isBackupModalOpen" @close="isBackupModalOpen = false" />
   </aside>
 </template>
 
 <script setup>
-import { computed, ref } from 'vue'
+import { computed } from 'vue'
 import { useThemeStore } from '@/stores/theme.js'
-import DataBackupModal from '@/components/common/DataBackupModal.vue'
 import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
 
 const themeStore = useThemeStore()
-const isBackupModalOpen = ref(false)
 
 const totalSkillsCount = computed(() => {
   return skillCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)

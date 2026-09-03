@@ -93,7 +93,7 @@
             :class="{ active: activeTab === 'settings' }"
             @click="activeTab = 'settings'"
           >
-            ⚙️ 系统设置 & 数据备份
+            ⚙️ 系统设置
           </button>
         </div>
 
