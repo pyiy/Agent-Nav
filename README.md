@@ -44,8 +44,8 @@
 
 1. **克隆项目**
 ```bash
-git clone https://github.com/pyiy/Nav.git
-cd Nav
+git clone https://github.com/pyiy/Agent-Nav.git
+cd Agent-Nav
 ```
 
 2. **安装依赖**

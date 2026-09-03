@@ -17,7 +17,7 @@ const CANONICAL_USER_DATA_PATH = 'src/mock/user_data/pyiy__mao_nav.js'
 function getRepoConfig() {
   return {
     owner: import.meta.env.VITE_GITHUB_OWNER || 'pyiy',
-    repo: import.meta.env.VITE_GITHUB_REPO || 'Nav',
+    repo: import.meta.env.VITE_GITHUB_REPO || 'Agent-Nav',
     branch: import.meta.env.VITE_GITHUB_BRANCH || 'master',
   }
 }
