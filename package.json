@@ -1,18 +1,18 @@
 {
-  "name": "mao_nav",
+  "name": "nav",
   "version": "2.0.0",
   "description": "🤖 AI Agent 导航 - 开源 AI Agent、Agent Skills 与 MCP Servers 精选导航大厅",
-  "private": false,
+  "private": true,
   "type": "module",
   "author": "pyiy",
   "license": "MIT",
-  "homepage": "https://github.com/pyiy/mao_nav#readme",
+  "homepage": "https://github.com/pyiy/Nav#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/pyiy/mao_nav.git"
+    "url": "git+https://github.com/pyiy/Nav.git"
   },
   "bugs": {
-    "url": "https://github.com/pyiy/mao_nav/issues"
+    "url": "https://github.com/pyiy/Nav/issues"
   },
   "keywords": [
     "ai-agent",

@@ -44,8 +44,8 @@
 
 1. **克隆项目**
 ```bash
-git clone https://github.com/pyiy/mao_nav.git
-cd mao_nav
+git clone https://github.com/pyiy/Nav.git
+cd Nav
 ```
 
 2. **安装依赖**
