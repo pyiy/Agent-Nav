@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { mockData } from '../src/mock/user_data/pyiy__mao_nav.js'
+import { mockData } from '../src/mock/user_data/pyiy_agent_nav.js'
 
 const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const outputPath = resolve(rootDirectory, 'public/data/repository-catalog.json')
@@ -23,7 +23,7 @@ const readExistingCatalog = async () => {
 
 const githubHeaders = (accept = 'application/vnd.github+json') => ({
   Accept: accept,
-  'User-Agent': 'mao-nav-catalog-sync',
+  'User-Agent': 'agent-nav-catalog-sync',
   ...(githubToken ? { Authorization: 'Bearer ' + githubToken } : {}),
   'X-GitHub-Api-Version': '2022-11-28',
 })

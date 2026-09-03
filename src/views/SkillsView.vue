@@ -541,10 +541,13 @@ watch(
   { immediate: true }
 )
 
+const SKILLS_VIEW_MODE_KEY = 'agent_nav_skills_view_mode'
+const LEGACY_SKILLS_VIEW_MODE_KEY = 'mao_nav_skills_view_mode'
+
 const setViewMode = (mode) => {
   viewMode.value = mode
   try {
-    localStorage.setItem('mao_nav_skills_view_mode', mode)
+    localStorage.setItem(SKILLS_VIEW_MODE_KEY, mode)
   } catch {
     // ignore
   }
@@ -586,7 +589,7 @@ const handleKeyDown = (e) => {
 
 onMounted(() => {
   try {
-    const saved = localStorage.getItem('mao_nav_skills_view_mode')
+    const saved = localStorage.getItem(SKILLS_VIEW_MODE_KEY) || localStorage.getItem(LEGACY_SKILLS_VIEW_MODE_KEY)
     if (saved === 'grid' || saved === 'split') {
       viewMode.value = saved
     }

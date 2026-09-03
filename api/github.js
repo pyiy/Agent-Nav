@@ -3,8 +3,9 @@ import crypto from 'crypto'
 const GITHUB_API_BASE = 'https://api.github.com'
 
 function verifyToken(token, adminPassword) {
-  const expected = crypto.createHash('sha256').update(adminPassword + ':mao-nav-auth').digest('hex')
-  return token === expected
+  const expected = crypto.createHash('sha256').update(adminPassword + ':agent-nav-auth').digest('hex')
+  const legacyExpected = crypto.createHash('sha256').update(adminPassword + ':mao-nav-auth').digest('hex')
+  return token === expected || token === legacyExpected
 }
 
 function encodePath(path) {
@@ -14,7 +15,7 @@ function encodePath(path) {
 async function githubFetch(url, options, timeoutMs = 15000) {
   const controller = new AbortController()
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs)
-  options.headers = { 'User-Agent': 'mao-nav-server', ...options.headers }
+  options.headers = { 'User-Agent': 'agent-nav-server', ...options.headers }
   try {
     const response = await fetch(url, { ...options, signal: controller.signal })
     clearTimeout(timeoutId)

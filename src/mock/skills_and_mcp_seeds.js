@@ -10,6 +10,33 @@ export const skillCategories = [
     order: 10,
     sites: [
       {
+        id: 'skill-vercel-design-md',
+        name: 'vercel-brand-design-md',
+        type: 'skill',
+        categoryTag: 'UI/设计',
+        categoryTheme: 'ui',
+        icon: '▲',
+        description: 'Vercel 官方 Coding Agent 设计规范与 Eval 闭环体系：双速阅读动线、反 AI 味设计禁令与公共样式 API 范式。',
+        ecosystem: ['Antigravity', 'Claude Code', 'Cursor', 'Codex', 'v0'],
+        triggers: ['design.md', 'vercel-brand', 'anti-ai-slop', 'agent design system', 'product-design', 'eval-loop'],
+        installCommand: 'npx skills add vercel/design-md',
+        githubRepo: 'vercel-labs/eve-design-template',
+        url: 'https://vercel.com/blog/how-our-agents-build-on-brand-pages-with-design-md',
+        keyPrinciples: [
+          '【三位一体架构】design.md（审美与判断）+ 公共 CSS API（收敛机械样式）+ 确定性 Eval 闭环（57%缺陷降幅）',
+          '【以读者任务为先】绝不套用泛化模板，提案重商业决策，报表重趋势与异常，计算器重交互控制',
+          '【双速阅读动线】Executive Path（高层1秒快速决策）与 Audit Path（完整数据与边界审计）分离',
+          '【反 AI 默认套路】严禁卡片套卡片、严禁装饰性渐变发光、严禁命令行折行、数据表数字列强制右对齐',
+          '【Token 上下文解耦】Agent 仅需引用文档化 Class 名，不将庞大 CSS 载入 LLM 上下文，节省 Token',
+        ],
+        promptSnippet: `Act as an excellent designer and design engineer following Vercel's design.md methodology:
+1. Frame the reader's job: Identify decisive answers and evidence before choosing layout.
+2. Two reading speeds: Executive path (instant takeaway) + Audit path (full data table & methodology caveats).
+3. Reject generated-design reflexes: No card-in-a-card nesting; no decorative gradients/blobs; no all-caps eyebrows; no em dashes; no fake metric boxes.
+4. CSS API & token restraint: Never invent ad-hoc font sizes or spacing. Reuse documented foundation primitives (.nav-card-shell, .cli-command-capsule, .data-table-evidence).
+5. Evidence-bearing layout: Tables span full available width; numbers right-aligned with tnum; horizontal bars share a single scale.`,
+      },
+      {
         id: 'skill-better-interface',
         name: 'better-interface',
         type: 'skill',
@@ -125,6 +152,32 @@ export const skillCategories = [
 2. Core Web Vitals & Performance: Optimize Largest Contentful Paint (LCP), Interaction to Next Paint (INP), and Cumulative Layout Shift (CLS). Use fetchpriority, native lazy loading, and modern image formats (AVIF/WebP).
 3. Modern CSS & Typography: Use modern color functions (OKLCH/color-mix), CSS nesting, light-dark() functions, and logical properties.
 4. Accessibility & Semantics: Write semantic HTML5, adhere to WCAG 2.2 AA standards, ensure proper ARIA attributes and robust keyboard focus management.`,
+      },
+      {
+        id: 'skill-lieflat-charts',
+        name: 'lieflat-charts',
+        type: 'skill',
+        categoryTag: '图表/可视化',
+        categoryTheme: 'ui',
+        icon: '📊',
+        description: '面向 AI Agent 的数据可视化 Skill，将数据快速转化为精致、可交互的 HTML 图表与整页报告。',
+        ecosystem: ['Moxt', 'Claude Code', 'Codex', 'Antigravity', 'Cursor'],
+        triggers: ['lieflat-charts', 'charts', 'data-visualization', 'lupi-editorial', 'lupi-basics', 'glance-charts', 'html-charts', 'report-templates'],
+        installCommand: 'npx skills add https://github.com/larashero3-dotcom/lieflat-charts --skill lieflat-charts',
+        githubRepo: 'larashero3-dotcom/lieflat-charts',
+        url: 'https://github.com/larashero3-dotcom/lieflat-charts',
+        keyPrinciples: [
+          '【双阅读速度架构】Lupi Editorial（微距展开真实记录/手写SVG）与 Glance（粗粝高反差/首眼看懂排序变化）',
+          '【Mono 纸质视觉美学】炭黑与纸灰两极明度层级，真实数据作为视觉原子，杜绝纯装饰性噪声伪造密度',
+          '【全套开箱即用模板】49+ 图型数据契约索引、12 套整页中英文报告模板与 3 套彩色预设',
+          '【多 Agent 原生适配】围绕 Moxt 打磨，支持 Claude Code、Codex、Antigravity，单文件交互式 HTML 直出',
+        ],
+        promptSnippet: `Follow lieflat-charts methodology for agent data visualization:
+1. Determine data contract first: select from Lupi Editorial (detailed audit path, SVG), Lupi Basics, Glance (executive quick read), or Interactive (ECharts).
+2. Two reading speeds: Lupi spreads raw records for contemplation; Glance highlights ranks and shifts at a glance.
+3. Mono aesthetic: Rely on paper gray and charcoal black contrast, hairline rules, ledger guides, and side annotations.
+4. Real data units as visual atoms: Never invent fake decorative dots or gradient blobs.
+5. Deliver as self-contained interactive HTML charts or full-page report templates.`,
       },
     ],
   },

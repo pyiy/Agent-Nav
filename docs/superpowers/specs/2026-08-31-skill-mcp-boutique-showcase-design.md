@@ -1,4 +1,4 @@
-# 架构设计规范：Mao Nav 「精选 Skills 与 MCP 沉浸式独立展馆」重构
+# 架构设计规范：Agent Nav 「精选 Skills 与 MCP 沉浸式独立展馆」重构
 
 本文档定义「AI Agent 导航（Agent Nav）」将 Agent 首页与精选 Skills / MCP 板块解耦重构的技术规范与交互设计。
 
@@ -19,35 +19,33 @@
 
 ```plantuml
 @startuml
+!theme plain
+skinparam backgroundColor #ffffff
+skinparam roundcorner 8
+skinparam shadowing false
+skinparam defaultFontName "system-ui, -apple-system, sans-serif"
+
+!define ARCHIMATE
 !include <archimate/Archimate>
 
-title Mao Nav - Agent 门户与沉浸式展馆架构 (ArchiMate)
+title Agent Nav - Agent 门户与沉浸式展馆架构 (ArchiMate)
 
-rectangle "用户交互层 (UI & Presentation Layer)" {
-  Business_Interface(nav_home, "首页主门户 (AI Agents Hub)")
-  Business_Interface(skill_drawer, "⚡ 精选 Skills 沉浸式工作台展馆")
-  Business_Interface(mcp_drawer, "🔌 精选 MCP 沉浸式协议展馆")
-  Business_Interface(admin_panel, "⚙️ 后台管理控制台")
+Business_Process(user_intent, "用户检索意图\n(找Agent / 找Skill / 找MCP)")
+
+Grouping(core_platform, "Agent-Nav 核心平台") {
+  Application_Component(nav_home, "导航首页\n(NavHomeView.vue)")
+  Application_Component(skills_showcase, "Skills 独立展馆\n(SkillsShowcaseModal.vue)")
+  Application_Component(mcp_showcase, "MCP Servers 独立展馆\n(McpShowcaseModal.vue)")
+  Application_Component(admin_mgr, "管理控制台\n(AdminView.vue)")
 }
 
-rectangle "组件服务层 (Component & State Services)" {
-  Application_Component(omni_search, "OmniSearch 聚合搜索")
-  Application_Component(sidebar, "NavSidebar 分级侧边栏")
-  Application_Component(agent_cards, "SiteCard 智能体卡片")
-  Application_Component(skill_workbench, "SkillsShowcaseModal 分栏工作台")
-  Application_Component(mcp_workbench, "McpShowcaseModal JSON生成器")
-  Application_Component(theme_store, "ThemeStore 双模主题引擎")
-  Application_Component(pin_store, "usePinnedFavorites 本地持久化")
-}
-
-rectangle "数据底座层 (Data & Catalog Layer)" {
-  Application_DataObject(agent_data, "pyiy__mao_nav.js (120+ Agents)")
+Grouping(data_layer, "数据基座层 (SSOT)") {
+  Application_DataObject(agent_data, "pyiy_agent_nav.js (120+ Agents)")
   Application_DataObject(skills_seeds, "skills_and_mcp_seeds.js (25+ 精选 Skills)")
   Application_DataObject(mcp_seeds, "skills_and_mcp_seeds.js (15+ 主流 MCP)")
   Application_DataObject(github_catalog, "repository-catalog.json (离线元数据)")
 }
 
-Rel_Composition(nav_home, sidebar, "包含")
 Rel_Composition(nav_home, omni_search, "包含")
 Rel_Composition(nav_home, agent_cards, "渲染")
 Rel_Trigger(sidebar, skill_drawer, "点击呼出")

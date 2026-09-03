@@ -1,13 +1,14 @@
 import { ref, watch } from 'vue'
 
-const PINNED_STORAGE_KEY = 'mao_nav_pinned_favorites_v1'
+const PINNED_STORAGE_KEY = 'agent_nav_pinned_favorites_v1'
+const LEGACY_STORAGE_KEY = 'mao_nav_pinned_favorites_v1'
 
 // Global state for pinned item keys e.g. "category-id:site-id"
 const pinnedKeys = ref([])
 
-// Initialize from localStorage
+// Initialize from localStorage (with legacy key fallback)
 try {
-  const saved = localStorage.getItem(PINNED_STORAGE_KEY)
+  const saved = localStorage.getItem(PINNED_STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY)
   if (saved) {
     pinnedKeys.value = JSON.parse(saved)
   }

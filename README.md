@@ -12,8 +12,8 @@
 ## 🌐 在线体验
 
 * **生产主站**：[https://away.nyc.mn](https://away.nyc.mn)
-* **镜像备用**：[https://agent.hiing.net](https://agent.hiing.net)
-* **Cloudflare Pages**：[https://mao-nav-31y.pages.dev](https://mao-nav-31y.pages.dev)
+* **专属访问**：[https://agent.hiing.net](https://agent.hiing.net)
+* **Cloudflare Pages**：[https://agent.hiing.net](https://agent.hiing.net)
 
 ---
 
@@ -74,7 +74,7 @@ npm run build
 ## 📁 项目架构
 
 ```
-mao_nav/
+Agent-Nav/
 ├── src/
 │   ├── apis/                 # API 与数据加载层 (useNavigation, useRepositoryCatalog 等)
 │   ├── assets/               # 静态图标与全局样式

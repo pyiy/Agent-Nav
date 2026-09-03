@@ -17,7 +17,7 @@ export default async function handler(req, res) {
     const response = await fetch(`https://api.github.com/repos/${repository}`, {
       headers: {
         Accept: 'application/vnd.github+json',
-        'User-Agent': 'mao-nav-server',
+        'User-Agent': 'agent-nav-server',
         ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}),
       },
     })

@@ -25,7 +25,7 @@ export async function onRequestGet({ request, env }) {
     const response = await fetch(`https://api.github.com/repos/${repository}`, {
       headers: {
         Accept: 'application/vnd.github+json',
-        'User-Agent': 'mao-nav-server',
+        'User-Agent': 'agent-nav-server',
         ...(env.GITHUB_TOKEN ? { Authorization: `Bearer ${env.GITHUB_TOKEN}` } : {}),
       },
     })

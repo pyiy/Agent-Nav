@@ -1,7 +1,7 @@
 import crypto from 'crypto'
 
 async function generateToken(password) {
-  return crypto.createHash('sha256').update(password + ':mao-nav-auth').digest('hex')
+  return crypto.createHash('sha256').update(password + ':agent-nav-auth').digest('hex')
 }
 
 export default async function handler(req, res) {

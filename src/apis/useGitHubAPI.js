@@ -12,7 +12,7 @@ export function clearAuthToken() {
 }
 
 // Repo config from frontend env vars (not sensitive)
-const CANONICAL_USER_DATA_PATH = 'src/mock/user_data/pyiy__mao_nav.js'
+const CANONICAL_USER_DATA_PATH = 'src/mock/user_data/pyiy_agent_nav.js'
 
 function getRepoConfig() {
   return {
@@ -103,7 +103,7 @@ export function useGitHubAPI() {
     return {
       ...data,
       _fileSha: file.sha,
-      _dataSource: 'pyiy__mao_nav',
+      _dataSource: 'pyiy_agent_nav',
     }
   }
 

@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-09-02T19:48:58.078Z",
-  "repositoryCount": 128,
-  "successfulCount": 128,
+  "repositoryCount": 135,
+  "successfulCount": 135,
   "failedRepositories": [],
   "repositories": {
     "15673312611/AI_NovelCraft-": {
@@ -1810,6 +1810,69 @@
       "sourcePushedAt": "2026-09-02T13:28:59Z",
       "contentSource": "github-readme"
     },
+    "EthanYoQ/Invoice-Downloader": {
+      "repository": "EthanYoQ/Invoice-Downloader",
+      "htmlUrl": "https://github.com/EthanYoQ/Invoice-Downloader",
+      "homepage": "https://github.com/EthanYoQ/Invoice-Downloader/releases/latest",
+      "pushedAt": "2026-08-29T11:00:38Z",
+      "fetchedAt": "2026-09-03T08:27:31.789Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "deepseek-harness",
+        "desktop-app",
+        "document-processing",
+        "dsh-plugin",
+        "e-invoice",
+        "email",
+        "expense-management",
+        "fapiao",
+        "imap",
+        "invoice",
+        "invoice-automation",
+        "invoice-management",
+        "macos",
+        "ocr",
+        "ofd",
+        "python",
+        "reimbursement",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v2026.07.29.1",
+        "name": "v2026.07.29.1",
+        "publishedAt": "2026-07-29T16:36:51Z",
+        "htmlUrl": "https://github.com/EthanYoQ/Invoice-Downloader/releases/tag/v2026.07.29.1"
+      },
+      "shortDescription": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
+      "detailedDescription": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接；集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档；自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件；提供桌面应用体验。项目主要使用 Python 开发，以上内容会随每日仓库同步持续更新。",
+      "features": [
+        "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
+        "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
+        "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：InvoiceFlowAI-windows-x64-setup.exe",
+          "Release：InvoiceFlowAI-windows-x64-portable.zip"
+        ],
+        "macos": [
+          "Release：InvoiceFlowAI-macos-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-29T11:00:38Z",
+      "contentSource": "github-readme"
+    },
     "euanguo/dsh-studio": {
       "repository": "euanguo/dsh-studio",
       "htmlUrl": "https://github.com/euanguo/dsh-studio",
@@ -2761,6 +2824,68 @@
       "sourcePushedAt": "2026-09-02T02:30:34Z",
       "contentSource": "github-readme"
     },
+    "khoj-ai/khoj": {
+      "repository": "khoj-ai/khoj",
+      "htmlUrl": "https://github.com/khoj-ai/khoj",
+      "homepage": "https://khoj.dev",
+      "pushedAt": "2026-08-02T01:55:40Z",
+      "fetchedAt": "2026-09-03T08:27:31.788Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "assistant",
+        "chat",
+        "chatgpt",
+        "emacs",
+        "image-generation",
+        "llama3",
+        "llamacpp",
+        "llm",
+        "obsidian",
+        "obsidian-md",
+        "offline-llm",
+        "productivity",
+        "rag",
+        "research",
+        "self-hosted",
+        "semantic-search",
+        "stt",
+        "whatsapp-ai"
+      ],
+      "latestRelease": {
+        "tagName": "2.0.0-beta.28",
+        "name": "2.0.0-beta.28",
+        "publishedAt": "2026-03-26T03:36:04Z",
+        "htmlUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28"
+      },
+      "shortDescription": "开源可自托管的 AI 第二大脑与个人智能体，支持文档知识库、深度搜索、自定义 Agent 与多模型接入。",
+      "detailedDescription": "开源可自托管的 AI 第二大脑与个人智能体，支持文档知识库、深度搜索、自定义 Agent 与多模型接入。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：连接个人文档（Markdown、PDF、Notion、Obsidian）构建专属私有知识库；支持本地与云端多种 LLM（GPT、Claude、Gemini、Llama、Qwen、Mistral 等）；创建自定义 Agent 与自动化定时研究工作流，具备完整隐私保护与自托管能力；支持自托管部署与私有化运行；具备知识库、长期记忆或研究能力。项目主要使用 Python 开发，以上内容会随每日仓库同步持续更新。",
+      "features": [
+        "连接个人文档（Markdown、PDF、Notion、Obsidian）构建专属私有知识库",
+        "支持本地与云端多种 LLM（GPT、Claude、Gemini、Llama、Qwen、Mistral 等）",
+        "创建自定义 Agent 与自动化定时研究工作流，具备完整隐私保护与自托管能力",
+        "支持自托管部署与私有化运行",
+        "具备知识库、长期记忆或研究能力"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：提供 Web 界面以及云端 / 自托管访问体验"
+        ]
+      },
+      "sourcePushedAt": "2026-08-02T01:55:40Z",
+      "contentSource": "github-readme"
+    },
     "knockoutez/wigolo": {
       "repository": "KnockOutEZ/wigolo",
       "htmlUrl": "https://github.com/KnockOutEZ/wigolo",
@@ -3176,6 +3301,61 @@
         "web": []
       },
       "sourcePushedAt": "2026-09-02T14:39:34Z",
+      "contentSource": "github-readme"
+    },
+    "linyqh/NarratoAI": {
+      "repository": "linyqh/NarratoAI",
+      "htmlUrl": "https://github.com/linyqh/NarratoAI",
+      "homepage": "https://www.narratoai.cn",
+      "pushedAt": "2026-08-29T17:03:24Z",
+      "fetchedAt": "2026-09-03T08:41:39.886Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "aiagent",
+        "aiops",
+        "gemini-api",
+        "llm",
+        "moviepy",
+        "python"
+      ],
+      "latestRelease": {
+        "tagName": "v0.8.7",
+        "name": "v0.8.7",
+        "publishedAt": "2026-07-17T20:27:14Z",
+        "htmlUrl": "https://github.com/linyqh/NarratoAI/releases/tag/v0.8.7"
+      },
+      "shortDescription": "基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。",
+      "detailedDescription": "基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案；集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐；支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI；提供桌面应用体验；提供可从浏览器访问的 Web 界面；支持多模型接入与自定义模型路由。项目主要使用 Python 开发，以上内容会随每日仓库同步持续更新。",
+      "features": [
+        "结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案",
+        "集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐",
+        "支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI",
+        "提供桌面应用体验",
+        "提供可从浏览器访问的 Web 界面",
+        "支持多模型接入与自定义模型路由"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：提供 Windows x64 整合包开箱即用"
+        ],
+        "macos": [
+          "README：提供 macOS Apple Silicon arm64 整合包与 MLX 语音引擎"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：启动 Streamlit WebUI (http://127.0.0.1:8501)"
+        ]
+      },
+      "sourcePushedAt": "2026-08-29T17:03:24Z",
       "contentSource": "github-readme"
     },
     "LodyAI/Lody": {
@@ -4342,6 +4522,59 @@
       "sourcePushedAt": "2026-09-01T15:22:40Z",
       "contentSource": "github-readme"
     },
+    "opopile/beichen-pi-desktop": {
+      "repository": "opopile/beichen-pi-desktop",
+      "htmlUrl": "https://github.com/opopile/beichen-pi-desktop",
+      "homepage": "",
+      "pushedAt": "2026-08-30T09:53:06Z",
+      "fetchedAt": "2026-09-03T08:51:04.866Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "context-management",
+        "electron",
+        "lm-studio",
+        "local-ai",
+        "local-models",
+        "ollama",
+        "pi-agent",
+        "vllm",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v1.8.1",
+        "name": "v1.8.1",
+        "publishedAt": "2026-08-30T09:32:17Z",
+        "htmlUrl": "https://github.com/opopile/beichen-pi-desktop/releases/tag/v1.8.1"
+      },
+      "shortDescription": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。",
+      "detailedDescription": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：本地优先极简架构，支持 Ollama、LM Studio、vLLM 与云端模型；精细化上下文治理，提供 Quantum Collapse 与 Ghost Payload 控制；提供 Chat / Agent 双操作模式与实时 Token 仪表；提供桌面应用体验；采用本地优先设计并保留用户数据控制权。项目主要使用 TypeScript 与 Electron 开发，以上内容会随每日仓库同步持续更新。",
+      "features": [
+        "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
+        "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
+        "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版",
+        "提供桌面应用体验",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Beichen-Pi-Setup-1.8.1-x64.exe",
+          "Release：Beichen-Pi-Portable-1.8.1-x64.exe"
+        ],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-08-30T09:53:06Z",
+      "contentSource": "github-readme"
+    },
     "Peter-So/Agentic-Writing-Workbench": {
       "repository": "Peter-So/Agentic-Writing-Workbench",
       "htmlUrl": "https://github.com/Peter-So/Agentic-Writing-Workbench",
@@ -4860,6 +5093,55 @@
         ]
       },
       "sourcePushedAt": "2026-09-02T16:30:38Z",
+      "contentSource": "github-readme"
+    },
+    "S1N6H/pentest-harness": {
+      "repository": "S1N6H/pentest-harness",
+      "htmlUrl": "https://github.com/S1N6H/pentest-harness",
+      "homepage": "https://github.com/S1N6H/pentest-harness",
+      "pushedAt": "2026-09-02T20:06:34Z",
+      "fetchedAt": "2026-09-03T08:58:53.886Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "anthropic-api",
+        "bug-bounty",
+        "dsh",
+        "infosec",
+        "llm",
+        "offensive-security",
+        "open-source",
+        "openai-api",
+        "pentesting",
+        "red-team",
+        "security-tools"
+      ],
+      "latestRelease": null,
+      "shortDescription": "专为渗透测试、漏洞赏金、安全靶场与 CTF 打造的开源自托管 AI Agent Harness（基于 DSH）。",
+      "detailedDescription": "专为渗透测试、漏洞赏金、安全靶场与 CTF 打造的开源自托管 AI Agent Harness（基于 DSH）。根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：专业安全攻防标准，提供 Pentest 专属模式与完整 Agent 工具集（Shell、文件系统、网络研究、工作流控制）；基于 DSH 架构与插件化设计，会话本地持久化存储（JSONL/SQLite），Token 自动压缩，模型密钥本地安全存储；多模型一键自发现，支持 OpenAI、Anthropic、DeepSeek、Gemini 及任意 OpenAI 兼容端点，提供专注暗黑 Web UI；提供可从浏览器访问的 Web 界面；采用本地优先设计并保留用户数据控制权。项目主要使用 TypeScript 开发，以上内容会随每日仓库同步持续更新。",
+      "features": [
+        "专业安全攻防标准：提供 Pentest 专属模式与完整 Agent 工具集（Shell、文件系统、网络研究、工作流控制）",
+        "基于 DSH 架构与插件化设计：会话本地持久化存储（JSONL/SQLite），Token 自动压缩，模型密钥本地安全存储",
+        "多模型一键自发现：支持 OpenAI、Anthropic、DeepSeek、Gemini 及任意 OpenAI 兼容端点，提供专注暗黑 Web UI",
+        "提供可从浏览器访问的 Web 界面",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：pnpm dsh web 启动 Web UI (http://127.0.0.1:2323)"
+        ]
+      },
+      "sourcePushedAt": "2026-09-02T20:06:34Z",
       "contentSource": "github-readme"
     },
     "ShenSeanChen/waku-agent": {

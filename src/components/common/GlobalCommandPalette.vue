@@ -105,7 +105,7 @@
 import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { useThemeStore } from '@/stores/theme.js'
-import { mockData } from '@/mock/user_data/pyiy__mao_nav.js'
+import { mockData } from '@/mock/user_data/pyiy_agent_nav.js'
 import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
 
 const router = useRouter()

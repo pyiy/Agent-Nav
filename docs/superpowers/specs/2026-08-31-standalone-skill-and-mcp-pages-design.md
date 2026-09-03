@@ -1,4 +1,4 @@
-# 架构设计规范：Mao Nav 「精选 Skills 与 MCP 独立页面」重构设计
+# 架构设计规范：Agent Nav 「精选 Skills 与 MCP 独立页面」重构设计
 
 本文档定义将「精选 Agent Skills」与「精选 MCP Servers」作为独立路由页面（`/skills` 与 `/mcp`）的技术架构、路由配置、左右分栏工作台与跨页面顶栏设计规范。
 
@@ -23,7 +23,7 @@
 @startuml
 !include <archimate/Archimate>
 
-title Mao Nav - 独立路由页面与全宽工作台架构 (ArchiMate)
+title Agent Nav - 独立路由页面与全宽工作台架构 (ArchiMate)
 
 rectangle "路由与视图层 (Routing & Views Layer)" {
   Business_Interface(nav_home, "首页 / (NavHomeView.vue)")
@@ -45,7 +45,7 @@ rectangle "组件与导航服务层 (Component & Navigation Layer)" {
 }
 
 rectangle "数据底座层 (Data Layer)" {
-  Application_DataObject(agent_data, "pyiy__mao_nav.js (120+ Agents)")
+  Application_DataObject(agent_data, "pyiy_agent_nav.js (120+ Agents)")
   Application_DataObject(seeds_data, "skills_and_mcp_seeds.js (25+ Skills & 15+ MCPs)")
 }
 
@@ -85,7 +85,7 @@ Rel_Access(mcp_split, seeds_data, "读取")
 
 ### 3.2 独立页面专属全宽顶栏
 * 包含：
-  - 左侧：Logo 图标 + `Mao Nav` 品牌 + 当前专区副标题；
+  - 左侧：Logo 图标 + `Agent Nav` 品牌 + 当前专区副标题；
   - 中间：三大板块路由切换分段控制器（`🤖 AI Agents` | `⚡ Agent Skills` | `🔌 MCP Servers`）；
   - 右侧：`← 返回首页 Agents` 按钮 + 主题切换按钮（☀️/🌙）+ GitHub 外链。
 

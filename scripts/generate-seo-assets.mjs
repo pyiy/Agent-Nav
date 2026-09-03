@@ -3,7 +3,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { mockData } from '../src/mock/user_data/pyiy__mao_nav.js'
+import { mockData } from '../src/mock/user_data/pyiy_agent_nav.js'
 
 const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const distDirectory = resolve(rootDirectory, 'dist')

@@ -93,6 +93,19 @@ export const mockData = {
       "order": 1,
       "sites": [
         {
+          "id": "khoj",
+          "name": "Khoj",
+          "url": "https://khoj.dev",
+          "description": "开源可自托管的 AI 第二大脑与个人智能体，支持文档知识库、深度搜索、自定义 Agent 与多模型接入。",
+          "icon": "https://github.com/khoj-ai.png?size=128",
+          "githubRepo": "khoj-ai/khoj",
+          "features": [
+            "连接个人文档（Markdown、PDF、Notion、Obsidian）构建专属私有知识库",
+            "支持本地与云端多种 LLM（GPT、Claude、Gemini、Llama、Qwen、Mistral 等）",
+            "创建自定义 Agent 与自动化定时研究工作流，具备完整隐私保护与自托管能力"
+          ]
+        },
+        {
           "id": "rovai-ai",
           "name": "Rovai AI",
           "url": "https://github.com/murray17/rovai-ai",
@@ -811,6 +824,19 @@ export const mockData = {
       "order": 2,
       "sites": [
         {
+          "id": "beichen-pi-desktop",
+          "name": "北辰 Pi 桌面端",
+          "url": "https://github.com/opopile/beichen-pi-desktop",
+          "description": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。",
+          "icon": "https://github.com/opopile.png?size=128",
+          "githubRepo": "opopile/beichen-pi-desktop",
+          "features": [
+            "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
+            "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
+            "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版"
+          ]
+        },
+        {
           "id": "openpipal",
           "name": "OpenPipal",
           "url": "https://github.com/yuanlang12/OpenPipal",
@@ -1001,6 +1027,32 @@ export const mockData = {
       "name": "垂直类Agent",
       "order": 3,
       "sites": [
+        {
+          "id": "narratoai",
+          "name": "NarratoAI",
+          "url": "https://www.narratoai.cn",
+          "description": "基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。",
+          "icon": "https://github.com/linyqh.png?size=128",
+          "githubRepo": "linyqh/NarratoAI",
+          "features": [
+            "结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案",
+            "集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐",
+            "支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI"
+          ]
+        },
+        {
+          "id": "invoice-downloader",
+          "name": "Invoice-Downloader",
+          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
+          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
+          "icon": "https://github.com/EthanYoQ.png?size=128",
+          "githubRepo": "EthanYoQ/Invoice-Downloader",
+          "features": [
+            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
+            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
+            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
+          ]
+        },
         {
           "id": "datafoundry",
           "name": "DataFoundry",
@@ -1571,9 +1623,22 @@ export const mockData = {
     {
       "id": "dsh-agents",
       "icon": ">_",
-      "name": "DSH类Agent",
+      "name": "DSH/Harness",
       "order": 5,
       "sites": [
+        {
+          "id": "pentest-harness",
+          "name": "Pentest Harness",
+          "url": "https://github.com/S1N6H/pentest-harness",
+          "description": "专为渗透测试、漏洞赏金、安全靶场与 CTF 打造的开源自托管 AI Agent Harness（基于 DSH）。",
+          "icon": "https://github.com/S1N6H.png?size=128",
+          "githubRepo": "S1N6H/pentest-harness",
+          "features": [
+            "专业安全攻防标准：提供 Pentest 专属模式与完整 Agent 工具集（Shell、文件系统、网络研究、工作流控制）",
+            "基于 DSH 架构与插件化设计：会话本地持久化存储（JSONL/SQLite），Token 自动压缩，模型密钥本地安全存储",
+            "多模型一键自发现：支持 OpenAI、Anthropic、DeepSeek、Gemini 及任意 OpenAI 兼容端点，提供专注暗黑 Web UI"
+          ]
+        },
         {
           "id": "dscode",
           "name": "DSCode",

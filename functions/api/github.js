@@ -13,11 +13,15 @@ export async function onRequestOptions() {
 
 async function verifyToken(token, adminPassword) {
   const encoder = new TextEncoder()
-  const data = encoder.encode(adminPassword + ':mao-nav-auth')
+  const data = encoder.encode(adminPassword + ':agent-nav-auth')
   const hashBuffer = await crypto.subtle.digest('SHA-256', data)
-  const hashArray = Array.from(new Uint8Array(hashBuffer))
-  const expected = hashArray.map((b) => b.toString(16).padStart(2, '0')).join('')
-  return token === expected
+  const expected = Array.from(new Uint8Array(hashBuffer)).map((b) => b.toString(16).padStart(2, '0')).join('')
+
+  const legacyData = encoder.encode(adminPassword + ':mao-nav-auth')
+  const legacyHashBuffer = await crypto.subtle.digest('SHA-256', legacyData)
+  const legacyExpected = Array.from(new Uint8Array(legacyHashBuffer)).map((b) => b.toString(16).padStart(2, '0')).join('')
+
+  return token === expected || token === legacyExpected
 }
 
 function encodePath(path) {
@@ -31,7 +35,7 @@ async function githubFetch(url, options, timeoutMs = 15000) {
   const controller = new AbortController()
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs)
   // GitHub API 要求必须带 User-Agent 头，否则返回 403
-  options.headers = { 'User-Agent': 'mao-nav-server', ...options.headers }
+  options.headers = { 'User-Agent': 'agent-nav-server', ...options.headers }
   try {
     const response = await fetch(url, { ...options, signal: controller.signal })
     clearTimeout(timeoutId)

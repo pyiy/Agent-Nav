@@ -11,7 +11,7 @@ export async function onRequestOptions() {
 
 async function generateToken(password) {
   const encoder = new TextEncoder()
-  const data = encoder.encode(password + ':mao-nav-auth')
+  const data = encoder.encode(password + ':agent-nav-auth')
   const hashBuffer = await crypto.subtle.digest('SHA-256', data)
   const hashArray = Array.from(new Uint8Array(hashBuffer))
   return hashArray.map((b) => b.toString(16).padStart(2, '0')).join('')

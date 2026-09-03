@@ -699,7 +699,10 @@ const tryFallbackServices = async (domain) => {
   // 支持多个favicon服务轮询尝试
   const iconServiceUrls = [
     `https://www.faviconextractor.com/favicon/${domain}`,
-    `https://icon.maodeyu.fun/favicon/${domain}`
+    `https://unavatar.io/${domain}`,
+    `https://icon.horse/icon/${domain}`,
+    `https://icons.duckduckgo.com/ip3/${domain}.ico`,
+    `https://www.google.com/s2/favicons?domain=${domain}&sz=128`
   ]
 
   for (const iconServiceUrl of iconServiceUrls) {

@@ -102,3 +102,125 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+/* ==========================================================================
+   Design Primitives API (参考 design.md 公共规范)
+   ========================================================================== */
+
+/* 标准卡片外壳 */
+.nav-card-shell {
+  position: relative;
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.2s ease;
+}
+
+.nav-card-shell:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-border-hover);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+}
+
+.dark .nav-card-shell:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+/* 终端 CLI 命令行胶囊 */
+.cli-command-capsule {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  background: var(--color-background-mute);
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.4;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+.cli-command-capsule code {
+  color: var(--color-text-body);
+  font-family: inherit;
+}
+
+/* 标准标签胶囊 */
+.tag-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  line-height: 1.2;
+  padding: 3px 8px;
+  border-radius: 9999px;
+  background: var(--color-background-mute);
+  color: var(--color-text-meta);
+  border: 1px solid var(--color-border);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.tag-pill.accent {
+  background: rgba(30, 102, 209, 0.08);
+  border-color: rgba(30, 102, 209, 0.25);
+  color: var(--color-accent);
+}
+
+.dark .tag-pill.accent {
+  background: rgba(140, 185, 254, 0.12);
+  border-color: rgba(140, 185, 254, 0.3);
+  color: var(--color-accent);
+}
+
+/* 数据与技术参数审计表 */
+.data-table-evidence {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--color-text-body);
+}
+
+.data-table-evidence th {
+  text-align: left;
+  padding: 10px 12px;
+  font-weight: 600;
+  color: var(--color-heading);
+  background: var(--color-background-soft);
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.data-table-evidence td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: baseline;
+}
+
+.data-table-evidence th.numeric,
+.data-table-evidence td.numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.data-table-evidence tr:hover td {
+  background: var(--color-background-soft);
+}
+
+/* 视图模式分段切换器 */
+.view-mode-toggle {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  border-radius: 8px;
+  background: var(--color-background-mute);
+  border: 1px solid var(--color-border);
+  gap: 2px;
+}
