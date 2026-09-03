@@ -179,6 +179,32 @@ export const skillCategories = [
 4. Real data units as visual atoms: Never invent fake decorative dots or gradient blobs.
 5. Deliver as self-contained interactive HTML charts or full-page report templates.`,
       },
+      {
+        id: 'skill-diagram-design',
+        name: 'diagram-design',
+        type: 'skill',
+        categoryTag: '图表/架构可视化',
+        categoryTheme: 'ui',
+        icon: '📐',
+        description: '38+ 款专为 Claude Code、Codex 与 Pi 打磨的高级图表设计 Skill，输出纯净自包含 HTML + SVG，零阴影无 Mermaid 塑料感。',
+        ecosystem: ['Claude Code', 'Codex', 'Pi', 'Kiro', 'Antigravity', 'Cursor'],
+        triggers: ['diagram-design', 'flowchart', 'architecture-diagram', 'sequence-diagram', 'editorial-diagram', 'drawio', 'mermaid-redesign', 'svg-diagram'],
+        installCommand: 'npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design',
+        githubRepo: 'cathrynlavery/diagram-design',
+        url: 'https://github.com/cathrynlavery/diagram-design',
+        keyPrinciples: [
+          '【38+ 款出版级图表】涵盖流程图、系统架构图、时序图、2x2 四象限矩阵、思维导图等 38 种类型，自包含单文件 HTML + SVG 直出',
+          '【反 AI 廉价感设计系统】所有坐标、尺寸与间隙严格基于 4px 栅格倍数，极细 1px 发丝边框、杜绝厚重阴影与渐变污渍，单强调色聚焦',
+          '【双重无障碍与多变体】遵循 Accessible SVG 规范，内置完整 <title> 与语义化 <desc>，支持暗黑模式与可折叠手绘/终端变体',
+          '【智能重绘而非死板转换】内置 draw.io 与 Mermaid 结构化提取器，自动提炼拓扑关系并按出版级美学高质量重绘',
+        ],
+        promptSnippet: `Diagram Design methodology (by Cathryn Lavery, github: cathrynlavery/diagram-design):
+1. Editorial Diagram System: Pick from 38+ visual diagram types (flowchart, architecture, sequence, quadrant, quadrant-consultant, tree, state, network).
+2. Anti-AI-Slop Taste Gate: Every coordinate, width, height, and gap MUST be divisible by 4. Exactly 1 accent color, 1-2 focal elements per diagram. 1px hairline borders, max border-radius 10px, zero shadows.
+3. Typography: Instrument Serif for title + italic editorial callouts, Geist sans for human-readable node names, Geist Mono only for technical sublabels (ports, paths, URLs).
+4. Accessible SVG: Output single self-contained HTML file. Include role="img", aria-labelledby, prefixed <slug>-title and semantic <slug>-desc describing content for screen readers.
+5. Draw.io / Mermaid Import: Extract topology and relationships, then redraw with editorial elegance—never convert naively.`,
+      },
     ],
   },
   {
