@@ -199,6 +199,8 @@ await writePage('/', renderPage({
   body: buildHomeBody(),
 }))
 sitemapEntries.push({ loc: siteUrl + '/', lastmod: isoDate(catalog.generatedAt), priority: '1.0' })
+sitemapEntries.push({ loc: siteUrl + '/skills', lastmod: isoDate(catalog.generatedAt), priority: '0.9' })
+sitemapEntries.push({ loc: siteUrl + '/mcp', lastmod: isoDate(catalog.generatedAt), priority: '0.9' })
 
 // 产品页
 for (const { category, site } of allSites) {
@@ -242,6 +244,32 @@ const sitemapXml = [
 ].join('\n')
 
 await writeFile(resolve(distDirectory, 'sitemap.xml'), sitemapXml)
+
+// 独立专区页：Skills 与 MCP
+const showcaseRoutes = [
+  {
+    path: '/skills',
+    title: `Agent Skills 专区 | 规范标准与 Prompt 指令 - ${siteTitle}`,
+    description: '精选开源 Agent Skills，提供 Bento 画廊网格、沉浸式 SOP 研读工作台与一键安装指令。',
+  },
+  {
+    path: '/mcp',
+    title: `MCP Servers 专区 | Model Context Protocol 工具集 - ${siteTitle}`,
+    description: '精选 Model Context Protocol (MCP) Servers，提供一键生成 Claude/Cursor/Windsurf/Cline 配置。',
+  },
+]
+
+for (const { path, title, description } of showcaseRoutes) {
+  await writePage(path, renderPage({
+    head: buildHead({
+      title,
+      description,
+      canonicalPath: path,
+      noindex: false,
+    }),
+    body: '',
+  }))
+}
 
 // 后台与调试页必须拿到空壳：它们是纯客户端应用，
 // 若回退到预渲染后的首页，用户在 JS 执行前会看到目录页而不是登录界面。
