@@ -130,9 +130,9 @@ export const skillCategories = [
   },
   {
     id: 'skills-search-research',
-    icon: '🔍',
-    name: '深度搜索与研究',
-    tag: 'Search & Research',
+    icon: '🔬',
+    name: '深度搜索与科研',
+    tag: 'Search & Science',
     themeColor: '#0ea5e9',
     section: 'skill',
     order: 11,
@@ -163,6 +163,31 @@ export const skillCategories = [
 2. Research: Multi-step recursive research with contradiction synthesis and structured markdown report generation.
 3. Gateway: Routes through Rust/Axum proxy with multi-key pool rotation, quota enforcement, and audit logs.
 4. Crawl & Extract: Bounded site scraping and clean markdown content extraction without noise.`,
+      },
+      {
+        id: 'skill-scientific-agent',
+        name: 'scientific-agent-skills',
+        type: 'skill',
+        categoryTag: '科学/科研',
+        categoryTheme: 'search',
+        icon: '🔬',
+        description: '全球 190,000+ 科学家使用的开源科学 Agent Skills 库 (by K-Dense AI)，提供 165+ 项科学研究技能与 100+ 专业科学数据库对接。',
+        ecosystem: ['Cursor', 'Claude Code', 'Codex', 'Antigravity'],
+        triggers: ['scientific-skills', 'bioinformatics', 'chemoinformatics', 'drug-discovery', 'alphafold', 'pubmed', 'clinical-trials', 'genomics', 'arxiv-search'],
+        installCommand: 'npx skills add K-Dense-AI/scientific-agent-skills',
+        githubRepo: 'K-Dense-AI/scientific-agent-skills',
+        url: 'https://github.com/K-Dense-AI/scientific-agent-skills',
+        keyPrinciples: [
+          '【165+ 顶尖科学技能】覆盖生物信息学、计算化学、药物研发、分子动力学、临床试验、基因组学与学术文献挖掘',
+          '【100+ 权威科学数据库直连】原生集成 PubMed, bioRxiv, arXiv, Europe PMC, UniProt, PDB, ChEMBL, AlphaFold, ClinicalTrials.gov, gnomAD',
+          '【开放通用 Agent Skills 标准】完全兼容 agentskills.io 标准与 agent-plugins.org，即插即用赋能 Cursor / Claude Code / Codex / Antigravity',
+          '【研究级准确性与合规引用】配套 arXiv:2609.00065 权威学术论文，支持端到端自动化科研、实验可重现与标准 BibTeX/APA 引用生成',
+        ],
+        promptSnippet: `Turn your AI agent into an AI Scientist with Scientific Agent Skills (by K-Dense AI, github: K-Dense-AI/scientific-agent-skills):
+1. Biomedical & Life Sciences: Direct query interface for AlphaFold, UniProt, PDB, ChEMBL, NCBI, and gnomAD.
+2. Scientific Literature & Evidence: Search and synthesize papers from arXiv, PubMed, bioRxiv, and Europe PMC with citation tracking.
+3. Chemistry & Drug Discovery: Molecular dynamics, SMILES parsing, PubChem queries, and binding affinity modeling.
+4. Reproducible Research: Procedural knowledge workflows adhering to the open Agent Skills standard (agentskills.io).`,
       },
     ],
   },

@@ -484,7 +484,7 @@ const drawerSkill = ref(null)
 const categoryTabOptions = [
   { id: 'all', label: '全部领域', icon: '✨', theme: 'all' },
   { id: 'skills-design-ui', label: 'UI 与设计', icon: '🎨', theme: 'ui' },
-  { id: 'skills-search-research', label: '深度搜索', icon: '🔍', theme: 'search' },
+  { id: 'skills-search-research', label: '搜索与科研', icon: '🔬', theme: 'search' },
   { id: 'skills-dev-workflow', label: '研发工作流', icon: '⚡', theme: 'dev' },
   { id: 'skills-brainstorm-strategy', label: '思考与架构', icon: '🧠', theme: 'strategy' },
 ]
