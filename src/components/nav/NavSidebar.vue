@@ -87,7 +87,7 @@
     <!-- 底部信息与后台入口 -->
     <div class="sidebar-footer">
       <a
-        href="https://github.com/maodeyu180/mao_nav"
+        href="https://github.com/pyiy/mao_nav"
         target="_blank"
         rel="noopener noreferrer"
         class="footer-link github-link"

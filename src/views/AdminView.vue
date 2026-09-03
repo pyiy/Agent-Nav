@@ -43,7 +43,7 @@
         <div class="header-content">
           <div class="header-brand">
             <router-link to="/" class="brand-back-btn" title="返回前台首页">←</router-link>
-            <h1>🛠️ 导航站管理控制台</h1>
+            <h1>🛠️ AI Agent 导航管理控制台</h1>
           </div>
 
           <div class="header-actions">
@@ -86,7 +86,7 @@
             :class="{ active: activeTab === 'sites' }"
             @click="switchToSiteTab"
           >
-            🌐 站点管理
+            🤖 Agent 智能体管理
           </button>
           <button
             class="tab-btn"
@@ -164,7 +164,7 @@ const saving = ref(false)
 // 管理界面状态
 const activeTab = ref('categories')
 const categories = ref([])
-const navTitle = ref('猫猫导航')
+const navTitle = ref('AI Agent 导航')
 const selectedCategoryId = ref('')
 
 // 弹窗状态
@@ -228,7 +228,7 @@ const loadCategories = async () => {
   try {
     // 优先从 mock 加载
     categories.value = JSON.parse(JSON.stringify(mockData.categories || []))
-    navTitle.value = mockData.title || '猫猫导航'
+    navTitle.value = mockData.title || 'AI Agent 导航'
   } catch (err) {
     console.error('加载本地分类数据失败:', err)
   } finally {

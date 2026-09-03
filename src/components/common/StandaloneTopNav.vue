@@ -74,7 +74,7 @@
 
         <!-- GitHub 外链 -->
         <a
-          href="https://github.com/maodeyu180/mao_nav"
+          href="https://github.com/pyiy/mao_nav"
           target="_blank"
           rel="noopener noreferrer"
           class="action-icon-btn"

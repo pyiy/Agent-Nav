@@ -347,7 +347,7 @@ const importFileInput = ref(null)
 const exportDataAsJson = () => {
   try {
     const backupData = {
-      title: currentTitle.value || '猫猫导航',
+      title: currentTitle.value || 'AI Agent 导航',
       search: currentSearchEngine.value || 'bing',
       icp: currentIcpNumber.value || '',
       exportedAt: new Date().toISOString(),
@@ -357,7 +357,7 @@ const exportDataAsJson = () => {
     const url = URL.createObjectURL(blob)
     const a = document.createElement('a')
     a.href = url
-    a.download = `mao_nav_backup_${new Date().toISOString().slice(0, 10)}.json`
+    a.download = `agent_nav_backup_${new Date().toISOString().slice(0, 10)}.json`
     document.body.appendChild(a)
     a.click()
     document.body.removeChild(a)
@@ -505,7 +505,7 @@ const getSystemInfo = () => {
 const loadWebsiteSettings = async () => {
   try {
     const data = await loadCategoriesFromGitHub()
-    currentTitle.value = data.title || '猫猫导航'
+    currentTitle.value = data.title || 'AI Agent 导航'
     websiteTitle.value = currentTitle.value
 
     // 加载搜索引擎设置
@@ -516,8 +516,8 @@ const loadWebsiteSettings = async () => {
     icpNumber.value = currentIcpNumber.value
   } catch (error) {
     console.error('加载网站设置失败:', error)
-    currentTitle.value = '猫猫导航'
-    websiteTitle.value = '猫猫导航'
+    currentTitle.value = 'AI Agent 导航'
+    websiteTitle.value = 'AI Agent 导航'
     currentSearchEngine.value = 'bing'
     searchEngine.value = 'bing'
     currentIcpNumber.value = ''

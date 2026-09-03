@@ -15,8 +15,6 @@
       :categories="categories"
       :active-category-id="activeCategoryId"
       @select-category="handleCategorySelect"
-      @open-skills-showcase="isSkillsModalOpen = true"
-      @open-mcp-showcase="isMcpModalOpen = true"
     />
 
     <!-- 右侧主内容区 -->
@@ -61,8 +59,6 @@
             :quick-filters="quickFilters"
             :capability-filters="capabilityFilters"
             @clear-filters="clearFilters"
-            @open-skills-showcase="isSkillsModalOpen = true"
-            @open-mcp-showcase="isMcpModalOpen = true"
           />
 
           <!-- ⭐️ 本地常用置顶栏 -->

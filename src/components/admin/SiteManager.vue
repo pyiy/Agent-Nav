@@ -1,7 +1,7 @@
 <template>
   <div class="site-manager">
     <div class="manager-header">
-      <h2>🌐 站点管理</h2>
+      <h2>🤖 Agent 智能体管理</h2>
       <div class="header-actions">
         <select v-model="selectedCategoryId" class="category-filter">
           <option value="">所有分类</option>
@@ -10,7 +10,7 @@
           </option>
         </select>
         <button @click="openAddModal" class="add-btn">
-          ➕ 添加站点
+          ➕ 添加 Agent
         </button>
         <button @click="handleSave" :disabled="loading" class="save-btn">
           {{ loading ? '保存中...' : '💾 保存到GitHub' }}
@@ -22,7 +22,7 @@
     <div class="stats-bar">
       <div class="stat-item">
         <span class="stat-number">{{ totalSites }}</span>
-        <span class="stat-label">总站点数</span>
+        <span class="stat-label">总 Agent 数</span>
       </div>
       <div class="stat-item">
         <span class="stat-number">{{ localCategories.length }}</span>
@@ -101,7 +101,7 @@
       <div class="modal-content">
         <div class="modal-header">
           <h3>
-            {{ editingSite ? '编辑站点' : '添加站点' }}
+            {{ editingSite ? '编辑 Agent' : '添加 Agent' }}
             <span v-if="!editingSite && formData.categoryId" class="category-hint">
               → {{ getCategoryName(formData.categoryId) }}
             </span>

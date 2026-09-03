@@ -222,8 +222,6 @@ defineEmits([
   'update:sortMode',
   'update:viewMode',
   'clear-filters',
-  'open-skills-showcase',
-  'open-mcp-showcase',
 ])
 </script>
 

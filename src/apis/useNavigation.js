@@ -20,12 +20,7 @@ export function useNavigation() {
       error.value = null
 
       try {
-        // 开发环境模拟网络延迟
-        if (import.meta.env.DEV) {
-          await new Promise(resolve => setTimeout(resolve, 500))
-        }
-
-        // 默认使用本地mock数据
+        // 加载本地结构化数据
         categories.value = mockData.categories
         title.value = mockData.title
         icpNumber.value = typeof mockData.icp === 'string' ? mockData.icp.trim() : ''
