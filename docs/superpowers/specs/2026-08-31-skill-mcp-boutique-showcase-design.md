@@ -1,6 +1,6 @@
 # 架构设计规范：Mao Nav 「精选 Skills 与 MCP 沉浸式独立展馆」重构
 
-本文档定义「猫猫导航（Mao Nav）」将 Agent 首页与精选 Skills / MCP 板块解耦重构的技术规范与交互设计。
+本文档定义「AI Agent 导航（Agent Nav）」将 Agent 首页与精选 Skills / MCP 板块解耦重构的技术规范与交互设计。
 
 ---
 

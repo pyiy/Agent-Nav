@@ -375,7 +375,7 @@ watch(
   [product, catalogLastFetchedAt],
   ([site]) => {
     if (!site) return
-    document.title = `${site.name} - 猫猫导航`
+    document.title = `${site.name} - AI Agent 导航`
     loadUpdateInfo(site)
   },
   { immediate: true }
