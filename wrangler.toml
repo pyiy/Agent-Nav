@@ -1,4 +1,4 @@
 # wrangler.toml
-name = "mao-nav"
+name = "agent-nav"
 compatibility_date = "2024-01-01"
 pages_build_output_dir = "dist"
