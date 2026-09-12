@@ -10,7 +10,7 @@ const distDirectory = resolve(rootDirectory, 'dist')
 const siteUrl = (process.env.SITE_URL || 'https://away.nyc.mn').replace(/\/+$/, '')
 
 // 低于该正文字数的产品页加 noindex，避免薄内容被批量收录。
-const THIN_CONTENT_THRESHOLD = 260
+const THIN_CONTENT_THRESHOLD = 210
 
 const catalog = JSON.parse(
   await readFile(resolve(rootDirectory, 'public/data/repository-catalog.json'), 'utf8')

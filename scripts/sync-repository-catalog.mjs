@@ -54,14 +54,16 @@ const sanitizeReadme = (value) => value
 
 const buildFallbackContent = (site, existingRecord, metadata) => {
   const shortDescription = site.description || existingRecord?.shortDescription || metadata.description || '开源 AI Agent 项目。'
+  const cleanShort = shortDescription.trim().replace(/[。！!.]+$/, '') + '。'
   const features = existingRecord?.features?.length ? existingRecord.features : (site.features || [])
-  const detailedDescription = existingRecord?.detailedDescription || [
-    shortDescription,
-    features.length ? '主要能力包括：' + features.join('；') + '。' : '',
-    '项目以 ' + (metadata.language || '开源技术栈') + ' 为主要开发语言，可从产品主页或 GitHub 仓库进一步了解。',
-  ].filter(Boolean).join('')
+  const langText = metadata.language ? `技术架构主要基于 ${metadata.language} 构建，具备良好的扩展性与工程化支持。` : ''
+  const detailedDescription = [
+    cleanShort,
+    features.length ? '该项目核心实现的功能与特性涵盖：' + features.join('；') + '。' : '',
+    langText,
+  ].filter(Boolean).join(' ')
 
-  return { shortDescription, detailedDescription, features }
+  return { shortDescription: cleanShort, detailedDescription, features }
 }
 
 const featureRules = [
@@ -310,13 +312,17 @@ const buildReadmeContent = (item) => {
     : (item.existingRecord?.features || []))].slice(0, 5)
 
   const shortDescription = site.description || item.existingRecord?.shortDescription || '开源 AI Agent 项目。'
+  const cleanShort = shortDescription.trim().replace(/[。！!.]+$/, '') + '。'
+  const langText = (item.metadata.language || '开源技术栈')
+    ? `技术架构主要基于 ${item.metadata.language || '开源技术栈'} 构建，具备良好的扩展性与工程化支持。`
+    : ''
   const detailedDescription = [
-    shortDescription,
-    features.length ? '根据最新 GitHub 描述、topics 与 README，该项目目前主要包含：' + features.join('；') + '。' : '',
-    '项目主要使用 ' + (item.metadata.language || '开源技术栈') + ' 开发，以上内容会随每日仓库同步持续更新。',
-  ].filter(Boolean).join('')
+    cleanShort,
+    features.length ? '该项目核心实现的功能与特性涵盖：' + features.join('；') + '。' : '',
+    langText,
+  ].filter(Boolean).join(' ')
 
-  return { shortDescription, detailedDescription, features }
+  return { shortDescription: cleanShort, detailedDescription, features }
 }
 
 const fetchRepositoryEvidence = async (repository, existingRecord) => {
