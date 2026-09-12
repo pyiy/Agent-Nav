@@ -17,7 +17,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "支持大纲、分卷、多章节续写和自然语言优化的长篇创作工具。",
-      "detailedDescription": "支持大纲、分卷、多章节续写和自然语言优化的长篇创作工具。 该项目核心实现的功能与特性涵盖：从大纲与分卷结构生成长篇小说；连续创作和管理多个章节；优化生成文本的自然度与连贯性；支持移动端访问与跨设备协同；支持自托管部署与私有化运行。 技术架构主要基于 Java 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AI NovelCraft 是一款专为长篇叙事创作打造的辅助工具。它突破了传统单次生成的篇幅限制，支持基于清晰的大纲与分卷结构进行连续多章节的协同创作与统筹管理。系统通过自然语言优化机制增强文本连贯度与文学表现力，同时支持自托管私有化部署与移动端跨设备协同，为小说作者提供了安全、独立且结构化的高效长篇创作工作台。",
       "features": [
         "从大纲与分卷结构生成长篇小说",
         "连续创作和管理多个章节",
@@ -71,7 +71,7 @@
         "htmlUrl": "https://github.com/1jehuang/jcode/releases/tag/v0.84.0"
       },
       "shortDescription": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。",
-      "detailedDescription": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。 该项目核心实现的功能与特性涵盖：以极低内存占用运行多会话 Agent 工作流；支持 Claude、OpenAI 等模型与 MCP 扩展；提供终端/TUI 使用方式，并覆盖 macOS、Linux、Windows；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "jcode 是一款基于 Rust 开发的高性能、低资源消耗 Agent Harness，专为多会话编码工作流量身打造。它能够在极低内存占用下稳定承载高频 Agent 任务，全面支持 Claude、OpenAI 等主流模型以及灵活的模型自定义路由。在扩展性与交互体验上，jcode 深度集成了 MCP 协议与模型插件能力，并提供覆盖 macOS、Linux 和 Windows 的终端 TUI 交互界面，为追求极致性能与轻量体验的工程师带来了沉浸式命令行开发助手。",
       "features": [
         "以极低内存占用运行多会话 Agent 工作流",
         "支持 Claude、OpenAI 等模型与 MCP 扩展",
@@ -128,7 +128,7 @@
         "htmlUrl": "https://github.com/666ghj/BettaFish/releases/tag/v3.0.0"
       },
       "shortDescription": "用于舆情分析、趋势预测与辅助决策的多 Agent 系统。",
-      "detailedDescription": "用于舆情分析、趋势预测与辅助决策的多 Agent 系统。 该项目核心实现的功能与特性涵盖：由多个专业 Agent 协作完成信息分析；聚合多渠道数据并识别舆情趋势；输出可用于研判与决策的结构化报告；支持多 Agent 并行协作与任务编排；具备知识库、长期记忆或研究能力。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "BettaFish 是一套专注于舆情研判、趋势预测与辅助决策的智能化多 Agent 系统。它通过编排多个分工明确的专业 Agent，对全网多渠道数据进行分布式采集与聚合分析，敏锐捕捉公众舆论与市场趋势的变化脉络。结合知识库与长效研究记忆，系统能够自动梳理事件发展脉络并输出高质量的结构化决策报告，帮助分析团队在海量信息中迅速提取关键事实与洞察。",
       "features": [
         "由多个专业 Agent 协作完成信息分析",
         "聚合多渠道数据并识别舆情趋势",
@@ -170,7 +170,7 @@
         "htmlUrl": "https://github.com/aaif-goose/goose/releases/tag/v1.50.0"
       },
       "shortDescription": "可使用任意 LLM 安装、执行、编辑和测试项目的扩展型 Agent。",
-      "detailedDescription": "可使用任意 LLM 安装、执行、编辑和测试项目的扩展型 Agent。 该项目核心实现的功能与特性涵盖：从代码建议延伸到完整任务执行；可安装依赖、编辑代码并运行测试；支持多模型与 MCP 扩展；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Goose 是一款高度可扩展的开源自主编码 Agent，能够自由接入任意主流大语言模型。与单纯提供代码建议的辅助工具不同，Goose 拥有自主安装依赖、编辑代码文件与直接执行测试的完整闭环能力。在生态扩展上，它深度兼容 MCP 协议，并兼顾桌面客户端与终端命令行交互模式，让开发者能够以极低摩擦将 AI 融入日常开发与调试流程中。",
       "features": [
         "从代码建议延伸到完整任务执行",
         "可安装依赖、编辑代码并运行测试",
@@ -221,7 +221,7 @@
         "htmlUrl": "https://github.com/abcwyc/pi-agent-desktop/releases/tag/v0.4.3"
       },
       "shortDescription": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。",
-      "detailedDescription": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。 该项目核心实现的功能与特性涵盖：下载后即可开始使用，无需配置开发环境；提供接近 Claude Code 的桌面编码体验；支持跨平台安装与项目操作；提供桌面应用体验；提供可从浏览器访问的 Web 界面。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pi Agent Desktop 是一款开箱即用的跨平台桌面级 Pi 编码 Agent，专注于为开发者带来零门槛的辅助编程体验。用户无需在本地手动配置复杂的开发环境或记忆繁琐的终端命令，下载安装后即可直接开启项目编码与自动化任务。软件深度复刻了先进编码智能体的交互优势，并同时覆盖桌面端与浏览器 Web 访问方式，让智能编码真正做到随时随地、触手可及。",
       "features": [
         "下载后即可开始使用，无需配置开发环境",
         "提供接近 Claude Code 的桌面编码体验",
@@ -277,7 +277,7 @@
         "htmlUrl": "https://github.com/abligail/narralume/releases/tag/v0.2.0"
       },
       "shortDescription": "覆盖设定、正文版本、审稿与交付的长篇小说 AI 写作工作室。",
-      "detailedDescription": "覆盖设定、正文版本、审稿与交付的长篇小说 AI 写作工作室。 该项目核心实现的功能与特性涵盖：管理世界观、角色与长篇故事设定；保留正文版本并支持 AI 协作修订；整合审稿、润色与作品交付流程；支持多模型接入与自定义模型路由；可通过 MCP、插件或技能扩展能力。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Narralume 是一套面向创作者的端到端长篇小说 AI 写作工作室，完整贯穿了世界观设定、正文多版本迭代、智能审稿到最终成果交付的全流程。它为创作者提供了细致的角色与大纲设定库，在章节推演中保持情节严谨性与文风一致性。通过版本比对、错漏核验与结构化导出功能，让长篇叙事作品的打磨过程更加高效有序，真正实现从灵感构思到成书交付的一体化协作。",
       "features": [
         "管理世界观、角色与长篇故事设定",
         "保留正文版本并支持 AI 协作修订",
@@ -323,7 +323,7 @@
         "htmlUrl": "https://github.com/Abnerla/AI_paper/releases/tag/v1.5.3"
       },
       "shortDescription": "覆盖定题、出稿、润色、纠错与降 AIGC 的学术论文助手。",
-      "detailedDescription": "覆盖定题、出稿、润色、纠错与降 AIGC 的学术论文助手。 该项目核心实现的功能与特性涵盖：辅助选题、结构规划与论文初稿生成；执行语言润色、错误检查和格式优化；提供降低生成痕迹的文本调整能力；可通过 MCP、插件或技能扩展能力。 技术架构主要基于 JavaScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AI Paper 是一款面向学术写作场景的智能论文辅助助手，系统覆盖了选题论证、大纲框架规划、初稿生成与学术润色全流程。针对学术出版与答辩的严格要求，平台深度优化了学术语言规范，支持针对性降低 AI 痕迹与格式纠错，帮助科研人员与学生高效规范地推进学术写作。",
       "features": [
         "辅助选题、结构规划与论文初稿生成",
         "执行语言润色、错误检查和格式优化",
@@ -378,7 +378,7 @@
         "htmlUrl": "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.8"
       },
       "shortDescription": "阿里巴巴开源的可观测多智能体开发框架，帮助构建、运行并理解可信 Agent。",
-      "detailedDescription": "阿里巴巴开源的可观测多智能体开发框架，帮助构建、运行并理解可信 Agent。 该项目核心实现的功能与特性涵盖：提供面向生产的 Agent、工具调用与多 Agent 抽象；支持多模态、MCP、ReAct 与可观测运行过程；提供 Python SDK、中文文档与可扩展的智能体组件；支持多 Agent 并行协作与任务编排；提供可从浏览器访问的 Web 界面。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AgentScope 是阿里巴巴开源的可观测多智能体开发框架，致力于帮助开发者高效构建、运行并深度理解可信的 Agent 系统。框架原生提供了丰富的多智能体协作与分布式编排机制，内置工作流执行追踪与可视化监控能力。在工程生态上，不仅无缝打通多模型调度与外部工具链生态，还配备了完善的执行日志与交互调试支持，为企业级 Agent 应用落地提供了可靠的开发底座。",
       "features": [
         "提供面向生产的 Agent、工具调用与多 Agent 抽象",
         "支持多模态、MCP、ReAct 与可观测运行过程",
@@ -421,7 +421,7 @@
         "htmlUrl": "https://github.com/AITabby/dockyard-dsh/releases/tag/v0.1.1"
       },
       "shortDescription": "为 DeepSeek Harness 提供统一账号池、模型目录与原生 Provider 接入的插件。",
-      "detailedDescription": "为 DeepSeek Harness 提供统一账号池、模型目录与原生 Provider 接入的插件。 该项目核心实现的功能与特性涵盖：统一接入 Codex、Grok、Claude、Cursor 与 Antigravity 官方会话；支持手动、粘性会话、轮询和故障转移账号策略；读取实时模型目录、推理档位、套餐与额度状态；通过 macOS Keychain 安全保存凭据并提供独立 DMG；支持终端与命令行工作流。 技术架构主要基于 JavaScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Dockyard DSH 是专为 DeepSeek Harness 设计的生态集成插件，提供了统一的账号池管理、模型目录与原生 Provider 接入能力。它支持在同一配置下统一接入 Codex、Grok、Claude、Cursor 等多平台官方会话，并提供轮询、粘性会话与故障转移等灵活调度策略。通过实时读取模型目录、推理档位与额度状态，为高频调用与多账户运维提供了稳定可靠的底层支撑。",
       "features": [
         "统一接入 Codex、Grok、Claude、Cursor 与 Antigravity 官方会话",
         "支持手动、粘性会话、轮询和故障转移账号策略",
@@ -473,7 +473,7 @@
         "htmlUrl": "https://github.com/am-will/gooey-pi/releases/tag/v1.1.17"
       },
       "shortDescription": "将 Pi、OMP 与 Prime Agent 汇集到同一界面的跨平台桌面编码工作区。",
-      "detailedDescription": "将 Pi、OMP 与 Prime Agent 汇集到同一界面的跨平台桌面编码工作区。 该项目核心实现的功能与特性涵盖：在同一工作区切换 Pi、OMP 与 Prime Agent；整合项目、Git、终端、浏览器与并行会话；支持定时任务、MCP、技能及语音输入；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "GooeyPi 是一款创新的桌面编码工作区，将 Pi、OMP 与 Prime 等多个主流编码 Agent 融于统一的可视化界面中。它整合了 Git 版本管理、终端交互、内置浏览器与并行会话管理，让开发者能够在同一窗口中灵活切换不同 Agent 的能力，大幅提升日常代码开发与原型调试的流转效率。",
       "features": [
         "在同一工作区切换 Pi、OMP 与 Prime Agent",
         "整合项目、Git、终端、浏览器与并行会话",
@@ -530,7 +530,7 @@
         "htmlUrl": "https://github.com/amine123max/Monolith/releases/tag/v0.1.0"
       },
       "shortDescription": "本地优先、BYOK 且支持多 Agent 协作的桌面 AI 客户端。",
-      "detailedDescription": "本地优先、BYOK 且支持多 Agent 协作的桌面 AI 客户端。 该项目核心实现的功能与特性涵盖：兼容 OpenAI 与 Anthropic 协议的多模型接入；支持多 Agent 协作与本地模型运行；在本地加密保存凭据与对话数据；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Monolith 是一款采用本地优先与自带密钥（BYOK）理念设计的桌面 AI 客户端。它支持无缝接入兼容 OpenAI 与 Anthropic 协议的多家模型服务，并在本地完成凭据与历史会话的高强度加密存储。平台深度集成了多 Agent 并行协作与本地模型运行支持，为注重隐私与数据安全的用户提供了独立自主的高效 AI 交互台。",
       "features": [
         "兼容 OpenAI 与 Anthropic 协议的多模型接入",
         "支持多 Agent 协作与本地模型运行",
@@ -583,7 +583,7 @@
         "htmlUrl": "https://github.com/Anionex/banana-slides/releases/tag/v0.4.0"
       },
       "shortDescription": "支持模板与素材输入、可导出可编辑文件的原生 AI PPT 生成器。",
-      "detailedDescription": "支持模板与素材输入、可导出可编辑文件的原生 AI PPT 生成器。 该项目核心实现的功能与特性涵盖：可上传既有 PPT 模板并延续其视觉风格；结合参考资料和素材生成页面内容；导出可继续编辑的 PowerPoint 文件；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Banana Slides 是一款原生的 AI PPT 演示文稿生成器，支持基于用户提供的模板与参考素材快速生成页面内容。它支持直接上传既有 PPT 模板以完整延续企业或品牌的视觉风格，并能导出保留完整图层与可编辑文本的 PowerPoint 文件，真正做到了从构思出稿到细节精修的平滑衔接。",
       "features": [
         "可上传既有 PPT 模板并延续其视觉风格",
         "结合参考资料和素材生成页面内容",
@@ -629,7 +629,7 @@
         "htmlUrl": "https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.9"
       },
       "shortDescription": "基于 DeepSeek Harness 构建的 Windows 和 macOS 原生开源桌面客户端。",
-      "detailedDescription": "基于 DeepSeek Harness 构建的 Windows 和 macOS 原生开源桌面客户端。 该项目核心实现的功能与特性涵盖：自动管理本地 DeepSeek Harness Web UI 与 Host 服务；提供桌面窗口、系统托盘、终端与工作区管理；通过公开插件机制扩展模型、工具和界面；支持移动端访问与跨设备协同；提供可从浏览器访问的 Web 界面。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DSH Desktop (Anywhere Labs) 是一款基于 DeepSeek Harness 构建的 Windows 和 macOS 原生开源桌面客户端。 在运行环境与生态集成方面，自动管理本地 DeepSeek Harness Web UI 与 Host 服务，同时提供桌面窗口、系统托盘、终端与工作区管理，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "自动管理本地 DeepSeek Harness Web UI 与 Host 服务",
         "提供桌面窗口、系统托盘、终端与工作区管理",
@@ -690,7 +690,7 @@
         "htmlUrl": "https://github.com/apache/maka/releases/tag/v0.1.11"
       },
       "shortDescription": "以可恢复事件记录为核心、覆盖桌面与终端入口的本地优先 Agent 工作区。",
-      "detailedDescription": "以可恢复事件记录为核心、覆盖桌面与终端入口的本地优先 Agent 工作区。 该项目核心实现的功能与特性涵盖：以追加式日志保存消息、工具调用与权限决策；统一桌面、TUI、CLI 与评估的 Agent 运行时；支持本地数据、沙箱权限、崩溃恢复与会话分支；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Apache Maka 是一套以可恢复事件记录为核心、覆盖桌面与终端入口的本地优先 Agent 工作区。 在核心能力方面，系统能够高效支持以追加式日志保存消息、工具调用与权限决策与统一桌面、TUI、CLI 与评估的 Agent 运行时，并针对持本地数据、沙箱权限、崩溃恢复与会话分支进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "以追加式日志保存消息、工具调用与权限决策",
         "统一桌面、TUI、CLI 与评估的 Agent 运行时",
@@ -740,7 +740,7 @@
       ],
       "latestRelease": null,
       "shortDescription": "面向长周期研究与文件工作的开源 Agent 运行时、终端产品及评估套件。",
-      "detailedDescription": "面向长周期研究与文件工作的开源 Agent 运行时、终端产品及评估套件。 该项目核心实现的功能与特性涵盖：提供单 Agent ReAct 与并行 Agent Team 工作流；在任务级沙箱中完成研究、文件处理与交付；内置任务看板、操作审批、运行追踪与评估工具；支持多 Agent 并行协作与任务编排；支持终端与命令行工作流。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "FrontierAgent 是一款面向长周期研究与文件工作的开源 Agent 运行时、终端产品及评估套件。 在核心能力方面，系统能够高效支持供单 Agent ReAct 与并行 Agent Team 工作流与在任务级沙箱中完成研究、文件处理与交付，并针对内置任务看板、操作审批、运行追踪与评估工具进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时支持终端与命令行工作流，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "提供单 Agent ReAct 与并行 Agent Team 工作流",
         "在任务级沙箱中完成研究、文件处理与交付",
@@ -790,7 +790,7 @@
         "htmlUrl": "https://github.com/AQBot-Desktop/AQBot/releases/tag/v0.0.158"
       },
       "shortDescription": "融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。",
-      "detailedDescription": "融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。 该项目核心实现的功能与特性涵盖：统一提供 AI 对话、Agent 与模型网关能力；采用 Rust 与 Tauri 构建轻量桌面体验；支持跨平台使用及 OpenClaw 生态；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AQBot 专注于融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。 在具体应用场景中，不仅支持统一提供 AI 对话、Agent 与模型网关能力，还可协同完成采用 Rust 与 Tauri 构建轻量桌面体验。 在运行环境与生态集成方面，支持跨平台使用及 OpenClaw 生态，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "统一提供 AI 对话、Agent 与模型网关能力",
         "采用 Rust 与 Tauri 构建轻量桌面体验",
@@ -836,7 +836,7 @@
         "htmlUrl": "https://github.com/block/buzz/releases/tag/desktop-v0.5.23"
       },
       "shortDescription": "让多个智能体协作交流的蜂群式通信平台。",
-      "detailedDescription": "让多个智能体协作交流的蜂群式通信平台。 该项目核心实现的功能与特性涵盖：为智能体团队提供结构化通信能力；支持多参与者共享上下文与协同；采用 Rust 构建高性能核心；支持多 Agent 并行协作与任务编排；提供桌面应用体验。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Buzz 是一套让多个智能体协作交流的蜂群式通信平台。 在具体应用场景中，不仅支持为智能体团队提供结构化通信能力，还可协同完成采用 Rust 构建高性能核心。 在运行环境与生态集成方面，支持多参与者共享上下文与协同，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。",
       "features": [
         "为智能体团队提供结构化通信能力",
         "支持多参与者共享上下文与协同",
@@ -888,7 +888,7 @@
         "htmlUrl": "https://github.com/Breeze-mi/deepseek-harness-desktop/releases/tag/v0.4.0"
       },
       "shortDescription": "免配置启动 DeepSeek Harness Web UI 的轻量桌面客户端。",
-      "detailedDescription": "免配置启动 DeepSeek Harness Web UI 的轻量桌面客户端。 该项目核心实现的功能与特性涵盖：系统托盘常驻并快速启动；平滑打开 DeepSeek Harness Web UI；无需手动配置即可开始使用；提供桌面应用体验；提供可从浏览器访问的 Web 界面。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DSH Desktop 专注于免配置启动 DeepSeek Harness Web UI 的轻量桌面客户端。 在具体应用场景中，不仅支持系统托盘常驻并快速启动，还可协同完成无需手动配置即可开始使用。 在运行环境与生态集成方面，平滑打开 DeepSeek Harness Web UI，同时提供桌面应用体验，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "系统托盘常驻并快速启动",
         "平滑打开 DeepSeek Harness Web UI",
@@ -925,7 +925,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "基于 Pi 引擎的可自托管多租户 AI Agent 服务，提供沙盒代码执行。",
-      "detailedDescription": "基于 Pi 引擎的可自托管多租户 AI Agent 服务，提供沙盒代码执行。 该项目核心实现的功能与特性涵盖：按用户隔离会话、记忆与工作区；在隔离 Linux 命名空间和 cgroup 中执行代码；提供 Vue 对话界面、SSE 流式输出与可分享产物；采用本地优先设计并保留用户数据控制权；支持多模型接入与自定义模型路由。 技术架构主要基于 JavaScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AgentPod 是一款基于 Pi 引擎的可自托管多租户 AI Agent 服务，提供沙盒代码执行。 在核心能力方面，系统能够高效支持按用户隔离会话、记忆与工作区与在隔离 Linux 命名空间和 cgroup 中执行代码，并针对供 Vue 对话界面、SSE 流式输出与可分享产物进行了深度打磨。 在交互与运行形态上，采用本地优先设计并保留用户数据控制权。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "按用户隔离会话、记忆与工作区",
         "在隔离 Linux 命名空间和 cgroup 中执行代码",
@@ -961,7 +961,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "面向图像与视频生成的一站式多模态 AI 内容创作平台。",
-      "detailedDescription": "面向图像与视频生成的一站式多模态 AI 内容创作平台。 该项目核心实现的功能与特性涵盖：集中使用多种图像与视频生成模型；管理提示词、素材与创作结果；覆盖从灵感到多模态内容交付的流程。 技术架构主要基于 Vue 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Xiaoye AI 是一款面向图像与视频生成的一站式多模态 AI 内容创作平台。 在核心能力方面，系统能够高效支持集中使用多种图像与视频生成模型与管理提示词、素材与创作结果，并针对覆盖从灵感到多模态内容交付的流程进行了深度打磨。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "集中使用多种图像与视频生成模型",
         "管理提示词、素材与创作结果",
@@ -1008,7 +1008,7 @@
         "htmlUrl": "https://github.com/chaitin/MonkeyCode/releases/tag/v26072801"
       },
       "shortDescription": "面向团队的开源企业级 AI 开发平台，覆盖环境、模型、任务与项目需求管理。",
-      "detailedDescription": "面向团队的开源企业级 AI 开发平台，覆盖环境、模型、任务与项目需求管理。 该项目核心实现的功能与特性涵盖：提供云端开发环境、构建测试与预览流程；接入 GLM、Kimi、MiniMax、Qwen、DeepSeek 等模型；支持 Web、iOS、Android 与企业内网私有化部署；采用本地优先设计并保留用户数据控制权；支持移动端访问与跨设备协同。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "MonkeyCode 是一款面向团队的开源企业级 AI 开发平台，覆盖环境、模型、任务与项目需求管理。 在具体应用场景中，不仅支持供云端开发环境、构建测试与预览流程，还可协同完成接入 GLM、Kimi、MiniMax、Qwen、DeepSeek 等模型。 在运行环境与生态集成方面，支持 Web、iOS、Android 与企业内网私有化部署，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "提供云端开发环境、构建测试与预览流程",
         "接入 GLM、Kimi、MiniMax、Qwen、DeepSeek 等模型",
@@ -1065,7 +1065,7 @@
         "htmlUrl": "https://github.com/Chasen-Liao/pi-agent-desktop/releases/tag/v0.8.7"
       },
       "shortDescription": "以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。",
-      "detailedDescription": "以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。 该项目核心实现的功能与特性涵盖：提供 Plan、Ask 与 Full 三种 Agent 安全模式；集成长期记忆、会话分支及模型切换；通过界面管理 MCP、扩展、Skill 与工具权限；提供桌面应用体验；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pi Agent Desktop (Chasen) 专注于以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。 在核心能力方面，系统能够高效支持供 Plan、Ask 与 Full 三种 Agent 安全模式与集成长期记忆、会话分支及模型切换，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，通过界面管理 MCP、扩展、Skill 与工具权限，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "提供 Plan、Ask 与 Full 三种 Agent 安全模式",
         "集成长期记忆、会话分支及模型切换",
@@ -1119,7 +1119,7 @@
         "htmlUrl": "https://github.com/CopilotKit/OpenBot/releases/tag/v0.0.9"
       },
       "shortDescription": "CopilotKit 开源的 AI 虚拟同事平台，为每个 Agent 分配独立沙箱环境（浏览器、文件与工具），具备全流程操作治理与可追溯审计。",
-      "detailedDescription": "CopilotKit 开源的 AI 虚拟同事平台，为每个 Agent 分配独立沙箱环境（浏览器、文件与工具），具备全流程操作治理与可追溯审计。 该项目核心实现的功能与特性涵盖：专属虚拟电脑环境：为每个 AI 虚拟同事独立分配 Chromium 浏览器、隔离文件系统工作区与工具集；全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录；广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储；开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入；提供可从浏览器访问的 Web 界面。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenBot 是由 CopilotKit 开源的 AI 虚拟同事平台，旨在将智能体真正作为团队成员融入实际工作流。它为每个 AI 虚拟同事分配了完全隔离的虚拟电脑环境，内置独立的 Chromium 浏览器、文件系统工作区与专用工具链。平台深度内置操作治理机制，在执行关键动作前开展策略评估，事后留存完整的可追溯审计记录；同时广泛兼容 AG-UI 与 LangGraph 协议，配合开箱即用的 Web 协同控制台，让企业与开发者能够安全、可控地调度专属数字员工。",
       "features": [
         "专属虚拟电脑环境：为每个 AI 虚拟同事独立分配 Chromium 浏览器、隔离文件系统工作区与工具集",
         "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
@@ -1165,7 +1165,7 @@
       ],
       "latestRelease": null,
       "shortDescription": "可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。",
-      "detailedDescription": "可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。 该项目核心实现的功能与特性涵盖：提供合同审查、简历筛选等开箱即用的办公场景；集成 Skills、工具、MCP 连接器、定时自动化和长期记忆；支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署；支持多 Agent 并行协作与任务编排；支持移动端访问与跨设备协同。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "WorkWit 专注于可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。 在具体应用场景中，不仅支持供合同审查、简历筛选等开箱即用的办公场景，还可协同完成持多租户 RBAC、沙箱执行与 Docker Compose 一键部署。 在运行环境与生态集成方面，集成 Skills、工具、MCP 连接器、定时自动化和长期记忆，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "提供合同审查、简历筛选等开箱即用的办公场景",
         "集成 Skills、工具、MCP 连接器、定时自动化和长期记忆",
@@ -1214,7 +1214,7 @@
         "htmlUrl": "https://github.com/crynta/terax-ai/releases/tag/v0.8.6"
       },
       "shortDescription": "仅约 7MB、以终端为核心的 AI 原生开发工作区。",
-      "detailedDescription": "仅约 7MB、以终端为核心的 AI 原生开发工作区。 该项目核心实现的功能与特性涵盖：轻量安装包与快速启动体验；围绕终端组织 AI 开发任务；支持 Windows、macOS 与 Linux；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Terax 是一套仅约 7MB、以终端为核心的 AI 原生开发工作区。 在具体应用场景中，不仅支持轻量安装包与快速启动体验，还可协同完成持 Windows、macOS 与 Linux。 在运行环境与生态集成方面，围绕终端组织 AI 开发任务，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "轻量安装包与快速启动体验",
         "围绕终端组织 AI 开发任务",
@@ -1260,7 +1260,7 @@
         "htmlUrl": "https://github.com/csyqlz/VOZEB-PRO/releases/tag/v0.0.7"
       },
       "shortDescription": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
-      "detailedDescription": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。 该项目核心实现的功能与特性涵盖：从创作简报建立结构化生产任务；维持批量内容中的角色与视觉一致性；集中复盘生成结果并持续迭代；支持多模型接入与自定义模型路由；支持可复用工作流与任务自动化。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "VOZEB PRO 是一款覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。 在核心能力方面，系统能够高效支持从创作简报建立结构化生产任务与维持批量内容中的角色与视觉一致性，并针对集中复盘生成结果并持续迭代进行了深度打磨。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "从创作简报建立结构化生产任务",
         "维持批量内容中的角色与视觉一致性",
@@ -1297,7 +1297,7 @@
         "htmlUrl": "https://github.com/ct-jyjntc/pi-web/releases/tag/v1.1.2"
       },
       "shortDescription": "将聊天、文件、Git 与终端整合在一起的安静桌面应用。",
-      "detailedDescription": "将聊天、文件、Git 与终端整合在一起的安静桌面应用。 该项目核心实现的功能与特性涵盖：在一个界面整合聊天、文件与终端；内置 Git 工作流支持；为 Pi Agent 提供低干扰桌面体验；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pi Web 专注于将聊天、文件、Git 与终端整合在一起的安静桌面应用。 在具体应用场景中，不仅支持内置 Git 工作流支持，还可协同完成为 Pi Agent 提供低干扰桌面体验。 在运行环境与生态集成方面，在一个界面整合聊天、文件与终端，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "在一个界面整合聊天、文件与终端",
         "内置 Git 工作流支持",
@@ -1338,7 +1338,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "整合数据源、知识、工具与 Agent 运行时的开源分析工作台。",
-      "detailedDescription": "整合数据源、知识、工具与 Agent 运行时的开源分析工作台。 该项目核心实现的功能与特性涵盖：统一连接数据源、知识库与分析工具；通过 Agent 运行时完成交互式数据分析；在受控工作区中管理分析流程；提供可从浏览器访问的 Web 界面；支持终端与命令行工作流。 技术架构主要基于 开源技术栈 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DataFoundry 是一套整合数据源、知识、工具与 Agent 运行时的开源分析工作台。 在核心能力方面，系统能够高效支持统一连接数据源、知识库与分析工具与通过 Agent 运行时完成交互式数据分析，并针对在受控工作区中管理分析流程进行了深度打磨。 在运行环境与生态集成方面，提供可从浏览器访问的 Web 界面，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "统一连接数据源、知识库与分析工具",
         "通过 Agent 运行时完成交互式数据分析",
@@ -1393,7 +1393,7 @@
         "htmlUrl": "https://github.com/deer-flow/llm-space/releases/tag/v4.18.1"
       },
       "shortDescription": "用于构建、检查、回放和评估 Agent 的本地优先实验室。",
-      "detailedDescription": "用于构建、检查、回放和评估 Agent 的本地优先实验室。 该项目核心实现的功能与特性涵盖：快速验证 Agent 构想与工作流；逐步检查 Harness 调用并回放失败；评估 Agent 表现并支持云端托管；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "LLM Space 是一款用于构建、检查、回放和评估 Agent 的本地优先实验室。 在核心能力方面，系统能够高效支持快速验证 Agent 构想与工作流与逐步检查 Harness 调用并回放失败，并针对评估 Agent 表现并支持云端托管进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "快速验证 Agent 构想与工作流",
         "逐步检查 Harness 调用并回放失败",
@@ -1435,7 +1435,7 @@
         "htmlUrl": "https://github.com/different-ai/openwork/releases/tag/v0.18.46"
       },
       "shortDescription": "开源的 Claude Cowork 替代方案，将 AI 工作流、技能与 MCP 服务汇聚到可共享的桌面工作区。",
-      "detailedDescription": "开源的 Claude Cowork 替代方案，将 AI 工作流、技能与 MCP 服务汇聚到可共享的桌面工作区。 该项目核心实现的功能与特性涵盖：提供 macOS、Windows 和 Linux 桌面应用；通过 MCP 复用技能、插件与已连接服务；支持团队工作区、能力发布和组织权限管理；提供桌面应用体验；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenWork 是一款开源的企业级工作流自动化平台，致力于将多智能体协作与日常办公流程深度融合。系统支持可视化编排数据流与业务操作，能够自动抓取并整合多源异构数据，生成结构化的分析报表与任务派发。通过标准化的权限管控与审计追踪，为组织内部构建透明、可靠的自动化数字生产线。",
       "features": [
         "提供 macOS、Windows 和 Linux 桌面应用",
         "通过 MCP 复用技能、插件与已连接服务",
@@ -1489,7 +1489,7 @@
         "htmlUrl": "https://github.com/diodeme/Gold-Band/releases/tag/v0.15.2"
       },
       "shortDescription": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
-      "detailedDescription": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。 该项目核心实现的功能与特性涵盖：通过 ACP 统一连接 Claude Code、Codex 等本地 Agent；提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式；支持可恢复会话、附件产物、权限管理与运行时观测；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Gold Band 是一款面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。 在核心能力方面，系统能够高效支持通过 ACP 统一连接 Claude Code、Codex 等本地 Agent与供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式，并针对持可恢复会话、附件产物、权限管理与运行时观测进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
         "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
@@ -1535,7 +1535,7 @@
         "htmlUrl": "https://github.com/donghzs/vermes/releases/tag/v2.4.8"
       },
       "shortDescription": "开箱即用的中文自进化 AI Agent，融合 Skillhub 技能生态，具备经验自进化与 30+ 内置开箱即用技能。",
-      "detailedDescription": "开箱即用的中文自进化 AI Agent，融合 Skillhub 技能生态，具备经验自进化与 30+ 内置开箱即用技能。 该项目核心实现的功能与特性涵盖：自进化智能体：从运行经验中学习并自主创建与改进技能；30+ 内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展；深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama；全平台终端命令行与对话支持（macOS / Windows / Linux）；支持多模型接入与自定义模型路由。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Vermes 专注于开箱即用的中文自进化 AI Agent，融合 Skillhub 技能生态，具备经验自进化与 30+ 内置开箱即用技能。 在核心能力方面，系统能够高效支持自进化智能体：从运行经验中学习并自主创建与改进技能与深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展，同时全平台终端命令行与对话支持（macOS / Windows / Linux），便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "自进化智能体：从运行经验中学习并自主创建与改进技能",
         "30+ 内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展",
@@ -1587,7 +1587,7 @@
         "htmlUrl": "https://github.com/edison7009/EchoBird/releases/tag/v5.7.2"
       },
       "shortDescription": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
-      "detailedDescription": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。 该项目核心实现的功能与特性涵盖：一键安装 Claude Code、Codex、OpenCode 等工具；集中切换模型与命令行 Agent；覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态；提供桌面应用体验；支持移动端访问与跨设备协同。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "EchoBird 是一套一键安装并切换主流 AI 编码 CLI 与桌面 Agent。 在具体应用场景中，不仅支持一键安装 Claude Code、Codex、OpenCode 等工具，还可协同完成覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态。 在运行环境与生态集成方面，集中切换模型与命令行 Agent，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "一键安装 Claude Code、Codex、OpenCode 等工具",
         "集中切换模型与命令行 Agent",
@@ -1652,7 +1652,7 @@
         "htmlUrl": "https://github.com/EKKOLearnAI/hermes-studio/releases/tag/v0.7.19"
       },
       "shortDescription": "围绕 Hermes、Claude Code、Codex 与 Pi 的多 Agent 桌面应用和 Web 控制台。",
-      "detailedDescription": "围绕 Hermes、Claude Code、Codex 与 Pi 的多 Agent 桌面应用和 Web 控制台。 该项目核心实现的功能与特性涵盖：统一运行聊天、群聊、工作流、编码任务、语音与文件；提供本地优先会话、工具调用追踪和生成文件预览；支持 Windows、macOS、Linux、npm CLI 与 Docker 分发；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Hermes Studio 专注于围绕 Hermes、Claude Code、Codex 与 Pi 的多 Agent 桌面应用和 Web 控制台。 在具体应用场景中，不仅支持统一运行聊天、群聊、工作流、编码任务、语音与文件，还可协同完成持 Windows、macOS、Linux、npm CLI 与 Docker 分发。 在运行环境与生态集成方面，提供本地优先会话、工具调用追踪和生成文件预览，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "统一运行聊天、群聊、工作流、编码任务、语音与文件",
         "提供本地优先会话、工具调用追踪和生成文件预览",
@@ -1708,7 +1708,7 @@
         "htmlUrl": "https://github.com/elie222/rakazo/releases/tag/v0.1.6"
       },
       "shortDescription": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
-      "detailedDescription": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。 该项目核心实现的功能与特性涵盖：为每个 AI Teammate 保留对话、记忆、例程与历史；支持浏览器、终端、文件与图形桌面操作；提供 Web、Electron 桌面与 Expo 移动端；支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Rakazo 是一套可自托管、支持持久记忆与多端访问的 AI Teammate 平台。 在具体应用场景中，不仅支持为每个 AI Teammate 保留对话、记忆、例程与历史，还可协同完成持 Pi、Docker、E2B、Daytona 与 Box 等运行环境。 在运行环境与生态集成方面，支持浏览器、终端、文件与图形桌面操作，同时提供 Web、Electron 桌面与 Expo 移动端，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "为每个 AI Teammate 保留对话、记忆、例程与历史",
         "支持浏览器、终端、文件与图形桌面操作",
@@ -1782,7 +1782,7 @@
         "htmlUrl": "https://github.com/esengine/DeepSeek-Reasonix/releases/tag/desktop-v1.38.7"
       },
       "shortDescription": "围绕前缀缓存稳定性设计、可长期运行的终端编码 Agent。",
-      "detailedDescription": "围绕前缀缓存稳定性设计、可长期运行的终端编码 Agent。 该项目核心实现的功能与特性涵盖：为 DeepSeek 模型原生优化 Agent 循环；通过稳定前缀缓存降低长任务成本；提供终端 TUI、工具调用与插件扩展；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 Go 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DeepSeek Reasonix 是一套围绕前缀缓存稳定性设计、可长期运行的终端编码 Agent。 在具体应用场景中，不仅支持为 DeepSeek 模型原生优化 Agent 循环，还可协同完成通过稳定前缀缓存降低长任务成本。 在运行环境与生态集成方面，提供终端 TUI、工具调用与插件扩展，同时提供桌面应用体验，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "为 DeepSeek 模型原生优化 Agent 循环",
         "通过稳定前缀缓存降低长任务成本",
@@ -1843,7 +1843,7 @@
         "htmlUrl": "https://github.com/EthanYoQ/AI-Novel-Writer/releases/tag/v1.1.0"
       },
       "shortDescription": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。",
-      "detailedDescription": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。 该项目核心实现的功能与特性涵盖：逐步构建角色、世界观与故事大纲；根据结构生成和续写章节内容；通过审稿环节检查一致性与质量；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AI Novel Writer 专注于从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。 在核心能力方面，系统能够高效支持逐步构建角色、世界观与故事大纲与根据结构生成和续写章节内容，并针对通过审稿环节检查一致性与质量进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "逐步构建角色、世界观与故事大纲",
         "根据结构生成和续写章节内容",
@@ -1908,7 +1908,7 @@
         "htmlUrl": "https://github.com/EthanYoQ/Invoice-Downloader/releases/tag/v2026.07.29.1"
       },
       "shortDescription": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
-      "detailedDescription": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。 该项目核心实现的功能与特性涵盖：支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接；集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档；自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件；可通过 MCP、插件或技能扩展能力；支持可复用工作流与任务自动化。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Invoice-Downloader 专注于电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。 在核心能力方面，系统能够高效支持持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接与集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档，并针对持可复用工作流与任务自动化进行了深度打磨。 在运行环境与生态集成方面，自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件，同时可通过 MCP、插件或技能扩展能力，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
         "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
@@ -1972,7 +1972,7 @@
         "htmlUrl": "https://github.com/euanguo/dsh-studio/releases/tag/v0.1.4"
       },
       "shortDescription": "集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。",
-      "detailedDescription": "集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。 该项目核心实现的功能与特性涵盖：整合项目文件树、终端和开发会话；提供 Git 差异审查与版本管理工具；支持 Desktop、Web 与插件市场扩展；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DSH Studio 是一套集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。 在核心功能上，系统支持供 Git 差异审查与版本管理工具。 在运行环境与生态集成方面，整合项目文件树、终端和开发会话，同时支持 Desktop、Web 与插件市场扩展，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "整合项目文件树、终端和开发会话",
         "提供 Git 差异审查与版本管理工具",
@@ -2028,7 +2028,7 @@
       ],
       "latestRelease": null,
       "shortDescription": "集聊天、文件编辑、终端和 Diff 审查于一体的 Pi 桌面端。",
-      "detailedDescription": "集聊天、文件编辑、终端和 Diff 审查于一体的 Pi 桌面端。 该项目核心实现的功能与特性涵盖：在同一窗口完成聊天、编辑与终端操作；可视化审查 Agent 产生的代码差异；支持 Linux、macOS 与 Windows；支持多 Agent 并行协作与任务编排；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pi Desktop 专注于集聊天、文件编辑、终端和 Diff 审查于一体的 Pi 桌面端。 在具体应用场景中，不仅支持可视化审查 Agent 产生的代码差异，还可协同完成持 Linux、macOS 与 Windows。 在运行环境与生态集成方面，在同一窗口完成聊天、编辑与终端操作，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "在同一窗口完成聊天、编辑与终端操作",
         "可视化审查 Agent 产生的代码差异",
@@ -2080,7 +2080,7 @@
         "htmlUrl": "https://github.com/fastclaw-ai/fastclaw/releases/tag/v0.52.1"
       },
       "shortDescription": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
-      "detailedDescription": "用于创建、运行和协同多个智能体的开放多 Agent 框架。 该项目核心实现的功能与特性涵盖：提供多 Agent 运行时与协同机制；支持快速构建自定义 Agent；以 Go 实现可部署的服务核心；支持多 Agent 并行协作与任务编排；提供可从浏览器访问的 Web 界面。 技术架构主要基于 Go 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "FastClaw 是一款用于创建、运行和协同多个智能体的开放多 Agent 框架。 在具体应用场景中，不仅支持持快速构建自定义 Agent，还可协同完成以 Go 实现可部署的服务核心。 在运行环境与生态集成方面，提供多 Agent 运行时与协同机制，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "提供多 Agent 运行时与协同机制",
         "支持快速构建自定义 Agent",
@@ -2117,7 +2117,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "在浏览器中完成文献识别、批量翻译、阅读与智能分析的工具。",
-      "detailedDescription": "在浏览器中完成文献识别、批量翻译、阅读与智能分析的工具。 该项目核心实现的功能与特性涵盖：识别网页与文档中的学术内容；支持批量翻译和沉浸式文献阅读；使用 AI 提取重点并辅助理解；支持多模型接入与自定义模型路由；具备知识库、长期记忆或研究能力。 技术架构主要基于 JavaScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Burner-X 是一套在浏览器中完成文献识别、批量翻译、阅读与智能分析的工具。 在核心能力方面，系统能够高效支持识别网页与文档中的学术内容与持批量翻译和沉浸式文献阅读，并针对使用 AI 提取重点并辅助理解进行了深度打磨。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "识别网页与文档中的学术内容",
         "支持批量翻译和沉浸式文献阅读",
@@ -2158,7 +2158,7 @@
         "htmlUrl": "https://github.com/finchtoys/finch-releases/releases/tag/v1.6.3"
       },
       "shortDescription": "基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。",
-      "detailedDescription": "基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。 该项目核心实现的功能与特性涵盖：支持 macOS 与 Windows 桌面应用；读取授权的本地文件并跨会话记忆上下文；通过 mini tools、Skills 与 MCP 扩展能力；支持 13+ 云模型提供商及本地模型；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Finch Agent 是一款基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。 在具体应用场景中，不仅支持读取授权的本地文件并跨会话记忆上下文，还可协同完成持 13+ 云模型提供商及本地模型。 在运行环境与生态集成方面，支持 macOS 与 Windows 桌面应用，同时通过 mini tools、Skills 与 MCP 扩展能力，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "支持 macOS 与 Windows 桌面应用",
         "读取授权的本地文件并跨会话记忆上下文",
@@ -2225,7 +2225,7 @@
         "htmlUrl": "https://github.com/freestylefly/wesight/releases/tag/v1.0.6"
       },
       "shortDescription": "一键配置主流 Agent 并支持自定义模型路由的桌面工作区。",
-      "detailedDescription": "一键配置主流 Agent 并支持自定义模型路由的桌面工作区。 该项目核心实现的功能与特性涵盖：一键配置 Claude Code、Codex、OpenClaw 等 Agent；为不同任务自定义 LLM 模型路由；提供本地优先的桌面 Agent 工作区；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "WeSight 是一套一键配置主流 Agent 并支持自定义模型路由的桌面工作区。 在具体应用场景中，不仅支持一键配置 Claude Code、Codex、OpenClaw 等 Agent，还可协同完成为不同任务自定义 LLM 模型路由。 在运行环境与生态集成方面，提供本地优先的桌面 Agent 工作区，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "一键配置 Claude Code、Codex、OpenClaw 等 Agent",
         "为不同任务自定义 LLM 模型路由",
@@ -2285,7 +2285,7 @@
         "htmlUrl": "https://github.com/GCWing/OpenBitFun/releases/tag/v1.0.0-beta"
       },
       "shortDescription": "融合 Rust Agent 运行时与桌面体验的通用智能工作台。",
-      "detailedDescription": "融合 Rust Agent 运行时与桌面体验的通用智能工作台。 该项目核心实现的功能与特性涵盖：高性能 Rust Agent 运行时；覆盖编程及通用知识工作；提供桌面端多智能体协作体验；提供桌面应用体验；支持移动端访问与跨设备协同。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "BitFun 是一套融合 Rust Agent 运行时与桌面体验的通用智能工作台。 在核心能力方面，系统能够高效支持高性能 Rust Agent 运行时与覆盖编程及通用知识工作，并针对供桌面端多智能体协作体验进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "高性能 Rust Agent 运行时",
         "覆盖编程及通用知识工作",
@@ -2347,7 +2347,7 @@
         "htmlUrl": "https://github.com/getpaseo/paseo/releases/tag/v0.8.0"
       },
       "shortDescription": "在桌面端和移动端统一编排多个编码 Agent。",
-      "detailedDescription": "在桌面端和移动端统一编排多个编码 Agent。 该项目核心实现的功能与特性涵盖：从桌面与手机管理编码任务；并行编排 Claude Code、Codex 等 Agent；支持跨设备持续跟进执行进度；提供桌面应用体验；支持移动端访问与跨设备协同。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Paseo 是一套在桌面端和移动端统一编排多个编码 Agent。 在具体应用场景中，不仅支持从桌面与手机管理编码任务，还可协同完成并行编排 Claude Code、Codex 等 Agent。 在运行环境与生态集成方面，支持跨设备持续跟进执行进度，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "从桌面与手机管理编码任务",
         "并行编排 Claude Code、Codex 等 Agent",
@@ -2412,7 +2412,7 @@
         "htmlUrl": "https://github.com/hanshuaikang/nezha/releases/tag/v0.4.7"
       },
       "shortDescription": "面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。",
-      "detailedDescription": "面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。 该项目核心实现的功能与特性涵盖：跨项目运行多个 Claude Code 与 Codex Agent；集中管理并行编码会话；提供面向 Agent 工作流的代码编辑体验；提供桌面应用体验；集成 Git、worktree 与代码审查工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Nezha 是一款面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。 在核心能力方面，系统能够高效支持跨项目运行多个 Claude Code 与 Codex Agent与集中管理并行编码会话，并针对供面向 Agent 工作流的代码编辑体验进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "跨项目运行多个 Claude Code 与 Codex Agent",
         "集中管理并行编码会话",
@@ -2458,7 +2458,7 @@
         "htmlUrl": "https://github.com/hardbeat920/monocode/releases/tag/v0.1.43"
       },
       "shortDescription": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-      "detailedDescription": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。 该项目核心实现的功能与特性涵盖：兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx；将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器；直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "MonoCode 是一款面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。 在具体应用场景中，不仅支持兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx，还可协同完成直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token。 在运行环境与生态集成方面，将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
         "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
@@ -2499,7 +2499,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
-      "detailedDescription": "让人与多个 AI Agent 在同一空间组队协作的工作平台。 该项目核心实现的功能与特性涵盖：在统一空间组织人与 Agent 团队；支持协作分工与共享任务上下文；面向多智能体项目提供工作台；支持多 Agent 并行协作与任务编排；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AgentSpace 是一套让人与多个 AI Agent 在同一空间组队协作的工作平台。 在核心能力方面，系统能够高效支持在统一空间组织人与 Agent 团队与持协作分工与共享任务上下文，并针对面向多智能体项目提供工作台进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "在统一空间组织人与 Agent 团队",
         "支持协作分工与共享任务上下文",
@@ -2535,7 +2535,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "无需终端和 Node.js、双击即可使用完整 DSH Web GUI 的桌面外壳。",
-      "detailedDescription": "无需终端和 Node.js、双击即可使用完整 DSH Web GUI 的桌面外壳。 该项目核心实现的功能与特性涵盖：双击启动完整 DeepSeek Harness Web GUI；无需预装终端工具或 Node.js 环境；提供 Windows、macOS 与 Linux 发行版本；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 JavaScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DeepSeek Harness Desktop 专注于无需终端和 Node.js、双击即可使用完整 DSH Web GUI 的桌面外壳。 在核心功能上，系统支持供 Windows、macOS 与 Linux 发行版本。 在运行环境与生态集成方面，双击启动完整 DeepSeek Harness Web GUI，同时无需预装终端工具或 Node.js 环境，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "双击启动完整 DeepSeek Harness Web GUI",
         "无需预装终端工具或 Node.js 环境",
@@ -2581,7 +2581,7 @@
         "htmlUrl": "https://github.com/hpbrn/creed/releases/tag/open-v1.0.0"
       },
       "shortDescription": "用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。",
-      "detailedDescription": "用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。 该项目核心实现的功能与特性涵盖：以 Markdown 保存个人背景、目标和偏好；通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑；支持 GitHub 版本控制、BYOK 模型及导入导出；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Creed 专注于用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。 在核心能力方面，系统能够高效支持以 Markdown 保存个人背景、目标和偏好与持 GitHub 版本控制、BYOK 模型及导入导出，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "以 Markdown 保存个人背景、目标和偏好",
         "通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑",
@@ -2643,7 +2643,7 @@
         "htmlUrl": "https://github.com/iOfficeAI/AionUi/releases/tag/v2.2.2"
       },
       "shortDescription": "可全天运行并组合 20 多种 CLI Agent 的开源协作应用。",
-      "detailedDescription": "可全天运行并组合 20 多种 CLI Agent 的开源协作应用。 该项目核心实现的功能与特性涵盖：兼容 Claude Code、Codex、OpenCode 等 CLI Agent；支持自定义助手并组建 Agent 团队；提供持续运行的桌面与 Web 协作界面；支持多 Agent 并行协作与任务编排；支持移动端访问与跨设备协同。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AionUi 专注于可全天运行并组合 20 多种 CLI Agent 的开源协作应用。 在具体应用场景中，不仅支持兼容 Claude Code、Codex、OpenCode 等 CLI Agent，还可协同完成持自定义助手并组建 Agent 团队。 在运行环境与生态集成方面，提供持续运行的桌面与 Web 协作界面，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "兼容 Claude Code、Codex、OpenCode 等 CLI Agent",
         "支持自定义助手并组建 Agent 团队",
@@ -2687,7 +2687,7 @@
         "htmlUrl": "https://github.com/J3n5en/EnsoAI/releases/tag/v0.2.45"
       },
       "shortDescription": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
-      "detailedDescription": "以并行流程同时调度多个 AI Agent 的桌面工作台。 该项目核心实现的功能与特性涵盖：并行运行多个智能体任务；用可视化流程组织工作步骤；集中查看任务进度与结果；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "EnsoAI 是一套以并行流程同时调度多个 AI Agent 的桌面工作台。 在核心能力方面，系统能够高效支持并行运行多个智能体任务与用可视化流程组织工作步骤，并针对集中查看任务进度与结果进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "并行运行多个智能体任务",
         "用可视化流程组织工作步骤",
@@ -2754,7 +2754,7 @@
         "htmlUrl": "https://github.com/jayamitkatariya/personacli/releases/tag/v0.2.0"
       },
       "shortDescription": "用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。",
-      "detailedDescription": "用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。 该项目核心实现的功能与特性涵盖：以普通 Markdown 文件保存笔记、任务与项目资料；通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索；内置看板、语音输入及可供其他 Agent 使用的 MCP 服务；采用本地优先设计并保留用户数据控制权；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Persona 是一套用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。 在具体应用场景中，不仅支持以普通 Markdown 文件保存笔记、任务与项目资料，还可协同完成通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索。 在运行环境与生态集成方面，内置看板、语音输入及可供其他 Agent 使用的 MCP 服务，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "以普通 Markdown 文件保存笔记、任务与项目资料",
         "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
@@ -2813,7 +2813,7 @@
         "htmlUrl": "https://github.com/JetBrains/thinkrail/releases/tag/v0.1.0"
       },
       "shortDescription": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-      "detailedDescription": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。 该项目核心实现的功能与特性涵盖：为每个 Git worktree 提供独立分支、目录和 Agent 上下文；集成 Monaco 编辑器、Git Changes、终端和规格图查看器；支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面；支持移动端访问与跨设备协同；提供可从浏览器访问的 Web 界面。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "ThinkRail 专注于JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。 在具体应用场景中，不仅支持为每个 Git worktree 提供独立分支、目录和 Agent 上下文，还可协同完成持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面。 在运行环境与生态集成方面，集成 Monaco 编辑器、Git Changes、终端和规格图查看器，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
         "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
@@ -2863,7 +2863,7 @@
         "htmlUrl": "https://github.com/justhil/pi-app/releases/tag/v0.5.8"
       },
       "shortDescription": "为 pi-agent 打造的简洁桌面图形界面。",
-      "detailedDescription": "为 pi-agent 打造的简洁桌面图形界面。 该项目核心实现的功能与特性涵盖：用图形界面操作 pi-agent；集中管理对话与 Agent 会话；提供桌面化的任务执行体验；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pi App 专注于为 pi-agent 打造的简洁桌面图形界面。 在核心能力方面，系统能够高效支持用图形界面操作 pi-agent与集中管理对话与 Agent 会话，并针对供桌面化的任务执行体验进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "用图形界面操作 pi-agent",
         "集中管理对话与 Agent 会话",
@@ -2930,7 +2930,7 @@
         "htmlUrl": "https://github.com/khoj-ai/khoj/releases/tag/2.0.0-beta.28"
       },
       "shortDescription": "开源可自托管的 AI 第二大脑与个人智能体，支持文档知识库、深度搜索、自定义 Agent 与多模型接入。",
-      "detailedDescription": "开源可自托管的 AI 第二大脑与个人智能体，支持文档知识库、深度搜索、自定义 Agent 与多模型接入。 该项目核心实现的功能与特性涵盖：连接个人文档（Markdown、PDF、Notion、Obsidian）构建专属私有知识库；支持本地与云端多种 LLM（GPT、Claude、Gemini、Llama、Qwen、Mistral 等）；创建自定义 Agent 与自动化定时研究工作流，具备完整隐私保护与自托管能力；采用本地优先设计并保留用户数据控制权；支持移动端访问与跨设备协同。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Khoj 专注于开源可自托管的 AI 第二大脑与个人智能体，支持文档知识库、深度搜索、自定义 Agent 与多模型接入。 在具体应用场景中，不仅支持连接个人文档（Markdown、PDF、Notion、Obsidian）构建专属私有知识库，还可协同完成持本地与云端多种 LLM（GPT、Claude、Gemini、Llama、Qwen、Mistral 等）。 在运行环境与生态集成方面，创建自定义 Agent 与自动化定时研究工作流，具备完整隐私保护与自托管能力，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "连接个人文档（Markdown、PDF、Notion、Obsidian）构建专属私有知识库",
         "支持本地与云端多种 LLM（GPT、Claude、Gemini、Llama、Qwen、Mistral 等）",
@@ -2955,7 +2955,7 @@
       "pushedAt": "2026-09-02T06:35:09.240Z",
       "language": "TypeScript",
       "shortDescription": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
-      "detailedDescription": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。 该项目核心实现的功能与特性涵盖：本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/；全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环；多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code；高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "wigolo 是一款面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。 在核心功能上，系统支持多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code。 在运行环境与生态集成方面，本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/，同时全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
         "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
@@ -3017,7 +3017,7 @@
         "htmlUrl": "https://github.com/KnockOutEZ/wigolo/releases/tag/v0.2.1"
       },
       "shortDescription": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
-      "detailedDescription": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。 该项目核心实现的功能与特性涵盖：本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/；全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环；多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code；高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "wigolo 是一款面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。 在核心功能上，系统支持多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code。 在运行环境与生态集成方面，本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/，同时全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
         "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
@@ -3062,7 +3062,7 @@
         "htmlUrl": "https://github.com/knownsec/aipyapp/releases/tag/v0.5.0"
       },
       "shortDescription": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
-      "detailedDescription": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。 该项目核心实现的功能与特性涵盖：将任务拆解为计划、代码、执行与反馈闭环；直接调用 Python API 与生态包完成复杂操作；提供任务模式和 Python 模式两种使用方式；可通过 MCP、插件或技能扩展能力；支持可复用工作流与任务自动化。 技术架构主要基于 HTML 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AiPy 是一套让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。 在核心能力方面，系统能够高效支持将任务拆解为计划、代码、执行与反馈闭环与直接调用 Python API 与生态包完成复杂操作，并针对供任务模式和 Python 模式两种使用方式进行了深度打磨。 在交互与运行形态上，可通过 MCP、插件或技能扩展能力。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "将任务拆解为计划、代码、执行与反馈闭环",
         "直接调用 Python API 与生态包完成复杂操作",
@@ -3119,7 +3119,7 @@
         "htmlUrl": "https://github.com/KunAgent/Kun/releases/tag/v0.3.10"
       },
       "shortDescription": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
-      "detailedDescription": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。 该项目核心实现的功能与特性涵盖：统一处理编码、写作、设计与研究任务；桌面 GUI 与 TUI 共用同一运行时；支持 MCP、多 Agent 和本地优先数据；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Kun 是一款覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。 在具体应用场景中，不仅支持统一处理编码、写作、设计与研究任务，还可协同完成桌面 GUI 与 TUI 共用同一运行时。 在运行环境与生态集成方面，支持 MCP、多 Agent 和本地优先数据，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "统一处理编码、写作、设计与研究任务",
         "桌面 GUI 与 TUI 共用同一运行时",
@@ -3179,7 +3179,7 @@
         "htmlUrl": "https://github.com/lencx/Minke/releases/tag/v0.6.0"
       },
       "shortDescription": "面向 DeepSeek Harness 的本地优先跨平台原生桌面工作区。",
-      "detailedDescription": "面向 DeepSeek Harness 的本地优先跨平台原生桌面工作区。 该项目核心实现的功能与特性涵盖：在同一界面组织对话、项目文件、终端、浏览器与插件；内置可由用户随时接管的 Agent Browser 与元素标注；支持通过微信、Telegram、Discord 及响应式 Web 页面远程控制；可发现本地模型服务，并安全迁移会话、插件与设置数据；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Minke 是一款面向 DeepSeek Harness 的本地优先跨平台原生桌面工作区。 在核心功能上，系统支持内置可由用户随时接管的 Agent Browser 与元素标注。 在运行环境与生态集成方面，在同一界面组织对话、项目文件、终端、浏览器与插件，同时支持通过微信、Telegram、Discord 及响应式 Web 页面远程控制，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "在同一界面组织对话、项目文件、终端、浏览器与插件",
         "内置可由用户随时接管的 Agent Browser 与元素标注",
@@ -3237,7 +3237,7 @@
         "htmlUrl": "https://github.com/letta-ai/letta-code/releases/tag/v0.32.3"
       },
       "shortDescription": "由 MemGPT 原班团队打造的具身状态化编码 Agent，以革命性的持续长期记忆（Memory Blocks & MemFS）为核心，支持随交互自我进化与跨端长效记忆留存。",
-      "detailedDescription": "由 MemGPT 原班团队打造的具身状态化编码 Agent，以革命性的持续长期记忆（Memory Blocks & MemFS）为核心，支持随交互自我进化与跨端长效记忆留存。 该项目核心实现的功能与特性涵盖：【核心长期记忆架构】源自 MemGPT 与 sleep-time compute 论文研究，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词；【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性做梦整理经验并自主沉淀为技能；【跨端记忆漫游与多端协同】同一 Agent 的记忆与状态可在 CLI、桌面端（Win/Mac/Linux）、Web (chat.letta.com) 以及 Slack/Telegram/Discord 间实时无缝漫游；【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载；提供桌面应用体验；支持终端与命令行工作流；提供可从浏览器访问的 Web 界面。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Letta Code 由 MemGPT 原班团队倾力打造，是一款以革命性持续长期记忆为核心的有状态具身编码 Agent。系统基于 MemGPT 与 sleep-time compute 的最新科研成果，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词。所有长期记忆依托 MemFS 进行 Git 分布式版本追踪，支持在空闲时通过做梦机制周期性沉淀经验并自主演化出新技能。此外，Letta 还支持在 CLI、桌面端、Web 与聊天频道之间实现跨端记忆实时漫游，让专属智能体在不同工作场景下始终保持贯穿一致的认知与上下文。",
       "features": [
         "【核心长期记忆架构】源自 MemGPT 与 sleep-time compute 论文研究，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词",
         "【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性做梦整理经验并自主沉淀为技能",
@@ -3293,7 +3293,7 @@
         "htmlUrl": "https://github.com/lfnovo/open-notebook/releases/tag/v1.14.0"
       },
       "shortDescription": "灵活、可自托管的开源 NotebookLM 替代方案。",
-      "detailedDescription": "灵活、可自托管的开源 NotebookLM 替代方案。 该项目核心实现的功能与特性涵盖：围绕来源资料开展对话、研究与内容整理；支持多模型接入及语音、视频等多种内容；可自托管并保留对数据与工作流的控制；支持移动端访问与跨设备协同；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Open Notebook 专注于灵活、可自托管的开源 NotebookLM 替代方案。 在核心能力方面，系统能够高效支持围绕来源资料开展对话、研究与内容整理与持多模型接入及语音、视频等多种内容，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，可自托管并保留对数据与工作流的控制，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "围绕来源资料开展对话、研究与内容整理",
         "支持多模型接入及语音、视频等多种内容",
@@ -3351,7 +3351,7 @@
         "htmlUrl": "https://github.com/lidge-jun/opencodex/releases/tag/v2.51.0"
       },
       "shortDescription": "为 Codex 与 Claude Code 接入多种模型的通用代理。",
-      "detailedDescription": "为 Codex 与 Claude Code 接入多种模型的通用代理。 该项目核心实现的功能与特性涵盖：兼容 Codex CLI、App 与 SDK；支持 Claude、Gemini、DeepSeek、Ollama 等模型；统一管理模型路由与供应商接口；支持移动端访问与跨设备协同；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenCodex 专注于为 Codex 与 Claude Code 接入多种模型的通用代理。 在核心能力方面，系统能够高效支持兼容 Codex CLI、App 与 SDK与持 Claude、Gemini、DeepSeek、Ollama 等模型，并针对统一管理模型路由与供应商接口进行了深度打磨。 在运行环境与生态集成方面，支持移动端访问与跨设备协同，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "兼容 Codex CLI、App 与 SDK",
         "支持 Claude、Gemini、DeepSeek、Ollama 等模型",
@@ -3396,7 +3396,7 @@
         "htmlUrl": "https://github.com/Lingtai-AI/lingtai/releases/tag/v1.0.8"
       },
       "shortDescription": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
-      "detailedDescription": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。 该项目核心实现的功能与特性涵盖：以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志；围绕证据、工具和实验持续推进研究问题与工程任务；支持长期目标、持久 Agent、专业子 Agent 与多渠道协作；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Go 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "LingTai 专注于会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。 在核心能力方面，系统能够高效支持以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志与围绕证据、工具和实验持续推进研究问题与工程任务，并针对持长期目标、持久 Agent、专业子 Agent 与多渠道协作进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
         "围绕证据、工具和实验持续推进研究问题与工程任务",
@@ -3449,7 +3449,7 @@
         "htmlUrl": "https://github.com/linyqh/NarratoAI/releases/tag/v0.8.7"
       },
       "shortDescription": "基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。",
-      "detailedDescription": "基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。 该项目核心实现的功能与特性涵盖：结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案；集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐；支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI；支持多模型接入与自定义模型路由；支持自托管部署与私有化运行。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "NarratoAI 是一款基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。 在核心能力方面，系统能够高效支持结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案与集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI，同时支持自托管部署与私有化运行，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案",
         "集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐",
@@ -3505,7 +3505,7 @@
         "htmlUrl": "https://github.com/LodyAI/Lody/releases/tag/v0.93.3"
       },
       "shortDescription": "半开源的团队编码 Agent 工作区，连接桌面、移动端、Web 与 CLI，共享并调度真实开发会话。",
-      "detailedDescription": "半开源的团队编码 Agent 工作区，连接桌面、移动端、Web 与 CLI，共享并调度真实开发会话。 该项目核心实现的功能与特性涵盖：兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent；从桌面、手机、Web 或 CLI 调度连接的机器执行任务；共享完整对话、运行状态、文件和代码变更，并保留机器私有边界；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Lody 专注于半开源的团队编码 Agent 工作区，连接桌面、移动端、Web 与 CLI，共享并调度真实开发会话。 在具体应用场景中，不仅支持兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent，还可协同完成共享完整对话、运行状态、文件和代码变更，并保留机器私有边界。 在运行环境与生态集成方面，从桌面、手机、Web 或 CLI 调度连接的机器执行任务，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent",
         "从桌面、手机、Web 或 CLI 调度连接的机器执行任务",
@@ -3565,7 +3565,7 @@
         "htmlUrl": "https://github.com/lsdefine/GenericAgent/releases/tag/desktop-portable-v0.2.0"
       },
       "shortDescription": "从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。",
-      "detailedDescription": "从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。 该项目核心实现的功能与特性涵盖：以 9 个原子工具和精简 Agent Loop 驱动任务；可操作浏览器、终端、文件系统、键鼠与屏幕；通过 ADB 控制 Android 移动设备；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "GenericAgent 是一套从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。 在具体应用场景中，不仅支持以 9 个原子工具和精简 Agent Loop 驱动任务，还可协同完成通过 ADB 控制 Android 移动设备。 在运行环境与生态集成方面，可操作浏览器、终端、文件系统、键鼠与屏幕，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "以 9 个原子工具和精简 Agent Loop 驱动任务",
         "可操作浏览器、终端、文件系统、键鼠与屏幕",
@@ -3624,7 +3624,7 @@
         "htmlUrl": "https://github.com/luochenw/deepseek-harness-macos/releases/tag/v0.5.1"
       },
       "shortDescription": "非官方原生 SwiftUI/AppKit DeepSeek Harness macOS 客户端，不使用 WebView 或 Electron。",
-      "detailedDescription": "非官方原生 SwiftUI/AppKit DeepSeek Harness macOS 客户端，不使用 WebView 或 Electron。 该项目核心实现的功能与特性涵盖：提供原生三栏界面、流式会话与工作区选择；内置菜单栏、系统通知、Finder 集成与运行诊断；随应用打包 Node.js 与 DSH 运行时，专注 macOS 使用；提供桌面应用体验；提供可从浏览器访问的 Web 界面。 技术架构主要基于 Swift 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DeepSeek Harness Native macOS 专注于非官方原生 SwiftUI/AppKit DeepSeek Harness macOS 客户端，不使用 WebView 或 Electron。 在核心能力方面，系统能够高效支持供原生三栏界面、流式会话与工作区选择与内置菜单栏、系统通知、Finder 集成与运行诊断，并针对随应用打包 Node.js 与 DSH 运行时，专注 macOS 使用进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时提供可从浏览器访问的 Web 界面，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "提供原生三栏界面、流式会话与工作区选择",
         "内置菜单栏、系统通知、Finder 集成与运行诊断",
@@ -3680,7 +3680,7 @@
         "htmlUrl": "https://github.com/makecindy/cindy/releases/tag/v0.1.79"
       },
       "shortDescription": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-      "detailedDescription": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。 该项目核心实现的功能与特性涵盖：无需复杂配置即可开始执行任务；支持桌面与移动设备协同使用；兼容 Claude Code、Codex 等能力；支持多 Agent 并行协作与任务编排；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Cindy 是一套开箱即用、覆盖桌面与移动端的开源个人 AI Agent。 在具体应用场景中，不仅支持无需复杂配置即可开始执行任务，还可协同完成兼容 Claude Code、Codex 等能力。 在运行环境与生态集成方面，支持桌面与移动设备协同使用，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "无需复杂配置即可开始执行任务",
         "支持桌面与移动设备协同使用",
@@ -3733,7 +3733,7 @@
         "htmlUrl": "https://github.com/MayDay-wpf/snow-app/releases/tag/v0.3.1"
       },
       "shortDescription": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
-      "detailedDescription": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。 该项目核心实现的功能与特性涵盖：集成流式 AI 对话、终端、SSH 与 Git 工具；内置支持自动化的浏览器面板；支持 MCP、技能系统与并行 Sub-Agent；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Snow App 是一套把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。 在核心功能上，系统支持内置支持自动化的浏览器面板。 在运行环境与生态集成方面，集成流式 AI 对话、终端、SSH 与 Git 工具，同时支持 MCP、技能系统与并行 Sub-Agent，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "集成流式 AI 对话、终端、SSH 与 Git 工具",
         "内置支持自动化的浏览器面板",
@@ -3800,7 +3800,7 @@
         "htmlUrl": "https://github.com/MemTensor/memmy-agent/releases/tag/v1.1.4"
       },
       "shortDescription": "为不同 AI Agent 提供同一份可控本地长期记忆，让任务上下文跨工具持续衔接。",
-      "detailedDescription": "为不同 AI Agent 提供同一份可控本地长期记忆，让任务上下文跨工具持续衔接。 该项目核心实现的功能与特性涵盖：在 Claude Code、Codex、DeepSeek Harness、Hermes、OpenCode 与 Pi 之间共享记忆；从本地协作历史提取项目背景、用户偏好、进度和结构化长期记忆；提供桌面应用、CLI/TUI 和 Agent 运行时，并支持由用户控制的数据与模型配置；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Memmy Agent 专注于为不同 AI Agent 提供同一份可控本地长期记忆，让任务上下文跨工具持续衔接。 在具体应用场景中，不仅支持在 Claude Code、Codex、DeepSeek Harness、Hermes、OpenCode 与 Pi 之间共享记忆，还可协同完成从本地协作历史提取项目背景、用户偏好、进度和结构化长期记忆。 在运行环境与生态集成方面，提供桌面应用、CLI/TUI 和 Agent 运行时，并支持由用户控制的数据与模型配置，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "在 Claude Code、Codex、DeepSeek Harness、Hermes、OpenCode 与 Pi 之间共享记忆",
         "从本地协作历史提取项目背景、用户偏好、进度和结构化长期记忆",
@@ -3855,7 +3855,7 @@
         "htmlUrl": "https://github.com/mingchen666/Reviva/releases/tag/v1.3.0"
       },
       "shortDescription": "集资料问答、笔记、复习、Wiki 与 Agent 于一体的本地学习工作台。",
-      "detailedDescription": "集资料问答、笔记、复习、Wiki 与 Agent 于一体的本地学习工作台。 该项目核心实现的功能与特性涵盖：将资料问答、笔记与知识回顾集中管理；通过 Wiki 组织可持续积累的个人知识；以本地优先方式提供 Agent 辅助学习；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 HTML 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Reviva 是一套集资料问答、笔记、复习、Wiki 与 Agent 于一体的本地学习工作台。 在具体应用场景中，不仅支持将资料问答、笔记与知识回顾集中管理，还可协同完成通过 Wiki 组织可持续积累的个人知识。 在运行环境与生态集成方面，以本地优先方式提供 Agent 辅助学习，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "将资料问答、笔记与知识回顾集中管理",
         "通过 Wiki 组织可持续积累的个人知识",
@@ -3901,7 +3901,7 @@
         "htmlUrl": "https://github.com/mobius-system/mobius/releases/tag/desktop-v0.0.30"
       },
       "shortDescription": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
-      "detailedDescription": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。 该项目核心实现的功能与特性涵盖：自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯；全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力；多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由；多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署；支持多 Agent 并行协作与任务编排。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Mobius 专注于首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。 在具体应用场景中，不仅支持自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯，还可协同完成多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署。 在运行环境与生态集成方面，全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力，同时多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
         "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
@@ -3955,7 +3955,7 @@
         "htmlUrl": "https://github.com/Mochocyang/QMAI/releases/tag/v3.2.16"
       },
       "shortDescription": "关注角色性格和人设一致性的长篇小说 AI 写作工具。",
-      "detailedDescription": "关注角色性格和人设一致性的长篇小说 AI 写作工具。 该项目核心实现的功能与特性涵盖：记录角色档案与人物关系；在长篇生成中维持角色性格一致；辅助规划大纲并持续创作章节；提供桌面应用体验；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "QMAI 是一套关注角色性格和人设一致性的长篇小说 AI 写作工具。 在核心能力方面，系统能够高效支持记录角色档案与人物关系与在长篇生成中维持角色性格一致，并针对辅助规划大纲并持续创作章节进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "记录角色档案与人物关系",
         "在长篇生成中维持角色性格一致",
@@ -3996,7 +3996,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "由大量专业化 AI 角色组成的开源智能机构，提供人格、流程和可交付成果。",
-      "detailedDescription": "由大量专业化 AI 角色组成的开源智能机构，提供人格、流程和可交付成果。 该项目核心实现的功能与特性涵盖：按前端、工程、营销、社区等领域提供专业 Agent 角色；每个角色包含人格设定、工作流程、交付物和成功指标；可通过桌面应用一键浏览并安装到多种编码 Agent；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Shell 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Agency Agents 是一个面向团队协同的开源 AI 智能机构，聚合了涵盖前端、工程架构、营销策划与社区运营等多个专业领域的 AI 角色。每个 Agent 角色都预置了清晰的人格设定、标准作业流程、交付物规范与成功指标。用户可以通过桌面客户端快速浏览并将这些角色一键接入各种编码 Agent 环境，在保障多 Agent 协同效率的同时，依托本地优先设计完整保留用户对自身数据的控制权。",
       "features": [
         "按前端、工程、营销、社区等领域提供专业 Agent 角色",
         "每个角色包含人格设定、工作流程、交付物和成功指标",
@@ -4042,7 +4042,7 @@
         "htmlUrl": "https://github.com/multica-ai/multica/releases/tag/v0.4.43"
       },
       "shortDescription": "把 AI 编码 Agent 当作团队成员协作管理的开源、可自托管工作区。",
-      "detailedDescription": "把 AI 编码 Agent 当作团队成员协作管理的开源、可自托管工作区。 该项目核心实现的功能与特性涵盖：通过看板分配任务并跟踪 Agent 进度与阻塞；兼容多种 Agent CLI，支持团队、项目与技能管理；支持自托管及 Web、桌面和移动端协作；提供桌面应用体验；支持移动端访问与跨设备协同。 技术架构主要基于 Go 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Multica 是一套把 AI 编码 Agent 当作团队成员协作管理的开源、可自托管工作区。 在具体应用场景中，不仅支持通过看板分配任务并跟踪 Agent 进度与阻塞，还可协同完成兼容多种 Agent CLI，支持团队、项目与技能管理。 在运行环境与生态集成方面，支持自托管及 Web、桌面和移动端协作，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "通过看板分配任务并跟踪 Agent 进度与阻塞",
         "兼容多种 Agent CLI，支持团队、项目与技能管理",
@@ -4103,7 +4103,7 @@
         "htmlUrl": "https://github.com/murray17/rovai-ai/releases/tag/v0.2.4"
       },
       "shortDescription": "公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。",
-      "detailedDescription": "公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。 该项目核心实现的功能与特性涵盖：公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行；长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契；营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图；跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包；支持多 Agent 并行协作与任务编排。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Rovai AI 专注于公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。 在具体应用场景中，不仅支持长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契，还可协同完成营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图。 在运行环境与生态集成方面，公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行，同时跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行",
         "长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契",
@@ -4161,7 +4161,7 @@
         "htmlUrl": "https://github.com/Narcooo/inkos/releases/tag/v1.8.0"
       },
       "shortDescription": "覆盖小说、剧本、翻译、互动游戏与 IP 内容的创作 Agent。",
-      "detailedDescription": "覆盖小说、剧本、翻译、互动游戏与 IP 内容的创作 Agent。 该项目核心实现的功能与特性涵盖：为小说和剧本提供结构化 AI 创作；支持翻译、互动叙事与游戏内容生产；围绕角色和世界观复用 IP 资产；提供可从浏览器访问的 Web 界面；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Inkos 是一款覆盖小说、剧本、翻译、互动游戏与 IP 内容的创作 Agent。 在核心能力方面，系统能够高效支持为小说和剧本提供结构化 AI 创作与持翻译、互动叙事与游戏内容生产，并针对围绕角色和世界观复用 IP 资产进行了深度打磨。 在运行环境与生态集成方面，提供可从浏览器访问的 Web 界面，同时支持终端与命令行工作流，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "为小说和剧本提供结构化 AI 创作",
         "支持翻译、互动叙事与游戏内容生产",
@@ -4218,7 +4218,7 @@
         "htmlUrl": "https://github.com/nexu-io/nexu/releases/tag/v0.1.12"
       },
       "shortDescription": "将本地 Agent 一键连接微信、飞书、Slack 与 Discord 的客户端。",
-      "detailedDescription": "将本地 Agent 一键连接微信、飞书、Slack 与 Discord 的客户端。 该项目核心实现的功能与特性涵盖：连接微信、飞书、Slack 与 Discord；兼容 Claude Code、Codex 与多种 LLM；支持 BYOK、OAuth 与本地优先运行；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Nexu 专注于将本地 Agent 一键连接微信、飞书、Slack 与 Discord 的客户端。 在具体应用场景中，不仅支持连接微信、飞书、Slack 与 Discord，还可协同完成兼容 Claude Code、Codex 与多种 LLM。 在运行环境与生态集成方面，支持 BYOK、OAuth 与本地优先运行，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "连接微信、飞书、Slack 与 Discord",
         "兼容 Claude Code、Codex 与多种 LLM",
@@ -4259,7 +4259,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "面向个人与团队的可自托管 AI 工作空间。",
-      "detailedDescription": "面向个人与团队的可自托管 AI 工作空间。 该项目核心实现的功能与特性涵盖：支持在自己的基础设施上部署；集中组织 AI 对话与工作资料；以开放源码保留数据控制权；支持移动端访问与跨设备协同；支持多模型接入与自定义模型路由。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Odysseus 是一款面向个人与团队的可自托管 AI 工作空间。 在核心能力方面，系统能够高效支持持在自己的基础设施上部署与集中组织 AI 对话与工作资料，并针对以开放源码保留数据控制权进行了深度打磨。 在交互与运行形态上，支持移动端访问与跨设备协同。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "支持在自己的基础设施上部署",
         "集中组织 AI 对话与工作资料",
@@ -4320,7 +4320,7 @@
         "htmlUrl": "https://github.com/omnigent-ai/omnigent/releases/tag/v0.13.0"
       },
       "shortDescription": "面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。",
-      "detailedDescription": "面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。 该项目核心实现的功能与特性涵盖：在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent；支持策略审批、权限治理、沙箱与云端执行环境；可从终端、浏览器、手机和桌面端实时协作；支持多 Agent 并行协作与任务编排；提供桌面应用体验。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Omnigent 是一款面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。 在具体应用场景中，不仅支持在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent，还可协同完成持策略审批、权限治理、沙箱与云端执行环境。 在运行环境与生态集成方面，可从终端、浏览器、手机和桌面端实时协作，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent",
         "支持策略审批、权限治理、沙箱与云端执行环境",
@@ -4379,7 +4379,7 @@
         "htmlUrl": "https://github.com/op7418/pilot-harness/releases/tag/v0.1.0-rc.7-pilot.1"
       },
       "shortDescription": "受 CodePilot 启发的 DeepSeek Harness 桌面客户端与插件套件。",
-      "detailedDescription": "受 CodePilot 启发的 DeepSeek Harness 桌面客户端与插件套件。 该项目核心实现的功能与特性涵盖：以 Electron 封装 DeepSeek Harness 并管理本地运行时；提供供应商、模型、工作区与会话的可视化管理；通过插件扩展主题、文件侧栏、计划摘要与会话导出；提供桌面应用体验；提供可从浏览器访问的 Web 界面。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pilot Harness 专注于受 CodePilot 启发的 DeepSeek Harness 桌面客户端与插件套件。 在具体应用场景中，不仅支持以 Electron 封装 DeepSeek Harness 并管理本地运行时，还可协同完成供供应商、模型、工作区与会话的可视化管理。 在运行环境与生态集成方面，通过插件扩展主题、文件侧栏、计划摘要与会话导出，同时提供桌面应用体验，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "以 Electron 封装 DeepSeek Harness 并管理本地运行时",
         "提供供应商、模型、工作区与会话的可视化管理",
@@ -4439,7 +4439,7 @@
         "htmlUrl": "https://github.com/OpenBB-finance/OpenBB/releases/tag/ODP"
       },
       "shortDescription": "面向分析师、量化研究与 AI Agent 的开放金融数据平台，统一连接并分发多源数据。",
-      "detailedDescription": "面向分析师、量化研究与 AI Agent 的开放金融数据平台，统一连接并分发多源数据。 该项目核心实现的功能与特性涵盖：统一接入专有、授权及公开的股票、期权、加密资产和宏观金融数据；通过 Python、REST API、Excel、Workspace 与 MCP 向下游应用提供数据；支持量化分析、研究仪表盘以及金融 AI Copilot 和 Agent 工作流；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenBB 是一款面向分析师、量化研究与 AI Agent 的开放金融数据平台，统一连接并分发多源数据。 在核心能力方面，系统能够高效支持统一接入专有、授权及公开的股票、期权、加密资产和宏观金融数据与持量化分析、研究仪表盘以及金融 AI Copilot 和 Agent 工作流，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，通过 Python、REST API、Excel、Workspace 与 MCP 向下游应用提供数据，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "统一接入专有、授权及公开的股票、期权、加密资产和宏观金融数据",
         "通过 Python、REST API、Excel、Workspace 与 MCP 向下游应用提供数据",
@@ -4490,7 +4490,7 @@
         "htmlUrl": "https://github.com/openchamber/openchamber/releases/tag/v1.23.0"
       },
       "shortDescription": "基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。",
-      "detailedDescription": "基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。 该项目核心实现的功能与特性涵盖：用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务；在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent；支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务；提供桌面应用体验；支持移动端访问与跨设备协同。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenChamber 是一款基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。 在具体应用场景中，不仅支持用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务，还可协同完成在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent。 在运行环境与生态集成方面，支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务",
         "在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent",
@@ -4560,7 +4560,7 @@
         "htmlUrl": "https://github.com/openocta/openocta/releases/tag/v1.0.9"
       },
       "shortDescription": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
-      "detailedDescription": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。 该项目核心实现的功能与特性涵盖：通过 Agent 辅助 DevOps、DBOps 与 SRE 工作；集成 SSH、终端与文件传输能力；提供 Windows 与 macOS 桌面应用；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenOcta 是一款面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。 在核心功能上，系统支持通过 Agent 辅助 DevOps、DBOps 与 SRE 工作。 在运行环境与生态集成方面，集成 SSH、终端与文件传输能力，同时提供 Windows 与 macOS 桌面应用，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
         "集成 SSH、终端与文件传输能力",
@@ -4618,7 +4618,7 @@
         "htmlUrl": "https://github.com/openteams-lab/openteams/releases/tag/v1.0.25-20260911083827"
       },
       "shortDescription": "用一支 AI Agent 团队共同规划、构建并交付项目。",
-      "detailedDescription": "用一支 AI Agent 团队共同规划、构建并交付项目。 该项目核心实现的功能与特性涵盖：把复杂目标拆分给多个专业 Agent；覆盖规划、编码与交付流程；兼容 Claude Code、Codex 与 OpenCode；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenTeams 专注于用一支 AI Agent 团队共同规划、构建并交付项目。 在核心能力方面，系统能够高效支持把复杂目标拆分给多个专业 Agent与覆盖规划、编码与交付流程，并针对兼容 Claude Code、Codex 与 OpenCode进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "把复杂目标拆分给多个专业 Agent",
         "覆盖规划、编码与交付流程",
@@ -4675,7 +4675,7 @@
         "htmlUrl": "https://github.com/opopile/beichen-pi-desktop/releases/tag/v1.8.2"
       },
       "shortDescription": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。",
-      "detailedDescription": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。 该项目核心实现的功能与特性涵盖：本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储；精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表；双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "北辰 Pi 桌面端是一款面向中文开发者工作流深度优化的桌面级编码 Agent 客户端。它免除了手动搭建 Python 或 Node 环境的繁重步骤，提供可视化的会话管理、代码差异比对与终端联动能力。软件针对常用开发框架和国内主流网络环境进行了专属优化，帮助开发者以更加专注、高效的状态沉浸在业务逻辑的实现中。",
       "features": [
         "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
         "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
@@ -4717,7 +4717,7 @@
         "htmlUrl": "https://github.com/Peter-So/Agentic-Writing-Workbench/releases/tag/Agentic-Writing-Workbench-v0.1.10"
       },
       "shortDescription": "本地优先、过程可审计的长篇创作 Agent 工作台。",
-      "detailedDescription": "本地优先、过程可审计的长篇创作 Agent 工作台。 该项目核心实现的功能与特性涵盖：使用多个写作 Agent 分工完成长篇内容；保留创作过程与修改依据以供审查；采用本地优先方式管理作品资料；采用本地优先设计并保留用户数据控制权；提供可从浏览器访问的 Web 界面。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Agentic Writing Workbench 是一套本地优先、过程可审计的长篇创作 Agent 工作台。 在具体应用场景中，不仅支持使用多个写作 Agent 分工完成长篇内容，还可协同完成保留创作过程与修改依据以供审查。 在运行环境与生态集成方面，采用本地优先方式管理作品资料，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "使用多个写作 Agent 分工完成长篇内容",
         "保留创作过程与修改依据以供审查",
@@ -4754,7 +4754,7 @@
         "htmlUrl": "https://github.com/pingdotgg/t3code/releases/tag/v0.0.40"
       },
       "shortDescription": "面向现代开发流程的开源 AI 编程工作台。",
-      "detailedDescription": "面向现代开发流程的开源 AI 编程工作台。 该项目核心实现的功能与特性涵盖：集中组织 AI 编程任务与开发会话；面向现代 TypeScript 项目工作流；提供开源代码与独立产品体验；提供桌面应用体验；支持移动端访问与跨设备协同。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "t3code 是一款专为现代开发流程打造的开源 AI 编程工作台。它集中组织 AI 编程任务与多会话开发流，针对现代 TypeScript 项目与工程架构进行了深度调优。结合直观的可视化界面与高度透明的执行过程，帮助开发者在复杂代码库中更自如地推进特性开发、重构和日常调试。",
       "features": [
         "集中组织 AI 编程任务与开发会话",
         "面向现代 TypeScript 项目工作流",
@@ -4815,7 +4815,7 @@
       ],
       "latestRelease": null,
       "shortDescription": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
-      "detailedDescription": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。 该项目核心实现的功能与特性涵盖：围绕工具、文件与知识组织 Agent 工作；通过工作流生成可直接使用的交付成果；采用 Rust 与 Tauri 构建本地优先桌面体验；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pinvou Agent 是一款面向工具、文件、知识和工作流交付的本地优先桌面 Agent。 在具体应用场景中，不仅支持围绕工具、文件与知识组织 Agent 工作，还可协同完成通过工作流生成可直接使用的交付成果。 在运行环境与生态集成方面，采用 Rust 与 Tauri 构建本地优先桌面体验，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "围绕工具、文件与知识组织 Agent 工作",
         "通过工作流生成可直接使用的交付成果",
@@ -4862,7 +4862,7 @@
         "htmlUrl": "https://github.com/poco-ai/Agentero/releases/tag/v0.10.0"
       },
       "shortDescription": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
-      "detailedDescription": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。 该项目核心实现的功能与特性涵盖：以 Agent 友好的结构管理文献资料；辅助提取、检索和引用论文内容；连接研究资料与智能工作流；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Agentero 是一套为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。 在核心能力方面，系统能够高效支持以 Agent 友好的结构管理文献资料与辅助提取、检索和引用论文内容，并针对连接研究资料与智能工作流进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "以 Agent 友好的结构管理文献资料",
         "辅助提取、检索和引用论文内容",
@@ -4921,7 +4921,7 @@
         "htmlUrl": "https://github.com/presenton/presenton/releases/tag/electron-v0.9.10-beta"
       },
       "shortDescription": "可自托管、可通过 API 使用的开源 AI 演示文稿生成器。",
-      "detailedDescription": "可自托管、可通过 API 使用的开源 AI 演示文稿生成器。 该项目核心实现的功能与特性涵盖：根据主题或资料自动生成完整演示文稿；提供 API 以接入自动化内容生产流程；支持自托管及多种模型配置；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Presenton 专注于可自托管、可通过 API 使用的开源 AI 演示文稿生成器。 在具体应用场景中，不仅支持根据主题或资料自动生成完整演示文稿，还可协同完成供 API 以接入自动化内容生产流程。 在运行环境与生态集成方面，支持自托管及多种模型配置，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "根据主题或资料自动生成完整演示文稿",
         "提供 API 以接入自动化内容生产流程",
@@ -4970,7 +4970,7 @@
         "htmlUrl": "https://github.com/PrimeIntellect-ai/prime-agent/releases/tag/v0.9.4"
       },
       "shortDescription": "面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。",
-      "detailedDescription": "面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。 该项目核心实现的功能与特性涵盖：以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流；内置子 Agent、并行任务与后台会话，支持长时间运行；通过可回滚的 Harness 状态持续沉淀记忆、技能与工作方式；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Prime Agent 是一款面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。 在核心能力方面，系统能够高效支持以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流与内置子 Agent、并行任务与后台会话，支持长时间运行，并针对通过可回滚的 Harness 状态持续沉淀记忆、技能与工作方式进行了深度打磨。 在交互与运行形态上，支持终端与命令行工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。",
       "features": [
         "以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流",
         "内置子 Agent、并行任务与后台会话，支持长时间运行",
@@ -5011,7 +5011,7 @@
         "htmlUrl": "https://github.com/refactoringhq/tolaria/releases/tag/v2026-09-08"
       },
       "shortDescription": "用于管理 Markdown 知识库与写作资料的桌面应用。",
-      "detailedDescription": "用于管理 Markdown 知识库与写作资料的桌面应用。 该项目核心实现的功能与特性涵盖：以 Markdown 文件组织知识与文本；在桌面界面中浏览、编辑和关联内容；保留开放文件格式便于迁移与版本管理；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Tolaria 是一款用于管理 Markdown 知识库与写作资料的桌面应用。 在核心能力方面，系统能够高效支持以 Markdown 文件组织知识与文本与在桌面界面中浏览、编辑和关联内容，并针对保留开放文件格式便于迁移与版本管理进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "以 Markdown 文件组织知识与文本",
         "在桌面界面中浏览、编辑和关联内容",
@@ -5073,7 +5073,7 @@
         "htmlUrl": "https://github.com/RhythmicWave/NovelForge/releases/tag/v0.9.7"
       },
       "shortDescription": "采用卡片、结构化生成和上下文引用的长篇创作工作台。",
-      "detailedDescription": "采用卡片、结构化生成和上下文引用的长篇创作工作台。 该项目核心实现的功能与特性涵盖：用卡片拆分和组织长篇创作要素；通过 JSON Schema 约束结构化生成；精确引用已有内容以维持上下文一致；提供桌面应用体验；支持可复用工作流与任务自动化。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "NovelForge 是一套采用卡片、结构化生成和上下文引用的长篇创作工作台。 在核心能力方面，系统能够高效支持用卡片拆分和组织长篇创作要素与通过 JSON Schema 约束结构化生成，并针对精确引用已有内容以维持上下文一致进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "用卡片拆分和组织长篇创作要素",
         "通过 JSON Schema 约束结构化生成",
@@ -5133,7 +5133,7 @@
         "htmlUrl": "https://github.com/RizRiyz/luvus/releases/tag/v0.13.4"
       },
       "shortDescription": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
-      "detailedDescription": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。 该项目核心实现的功能与特性涵盖：检测多种编码 Agent 的运行、等待与完成状态；通过持久工作区管理终端、文件、Git 与 GitHub；使用 worktree、任务依赖与质量门禁编排 Agent；支持终端与命令行工作流；集成 Git、worktree 与代码审查工作流。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Luvus 是一款用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。 在核心能力方面，系统能够高效支持检测多种编码 Agent 的运行、等待与完成状态与使用 worktree、任务依赖与质量门禁编排 Agent，并针对集成 Git、worktree 与代码审查工作流进行了深度打磨。 在运行环境与生态集成方面，通过持久工作区管理终端、文件、Git 与 GitHub，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "检测多种编码 Agent 的运行、等待与完成状态",
         "通过持久工作区管理终端、文件、Git 与 GitHub",
@@ -5186,7 +5186,7 @@
         "htmlUrl": "https://github.com/RongleCat/grok-app/releases/tag/v0.2.34"
       },
       "shortDescription": "围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。",
-      "detailedDescription": "围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。 该项目核心实现的功能与特性涵盖：通过 ACP 协议运行 Grok Build 会话并精细控制工具权限；整合多项目、Git worktree、代码编辑、差异审查与媒体预览；支持多个并行会话、自动化任务和 MCP、技能及插件扩展；可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Grok App 是一套围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。 在具体应用场景中，不仅支持通过 ACP 协议运行 Grok Build 会话并精细控制工具权限，还可协同完成整合多项目、Git worktree、代码编辑、差异审查与媒体预览。 在运行环境与生态集成方面，支持多个并行会话、自动化任务和 MCP、技能及插件扩展，同时可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "通过 ACP 协议运行 Grok Build 会话并精细控制工具权限",
         "整合多项目、Git worktree、代码编辑、差异审查与媒体预览",
@@ -5242,7 +5242,7 @@
       ],
       "latestRelease": null,
       "shortDescription": "专为渗透测试、漏洞赏金、安全靶场与 CTF 打造的开源自托管 AI Agent Harness（基于 DSH）。",
-      "detailedDescription": "专为渗透测试、漏洞赏金、安全靶场与 CTF 打造的开源自托管 AI Agent Harness（基于 DSH）。 该项目核心实现的功能与特性涵盖：专业安全攻防标准：提供 Pentest 专属模式与完整 Agent 工具集（Shell、文件系统、网络研究、工作流控制）；基于 DSH 架构与插件化设计：会话本地持久化存储（JSONL/SQLite），Token 自动压缩，模型密钥本地安全存储；多模型一键自发现：支持 OpenAI、Anthropic、DeepSeek、Gemini 及任意 OpenAI 兼容端点，提供专注暗黑 Web UI；提供可从浏览器访问的 Web 界面；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Pentest Harness 是一款专为渗透测试与安全评估场景打造的自动化执行框架。它将安全评估工具链与自动化流水线紧密结合，支持安全工程师标准化编排信息收集、脆弱性排查与漏洞验证流程。在执行过程中，系统完整记录操作日志与证据链，便于安全团队快速复现安全隐患并生成符合行业规范的审计报告，大幅提升安全基线检查与红蓝对抗的工作效率。",
       "features": [
         "专业安全攻防标准：提供 Pentest 专属模式与完整 Agent 工具集（Shell、文件系统、网络研究、工作流控制）",
         "基于 DSH 架构与插件化设计：会话本地持久化存储（JSONL/SQLite），Token 自动压缩，模型密钥本地安全存储",
@@ -5292,7 +5292,7 @@
         "htmlUrl": "https://github.com/ShenSeanChen/waku-agent/releases/tag/v0.1.1"
       },
       "shortDescription": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
-      "detailedDescription": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。 该项目核心实现的功能与特性涵盖：内置可读、可扩展的 Agent Loop；结合 SQLite 管理本地记忆与运行状态；提供评估机制，便于持续验证 Agent 行为；采用本地优先设计并保留用户数据控制权；支持移动端访问与跨设备协同。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Waku Agent 是一套本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。 在具体应用场景中，不仅支持结合 SQLite 管理本地记忆与运行状态，还可协同完成供评估机制，便于持续验证 Agent 行为。 在运行环境与生态集成方面，内置可读、可扩展的 Agent Loop，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "内置可读、可扩展的 Agent Loop",
         "结合 SQLite 管理本地记忆与运行状态",
@@ -5337,7 +5337,7 @@
         "htmlUrl": "https://github.com/ship-studio/ship-studio/releases/tag/v1.0.0-win"
       },
       "shortDescription": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
-      "detailedDescription": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。 该项目核心实现的功能与特性涵盖：在同一窗口使用 Claude Code、Codex 或 OpenCode；提供实时预览、响应式断点与可视化元素编辑；集成 GitHub、分支、PR、快照及一键部署；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Ship Studio 是一套把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。 在核心能力方面，系统能够高效支持在同一窗口使用 Claude Code、Codex 或 OpenCode与供实时预览、响应式断点与可视化元素编辑，并针对集成 GitHub、分支、PR、快照及一键部署进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "在同一窗口使用 Claude Code、Codex 或 OpenCode",
         "提供实时预览、响应式断点与可视化元素编辑",
@@ -5383,7 +5383,7 @@
         "htmlUrl": "https://github.com/Skitre/PiCove/releases/tag/v0.3.0"
       },
       "shortDescription": "通过可视化工作流管理 Pi Coding Agent 的桌面界面。",
-      "detailedDescription": "通过可视化工作流管理 Pi Coding Agent 的桌面界面。 该项目核心实现的功能与特性涵盖：可视化呈现对话与工具调用；管理会话、模型和扩展包；为 Pi Coding Agent 提供完整桌面控制台；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "PiDeck 专注于通过可视化工作流管理 Pi Coding Agent 的桌面界面。 在具体应用场景中，不仅支持可视化呈现对话与工具调用，还可协同完成为 Pi Coding Agent 提供完整桌面控制台。 在运行环境与生态集成方面，管理会话、模型和扩展包，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "可视化呈现对话与工具调用",
         "管理会话、模型和扩展包",
@@ -5433,7 +5433,7 @@
         "htmlUrl": "https://github.com/sligter/LandPPT/releases/tag/v0.3.2"
       },
       "shortDescription": "由大语言模型驱动、可将文档转为专业演示文稿的平台。",
-      "detailedDescription": "由大语言模型驱动、可将文档转为专业演示文稿的平台。 该项目核心实现的功能与特性涵盖：从主题或现有文档生成演示文稿；自动规划内容结构与页面布局；支持多模型和自定义模板配置；支持多模型接入与自定义模型路由；支持自托管部署与私有化运行。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "LandPPT 是一款由大语言模型驱动、可将文档转为专业演示文稿的平台。 在核心能力方面，系统能够高效支持从主题或现有文档生成演示文稿与自动规划内容结构与页面布局，并针对持多模型和自定义模板配置进行了深度打磨。 在交互与运行形态上，支持自托管部署与私有化运行。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "从主题或现有文档生成演示文稿",
         "自动规划内容结构与页面布局",
@@ -5489,7 +5489,7 @@
         "htmlUrl": "https://github.com/stablyai/orca/releases/tag/v1.4.200"
       },
       "shortDescription": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
-      "detailedDescription": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。 该项目核心实现的功能与特性涵盖：并行运行与管理一组编码 Agent；支持自有订阅及多种 Agent CLI；覆盖桌面、移动设备与 VPS；支持多 Agent 并行协作与任务编排；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Orca 专注于可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。 在核心能力方面，系统能够高效支持并行运行与管理一组编码 Agent与持自有订阅及多种 Agent CLI，并针对覆盖桌面、移动设备与 VPS进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时提供桌面应用体验，便于融入多样化的工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。",
       "features": [
         "并行运行与管理一组编码 Agent",
         "支持自有订阅及多种 Agent CLI",
@@ -5561,7 +5561,7 @@
         "htmlUrl": "https://github.com/Stack-Cairn/LiveAgent/releases/tag/v1.3.5"
       },
       "shortDescription": "可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。",
-      "detailedDescription": "可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。 该项目核心实现的功能与特性涵盖：同时提供桌面客户端与 WebUI 访问；兼容多种编码及通用 Agent；支持 MCP、技能与界面扩展；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "LiveAgent 专注于可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。 在核心功能上，系统支持兼容多种编码及通用 Agent。 在运行环境与生态集成方面，同时提供桌面客户端与 WebUI 访问，同时支持 MCP、技能与界面扩展，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "同时提供桌面客户端与 WebUI 访问",
         "兼容多种编码及通用 Agent",
@@ -5611,7 +5611,7 @@
         "htmlUrl": "https://github.com/strado-io/strado/releases/tag/v0.1.54"
       },
       "shortDescription": "在独立 Git worktree 中并行运行编码 Agent，并用内置 IDE 与浏览器实时验证改动。",
-      "detailedDescription": "在独立 Git worktree 中并行运行编码 Agent，并用内置 IDE 与浏览器实时验证改动。 该项目核心实现的功能与特性涵盖：并行运行 Claude Code、Codex 与 OpenCode，每个任务使用独立 worktree；为每个工作区提供持久会话、终端、内置 IDE 和隔离浏览器预览；支持逐块暂存或丢弃、提交图、推送拉取与合并请求创建；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Strado 专注于在独立 Git worktree 中并行运行编码 Agent，并用内置 IDE 与浏览器实时验证改动。 在具体应用场景中，不仅支持并行运行 Claude Code、Codex 与 OpenCode，每个任务使用独立 worktree，还可协同完成持逐块暂存或丢弃、提交图、推送拉取与合并请求创建。 在运行环境与生态集成方面，为每个工作区提供持久会话、终端、内置 IDE 和隔离浏览器预览，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "并行运行 Claude Code、Codex 与 OpenCode，每个任务使用独立 worktree",
         "为每个工作区提供持久会话、终端、内置 IDE 和隔离浏览器预览",
@@ -5647,7 +5647,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "结合项目状态、资料沉淀与 AI 协作的小说创作工具台。",
-      "detailedDescription": "结合项目状态、资料沉淀与 AI 协作的小说创作工具台。 该项目核心实现的功能与特性涵盖：跟踪小说项目、章节和创作进度；沉淀角色、设定与参考资料；在统一上下文中与 AI 协作写作；支持多模型接入与自定义模型路由；可通过 MCP、插件或技能扩展能力。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Novel Tool 专注于结合项目状态、资料沉淀与 AI 协作的小说创作工具台。 在核心能力方面，系统能够高效支持跟踪小说项目、章节和创作进度与沉淀角色、设定与参考资料，并针对在统一上下文中与 AI 协作写作进行了深度打磨。 在交互与运行形态上，可通过 MCP、插件或技能扩展能力。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "跟踪小说项目、章节和创作进度",
         "沉淀角色、设定与参考资料",
@@ -5696,7 +5696,7 @@
         "htmlUrl": "https://github.com/syrizelink/OpenFic/releases/tag/v0.11.1"
       },
       "shortDescription": "面向跨平台体验的 AI Native 一站式小说创作应用。",
-      "detailedDescription": "面向跨平台体验的 AI Native 一站式小说创作应用。 该项目核心实现的功能与特性涵盖：在统一工作区完成小说规划与正文创作；使用 AI 辅助续写、改写和内容管理；提供跨平台的原生创作体验；具备知识库、长期记忆或研究能力；支持自托管部署与私有化运行。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenFic 是一款面向跨平台体验的 AI Native 一站式小说创作应用。 在核心能力方面，系统能够高效支持在统一工作区完成小说规划与正文创作与使用 AI 辅助续写、改写和内容管理，并针对备知识库、长期记忆或研究能力进行了深度打磨。 在运行环境与生态集成方面，提供跨平台的原生创作体验，同时支持自托管部署与私有化运行，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "在统一工作区完成小说规划与正文创作",
         "使用 AI 辅助续写、改写和内容管理",
@@ -5745,7 +5745,7 @@
         "htmlUrl": "https://github.com/t59688/arboris-novel/releases/tag/v1.1.3"
       },
       "shortDescription": "陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。",
-      "detailedDescription": "陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。 该项目核心实现的功能与特性涵盖：协助梳理故事构思与叙事结构；围绕已有设定生成和修订章节；管理长篇创作上下文与作品进度；支持自托管部署与私有化运行。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Arboris Novel 专注于陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。 在核心能力方面，系统能够高效支持协助梳理故事构思与叙事结构与围绕已有设定生成和修订章节，并针对管理长篇创作上下文与作品进度进行了深度打磨。 在交互与运行形态上，支持自托管部署与私有化运行。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "协助梳理故事构思与叙事结构",
         "围绕已有设定生成和修订章节",
@@ -5781,7 +5781,7 @@
         "htmlUrl": "https://github.com/tellahq/opensession/releases/tag/v0.4.58"
       },
       "shortDescription": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
-      "detailedDescription": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。 该项目核心实现的功能与特性涵盖：通过 Web 界面在独立 Git worktree 中管理编码会话；接入 Slack、Linear、Plain 与 GitHub Agent 工作流；支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱；提供桌面应用体验；支持移动端访问与跨设备协同。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Open Session 是一款基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。 在具体应用场景中，不仅支持接入 Slack、Linear、Plain 与 GitHub Agent 工作流，还可协同完成持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱。 在运行环境与生态集成方面，通过 Web 界面在独立 Git worktree 中管理编码会话，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "通过 Web 界面在独立 Git worktree 中管理编码会话",
         "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
@@ -5842,7 +5842,7 @@
         "htmlUrl": "https://github.com/TencentCloud/Octop/releases/tag/v0.9.33"
       },
       "shortDescription": "腾讯云开源的自托管多用户、多 Agent AI 助手，融合长期记忆、工具审批与多平台协作。",
-      "detailedDescription": "腾讯云开源的自托管多用户、多 Agent AI 助手，融合长期记忆、工具审批与多平台协作。 该项目核心实现的功能与特性涵盖：以单进程提供 Web 控制台、CLI、IM 渠道与定时自动化；支持多用户隔离、专家库、MBTI 人格与多 Agent 协同；内置长期记忆、MCP/ACP 连接器、浏览器自动化与远程桌面能力；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Octop 专注于腾讯云开源的自托管多用户、多 Agent AI 助手，融合长期记忆、工具审批与多平台协作。 在运行环境与生态集成方面，以单进程提供 Web 控制台、CLI、IM 渠道与定时自动化，同时支持多用户隔离、专家库、MBTI 人格与多 Agent 协同，便于融入多样化的工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。",
       "features": [
         "以单进程提供 Web 控制台、CLI、IM 渠道与定时自动化",
         "支持多用户隔离、专家库、MBTI 人格与多 Agent 协同",
@@ -5910,7 +5910,7 @@
         "htmlUrl": "https://github.com/termio-sh/termio/releases/tag/v0.53.0"
       },
       "shortDescription": "让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。",
-      "detailedDescription": "让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。 该项目核心实现的功能与特性涵盖：在真实终端中并行运行 Claude Code、Codex 等 CLI Agent；集中显示 Agent 状态并管理项目、会话与 Git worktree；通过 iPhone 伴侣端查看会话、语音输入并远程响应；支持移动端访问与跨设备协同；支持终端与命令行工作流。 技术架构主要基于 Swift 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Termio 专注于让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。 在具体应用场景中，不仅支持集中显示 Agent 状态并管理项目、会话与 Git worktree，还可协同完成通过 iPhone 伴侣端查看会话、语音输入并远程响应。 在运行环境与生态集成方面，在真实终端中并行运行 Claude Code、Codex 等 CLI Agent，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
         "集中显示 Agent 状态并管理项目、会话与 Git worktree",
@@ -5972,7 +5972,7 @@
         "htmlUrl": "https://github.com/text2future/flowix/releases/tag/v1.2.2"
       },
       "shortDescription": "把 Markdown 笔记变成 Agent 可持续使用的工作记忆，连接写作、办公、研究与 Coding。",
-      "detailedDescription": "把 Markdown 笔记变成 Agent 可持续使用的工作记忆，连接写作、办公、研究与 Coding。 该项目核心实现的功能与特性涵盖：以纯 Markdown 笔记沉淀需求、决策、研究资料与个人知识；通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文；支持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文；内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记；支持多 Agent 并行协作与任务编排。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Flowix 专注于把 Markdown 笔记变成 Agent 可持续使用的工作记忆，连接写作、办公、研究与 Coding。 在具体应用场景中，不仅支持以纯 Markdown 笔记沉淀需求、决策、研究资料与个人知识，还可协同完成持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文。 在运行环境与生态集成方面，通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文，同时内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "以纯 Markdown 笔记沉淀需求、决策、研究资料与个人知识",
         "通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文",
@@ -6037,7 +6037,7 @@
         "htmlUrl": "https://github.com/the-open-agent/openagent/releases/tag/v2.89.2"
       },
       "shortDescription": "使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。",
-      "detailedDescription": "使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。 该项目核心实现的功能与特性涵盖：Go 后端编译为无运行时依赖的单文件二进制；结合 RAG 与知识库增强回答；支持电脑操作、浏览器操作和编码任务；提供 MCP 与多智能体扩展能力；支持多 Agent 并行协作与任务编排。 技术架构主要基于 Go 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenAgent 是一套使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。 在核心能力方面，系统能够高效支持Go 后端编译为无运行时依赖的单文件二进制与结合 RAG 与知识库增强回答，并针对持电脑操作、浏览器操作和编码任务进行了深度打磨。 在运行环境与生态集成方面，提供 MCP 与多智能体扩展能力，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "Go 后端编译为无运行时依赖的单文件二进制",
         "结合 RAG 与知识库增强回答",
@@ -6086,7 +6086,7 @@
         "htmlUrl": "https://github.com/thinkany-ai/dscode/releases/tag/v0.3.6"
       },
       "shortDescription": "由 DeepSeek 驱动、面向实际开发任务的开源编码 Agent。",
-      "detailedDescription": "由 DeepSeek 驱动、面向实际开发任务的开源编码 Agent。 该项目核心实现的功能与特性涵盖：以 DeepSeek 模型驱动编码任务；支持理解项目并执行代码修改；提供开源的 Agent 工作流；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DSCode 是一款由 DeepSeek 驱动、面向实际开发任务的开源编码 Agent。 在核心能力方面，系统能够高效支持以 DeepSeek 模型驱动编码任务与持理解项目并执行代码修改，并针对供开源的 Agent 工作流进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "以 DeepSeek 模型驱动编码任务",
         "支持理解项目并执行代码修改",
@@ -6139,7 +6139,7 @@
       ],
       "latestRelease": null,
       "shortDescription": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
-      "detailedDescription": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。 该项目核心实现的功能与特性涵盖：在无限画布中组织图像生成与编辑流程；通过 Agent 辅助完成复杂视觉创作；支持自托管与 PWA 跨设备访问；支持移动端访问与跨设备协同；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Nova Image Studio 是一套集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。 在核心能力方面，系统能够高效支持在无限画布中组织图像生成与编辑流程与通过 Agent 辅助完成复杂视觉创作，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，支持自托管与 PWA 跨设备访问，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "在无限画布中组织图像生成与编辑流程",
         "通过 Agent 辅助完成复杂视觉创作",
@@ -6193,7 +6193,7 @@
         "htmlUrl": "https://github.com/tinyhumansai/openhuman/releases/tag/v0.63.12"
       },
       "shortDescription": "以本地记忆、Agent 编排和深度研究为核心的个人 AI。",
-      "detailedDescription": "以本地记忆、Agent 编排和深度研究为核心的个人 AI。 该项目核心实现的功能与特性涵盖：在本地构建个人长期记忆；编排 Agent 团队与自动化工作流；支持面向复杂问题的深度研究；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenHuman 专注于以本地记忆、Agent 编排和深度研究为核心的个人 AI。 在核心能力方面，系统能够高效支持在本地构建个人长期记忆与编排 Agent 团队与自动化工作流，并针对持面向复杂问题的深度研究进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "在本地构建个人长期记忆",
         "编排 Agent 团队与自动化工作流",
@@ -6248,7 +6248,7 @@
         "htmlUrl": "https://github.com/tioners/OpenFicM/releases/tag/v0.8.0"
       },
       "shortDescription": "基于 OpenFic 构建、面向 Android 的移动小说写作工作区。",
-      "detailedDescription": "基于 OpenFic 构建、面向 Android 的移动小说写作工作区。 该项目核心实现的功能与特性涵盖：在 Android 设备上进行移动写作；继承 OpenFic 的 AI 小说创作流程；随时管理作品、章节与创作上下文；采用本地优先设计并保留用户数据控制权；支持移动端访问与跨设备协同。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenFicM 是一款基于 OpenFic 构建、面向 Android 的移动小说写作工作区。 在核心能力方面，系统能够高效支持在 Android 设备上进行移动写作与继承 OpenFic 的 AI 小说创作流程，并针对随时管理作品、章节与创作上下文进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "在 Android 设备上进行移动写作",
         "继承 OpenFic 的 AI 小说创作流程",
@@ -6293,7 +6293,7 @@
         "htmlUrl": "https://github.com/TouchAI-org/TouchAI/releases/tag/v1.2.1"
       },
       "shortDescription": "随时待命、面向日常任务的跨平台桌面 AI Agent。",
-      "detailedDescription": "随时待命、面向日常任务的跨平台桌面 AI Agent。 该项目核心实现的功能与特性涵盖：提供常驻桌面的 Agent 入口；基于 Tauri 构建轻量跨平台客户端；面向日常操作提供快速任务执行；提供桌面应用体验；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "TouchAI 是一套随时待命、面向日常任务的跨平台桌面 AI Agent。 在核心能力方面，系统能够高效支持供常驻桌面的 Agent 入口与面向日常操作提供快速任务执行，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，基于 Tauri 构建轻量跨平台客户端，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "提供常驻桌面的 Agent 入口",
         "基于 Tauri 构建轻量跨平台客户端",
@@ -6353,7 +6353,7 @@
         "htmlUrl": "https://github.com/Untrivial-ai/agent-orchestrator/releases/tag/v0.12.12"
       },
       "shortDescription": "能自主规划并管理编码 Agent 集群的 Agent IDE。",
-      "detailedDescription": "能自主规划并管理编码 Agent 集群的 Agent IDE。 该项目核心实现的功能与特性涵盖：规划任务并自动生成并行编码 Agent；自动处理 CI 修复、合并冲突与代码审查；基于 Git worktree 隔离并行任务；支持多 Agent 并行协作与任务编排；提供桌面应用体验。 技术架构主要基于 Go 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Agent Orchestrator 专注于能自主规划并管理编码 Agent 集群的 Agent IDE。 在核心能力方面，系统能够高效支持规划任务并自动生成并行编码 Agent与自动处理 CI 修复、合并冲突与代码审查，并针对基于 Git worktree 隔离并行任务进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "规划任务并自动生成并行编码 Agent",
         "自动处理 CI 修复、合并冲突与代码审查",
@@ -6399,7 +6399,7 @@
         "htmlUrl": "https://github.com/vercel-labs/fx/releases/tag/v0.0.8"
       },
       "shortDescription": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
-      "detailedDescription": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。 该项目核心实现的功能与特性涵盖：使用 Zig 编写并提供约 7.8 MiB 的轻量二进制；以终端和命令行为核心完成编码任务；面向研究、性能和嵌入式集成优化；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 Zig 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "fx 是一套以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。 在核心能力方面，系统能够高效支持使用 Zig 编写并提供约 7.8 MiB 的轻量二进制与面向研究、性能和嵌入式集成优化，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，以终端和命令行为核心完成编码任务，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
         "以终端和命令行为核心完成编码任务",
@@ -6451,7 +6451,7 @@
         "htmlUrl": "https://github.com/vixues/LeAgent/releases/tag/v1.2.7"
       },
       "shortDescription": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。",
-      "detailedDescription": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。 该项目核心实现的功能与特性涵盖：自主规划任务并在执行中自我纠正；提供可视化 Agent 工作流与生成式 UI；内置百余种可离线使用的工具；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "LeAgent 是一套具备规划、自我纠正和可视化工作流的自托管桌面 Agent。 在核心能力方面，系统能够高效支持自主规划任务并在执行中自我纠正与供可视化 Agent 工作流与生成式 UI，并针对内置百余种可离线使用的工具进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "自主规划任务并在执行中自我纠正",
         "提供可视化 Agent 工作流与生成式 UI",
@@ -6497,7 +6497,7 @@
         "htmlUrl": "https://github.com/vladelaina/vlaina/releases/tag/v1.1.0"
       },
       "shortDescription": "强调现代编辑体验与知识整理的开源笔记应用。",
-      "detailedDescription": "强调现代编辑体验与知识整理的开源笔记应用。 该项目核心实现的功能与特性涵盖：通过现代编辑器记录和组织笔记；集中管理个人知识与创作素材；提供面向日常写作的清晰工作区；支持多模型接入与自定义模型路由。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Vlaina 专注于强调现代编辑体验与知识整理的开源笔记应用。 在核心能力方面，系统能够高效支持通过现代编辑器记录和组织笔记与集中管理个人知识与创作素材，并针对供面向日常写作的清晰工作区进行了深度打磨。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "通过现代编辑器记录和组织笔记",
         "集中管理个人知识与创作素材",
@@ -6549,7 +6549,7 @@
         "htmlUrl": "https://github.com/volcengine/OpenViking/releases/tag/v0.4.19"
       },
       "shortDescription": "火山引擎开源的 Agent 上下文数据库，将记忆、知识和技能统一组织为可浏览的长期记忆系统。",
-      "detailedDescription": "火山引擎开源的 Agent 上下文数据库，将记忆、知识和技能统一组织为可浏览的长期记忆系统。 该项目核心实现的功能与特性涵盖：以 viking:// 虚拟文件系统统一管理 Agent 记忆、资源与技能；通过 L0 摘要、L1 概览、L2 详情分层加载，降低上下文与 Token 消耗；采用目录递归检索并记录可观测的检索轨迹，便于调试记忆召回；会话提交后自动提取用户偏好与 Agent 经验，持续形成长期记忆；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenViking 是一套火山引擎开源的 Agent 上下文数据库，将记忆、知识和技能统一组织为可浏览的长期记忆系统。 在核心能力方面，系统能够高效支持以 viking:// 虚拟文件系统统一管理 Agent 记忆、资源与技能与通过 L0 摘要、L1 概览、L2 详情分层加载，降低上下文与 Token 消耗，并针对采用目录递归检索并记录可观测的检索轨迹，便于调试记忆召回进行了深度打磨。 在交互与运行形态上，采用本地优先设计并保留用户数据控制权。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
       "features": [
         "以 viking:// 虚拟文件系统统一管理 Agent 记忆、资源与技能",
         "通过 L0 摘要、L1 概览、L2 详情分层加载，降低上下文与 Token 消耗",
@@ -6603,7 +6603,7 @@
         "htmlUrl": "https://github.com/voocel/ainovel-cli/releases/tag/v0.7.9"
       },
       "shortDescription": "使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。",
-      "detailedDescription": "使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。 该项目核心实现的功能与特性涵盖：由多个专业 Agent 协作生成小说；自动推进从规划到章节成稿的流程；以 Go 实现便于部署的命令行体验；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 Go 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "AINovel CLI 是一套使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。 在核心能力方面，系统能够高效支持由多个专业 Agent 协作生成小说与自动推进从规划到章节成稿的流程，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，以 Go 实现便于部署的命令行体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "由多个专业 Agent 协作生成小说",
         "自动推进从规划到章节成稿的流程",
@@ -6649,7 +6649,7 @@
       ],
       "latestRelease": null,
       "shortDescription": "统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。",
-      "detailedDescription": "统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。 该项目核心实现的功能与特性涵盖：统一运行和管理多模型 Agent、会话、技能与工具；整合工作区、终端、编辑器、Git worktree 与差异审查；提供看板、Agent 委派、定时自动化及插件市场；数据保留在本机，不依赖云端遥测；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Cradle 是一套统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。 在具体应用场景中，不仅支持统一运行和管理多模型 Agent、会话、技能与工具，还可协同完成数据保留在本机，不依赖云端遥测。 在运行环境与生态集成方面，整合工作区、终端、编辑器、Git worktree 与差异审查，同时提供看板、Agent 委派、定时自动化及插件市场，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "统一运行和管理多模型 Agent、会话、技能与工具",
         "整合工作区、终端、编辑器、Git worktree 与差异审查",
@@ -6696,7 +6696,7 @@
         "htmlUrl": "https://github.com/xiamuceer-j/MuMuAINovel/releases/tag/v1.5.5"
       },
       "shortDescription": "用于规划、生成和完善小说内容的 AI 智能创作助手。",
-      "detailedDescription": "用于规划、生成和完善小说内容的 AI 智能创作助手。 该项目核心实现的功能与特性涵盖：辅助构建小说大纲和章节结构；根据上下文生成与续写正文；管理创作资料并优化成稿；支持多模型接入与自定义模型路由；可通过 MCP、插件或技能扩展能力。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "MuMu AI Novel 是一款用于规划、生成和完善小说内容的 AI 智能创作助手。 在核心能力方面，系统能够高效支持辅助构建小说大纲和章节结构与根据上下文生成与续写正文，并针对管理创作资料并优化成稿进行了深度打磨。 在交互与运行形态上，可通过 MCP、插件或技能扩展能力。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "辅助构建小说大纲和章节结构",
         "根据上下文生成与续写正文",
@@ -6753,7 +6753,7 @@
         "htmlUrl": "https://github.com/xintaofei/codeg/releases/tag/v0.30.7"
       },
       "shortDescription": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
-      "detailedDescription": "聚合多种编码 Agent 会话的协作式多智能体工作区。 该项目核心实现的功能与特性涵盖：聚合 Claude Code、Codex、Pi 等会话；支持多 Agent 协作与 Git worktree；提供桌面端、自托管服务与 Docker 部署；支持多 Agent 并行协作与任务编排；采用本地优先设计并保留用户数据控制权。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "CodeG 是一套聚合多种编码 Agent 会话的协作式多智能体工作区。 在核心功能上，系统支持聚合 Claude Code、Codex、Pi 等会话。 在运行环境与生态集成方面，支持多 Agent 协作与 Git worktree，同时提供桌面端、自托管服务与 Docker 部署，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "聚合 Claude Code、Codex、Pi 等会话",
         "支持多 Agent 协作与 Git worktree",
@@ -6823,7 +6823,7 @@
         "htmlUrl": "https://github.com/xmanrui/dsh-im/releases/tag/v4.20.0"
       },
       "shortDescription": "将飞书、微信、钉钉等九种 IM 渠道连接到 DeepSeek Harness 的插件。",
-      "detailedDescription": "将飞书、微信、钉钉等九种 IM 渠道连接到 DeepSeek Harness 的插件。 该项目核心实现的功能与特性涵盖：通过扫码、App Manifest 或凭据接入多个 IM 机器人；支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 与 WhatsApp；提供 AI Office Connector、流式回复与文件回传；支持终端与命令行工作流；可通过 MCP、插件或技能扩展能力。 技术架构主要基于 JavaScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "DSH-IM 是一套将飞书、微信、钉钉等九种 IM 渠道连接到 DeepSeek Harness 的插件。 在核心能力方面，系统能够高效支持通过扫码、App Manifest 或凭据接入多个 IM 机器人与持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 与 WhatsApp，并针对供 AI Office Connector、流式回复与文件回传进行了深度打磨。 在运行环境与生态集成方面，支持终端与命令行工作流，同时可通过 MCP、插件或技能扩展能力，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "通过扫码、App Manifest 或凭据接入多个 IM 机器人",
         "支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 与 WhatsApp",
@@ -6848,7 +6848,7 @@
       "pushedAt": "2026-09-02T08:32:59.023Z",
       "language": "TypeScript",
       "shortDescription": "开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。",
-      "detailedDescription": "开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。 该项目核心实现的功能与特性涵盖：开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用；独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务；屏幕与应用上下文感知：支持应用跟随、屏幕感知与跨应用聚焦粘贴交互；纯本地直连通信：所有请求直接发往自定义端点，零中转服务器保障数据隐私。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenPipal 专注于开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。 在核心能力方面，系统能够高效支持独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务与屏幕与应用上下文感知：支持应用跟随、屏幕感知与跨应用聚焦粘贴交互，并针对纯本地直连通信：所有请求直接发往自定义端点，零中转服务器保障数据隐私进行了深度打磨。 在交互与运行形态上，开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用",
         "独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务",
@@ -6889,7 +6889,7 @@
         "htmlUrl": "https://github.com/yuanlang12/OpenPipal/releases/tag/v1.1.4"
       },
       "shortDescription": "开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。",
-      "detailedDescription": "开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。 该项目核心实现的功能与特性涵盖：开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用；独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务；屏幕与应用上下文感知：支持应用跟随、屏幕感知与跨应用聚焦粘贴交互；纯本地直连通信：所有请求直接发往自定义端点，零中转服务器保障数据隐私；提供桌面应用体验。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "OpenPipal 专注于开源可视化 macOS Agent 桌面应用，免终端开箱即用，支持专属 Agent 定制与定时自动化。 在核心能力方面，系统能够高效支持独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务与屏幕与应用上下文感知：支持应用跟随、屏幕感知与跨应用聚焦粘贴交互，并针对纯本地直连通信：所有请求直接发往自定义端点，零中转服务器保障数据隐私进行了深度打磨。 在运行环境与生态集成方面，开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
       "features": [
         "开源可视化 macOS 原生客户端：无需命令行，连接 OpenAI 兼容模型即可开箱使用",
         "独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务",
@@ -6935,7 +6935,7 @@
         "htmlUrl": "https://github.com/YuanShiJiLoong/author/releases/tag/v1.2.57"
       },
       "shortDescription": "为小说家与编剧设计的 AI 辅助写作平台。",
-      "detailedDescription": "为小说家与编剧设计的 AI 辅助写作平台。 该项目核心实现的功能与特性涵盖：组织角色、剧情与创作素材；辅助小说和剧本的规划与成稿；在长篇项目中管理章节和上下文；采用本地优先设计并保留用户数据控制权；提供桌面应用体验。 技术架构主要基于 JavaScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Author 是一套为小说家与编剧设计的 AI 辅助写作平台。 在核心能力方面，系统能够高效支持组织角色、剧情与创作素材与辅助小说和剧本的规划与成稿，并针对在长篇项目中管理章节和上下文进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "组织角色、剧情与创作素材",
         "辅助小说和剧本的规划与成稿",
@@ -7002,7 +7002,7 @@
         "htmlUrl": "https://github.com/zenolab124/monet/releases/tag/v2.2.8"
       },
       "shortDescription": "面向 Claude Code 与 Codex 会话的多引擎桌面控制中心。",
-      "detailedDescription": "面向 Claude Code 与 Codex 会话的多引擎桌面控制中心。 该项目核心实现的功能与特性涵盖：浏览和搜索本地 Agent 会话；在一个桌面应用中驱动多种编码引擎；支持 macOS 与 Windows；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 Rust 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Monet 是一款面向 Claude Code 与 Codex 会话的多引擎桌面控制中心。 在具体应用场景中，不仅支持浏览和搜索本地 Agent 会话，还可协同完成持 macOS 与 Windows。 在运行环境与生态集成方面，在一个桌面应用中驱动多种编码引擎，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "浏览和搜索本地 Agent 会话",
         "在一个桌面应用中驱动多种编码引擎",
@@ -7043,7 +7043,7 @@
       "topics": [],
       "latestRelease": null,
       "shortDescription": "面向多种内容场景的开源 AI 写作平台。",
-      "detailedDescription": "面向多种内容场景的开源 AI 写作平台。 该项目核心实现的功能与特性涵盖：通过 AI 辅助生成和改写文本；集中管理写作任务与内容成果；为不同写作场景提供可复用流程；支持终端与命令行工作流；支持多模型接入与自定义模型路由。 技术架构主要基于 Java 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Do Write 是一款面向多种内容场景的开源 AI 写作平台。 在核心能力方面，系统能够高效支持通过 AI 辅助生成和改写文本与集中管理写作任务与内容成果，并针对为不同写作场景提供可复用流程进行了深度打磨。 在交互与运行形态上，支持终端与命令行工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。",
       "features": [
         "通过 AI 辅助生成和改写文本",
         "集中管理写作任务与内容成果",
@@ -7089,7 +7089,7 @@
         "htmlUrl": "https://github.com/zhukunpenglinyutong/desktop-cc-gui/releases/tag/v0.9.4"
       },
       "shortDescription": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
-      "detailedDescription": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。 该项目核心实现的功能与特性涵盖：统一接入多种 AI 编程引擎；基于 Tauri 提供跨平台桌面体验；支持 DeepSeek Harness 等扩展生态；提供桌面应用体验；支持终端与命令行工作流。 技术架构主要基于 TypeScript 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "MossX 专注于把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。 在核心功能上，系统支持统一接入多种 AI 编程引擎。 在运行环境与生态集成方面，基于 Tauri 提供跨平台桌面体验，同时支持 DeepSeek Harness 等扩展生态，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "统一接入多种 AI 编程引擎",
         "基于 Tauri 提供跨平台桌面体验",
@@ -7144,7 +7144,7 @@
         "htmlUrl": "https://github.com/zqiren/Orbital/releases/tag/v0.12.3"
       },
       "shortDescription": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
-      "detailedDescription": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。 该项目核心实现的功能与特性涵盖：在项目文件中维护状态、决策、经验、队列与产物；调度 Claude Code、Codex、Gemini CLI 等可替换 Worker；支持沙箱执行、任务恢复及 Windows/macOS 安装包；采用本地优先设计并保留用户数据控制权；支持终端与命令行工作流。 技术架构主要基于 Python 构建，具备良好的扩展性与工程化支持。",
+      "detailedDescription": "Orbital 专注于以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。 在核心能力方面，系统能够高效支持在项目文件中维护状态、决策、经验、队列与产物与调度 Claude Code、Codex、Gemini CLI 等可替换 Worker，并针对持沙箱执行、任务恢复及 Windows/macOS 安装包进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
         "在项目文件中维护状态、决策、经验、队列与产物",
         "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",

@@ -52,16 +52,72 @@ const sanitizeReadme = (value) => value
   .trim()
   .slice(0, 20000)
 
+const cleanFeatureText = (str) =>
+  str.replace(/^【[^】]+】/, '')
+    .replace(/^[\d+.\s*✓\-]+/, '')
+    .replace(/[。；;]+$/, '')
+    .trim()
+
+const formatNaturalDescription = ({ name, shortDescription, features = [], existingDetailed }) => {
+  if (existingDetailed && !existingDetailed.includes('该项目核心实现的功能与特性涵盖') && !existingDetailed.includes('根据最新 GitHub 描述')) {
+    return existingDetailed
+  }
+
+  const rawShort = (shortDescription || '开源 AI Agent 项目').trim().replace(/[。！!.]+$/, '')
+  let opening = ''
+  if (name && rawShort.startsWith(name)) {
+    opening = rawShort + '。'
+  } else if (/^由|^基于|^面向|^专为|^针对|^覆盖|^用于|^支持/.test(rawShort)) {
+    opening = name ? `${name} 是一款${rawShort}。` : `${rawShort}。`
+  } else if (/系统$|工具$|框架$|助手$|平台$|Agent$|工作台$|工作区$|插件$|工作室$|智能机构$/.test(rawShort)) {
+    opening = name ? `${name} 是一套${rawShort}。` : `${rawShort}。`
+  } else {
+    opening = name ? `${name} 专注于${rawShort}。` : `${rawShort}。`
+  }
+
+  if (!features.length) return opening
+
+  const expKeywords = /桌面应用|web|终端|命令行|自托管|本地优先|私有化|跨平台|移动端|跨设备|协同|mcp|多 agent|插件|扩展/i
+  const coreList = []
+  const expList = []
+
+  features.map(cleanFeatureText).filter(Boolean).forEach(f => {
+    if (expKeywords.test(f)) {
+      expList.push(f)
+    } else {
+      coreList.push(f)
+    }
+  })
+
+  const narrativeParts = []
+  if (coreList.length === 1) {
+    narrativeParts.push(`在核心功能上，系统支持${coreList[0].replace(/^[支持|提供|具备|包含|能够|实现]/, '')}。`)
+  } else if (coreList.length === 2) {
+    narrativeParts.push(`在具体应用场景中，不仅支持${coreList[0].replace(/^[支持|提供|具备|包含|能够|实现]/, '')}，还可协同完成${coreList[1].replace(/^[支持|提供|具备|包含|能够|实现]/, '')}。`)
+  } else if (coreList.length >= 3) {
+    narrativeParts.push(`在核心能力方面，系统能够高效支持${coreList[0].replace(/^[支持|提供|具备|包含|能够|实现]/, '')}与${coreList[1].replace(/^[支持|提供|具备|包含|能够|实现]/, '')}，并针对${coreList[2].replace(/^[支持|提供|具备|包含|能够|实现]/, '')}进行了深度打磨。`)
+  }
+
+  if (expList.length === 1) {
+    narrativeParts.push(`在交互与运行形态上，${expList[0]}。`)
+  } else if (expList.length >= 2) {
+    narrativeParts.push(`在运行环境与生态集成方面，${expList[0]}，同时${expList[1]}，便于融入多样化的工作流。`)
+  }
+
+  const closing = '无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。'
+  return [opening, ...narrativeParts, closing].filter(Boolean).join(' ')
+}
+
 const buildFallbackContent = (site, existingRecord, metadata) => {
   const shortDescription = site.description || existingRecord?.shortDescription || metadata.description || '开源 AI Agent 项目。'
   const cleanShort = shortDescription.trim().replace(/[。！!.]+$/, '') + '。'
   const features = existingRecord?.features?.length ? existingRecord.features : (site.features || [])
-  const langText = metadata.language ? `技术架构主要基于 ${metadata.language} 构建，具备良好的扩展性与工程化支持。` : ''
-  const detailedDescription = [
-    cleanShort,
-    features.length ? '该项目核心实现的功能与特性涵盖：' + features.join('；') + '。' : '',
-    langText,
-  ].filter(Boolean).join(' ')
+  const detailedDescription = formatNaturalDescription({
+    name: site.name || metadata.name || '',
+    shortDescription: cleanShort,
+    features,
+    existingDetailed: existingRecord?.detailedDescription,
+  })
 
   return { shortDescription: cleanShort, detailedDescription, features }
 }
@@ -313,14 +369,12 @@ const buildReadmeContent = (item) => {
 
   const shortDescription = site.description || item.existingRecord?.shortDescription || '开源 AI Agent 项目。'
   const cleanShort = shortDescription.trim().replace(/[。！!.]+$/, '') + '。'
-  const langText = (item.metadata.language || '开源技术栈')
-    ? `技术架构主要基于 ${item.metadata.language || '开源技术栈'} 构建，具备良好的扩展性与工程化支持。`
-    : ''
-  const detailedDescription = [
-    cleanShort,
-    features.length ? '该项目核心实现的功能与特性涵盖：' + features.join('；') + '。' : '',
-    langText,
-  ].filter(Boolean).join(' ')
+  const detailedDescription = formatNaturalDescription({
+    name: site.name || item.metadata.name || '',
+    shortDescription: cleanShort,
+    features,
+    existingDetailed: item.existingRecord?.detailedDescription,
+  })
 
   return { shortDescription: cleanShort, detailedDescription, features }
 }
