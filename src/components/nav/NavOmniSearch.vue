@@ -78,15 +78,38 @@
 
     <!-- 右侧工具栏 -->
     <div class="header-right">
-      <!-- 同步状态指示 -->
-      <div
-        class="catalog-badge"
-        :class="{ 'is-pending': !catalogLastFetchedLabel }"
-        :title="`GitHub 数据拉取的最后更新时间：${catalogLastFetchedLabel}`"
-      >
-        <span class="status-dot"></span>
-        <span class="catalog-badge-label">拉取最后更新:</span>
-        <span class="catalog-date-text">{{ catalogLastFetchedLabel || '已同步' }}</span>
+      <!-- 统一状态指示与更新记录入口区块 -->
+      <div class="status-cluster">
+        <!-- 根据Star数进行排列 -->
+        <div class="star-sort-badge" title="当前各分类内项目已按 GitHub Star 数降序排列">
+          <span class="star-icon">★</span>
+          <span class="star-sort-text">根据Star数进行排列</span>
+        </div>
+
+        <!-- 同步状态指示 -->
+        <div
+          class="catalog-badge"
+          :class="{ 'is-pending': !catalogLastFetchedLabel }"
+          :title="`GitHub 数据拉取的最后更新时间：${catalogLastFetchedLabel}`"
+        >
+          <span class="status-dot"></span>
+          <span class="catalog-badge-label">拉取最后更新:</span>
+          <span class="catalog-date-text">{{ catalogLastFetchedLabel || '已同步' }}</span>
+        </div>
+
+        <!-- 更新记录独立页面入口 -->
+        <router-link
+          to="/updates"
+          class="update-history-link"
+          title="查看每日从 GitHub 抓取变更记录与历史动态"
+        >
+          <svg class="history-clock-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+          <span class="update-link-text">更新记录</span>
+          <span class="update-arrow">↗</span>
+        </router-link>
       </div>
 
       <!-- 主题切换按钮 -->
@@ -139,6 +162,9 @@
           </li>
         </ul>
         <div class="drawer-footer">
+          <router-link to="/updates" class="drawer-updates-link" @click="showMobileMenu = false">
+            📜 更新记录
+          </router-link>
           <router-link to="/admin" class="drawer-admin-link" @click="showMobileMenu = false">
             ⚙️ 管理后台
           </router-link>
@@ -478,6 +504,32 @@ defineExpose({ focusSearch })
   gap: 12px;
 }
 
+.status-cluster {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.star-sort-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #d97706;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: rgba(245, 158, 11, 0.09);
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  white-space: nowrap;
+  user-select: none;
+}
+
+.star-icon {
+  font-size: 11.5px;
+  color: #d97706;
+}
+
 .catalog-badge {
   display: flex;
   align-items: center;
@@ -510,6 +562,38 @@ defineExpose({ focusSearch })
 
 .catalog-badge.is-pending .status-dot {
   background: #faad14;
+}
+
+.update-history-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--color-accent);
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--color-background-mute);
+  border: 1px solid var(--color-border);
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.update-history-link:hover {
+  background: rgba(30, 102, 209, 0.08);
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+  transform: translateY(-1px);
+}
+
+.history-clock-icon {
+  flex-shrink: 0;
+}
+
+.update-arrow {
+  font-size: 11px;
+  opacity: 0.8;
 }
 
 .theme-toggle-btn,
@@ -618,8 +702,12 @@ defineExpose({ focusSearch })
 .drawer-footer {
   padding-top: 14px;
   border-top: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
+.drawer-updates-link,
 .drawer-admin-link {
   display: block;
   text-align: center;
@@ -630,6 +718,22 @@ defineExpose({ focusSearch })
   text-decoration: none;
   font-size: 13.5px;
   font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.drawer-updates-link:hover,
+.drawer-admin-link:hover {
+  background: var(--color-border);
+  color: var(--color-accent);
+}
+
+@media (max-width: 1280px) {
+  .star-sort-text {
+    display: none;
+  }
+  .star-sort-badge::after {
+    content: "Star排序";
+  }
 }
 
 @media (max-width: 1024px) {
@@ -638,6 +742,9 @@ defineExpose({ focusSearch })
   }
   .mobile-menu-btn {
     display: flex;
+  }
+  .star-sort-badge {
+    display: none;
   }
   .catalog-badge {
     display: inline-flex;
@@ -650,6 +757,9 @@ defineExpose({ focusSearch })
     padding: 10px 14px;
   }
   .shortcut-badge {
+    display: none;
+  }
+  .status-cluster {
     display: none;
   }
 }

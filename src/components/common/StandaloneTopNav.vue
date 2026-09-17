@@ -40,6 +40,15 @@
           <span>MCP Servers</span>
           <span class="tab-badge mcp-badge">{{ totalMcpCount }}款</span>
         </router-link>
+
+        <router-link
+          to="/updates"
+          class="tab-link"
+          :class="{ 'is-active': activeSection === 'updates' }"
+        >
+          <span class="tab-icon">🕒</span>
+          <span>更新记录</span>
+        </router-link>
       </div>
 
       <!-- 右侧：快捷操作 (Cmd+K 搜索 + 返回首页 + 主题切换) -->

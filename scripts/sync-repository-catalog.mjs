@@ -468,6 +468,7 @@ for (const item of evidence) {
     homepage: item.metadata.homepage || '',
     pushedAt: item.metadata.pushed_at,
     fetchedAt,
+    stars: typeof item.metadata.stargazers_count === 'number' ? item.metadata.stargazers_count : (item.existingRecord?.stars || 0),
     repositoryStatus: item.metadata.archived ? 'archived' : (item.metadata.disabled ? 'disabled' : 'active'),
     archived: Boolean(item.metadata.archived),
     disabled: Boolean(item.metadata.disabled),
@@ -507,3 +508,68 @@ await writeFile(outputPath, JSON.stringify(output, null, 2) + '\n')
 console.log('Repository catalog updated: ' + evidence.length + '/' + repositories.length)
 console.log('Chinese README feature summaries refreshed: ' + evidence.length)
 if (failures.length) console.log('Failed repositories: ' + failures.map((item) => item.repository).join(', '))
+
+// 重新按 Star 从高到低排序各个分类的 sites，并写回 pyiy_agent_nav.js
+const pyiyAgentNavPath = resolve(rootDirectory, 'src/mock/user_data/pyiy_agent_nav.js')
+const updateHistoryPath = resolve(rootDirectory, 'public/data/update-history.json')
+
+const catalogRepos = output.repositories
+const getStars = (site) => {
+  if (!site.githubRepo) return -1
+  const key = Object.keys(catalogRepos).find((k) => k.toLowerCase() === site.githubRepo.toLowerCase())
+  return key && typeof catalogRepos[key].stars === 'number' ? catalogRepos[key].stars : 0
+}
+
+for (const category of mockData.categories) {
+  if (Array.isArray(category.sites)) {
+    category.sites.sort((a, b) => {
+      const diff = getStars(b) - getStars(a)
+      if (diff !== 0) return diff
+      return (a.name || '').localeCompare(b.name || '')
+    })
+  }
+}
+
+await writeFile(pyiyAgentNavPath, `export const mockData = ${JSON.stringify(mockData, null, 2)}\n`, 'utf8')
+console.log('Categories sorted by stars and written to pyiy_agent_nav.js')
+
+// 维护 public/data/update-history.json
+try {
+  let history = []
+  try {
+    history = JSON.parse(await readFile(updateHistoryPath, 'utf8'))
+  } catch {
+    history = []
+  }
+
+  const todayStr = fetchedAt.slice(0, 10)
+  const existingTodayIndex = history.findIndex((entry) => entry.date === todayStr)
+
+  if (existingTodayIndex >= 0) {
+    const entry = history[existingTodayIndex]
+    entry.timestamp = fetchedAt
+    if (!entry.stats) entry.stats = {}
+    entry.stats.totalProjects = repositories.length
+    entry.stats.synced = evidence.length
+    entry.stats.starsRanked = true
+  } else {
+    history.unshift({
+      id: `update-${todayStr}`,
+      date: todayStr,
+      timestamp: fetchedAt,
+      type: 'sync',
+      title: 'GitHub 每日仓库全量数据例行同步',
+      summary: `自动同步全站 ${evidence.length} 个开源项目仓库的最新提交动态、Star 关注数与元数据，并保持各子分类按 Star 降序排列。`,
+      stats: {
+        totalProjects: repositories.length,
+        synced: evidence.length,
+        starsRanked: true,
+      },
+    })
+  }
+
+  await writeFile(updateHistoryPath, JSON.stringify(history, null, 2) + '\n', 'utf8')
+  console.log('Update history synced at: ' + updateHistoryPath)
+} catch (historyErr) {
+  console.warn('Failed to update history log:', historyErr.message)
+}

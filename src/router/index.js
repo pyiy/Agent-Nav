@@ -31,6 +31,14 @@ const router = createRouter({
       }
     },
     {
+      path: '/updates',
+      name: 'updates',
+      component: () => import('../views/UpdateHistoryView.vue'),
+      meta: {
+        title: '更新记录 - AI Agent 导航'
+      }
+    },
+    {
       path: '/product/:categoryId/:siteId',
       name: 'product-detail',
       component: ProductDetailView,

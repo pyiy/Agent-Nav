@@ -201,6 +201,7 @@ await writePage('/', renderPage({
 sitemapEntries.push({ loc: siteUrl + '/', lastmod: isoDate(catalog.generatedAt), priority: '1.0' })
 sitemapEntries.push({ loc: siteUrl + '/skills', lastmod: isoDate(catalog.generatedAt), priority: '0.9' })
 sitemapEntries.push({ loc: siteUrl + '/mcp', lastmod: isoDate(catalog.generatedAt), priority: '0.9' })
+sitemapEntries.push({ loc: siteUrl + '/updates', lastmod: isoDate(catalog.generatedAt), priority: '0.8' })
 
 // 产品页
 for (const { category, site } of allSites) {
@@ -245,21 +246,51 @@ const sitemapXml = [
 
 await writeFile(resolve(distDirectory, 'sitemap.xml'), sitemapXml)
 
-// 独立专区页：Skills 与 MCP
+let updatesPrerenderHtml = ''
+try {
+  const updateHistory = JSON.parse(await readFile(resolve(rootDirectory, 'public/data/update-history.json'), 'utf8'))
+  const articles = updateHistory.slice(0, 15).map((entry) => {
+    const itemsHtml = entry.items ? `<ul>${entry.items.map((it) => `<li><strong>${escapeHtml(it.name)}</strong>（${escapeHtml(it.category)}）：${escapeHtml(it.detail)}</li>`).join('')}</ul>` : ''
+    return `<article>
+      <h2>${escapeHtml(entry.title)} <small>(${escapeHtml(entry.date)})</small></h2>
+      <p>${escapeHtml(entry.summary)}</p>
+      ${itemsHtml}
+    </article>`
+  }).join('\n      ')
+
+  updatesPrerenderHtml = `<div id="prerendered-updates">
+      <nav><a href="/">首页</a> / <span>更新记录</span></nav>
+      <h1>GitHub 数据抓取与更新历史记录</h1>
+      <p>AI Agent 导航每日与 GitHub 开源数据同步，记录生态演进轨迹与 Star 降序排名变动。</p>
+      ${articles}
+    </div>`
+} catch {
+  // Fallback to empty if update history cannot be read
+}
+
+// 独立专区页：Skills、MCP 与更新记录
 const showcaseRoutes = [
   {
     path: '/skills',
     title: `Agent Skills 专区 | 规范标准与 Prompt 指令 - ${siteTitle}`,
     description: '精选开源 Agent Skills，提供 Bento 画廊网格、沉浸式 SOP 研读工作台与一键安装指令。',
+    body: '',
   },
   {
     path: '/mcp',
     title: `MCP Servers 专区 | Model Context Protocol 工具集 - ${siteTitle}`,
     description: '精选 Model Context Protocol (MCP) Servers，提供一键生成 Claude/Cursor/Windsurf/Cline 配置。',
+    body: '',
+  },
+  {
+    path: '/updates',
+    title: `更新记录 | GitHub 每日同步与收录动态 - ${siteTitle}`,
+    description: '查看 AI Agent 导航每日从 GitHub 自动同步的数据变更、新收录项目以及 Star 排名调整记录。',
+    body: updatesPrerenderHtml,
   },
 ]
 
-for (const { path, title, description } of showcaseRoutes) {
+for (const { path, title, description, body } of showcaseRoutes) {
   await writePage(path, renderPage({
     head: buildHead({
       title,
@@ -267,7 +298,7 @@ for (const { path, title, description } of showcaseRoutes) {
       canonicalPath: path,
       noindex: false,
     }),
-    body: '',
+    body: body || '',
   }))
 }
 

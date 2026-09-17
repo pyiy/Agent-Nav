@@ -1,0 +1,206 @@
+[
+  {
+    "id": "update-2026-09-17",
+    "date": "2026-09-17",
+    "timestamp": "2026-09-17T04:30:00Z",
+    "type": "major",
+    "title": "收录 6 款全新 Agent，启用 Star 降序排名与更新日志页面",
+    "summary": "新增收录 QM、tty7、Synara、Skales、Waku、DataAgent；各大类子项目全面实现按 GitHub Star 数降序序列调整；上线专属更新记录独立页面。",
+    "stats": {
+      "totalProjects": 149,
+      "categories": 7,
+      "starsRanked": true
+    },
+    "items": [
+      {
+        "name": "QM",
+        "repo": "yc-software/qm",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "Y Combinator 开源多人企业级 Agent Harness，支持 Slack 频道与 Web 工作区协同"
+      },
+      {
+        "name": "tty7",
+        "repo": "l0ng-ai/tty7",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "纯 Rust 构建、Zed gpui 加速的持久化终端工作台，深度感知 Coding Agent 环境"
+      },
+      {
+        "name": "Synara",
+        "repo": "Emanuele-web04/synara",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "本地优先的 AI 编码智能体桌面工作空间，支持跨模型任务移交与隔离 Worktree 并行"
+      },
+      {
+        "name": "Skales",
+        "repo": "skalesapp/skales",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "本地优先跨平台桌面 AI Agent，免 Docker/终端配置，支持目标自主执行与 BYOK"
+      },
+      {
+        "name": "Waku",
+        "repo": "egoist/waku",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "egoist 打造的原生桌面 Coding Agent 聚合工作台，支持 Git 检查点智能回退"
+      },
+      {
+        "name": "DataAgent",
+        "repo": "datagallery-ai/dataagent",
+        "category": "垂直类Agent",
+        "action": "收录",
+        "detail": "面向企业数据分析流水线的受控 Agent 编排运行时，深度协同 DataFoundry"
+      }
+    ]
+  },
+  {
+    "id": "update-2026-09-16",
+    "date": "2026-09-16",
+    "timestamp": "2026-09-16T17:15:00Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站开源项目仓库的最新提交动态、Release 版本与元数据。",
+    "stats": {
+      "totalProjects": 140,
+      "synced": 140
+    }
+  },
+  {
+    "id": "update-2026-09-15",
+    "date": "2026-09-15",
+    "timestamp": "2026-09-15T17:15:00Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站开源项目仓库的最新提交动态、Release 版本与元数据。",
+    "stats": {
+      "totalProjects": 140,
+      "synced": 140
+    }
+  },
+  {
+    "id": "update-2026-09-14",
+    "date": "2026-09-14",
+    "timestamp": "2026-09-14T17:15:00Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站开源项目仓库的最新提交动态、Release 版本与元数据。",
+    "stats": {
+      "totalProjects": 140,
+      "synced": 140
+    }
+  },
+  {
+    "id": "update-2026-09-13",
+    "date": "2026-09-13",
+    "timestamp": "2026-09-13T17:15:00Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站开源项目仓库的最新提交动态、Release 版本与元数据。",
+    "stats": {
+      "totalProjects": 140,
+      "synced": 140
+    }
+  },
+  {
+    "id": "update-2026-09-12",
+    "date": "2026-09-12",
+    "timestamp": "2026-09-12T11:48:00Z",
+    "type": "major",
+    "title": "产品介绍叙事重构与核心 Agent 新增收录",
+    "summary": "全面移除机械化模版套话，改为自然人文化产品叙事；新增收录具身长期记忆编码 Agent Letta Code 与虚拟同事平台 OpenBot。",
+    "stats": {
+      "totalProjects": 137,
+      "categories": 7
+    },
+    "items": [
+      {
+        "name": "Letta Code",
+        "repo": "letta-ai/letta-code",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "MemGPT 团队打造，具身状态化编码 Agent，突出其持续长期记忆（Memory Blocks & MemFS）"
+      },
+      {
+        "name": "OpenBot",
+        "repo": "CopilotKit/OpenBot",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "CopilotKit 开源虚拟同事平台，独立沙箱环境与可追溯全流程审计"
+      }
+    ]
+  },
+  {
+    "id": "update-2026-09-11",
+    "date": "2026-09-11",
+    "timestamp": "2026-09-11T17:15:00Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站开源项目仓库的最新提交动态、Release 版本与元数据。",
+    "stats": {
+      "totalProjects": 135,
+      "synced": 135
+    }
+  },
+  {
+    "id": "update-2026-09-10",
+    "date": "2026-09-10",
+    "timestamp": "2026-09-10T17:15:00Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站开源项目仓库的最新提交动态、Release 版本与元数据。",
+    "stats": {
+      "totalProjects": 135,
+      "synced": 135
+    }
+  },
+  {
+    "id": "update-2026-09-09",
+    "date": "2026-09-09",
+    "timestamp": "2026-09-09T17:15:00Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站开源项目仓库的最新提交动态、Release 版本与元数据。",
+    "stats": {
+      "totalProjects": 135,
+      "synced": 135
+    }
+  },
+  {
+    "id": "update-2026-09-03",
+    "date": "2026-09-03",
+    "timestamp": "2026-09-03T16:00:00Z",
+    "type": "major",
+    "title": "导航站架构重组与 DSH/Harness 体系升级",
+    "summary": "更名并重构 DSH/Harness 专属分类，新增收录 Pentest Harness、北辰 Pi 桌面端及 Diagram Design Skill。",
+    "stats": {
+      "totalProjects": 130,
+      "categories": 7
+    },
+    "items": [
+      {
+        "name": "Pentest Harness",
+        "repo": "S1N6H/pentest-harness",
+        "category": "DSH/Harness",
+        "action": "收录",
+        "detail": "自动化渗透测试与安全评估 Harness 框架"
+      },
+      {
+        "name": "北辰 Pi 桌面端",
+        "repo": "opopile/beichen-pi-desktop",
+        "category": "Pi类Agent",
+        "action": "收录",
+        "detail": "免环境配置中文 Pi 桌面客户端"
+      },
+      {
+        "name": "Diagram Design",
+        "repo": "cathrynlavery/diagram-design",
+        "category": "Skill",
+        "action": "收录",
+        "detail": "软件工程与系统架构可视化图表生成 Skill"
+      }
+    ]
+  }
+]
