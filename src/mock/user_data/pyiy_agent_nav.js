@@ -93,6 +93,48 @@ export const mockData = {
       "order": 1,
       "sites": [
         {
+          "id": "qm",
+          "name": "QM",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Y Combinator 开源的多人企业级 AI Agent Harness，支持团队在 Slack 与 Web 中协同调度隔离沙箱智能体。",
+          "icon": "https://github.com/yc-software.png?size=128",
+          "githubRepo": "yc-software/qm",
+          "features": [
+            "团队级多人协作架构：为每位成员提供隔离工作区与沙箱，同时支持在公共频道中多 Agent 协同",
+            "自托管与企业级基础设施：原生支持部署至 Fly.io 或 AWS，具备完整的身份认证与权限策略引擎",
+            "模块化执行核心：解耦 Harness、会话存储与沙箱环境，自由集成 Claude Code、Codex 等主流 Agent",
+            "断点续跑与持久化运行：会话日志、智能体运行时与执行沙箱独立隔离，支持服务重启后无缝恢复"
+          ]
+        },
+        {
+          "id": "tty7",
+          "name": "tty7",
+          "url": "https://tty7.io",
+          "description": "纯 Rust 构建的 GPU 加速终端工作台，融合持久化后台会话、原生 SSH 与面向 Coding Agent 的感知环境。",
+          "icon": "https://github.com/l0ng-ai.png?size=128",
+          "githubRepo": "l0ng-ai/tty7",
+          "features": [
+            "GPU 硬件加速渲染：基于 Zed 的 gpui 渲染框架与 Alacritty VT 核心，带来丝滑流畅的高刷新率终端体验",
+            "独立后台守护进程：终端窗格与会话独立于 GUI 进程运行，应用重启、机器重启后会话依然完整持久化",
+            "原生 Coding Agent 感知与编排：自动识别 Claude Code 等编码智能体，提供分屏状态感知、通知与 Git 上下文",
+            "原生 Rust SSH 与脚本控制：内置原生 SSH、SFTP 与端口转发，支持通过 CLI 编程驱动窗格与自动化交互"
+          ]
+        },
+        {
+          "id": "synara",
+          "name": "Synara",
+          "url": "https://trysynara.com",
+          "description": "本地优先的 AI 编码智能体图形化工作空间，支持跨模型任务交接、隔离 Worktree 并行与双向 MCP 协议。",
+          "icon": "https://github.com/Emanuele-web04.png?size=128",
+          "githubRepo": "Emanuele-web04/synara",
+          "features": [
+            "跨 Provider 无缝交接：在 Claude Code、Codex 等不同 AI 模型之间无缝移交编码任务并完整保留项目上下文",
+            "独立 Git Worktree 并行开发：为每个并发 Agent 任务提供物理隔离的工作区，彻底杜绝文件冲突",
+            "双向原生 MCP 支持：支持内部 Agent 挂载外部 MCP 工具，同时开放 MCP 接口供外部系统控制 Synara",
+            "本地优先桌面架构：覆盖 Windows、macOS 与 Linux，在本地完整掌控所有执行会话、终端与浏览器预览"
+          ]
+        },
+        {
           "id": "skales",
           "name": "Skales",
           "url": "https://skales.app",
