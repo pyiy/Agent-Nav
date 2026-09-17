@@ -5,7 +5,7 @@
     "timestamp": "2026-09-17T05:03:46.497Z",
     "type": "major",
     "title": "收录 DeerFlow、OpenMOSS 等 5 款 Agent，更新 PiCove 品牌并重排 Star",
-    "summary": "头部 Agent 引入字节跳动 82k+ 星爆款 DeerFlow；Agent 综合类收录 OpenMOSS、Angel Engine；Pi 类收录 poco-claw 并全面更新 PiCove（原名 PiDeck）品牌；垂直类收录工程化底座 Axiom。子分类依据最新 Star 数完成重排。",
+    "summary": "头部 Agent 引入字节跳动 82k+ 星爆款 DeerFlow；Agent 综合类收录 OpenMOSS、Angel Engine；Pi 类收录 poco-claw 并升级 PiCove 品牌；垂直类收录工程化底座 Axiom 并引入面向编程智能体集群的 Agent Orchestrator。",
     "stats": {
       "totalProjects": 154,
       "categories": 7,
@@ -53,6 +53,13 @@
         "category": "Agent",
         "action": "收录",
         "detail": "协议无关的 Coding Agent 驱动引擎与工作台，以 Rust 核心和统一适配器贯通 Codex、ACP、Claude 等运行时"
+      },
+      {
+        "name": "Agent Orchestrator",
+        "repo": "Untrivial-ai/agent-orchestrator",
+        "category": "垂直类Agent",
+        "action": "分类调整与升级",
+        "detail": "迁移至垂直类Agent，重点强化专为编程智能体（Coding Agent）打造的全流程编排、监督与集群协作定位"
       }
     ]
   },

@@ -6479,14 +6479,14 @@
         "publishedAt": "2026-09-12T06:56:12Z",
         "htmlUrl": "https://github.com/Untrivial-ai/agent-orchestrator/releases/tag/v0.13.0"
       },
-      "shortDescription": "能自主规划并管理编码 Agent 集群的 Agent IDE。",
-      "detailedDescription": "Agent Orchestrator 专注于能自主规划并管理编码 Agent 集群的 Agent IDE。 在核心能力方面，系统能够高效支持规划任务并自动生成并行编码 Agent与自动处理 CI 修复、合并冲突与代码审查，并针对基于 Git worktree 隔离并行任务进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "shortDescription": "专为编程智能体（Coding Agent）集群打造的可视化编排与监督 IDE，支持 Claude Code、Codex 等 25+ 种 Harness，实现从规划、并行编码到合并审查的全流程协同。",
+      "detailedDescription": "Agent Orchestrator 是一款专为编程智能体（Coding Agent）集群打造的可视化编排与协同监督 IDE。系统聚焦于解决大中型软件工程中多个编码智能体如何高效协作的核心痛点，原生支持包括 Claude Code、Codex 在内的 25+ 种智能体 Harness 运行时。在核心能力方面，系统能够将大型研发需求自动拆解并指派给独立的编程智能体，配合基于 Git Worktree 的物理沙箱隔离，让多智能体并行编码、自动修复 CI 错误并处理合并冲突。在工程协作与管理层面，内置全景 Kanban 看板与审查流，开发者可以一览所有工作智能体的执行阶段与 PR 进度，真正将编程智能体由单一命令行工具升级为组织有序的虚拟工程师团队。",
       "features": [
-        "规划任务并自动生成并行编码 Agent",
-        "自动处理 CI 修复、合并冲突与代码审查",
-        "基于 Git worktree 隔离并行任务",
-        "支持多 Agent 并行协作与任务编排",
-        "提供桌面应用体验"
+        "专为编程智能体设计：全流程编排、监督与集群管理（Coding Agent IDE）",
+        "兼容主流智能体 Harness：原生支持 Claude Code、Codex 等 25+ 种运行时",
+        "基于 Git Worktree 的隔离并行编码与自主任务分发",
+        "全自动 CI 修复、代码冲突解决与 Pull Request 审查交付",
+        "实时 Kanban 看板：全局追踪每个智能体的工作进度与分支状态"
       ],
       "platforms": [
         "windows",

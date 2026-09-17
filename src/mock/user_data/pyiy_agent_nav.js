@@ -277,19 +277,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "agent-orchestrator",
-          "name": "Agent Orchestrator",
-          "url": "http://aoagents.dev/",
-          "description": "能自主规划并管理编码 Agent 集群的 Agent IDE。",
-          "icon": "https://github.com/Untrivial-ai.png?size=128",
-          "githubRepo": "Untrivial-ai/agent-orchestrator",
-          "features": [
-            "规划任务并自动生成并行编码 Agent",
-            "自动处理 CI 修复、合并冲突与代码审查",
-            "基于 Git worktree 隔离并行任务"
-          ]
-        },
-        {
           "id": "omnigent",
           "name": "Omnigent",
           "url": "https://omnigent.ai",
@@ -1246,6 +1233,21 @@ export const mockData = {
             "可上传既有 PPT 模板并延续其视觉风格",
             "结合参考资料和素材生成页面内容",
             "导出可继续编辑的 PowerPoint 文件"
+          ]
+        },
+        {
+          "id": "agent-orchestrator",
+          "name": "Agent Orchestrator",
+          "url": "http://aoagents.dev/",
+          "description": "专为编程智能体（Coding Agent）集群打造的可视化编排与监督 IDE，支持 Claude Code、Codex 等 25+ 种 Harness，实现从规划、并行编码到合并审查的全流程协同。",
+          "icon": "https://github.com/Untrivial-ai.png?size=128",
+          "githubRepo": "Untrivial-ai/agent-orchestrator",
+          "features": [
+            "专为编程智能体设计：全流程编排、监督与集群管理（Coding Agent IDE）",
+            "兼容主流智能体 Harness：原生支持 Claude Code、Codex 等 25+ 种运行时",
+            "基于 Git Worktree 的隔离并行编码与自主任务分发",
+            "全自动 CI 修复、代码冲突解决与 Pull Request 审查交付",
+            "实时 Kanban 看板：全局追踪每个智能体的工作进度与分支状态"
           ]
         },
         {
