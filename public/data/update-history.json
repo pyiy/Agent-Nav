@@ -1,5 +1,27 @@
 [
   {
+    "id": "update-2026-09-17-p5",
+    "date": "2026-09-17",
+    "timestamp": "2026-09-17T05:57:01.930Z",
+    "type": "major",
+    "title": "垂直类Agent收录代码库上下文图谱层 Graft",
+    "summary": "垂直类Agent新增收录由 trailhq 开源的代码库上下文知识图谱层 Graft（8303★），专为 Claude Code、Cursor、Codex 等编程智能体提供免向量数据库的高效上下文索引，降低 40%+ Token 消耗并按 Star 降序自动重排。",
+    "stats": {
+      "totalProjects": 159,
+      "categories": 7,
+      "starsRanked": true
+    },
+    "items": [
+      {
+        "name": "Graft",
+        "repo": "trailhq/Graft",
+        "category": "垂直类Agent",
+        "action": "收录",
+        "detail": "面向编程智能体的开源代码库上下文知识图谱，将项目编译为本地互联 Markdown 图谱，大幅减少盲目探索与工具调用"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-17-p4",
     "date": "2026-09-17",
     "timestamp": "2026-09-17T05:47:16.795Z",

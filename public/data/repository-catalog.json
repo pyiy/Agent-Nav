@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-09-17T05:47:16.795Z",
-  "repositoryCount": 143,
-  "successfulCount": 143,
+  "repositoryCount": 155,
+  "successfulCount": 155,
   "failedRepositories": [],
   "repositories": {
     "15673312611/AI_NovelCraft-": {
@@ -8176,6 +8176,71 @@
       },
       "sourcePushedAt": "2026-09-17T04:38:52Z",
       "contentSource": "github-readme"
+    },
+    "trailhq/Graft": {
+      "repository": "trailhq/Graft",
+      "htmlUrl": "https://github.com/trailhq/Graft",
+      "homepage": "https://graft.nanonets.ai",
+      "pushedAt": "2026-09-17T04:48:46Z",
+      "fetchedAt": "2026-09-17T05:57:01.930Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "cli",
+        "code-graph",
+        "codex",
+        "context-engineering",
+        "cursor",
+        "developer-tools",
+        "gemini",
+        "knowledge-graph",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "openai",
+        "tree-sitter"
+      ],
+      "latestRelease": null,
+      "shortDescription": "专为 Claude Code、Cursor 等编程智能体打造的开源代码库上下文知识图谱，大幅减少代码盲目检索并节省 40%+ Token。",
+      "detailedDescription": "Graft 是一款专为编程智能体（Claude Code、Cursor、Codex、Gemini 等）打造的开源代码库上下文图谱层（Context Layer）。针对编码智能体在每次任务启动时“盲目”重新摸索项目结构、频繁消耗大量 Token 与工具调用的痛点，Graft 在本地将代码库的架构设计、接口调用与核心业务逻辑预先解析为互联的 Markdown 知识网络。智能体无需维护沉重向量数据库，即可像阅读人类工程文档一样自然定位全局上下文。系统深度打通终端开发流，支持代码变更后后台增量构建与状态同步，实测可缩短 60% 任务耗时并降低 40% 以上的 Token 开销，让智能体编码更精准、更高效。",
+      "features": [
+        "代码库上下文图谱化：将代码架构、模块依赖与核心概念编译为本地互联的 Markdown 图谱",
+        "深度赋能编程智能体：原生无缝集成 Claude Code、Cursor、Codex、Gemini 等主流工具",
+        "极大降低探索开销：大幅压缩代码盲目检索，实测节省超 40% Token 与 46% 工具调用",
+        "轻量免向量数据库：采用纯文本图谱结构，随本地代码修改后台自动增量维护",
+        "开箱即用 CLI 与可视化：提供 graft grep 快速检索、graft map 全景视图与 graft viz 交互式拓扑图"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：npm install -g @nanonets/graft cross-platform CLI"
+        ],
+        "macos": [
+          "README：npm install -g @nanonets/graft cross-platform CLI"
+        ],
+        "linux": [
+          "README：npm install -g @nanonets/graft cross-platform CLI"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：graft viz 浏览器本地架构可视化界面"
+        ]
+      },
+      "sourcePushedAt": "2026-09-17T04:48:46Z",
+      "contentSource": "github-readme",
+      "stars": 8303
     }
   }
 }

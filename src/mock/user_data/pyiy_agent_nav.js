@@ -1322,6 +1322,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "graft",
+          "name": "Graft",
+          "url": "https://graft.nanonets.ai",
+          "description": "专为 Claude Code、Cursor 等编程智能体打造的代码库上下文知识图谱，将项目架构转化为本地互联 Markdown，减少盲目代码探索并节省 40%+ Token。",
+          "icon": "https://github.com/trailhq.png?size=128",
+          "githubRepo": "trailhq/Graft",
+          "features": [
+            "代码库上下文图谱化：将代码架构、模块依赖与核心概念编译为本地互联的 Markdown 图谱",
+            "深度赋能编程智能体：原生无缝集成 Claude Code、Cursor、Codex、Gemini 等主流工具",
+            "极大降低探索开销：大幅压缩代码盲目检索，实测节省超 40% Token 与 46% 工具调用",
+            "轻量免向量数据库：采用纯文本图谱结构，随本地代码修改后台自动增量维护",
+            "开箱即用 CLI 与可视化：提供 graft grep 快速检索、graft map 全景视图与 graft viz 交互式拓扑图"
+          ]
+        },
+        {
           "id": "landppt",
           "name": "LandPPT",
           "url": "https://github.com/sligter/LandPPT",
