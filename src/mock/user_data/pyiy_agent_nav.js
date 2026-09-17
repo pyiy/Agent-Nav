@@ -626,6 +626,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "zeron",
+          "name": "Zeron",
+          "url": "https://zeron.sh",
+          "description": "基于 Rust 与 GPUI 构建的本地优先编码智能体控制中心，统一调度 Claude Code、Codex、Cursor 等主流 Agent，支持实时 Git 分支 Diff 追踪与多设备远程协同。",
+          "icon": "https://github.com/zeronsh.png?size=128",
+          "githubRepo": "zeronsh/zeron",
+          "features": [
+            "统一控制主流编码智能体：无缝调度 Claude Code、Codex、Cursor、Devin 等多种 Agent",
+            "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
+            "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
+            "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
+          ]
+        },
+        {
           "id": "waku",
           "name": "Waku",
           "url": "https://waku.sh",
@@ -1337,6 +1351,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openresearch",
+          "name": "OpenResearch",
+          "url": "https://openresearch.sh/",
+          "description": "由 alphaXiv 打造的本地优先科研智能体工作台，将 Claude Code、Codex 等编程助手转化为能够自主检索文献、提出假说并执行实验的科研 Agent。",
+          "icon": "https://github.com/alphaXiv.png?size=128",
+          "githubRepo": "alphaXiv/OpenResearch",
+          "features": [
+            "自主科研全流程闭环（Autoresearch）：自主提出科学假说、生成实验代码、执行验证与结果研判",
+            "赋能主流编程智能体：原生接入 Claude Code、Codex、OpenCode 与 Cursor，自由切换底层模型",
+            "基于 Git Worktree 的并行探索：多科研方向相互隔离并发推进，避免状态交叉污染",
+            "不可变实验谱系追踪：完整留存每次实验的代码快照、日志、Diff 与成果文件，保证可复现性",
+            "弹性算力调度：支持本地机器、远程 SSH 服务器以及 Slurm、Kubernetes、Modal 等分布式集群"
+          ]
+        },
+        {
           "id": "landppt",
           "name": "LandPPT",
           "url": "https://github.com/sligter/LandPPT",
@@ -1347,6 +1376,21 @@ export const mockData = {
             "从主题或现有文档生成演示文稿",
             "自动规划内容结构与页面布局",
             "支持多模型和自定义模板配置"
+          ]
+        },
+        {
+          "id": "openbiliclaw",
+          "name": "OpenBiliClaw",
+          "url": "https://whiteguo233.github.io/OpenBiliClaw/",
+          "description": "本地私有自进化的跨平台 AI 内容发现 Agent，从跨平台行为中建立个人专属心理画像，主动探索 B站、小红书、抖音、YouTube、X 等全网优质内容，支持 DSH 插件。",
+          "icon": "https://github.com/whiteguo233.png?size=128",
+          "githubRepo": "whiteguo233/OpenBiliClaw",
+          "features": [
+            "跨平台主动内容发现：覆盖 B站、小红书、抖音、YouTube、X、知乎、GitHub 等全网优质信源",
+            "本地优先与隐私画像：偏好与行为数据默认保留在本地 SQLite，私密安全拒绝算法监控",
+            "可自进化与双向互动：结合点赞、稍后再看与聊天反馈动态调教推荐逻辑，并附带清晰推荐归因",
+            "深度整合 DeepSeek Harness：原生提供 DSH 客户端插件与 22 个 Agent Bridge 工具，干活与探索两不误",
+            "全平台开箱即用：提供 Chrome 浏览器扩展、macOS/Windows 桌面常驻托盘以及移动端 App"
           ]
         },
         {

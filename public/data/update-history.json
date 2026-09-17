@@ -1,5 +1,41 @@
 [
   {
+    "id": "update-2026-09-17-p6",
+    "date": "2026-09-17",
+    "timestamp": "2026-09-17T09:30:08.848Z",
+    "type": "major",
+    "title": "收录本地编码控制台 Zeron、科研工作台 OpenResearch 与内容发现 Agent OpenBiliClaw",
+    "summary": "Agent 综合类新增收录基于 Rust+GPUI 的本地优先编码控制中心 Zeron（1608★）；垂直类新增收录学术科研自主推演工作台 OpenResearch（4756★）与自进化跨平台内容发现 Agent OpenBiliClaw（3325★）。全站项目升至 162 款并依 Star 降序重排。",
+    "stats": {
+      "totalProjects": 162,
+      "categories": 7,
+      "starsRanked": true
+    },
+    "items": [
+      {
+        "name": "Zeron",
+        "repo": "zeronsh/zeron",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "Rust+GPUI 构建的本地优先编码智能体控制中心，统一调度 Claude Code、Codex 等主流 Agent 并支持多设备协同"
+      },
+      {
+        "name": "OpenResearch",
+        "repo": "alphaXiv/OpenResearch",
+        "category": "垂直类Agent",
+        "action": "收录",
+        "detail": "alphaXiv 打造的本地优先科研智能体工作台，通过 Autoresearch 闭环与 Git Worktree 并行推演科研假说与实验"
+      },
+      {
+        "name": "OpenBiliClaw",
+        "repo": "whiteguo233/OpenBiliClaw",
+        "category": "垂直类Agent",
+        "action": "收录",
+        "detail": "本地私有自进化的跨平台内容发现 Agent，基于本地专属画像主动探索全网优质内容，支持 DeepSeek Harness 插件"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-17-p5",
     "date": "2026-09-17",
     "timestamp": "2026-09-17T05:57:01.930Z",

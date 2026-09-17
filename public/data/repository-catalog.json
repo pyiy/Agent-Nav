@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-09-17T05:47:16.795Z",
-  "repositoryCount": 155,
-  "successfulCount": 155,
+  "repositoryCount": 158,
+  "successfulCount": 158,
   "failedRepositories": [],
   "repositories": {
     "15673312611/AI_NovelCraft-": {
@@ -8241,6 +8241,194 @@
       "sourcePushedAt": "2026-09-17T04:48:46Z",
       "contentSource": "github-readme",
       "stars": 8303
+    },
+    "zeronsh/zeron": {
+      "repository": "zeronsh/zeron",
+      "htmlUrl": "https://github.com/zeronsh/zeron",
+      "homepage": "https://zeron.sh",
+      "pushedAt": "2026-09-17T01:35:48Z",
+      "fetchedAt": "2026-09-17T09:30:08.848Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "cursor",
+        "developer-tools",
+        "gpui",
+        "local-first",
+        "open-source",
+        "rust"
+      ],
+      "latestRelease": null,
+      "shortDescription": "基于 Rust 与 GPUI 构建的本地优先编码智能体控制中心，统一调度 Claude Code、Codex、Cursor 等主流 Agent，支持实时 Git 分支 Diff 追踪与多设备远程协同。",
+      "detailedDescription": "Zeron 是一款基于 Rust 与 GPUI 构建的高性能本地优先编码智能体控制中心（Control Plane）。它为开发者提供统一的本地工作台，能够无缝接管并调度 Claude Code、Codex、Cursor、Devin、Grok、Hermes 及 Pi 等主流智能体。软件默认以本地轻量 Daemon 形式运行，全部会话与上下文完全保存在本机，免除账号注册与数据外泄顾虑。内置基于 GPUI 渲染的原生极速界面，支持实时分支代码差异侧边栏与交互式任务干预。同时提供可选的端到端加密多设备同步，支持在本地笔记本发起任务后无缝移交至云端常开服务器持续执行，兼顾极致响应速度与灵活协作能力。",
+      "features": [
+        "统一控制主流编码智能体：无缝调度 Claude Code、Codex、Cursor、Devin 等多种 Agent",
+        "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
+        "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
+        "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
+      ],
+      "platforms": [
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "platformEvidence": {
+        "linux": [
+          "README：Linux 安装脚本 curl -fsSL https://zeron.sh/install.sh | sh 与 daemon 支持"
+        ],
+        "macos": [
+          "README：macOS 桌面客户端发布包与 launchd 服务支持"
+        ],
+        "windows": [
+          "README：Windows 便携版发布包 zeron.exe 与 in-app 更新机制"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-09-17T01:35:48Z",
+      "contentSource": "github-readme",
+      "stars": 1608
+    },
+    "alphaXiv/OpenResearch": {
+      "repository": "alphaXiv/OpenResearch",
+      "htmlUrl": "https://github.com/alphaXiv/OpenResearch",
+      "homepage": "https://openresearch.sh/",
+      "pushedAt": "2026-09-17T01:46:04Z",
+      "fetchedAt": "2026-09-17T09:30:08.848Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "autonomous-research",
+        "autoresearch",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "experiment-tracking",
+        "git-worktree",
+        "local-first",
+        "open-source",
+        "research-agent",
+        "rust"
+      ],
+      "latestRelease": null,
+      "shortDescription": "由 alphaXiv 打造的本地优先科研智能体工作台，将 Claude Code、Codex 等编程助手转化为能够自主检索文献、提出假说并执行实验的科研 Agent。",
+      "detailedDescription": "OpenResearch 是由学术前沿平台 alphaXiv 打造的本地优先科研智能体工作台。它巧妙地将成熟的 Claude Code、Codex、OpenCode 与 Cursor 等代码智能体升级为具备端到端自主科研能力的“研究智能体”（Research Agents）。在完整的 Autoresearch 闭环中，智能体能够自主检索前沿文献、推导科研假说、修改实验代码、调度算力执行并对比分析实验数据。系统深度基于 Git 原生能力构建，通过隔离的 Git Worktree 支撑多条探索方向并发推演，并在不可变的实验谱系树中精准归档每次运行的代码快照与日志产物。支持无缝调度本地 GPU、远程 SSH 算力乃至 Slurm/K8s 集群，为科研人员与算法工程师构筑起现代化的 AI 自主科研实验空间。",
+      "features": [
+        "自主科研全流程闭环（Autoresearch）：自主提出科学假说、生成实验代码、执行验证与结果研判",
+        "赋能主流编程智能体：原生接入 Claude Code、Codex、OpenCode 与 Cursor，自由切换底层模型",
+        "基于 Git Worktree 的并行探索：多科研方向相互隔离并发推进，避免状态交叉污染",
+        "不可变实验谱系追踪：完整留存每次实验的代码快照、日志、Diff 与成果文件，保证可复现性",
+        "弹性算力调度：支持本地机器、远程 SSH 服务器以及 Slurm、Kubernetes、Modal 等分布式集群"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：openresearch-cli-x86_64-pc-windows-msvc.zip 客户端下载"
+        ],
+        "macos": [
+          "README：OpenResearch.dmg 桌面客户端下载"
+        ],
+        "linux": [
+          "README：Linux curl -LsSf https://openresearch.sh/install.sh 一键安装"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：orx up 启动本地 Web 工作台 http://127.0.0.1:4791"
+        ]
+      },
+      "sourcePushedAt": "2026-09-17T01:46:04Z",
+      "contentSource": "github-readme",
+      "stars": 4756
+    },
+    "whiteguo233/OpenBiliClaw": {
+      "repository": "whiteguo233/OpenBiliClaw",
+      "htmlUrl": "https://github.com/whiteguo233/OpenBiliClaw",
+      "homepage": "https://whiteguo233.github.io/OpenBiliClaw/",
+      "pushedAt": "2026-09-17T08:09:50Z",
+      "fetchedAt": "2026-09-17T09:30:08.848Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "bilibili",
+        "chrome-extension",
+        "content-discovery",
+        "cross-platform",
+        "deepseek-harness",
+        "douyin",
+        "dsh",
+        "dsh-plugin",
+        "llm",
+        "local-first",
+        "personal-ai",
+        "privacy-first",
+        "python",
+        "recommendation-system",
+        "self-hosted",
+        "typescript",
+        "xiaohongshu",
+        "youtube",
+        "zhihu"
+      ],
+      "latestRelease": null,
+      "shortDescription": "本地私有、自进化的跨平台 AI 内容发现 Agent，深入理解个人偏好并主动探索 B站、小红书、YouTube、X 等多平台优质内容，支持 DeepSeek Harness 插件。",
+      "detailedDescription": "OpenBiliClaw 是一款本地私有、开源自进化的跨平台内容发现智能体。它打破了传统平台算法的信息茧房与被动投喂机制，主打“先理解你、再主动为你找内容”。系统将用户在多平台的使用偏好、对话反馈与阅读足迹加密沉淀于本机 SQLite 中，构建专属的心理认知画像。Agent 带着对你的深刻理解，主动穿梭于 B站、小红书、抖音、YouTube、X、知乎、Reddit、GitHub 等数十个主流社区与开放 Web 检索高价值内容，并附带详尽的推荐理由。支持 Chrome 扩展、跨平台桌面托盘应用与移动端，且创新推出了 DeepSeek Harness（DSH）客户端插件与 22 个 Agent Bridge 工具，让开发者在编程工作流中也能随心沉浸于精准的个性化知识发现之中。",
+      "features": [
+        "跨平台主动内容发现：覆盖 B站、小红书、抖音、YouTube、X、知乎、GitHub 等全网优质信源",
+        "本地优先与隐私画像：偏好与行为数据默认保留在本地 SQLite，私密安全拒绝算法监控",
+        "可自进化与双向互动：结合点赞、稍后再看与聊天反馈动态调教推荐逻辑，并附带清晰推荐归因",
+        "深度整合 DeepSeek Harness：原生提供 DSH 客户端插件与 22 个 Agent Bridge 工具，干活与探索两不误",
+        "全平台开箱即用：提供 Chrome 浏览器扩展、macOS/Windows 桌面常驻托盘以及移动端 App"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 桌面托盘安装包（普通版与内置向量模型版）"
+        ],
+        "macos": [
+          "README：macOS DMG 桌面托盘安装包（普通版与内置向量模型版）"
+        ],
+        "linux": [
+          "README：Linux Docker 与源码一键部署支持"
+        ],
+        "android": [
+          "README：Flutter 移动端客户端 OpenBiliClaw-mobile 支持 Android"
+        ],
+        "ios": [
+          "README：Flutter 移动端客户端 OpenBiliClaw-mobile 支持 iOS"
+        ],
+        "web": [
+          "README：Chrome 应用商店扩展与本地 Web 管理控制台"
+        ]
+      },
+      "sourcePushedAt": "2026-09-17T08:09:50Z",
+      "contentSource": "github-readme",
+      "stars": 3325
     }
   }
 }
