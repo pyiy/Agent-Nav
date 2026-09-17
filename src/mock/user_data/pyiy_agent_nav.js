@@ -93,6 +93,34 @@ export const mockData = {
       "order": 1,
       "sites": [
         {
+          "id": "skales",
+          "name": "Skales",
+          "url": "https://skales.app",
+          "description": "本地优先的跨平台桌面 AI Agent，无需 Docker 或终端配置即可自主执行多步骤目标任务。",
+          "icon": "https://github.com/skalesapp.png?size=128",
+          "githubRepo": "skalesapp/skales",
+          "features": [
+            "开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境",
+            "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
+            "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
+            "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
+          ]
+        },
+        {
+          "id": "waku",
+          "name": "Waku",
+          "url": "https://waku.sh",
+          "description": "由 egoist 打造的极速原生桌面应用，为 Claude Code、Codex、Pi 等所有 Coding Agent 提供统一工作台。",
+          "icon": "https://github.com/egoist.png?size=128",
+          "githubRepo": "egoist/waku",
+          "features": [
+            "自动感知与统一调度：自动识别本地安装的 Claude Code、Codex、Pi、Grok 等 Coding Agent CLI",
+            "多项目与独立并发会话：在单一原生桌面界面中并行组织多任务与多 Agent 开发流",
+            "会话实时干预与重定向：可在 Agent 执行过程中排队追问或动态调整执行策略",
+            "Git 智能检查点回滚：结合会话上下文实现任务状态与代码变更的一键快速撤销"
+          ]
+        },
+        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -1092,6 +1120,20 @@ export const mockData = {
             "统一连接数据源、知识库与分析工具",
             "通过 Agent 运行时完成交互式数据分析",
             "在受控工作区中管理分析流程"
+          ]
+        },
+        {
+          "id": "dataagent",
+          "name": "DataAgent",
+          "url": "https://datagallery-ai.github.io/dataagent/",
+          "description": "面向企业数据工作流的智能体编排运行时，将自然语言意图转化为受控的多步骤数据分析与决策流水线。",
+          "icon": "https://github.com/datagallery-ai.png?size=128",
+          "githubRepo": "datagallery-ai/dataagent",
+          "features": [
+            "企业级数据工作流编排：将自然语言意图转化为选源、指标计算、工具执行与结果校验",
+            "深度协同 DataFoundry：无缝打通数据源、领域知识库、分析工具与 Agent 运行时",
+            "受控治理与全程可追溯：提供全链路审计日志与安全合规策略，保障生产环境可靠落地",
+            "交互式数据洞察与报表：支持特征工程、多维分析探索与自动化结构化交付"
           ]
         },
         {

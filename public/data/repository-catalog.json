@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-09-16T20:06:33.068Z",
-  "repositoryCount": 135,
-  "successfulCount": 135,
+  "repositoryCount": 140,
+  "successfulCount": 140,
   "failedRepositories": [],
   "repositories": {
     "15673312611/AI_NovelCraft-": {
@@ -7173,6 +7173,175 @@
         "web": []
       },
       "sourcePushedAt": "2026-09-16T04:30:58Z",
+      "contentSource": "github-readme"
+    },
+    "skalesapp/skales": {
+      "repository": "skalesapp/skales",
+      "htmlUrl": "https://github.com/skalesapp/skales",
+      "homepage": "https://skales.app",
+      "pushedAt": "2026-09-11T06:29:51Z",
+      "fetchedAt": "2026-09-17T03:03:05.187Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "automation",
+        "autonomous-agent",
+        "desktop-app",
+        "electron",
+        "ios",
+        "linux",
+        "llm",
+        "local-ai",
+        "local-first",
+        "macos",
+        "mcp",
+        "ollama",
+        "privacy",
+        "react-native",
+        "typescript",
+        "windows"
+      ],
+      "latestRelease": null,
+      "shortDescription": "本地优先的跨平台桌面 AI Agent，无需 Docker 或终端配置即可自主执行多步骤目标任务。",
+      "detailedDescription": "Skales 是一款本地优先的个人桌面 AI Agent 客户端，致力于让自主智能体真正开箱即用。它无需繁琐的 Docker 容器或终端命令行配置，用户设定目标后，Agent 即可自主规划并执行跨应用复杂任务，涵盖基于 Playwright 的网页自动化、邮件日程处理与文件管理等。应用采用本地优先设计与 Bring Your Own Key（BYOK）模式，将全部对话记录、记忆与私有数据加密存储于本地，支持接入 15+ 主流大模型供应商以及 Ollama 本地模型。同时支持 Agent2Agent 协作编排、双端桌面配对、代码编辑模式与 SKILL.md 技能扩展，为个人与团队带来兼顾极致隐私与高度自主的智能桌面助手。",
+      "features": [
+        "开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境",
+        "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
+        "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
+        "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 支持与安装包"
+        ],
+        "macos": [
+          "README：macOS 支持与安装包"
+        ],
+        "linux": [
+          "README：Linux 支持与 AppImage/deb"
+        ],
+        "android": [
+          "README：Android 客户端支持"
+        ],
+        "ios": [
+          "README：iOS 客户端支持"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-09-11T06:29:51Z",
+      "contentSource": "github-readme"
+    },
+    "egoist/waku": {
+      "repository": "egoist/waku",
+      "htmlUrl": "https://github.com/egoist/waku",
+      "homepage": "https://waku.sh",
+      "pushedAt": "2026-09-15T03:15:06Z",
+      "fetchedAt": "2026-09-17T03:03:05.187Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "amp",
+        "claude-code",
+        "codex",
+        "coding",
+        "cursor",
+        "gpui",
+        "grok",
+        "opencode",
+        "pi",
+        "rust"
+      ],
+      "latestRelease": null,
+      "shortDescription": "由 egoist 打造的极速原生桌面应用，为 Claude Code、Codex、Pi 等所有 Coding Agent 提供统一工作台。",
+      "detailedDescription": "Waku 是一款专为开发者打造的原生桌面 Coding Agent 聚合工作台。它能够自动检测本地安装的各类编程智能体（包括 Claude Code、Codex、Cursor、Pi、Grok、OpenCode 等），并在单一极速响应的原生界面中统一组织多项目、多任务的并发开发会话。Waku 深度利用各 Agent 的结构化协议与会话连续性，不仅支持在 Agent 持续编码过程中动态排队或实时干预后续指令，还提供了基于 Git 的智能检查点回滚机制，让开发者随时撤销不满意的代码变更。无论是探索多个模型的编程表现，还是并行推进复杂工程任务，Waku 都能为工程师带来流畅可控的现代化 Agent 开发体验。",
+      "features": [
+        "自动感知与统一调度：自动识别本地安装的 Claude Code、Codex、Pi、Grok 等 Coding Agent CLI",
+        "多项目与独立并发会话：在单一原生桌面界面中并行组织多任务与多 Agent 开发流",
+        "会话实时干预与重定向：可在 Agent 执行过程中排队追问或动态调整执行策略",
+        "Git 智能检查点回滚：结合会话上下文实现任务状态与代码变更的一键快速撤销"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 原生桌面支持"
+        ],
+        "macos": [
+          "README：macOS 原生桌面支持"
+        ],
+        "linux": [
+          "README：Linux 原生桌面支持"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-09-15T03:15:06Z",
+      "contentSource": "github-readme"
+    },
+    "datagallery-ai/dataagent": {
+      "repository": "datagallery-ai/dataagent",
+      "htmlUrl": "https://github.com/datagallery-ai/dataagent",
+      "homepage": "https://datagallery-ai.github.io/dataagent/",
+      "pushedAt": "2026-09-17T01:48:41Z",
+      "fetchedAt": "2026-09-17T03:03:05.187Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent-runtime",
+        "ai",
+        "ai-agents",
+        "data-analysis",
+        "data-sources",
+        "data-workbench",
+        "ink",
+        "mastra"
+      ],
+      "latestRelease": null,
+      "shortDescription": "面向企业数据工作流的智能体编排运行时，将自然语言意图转化为受控的多步骤数据分析与决策流水线。",
+      "detailedDescription": "DataAgent 是由 DataGallery 开源的企业级数据分析智能体编排与治理框架。针对传统 AI 数据分析缺乏可控性与审计追踪的痛点，DataAgent 构筑了一套受控的多步骤执行运行时，能够将业务人员的自然语言意图严格转化为数据源选取、指标计算、工具调用、逻辑校验与结构化呈现的标准流水线。作为 DataFoundry 数据分析工作台的核心组件，它深度协同统一了底层多源数据、领域知识与 Agent 执行环境，并内置完善的企业级操作治理与全流程审计追溯机制，为企业从 AI 原型探索跨越到生产级智能数据研判提供了高可靠的工程基座。",
+      "features": [
+        "企业级数据工作流编排：将自然语言意图转化为选源、指标计算、工具执行与结果校验",
+        "深度协同 DataFoundry：无缝打通数据源、领域知识库、分析工具与 Agent 运行时",
+        "受控治理与全程可追溯：提供全链路审计日志与安全合规策略，保障生产环境可靠落地",
+        "交互式数据洞察与报表：支持特征工程、多维分析探索与自动化结构化交付"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "linux": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：Web 交互式数据分析工作台"
+        ]
+      },
+      "sourcePushedAt": "2026-09-17T01:48:41Z",
       "contentSource": "github-readme"
     }
   }
