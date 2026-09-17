@@ -1,5 +1,34 @@
 [
   {
+    "id": "update-2026-09-17-p7",
+    "date": "2026-09-17",
+    "timestamp": "2026-09-17T15:12:04.838Z",
+    "type": "major",
+    "title": "DSH/Harness类收录开箱即用客户端 DSH Desktop (DataElement)",
+    "summary": "DSH/Harness类新增收录由 DataElement 打造的开箱即用客户端 DSH Desktop（7182★），集成可移植 Preset 包规范、手机扫码漫游接力与可编辑 PPTX 生成能力，并与社区其他 DSH Desktop 客户端完成清晰品牌区分；分类内按 Star 降序重排至第 3 位。",
+    "stats": {
+      "totalProjects": 163,
+      "categories": 7,
+      "starsRanked": true
+    },
+    "items": [
+      {
+        "name": "DSH Desktop (DataElement)",
+        "repo": "dataelement/dsh-desktop",
+        "category": "DSH/Harness",
+        "action": "收录",
+        "detail": "为 DeepSeek Harness 打造的开箱即用桌面客户端，集成 .dshpreset 便携预设流通、手机多端接力与可编辑 PPTX 生成"
+      },
+      {
+        "name": "DSH Desktop (Breeze)",
+        "repo": "Breeze-mi/deepseek-harness-desktop",
+        "category": "DSH/Harness",
+        "action": "规范名称",
+        "detail": "明确标识为 Breeze 维护的轻量免配置托盘启动客户端，与 DataElement 及 Anywhere Labs 版本形成明确区分"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-17-p6",
     "date": "2026-09-17",
     "timestamp": "2026-09-17T09:30:08.848Z",

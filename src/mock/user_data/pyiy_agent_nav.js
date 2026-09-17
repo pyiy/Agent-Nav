@@ -1962,6 +1962,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "dataelement-dsh-desktop",
+          "name": "DSH Desktop (DataElement)",
+          "url": "https://dshdesktop.com",
+          "description": "由 DataElement 打造的开箱即用 DeepSeek Harness 跨平台桌面客户端，集成 Preset 便携包、手机扫码漫游接力与可编辑 PPTX 生成。",
+          "icon": "https://github.com/dataelement.png?size=128",
+          "githubRepo": "dataelement/dsh-desktop",
+          "features": [
+            "开箱即用桌面宿主：自动接管 DeepSeek Harness 运行时，客户端升级时用户数据与配置完全无损隔离",
+            "便携式 Preset 资产流通：支持将完整 Agent 配置、Prompt 与插件链打包为 .dshpreset 文件一键导入导出",
+            "内置可编辑 PPTX 生成引擎：预置 16 套高质感模板与 192 种版式，将素材直接交付为真实 PowerPoint 文件",
+            "多端漫游与手机接力：支持局域网扫码或临时 Cloudflare 隧道，用手机无缝接力桌面端 Harness 会话",
+            "故障自愈与安全隔离模式：提供第三方插件异常屏蔽安全模式与 harness.log 诊断引导，已完成双端代码签名认证"
+          ]
+        },
+        {
           "id": "dsh-im",
           "name": "DSH-IM",
           "url": "https://github.com/xmanrui/dsh-im",
@@ -2082,7 +2097,7 @@ export const mockData = {
         },
         {
           "id": "breeze-dsh-desktop",
-          "name": "DSH Desktop",
+          "name": "DSH Desktop (Breeze)",
           "url": "https://github.com/Breeze-mi/deepseek-harness-desktop",
           "description": "免配置启动 DeepSeek Harness Web UI 的轻量桌面客户端。",
           "icon": "https://github.com/Breeze-mi.png?size=128",

@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-09-17T05:47:16.795Z",
-  "repositoryCount": 158,
-  "successfulCount": 158,
+  "repositoryCount": 159,
+  "successfulCount": 159,
   "failedRepositories": [],
   "repositories": {
     "15673312611/AI_NovelCraft-": {
@@ -8429,6 +8429,60 @@
       "sourcePushedAt": "2026-09-17T08:09:50Z",
       "contentSource": "github-readme",
       "stars": 3325
+    },
+    "dataelement/dsh-desktop": {
+      "repository": "dataelement/dsh-desktop",
+      "htmlUrl": "https://github.com/dataelement/dsh-desktop",
+      "homepage": "https://dshdesktop.com",
+      "pushedAt": "2026-09-17T14:01:47Z",
+      "fetchedAt": "2026-09-17T15:12:04.838Z",
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "apps",
+        "deepseek",
+        "deepseek-harness",
+        "deepseek-harness-desktop",
+        "desktop",
+        "dsh-plugins",
+        "dshdesktop",
+        "harness"
+      ],
+      "latestRelease": null,
+      "shortDescription": "由 DataElement 打造的开箱即用 DeepSeek Harness 跨平台桌面客户端，集成 Preset 资产便携包、手机扫码接力会话与 16 套模板可编辑 PPTX 生成。",
+      "detailedDescription": "DSH Desktop（DataElement 版本）是一款为 DeepSeek Harness 打造的开箱即用、本地优先跨平台桌面客户端。相较于其他 DSH 封装客户端，DataElement 版本在承载原生 Harness 运行时的同时，深度补齐了企业与专业用户的关键桌面宿主体验。软件创新提供了便携式 .dshpreset 预设包规范，支持一键导入与分发包含模型配置、系统 Prompt 与插件调度的完整 Agent 方案；内置集成 PPT 智能生成模式，预置 16 套模板与 192 种版式，可将素材直接转化为可二次编辑的真实 PPTX 幻灯片。此外，它支持局域网或加密公网隧道扫码连接手机接力会话，提供第三方插件隔离安全模式与启动故障引导自愈，客户端升级时用户配置与历史会话全程无损保留，已通过 macOS 官方公证与 Windows 代码签名认证。",
+      "features": [
+        "开箱即用桌面宿主：自动接管 DeepSeek Harness 运行时，客户端升级时用户数据与配置完全无损隔离",
+        "便携式 Preset 资产流通：支持将完整 Agent 配置、Prompt 与插件链打包为 .dshpreset 文件一键导入导出",
+        "内置可编辑 PPTX 生成引擎：预置 16 套高质感模板与 192 种版式，将素材直接交付为真实 PowerPoint 文件",
+        "多端漫游与手机接力：支持局域网扫码或临时 Cloudflare 隧道，用手机无缝接力桌面端 Harness 会话",
+        "故障自愈与安全隔离模式：提供第三方插件异常屏蔽安全模式与 harness.log 诊断引导，已完成双端代码签名认证"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows x64 已完成代码签名安装包与官网下载支持"
+        ],
+        "macos": [
+          "README：macOS Apple Silicon 与 Intel 已通过 Apple 官方公证并提供安装包"
+        ],
+        "linux": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：Harness 完整 Web 交互界面与局域网/隧道手机端访问"
+        ]
+      },
+      "sourcePushedAt": "2026-09-17T14:01:47Z",
+      "contentSource": "github-readme",
+      "stars": 7182
     }
   }
 }
