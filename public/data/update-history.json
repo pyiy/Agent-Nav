@@ -1,5 +1,34 @@
 [
   {
+    "id": "update-2026-09-17-p4",
+    "date": "2026-09-17",
+    "timestamp": "2026-09-17T05:47:16.795Z",
+    "type": "major",
+    "title": "收录 PiDeck 桌面工作台，全面净化 PiCove 品牌介绍",
+    "summary": "Pi类Agent新增收录由 ayuayue 开源的多项目 Pi 与 DSH 编码智能体桌面工作台 PiDeck（854★）；同步去除 PiCove 介绍中关于“原名 PiDeck”的过渡修饰，保持独立清晰的品牌展示。",
+    "stats": {
+      "totalProjects": 158,
+      "categories": 7,
+      "starsRanked": true
+    },
+    "items": [
+      {
+        "name": "PiDeck",
+        "repo": "ayuayue/PiDeck",
+        "category": "Pi类Agent",
+        "action": "收录",
+        "detail": "开源的 Pi 与 DSH 桌面工作台，统一管理本地项目 Agent 会话，支持导入 Codex/Claude 会话与 Git 差异审查"
+      },
+      {
+        "name": "PiCove",
+        "repo": "Skitre/PiCove",
+        "category": "Pi类Agent",
+        "action": "品牌净化",
+        "detail": "全面移除“原名 PiDeck”的关联文案，确立面向 Pi Coding Agent 的独立跨平台桌面工作台产品介绍"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-17-p3",
     "date": "2026-09-17",
     "timestamp": "2026-09-17T05:25:57.695Z",

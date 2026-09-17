@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-17T05:25:57.695Z",
+  "generatedAt": "2026-09-17T05:47:16.795Z",
   "repositoryCount": 143,
   "successfulCount": 143,
   "failedRepositories": [],
@@ -5491,14 +5491,13 @@
         "publishedAt": "2026-09-05T05:15:22Z",
         "htmlUrl": "https://github.com/Skitre/PiCove/releases/tag/v0.3.0"
       },
-      "shortDescription": "通过可视化工作流管理 Pi Coding Agent 的桌面界面。",
-      "detailedDescription": "PiDeck 专注于通过可视化工作流管理 Pi Coding Agent 的桌面界面。 在具体应用场景中，不仅支持可视化呈现对话与工具调用，还可协同完成为 Pi Coding Agent 提供完整桌面控制台。 在运行环境与生态集成方面，管理会话、模型和扩展包，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。",
+      "shortDescription": "面向 Pi Coding Agent 的原生可视化跨平台桌面工作区，集中管理会话流程、工具调用链路、模型路由与扩展包。",
+      "detailedDescription": "PiCove 是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。",
       "features": [
-        "可视化呈现对话与工具调用",
-        "管理会话、模型和扩展包",
-        "为 Pi Coding Agent 提供完整桌面控制台",
-        "提供桌面应用体验",
-        "支持终端与命令行工作流"
+        "提供 Windows 与 macOS 原生桌面工作台体验",
+        "实时可视化呈现智能体对话过程与工具调用链路",
+        "统一管理多会话、多模型与 Agent 扩展包",
+        "深度集成 Pi Coding Agent 协议与运行环境"
       ],
       "platforms": [
         "windows",
@@ -7907,8 +7906,8 @@
         "publishedAt": "2026-09-05T05:15:22Z",
         "htmlUrl": "https://github.com/Skitre/PiCove/releases/tag/v0.3.0"
       },
-      "shortDescription": "面向 Pi Coding Agent 的原生可视化桌面工作区（原名 PiDeck），统一管理对话会话、工具调用流、模型与扩展包。",
-      "detailedDescription": "PiCove（原名 PiDeck）是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。",
+      "shortDescription": "面向 Pi Coding Agent 的原生可视化跨平台桌面工作区，集中管理会话流程、工具调用链路、模型路由与扩展包。",
+      "detailedDescription": "PiCove 是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。",
       "features": [
         "提供 Windows 与 macOS 原生桌面工作台体验",
         "实时可视化呈现智能体对话过程与工具调用链路",
@@ -7956,8 +7955,8 @@
         "publishedAt": "2026-09-05T05:15:22Z",
         "htmlUrl": "https://github.com/Skitre/PiCove/releases/tag/v0.3.0"
       },
-      "shortDescription": "面向 Pi Coding Agent 的原生可视化桌面工作区（原名 PiDeck），统一管理对话会话、工具调用流、模型与扩展包。",
-      "detailedDescription": "PiCove（原名 PiDeck）是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。",
+      "shortDescription": "面向 Pi Coding Agent 的原生可视化跨平台桌面工作区，集中管理会话流程、工具调用链路、模型路由与扩展包。",
+      "detailedDescription": "PiCove 是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。",
       "features": [
         "提供 Windows 与 macOS 原生桌面工作台体验",
         "实时可视化呈现智能体对话过程与工具调用链路",
@@ -8123,6 +8122,59 @@
         "ios": []
       },
       "sourcePushedAt": "2026-09-16T14:43:54Z",
+      "contentSource": "github-readme"
+    },
+    "ayuayue/pideck": {
+      "repository": "ayuayue/PiDeck",
+      "htmlUrl": "https://github.com/ayuayue/PiDeck",
+      "homepage": "https://atomgit.com/ayuayue/PiDeck",
+      "pushedAt": "2026-09-17T04:38:52Z",
+      "fetchedAt": "2026-09-17T05:47:16.795Z",
+      "stars": 854,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "pi-agent",
+        "dsh",
+        "deepseek-harness",
+        "coding-agent",
+        "electron",
+        "react",
+        "desktop-workbench"
+      ],
+      "latestRelease": {
+        "tagName": "v0.7.6",
+        "name": "PiDeck v0.7.6",
+        "publishedAt": "2026-09-16T00:00:00Z",
+        "htmlUrl": "https://github.com/ayuayue/PiDeck/releases"
+      },
+      "shortDescription": "开源的 Pi 与 DSH 桌面工作台，在本地项目目录中统一管理 Pi Agent 会话，支持导入 Codex 与 Claude 会话，融合多项目工作区、Git 集成与内置终端。",
+      "detailedDescription": "PiDeck 是一款开源的 Pi 与 DSH 编码智能体桌面工作台。系统以轻量图形化视窗为载体，旨在帮助开发者在本地项目目录中统一管理多个 Pi Agent 会话，并能够无缝导入 Codex、Claude 等外部编码助手的本地历史记录进行回放与恢复。在核心能力方面，系统提供了多项目工作区快速切换、实时 Git 差异可视化、内置终端命令交互以及图形化模型参数与插件配置，让本地智能体在复杂多仓库场景下保持清晰可追溯。在运行环境与生态集成方面，基于 Electron 与 React 19 构建，全面适配 Windows、macOS 与 Linux 桌面环境，让多项目 AI 辅助编码流程更加流畅受控。",
+      "features": [
+        "统一管理 Pi 与 DSH 编码 Agent 会话",
+        "支持导入并浏览恢复 Codex、Claude 本地历史会话",
+        "多项目工作区、Git 状态可视化与内置终端集成",
+        "图形化模型路由配置、插件扩展与参数管理",
+        "基于 Electron + React 19 + TypeScript 构建的跨平台桌面应用"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：支持 Windows 平台构建与安装包"
+        ],
+        "macos": [
+          "README：支持 macOS 平台构建与本地运行"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-09-17T04:38:52Z",
       "contentSource": "github-readme"
     }
   }

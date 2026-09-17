@@ -1073,6 +1073,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "pideck",
+          "name": "PiDeck",
+          "url": "https://github.com/ayuayue/PiDeck",
+          "description": "开源的 Pi 与 DSH 桌面工作台，在本地项目目录中统一管理 Pi Agent 会话，支持导入 Codex 与 Claude 会话，融合多项目工作区、Git 集成与内置终端。",
+          "icon": "https://github.com/ayuayue.png?size=128",
+          "githubRepo": "ayuayue/PiDeck",
+          "features": [
+            "统一管理 Pi 与 DSH 编码 Agent 会话",
+            "支持导入并浏览恢复 Codex、Claude 本地历史会话",
+            "多项目工作区、Git 状态可视化与内置终端集成",
+            "图形化模型路由配置、插件扩展与参数管理",
+            "基于 Electron + React 19 + TypeScript 构建的跨平台桌面应用"
+          ]
+        },
+        {
           "id": "pi-agent-desktop",
           "name": "Pi Agent Desktop",
           "url": "https://pi.348580.xyz",
@@ -1125,10 +1140,10 @@ export const mockData = {
           ]
         },
         {
-          "id": "pideck",
-          "name": "PiCove (原PiDeck)",
+          "id": "picove",
+          "name": "PiCove",
           "url": "https://github.com/Skitre/PiCove",
-          "description": "面向 Pi Coding Agent 的原生可视化桌面工作区（原名 PiDeck），统一管理对话会话、工具调用流、模型与扩展包。",
+          "description": "面向 Pi Coding Agent 的原生可视化跨平台桌面工作区，集中管理会话流程、工具调用链路、模型路由与扩展包。",
           "icon": "https://github.com/Skitre.png?size=128",
           "githubRepo": "Skitre/PiCove",
           "features": [
