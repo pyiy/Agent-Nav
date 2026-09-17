@@ -7,6 +7,20 @@ export const mockData = {
       "order": 0,
       "sites": [
         {
+          "id": "deer-flow",
+          "name": "DeerFlow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "description": "字节跳动开源的长流程 SuperAgent Harness，融合沙箱、长期记忆与多子智能体编排，自主处理复杂深度任务。",
+          "icon": "https://github.com/bytedance.png?size=128",
+          "githubRepo": "bytedance/deer-flow",
+          "features": [
+            "长流程自主任务调度：支持从数分钟到数小时的复杂端到端执行",
+            "双层智能体编排：多子智能体（Subagents）并行协作与消息网关路由",
+            "深度研究与代码工程：集学术/行业深度探索、代码编写与多模态创作于一体",
+            "安全隔离运行沙箱与持久化长期记忆系统"
+          ]
+        },
+        {
           "id": "orca",
           "name": "Orca",
           "url": "https://onOrca.dev",
@@ -609,6 +623,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmoss",
+          "name": "OpenMOSS",
+          "url": "https://github.com/uluckyXH/OpenMOSS",
+          "description": "面向 OpenClaw 的自组织多智能体协作平台与 AI 公司操作系统，实现规划、执行、审查全链路零人工干预自主运转。",
+          "icon": "https://github.com/uluckyXH.png?size=128",
+          "githubRepo": "uluckyXH/OpenMOSS",
+          "features": [
+            "自组织多智能体团队：岗位分工、自主派发与多角色协同作业",
+            "研发全链路自闭环：覆盖任务拆解、编码实现、测试审查与日常巡检",
+            "现代化技术栈：基于 Python FastAPI 后端与响应式 Vue 3 前端工作台",
+            "内置健康巡检、异常自动恢复与多渠道即时消息通知"
+          ]
+        },
+        {
           "id": "grok-app",
           "name": "Grok App",
           "url": "https://grok-app.com",
@@ -887,6 +915,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "angel-engine",
+          "name": "Angel Engine",
+          "url": "https://github.com/AkaraChen/angel-engine",
+          "description": "协议无关的 Coding Agent 驱动引擎与工作台，以 Rust 核心和统一适配器贯通 Codex、ACP、Claude、Cursor 等多种智能体运行时。",
+          "icon": "https://github.com/AkaraChen.png?size=128",
+          "githubRepo": "AkaraChen/angel-engine",
+          "features": [
+            "协议中立抽象：统一适配 Codex、ACP、Claude Code、Cursor、Cline 等",
+            "纯 Rust 高性能状态机内核与共享传输层设计",
+            "跨语言生态：提供 Node.js N-API 原生绑定与 TypeScript SDK",
+            "内置 Electron 跨平台桌面客户端与运行时性能 Profiler"
+          ]
+        },
+        {
           "id": "vermes",
           "name": "Vermes",
           "url": "https://github.com/donghzs/vermes",
@@ -974,6 +1016,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "poco-claw",
+          "name": "poco-claw",
+          "url": "https://github.com/poco-ai/poco-claw",
+          "description": "专注于团队协同的高颜值 OpenClaw 替代方案，提供频道化工作区、安全沙箱运行环境与 Claude Code 驱动的协作智能体。",
+          "icon": "https://github.com/poco-ai.png?size=128",
+          "githubRepo": "poco-ai/poco-claw",
+          "features": [
+            "类 Discord/Slack 风格的持久化服务器与频道讨论树工作区",
+            "安全隔离的 Docker 沙箱执行环境",
+            "底层由 Claude Code 推理核心与多模型路由强力驱动",
+            "原生内置即时通讯（IM）支持与团队协作权限控制"
+          ]
+        },
+        {
           "id": "fastclaw",
           "name": "FastClaw",
           "url": "https://fastclaw.ai",
@@ -1053,15 +1109,16 @@ export const mockData = {
         },
         {
           "id": "pideck",
-          "name": "PiDeck",
-          "url": "https://github.com/Skitre/PiDeck",
-          "description": "通过可视化工作流管理 Pi Coding Agent 的桌面界面。",
+          "name": "PiCove (原PiDeck)",
+          "url": "https://github.com/Skitre/PiCove",
+          "description": "面向 Pi Coding Agent 的原生可视化桌面工作区（原名 PiDeck），统一管理对话会话、工具调用流、模型与扩展包。",
           "icon": "https://github.com/Skitre.png?size=128",
-          "githubRepo": "Skitre/PiDeck",
+          "githubRepo": "Skitre/PiCove",
           "features": [
-            "可视化呈现对话与工具调用",
-            "管理会话、模型和扩展包",
-            "为 Pi Coding Agent 提供完整桌面控制台"
+            "提供 Windows 与 macOS 原生桌面工作台体验",
+            "实时可视化呈现智能体对话过程与工具调用链路",
+            "统一管理多会话、多模型与 Agent 扩展包",
+            "深度集成 Pi Coding Agent 协议与运行环境"
           ]
         },
         {
@@ -1478,6 +1535,20 @@ export const mockData = {
             "统一连接数据源、知识库与分析工具",
             "通过 Agent 运行时完成交互式数据分析",
             "在受控工作区中管理分析流程"
+          ]
+        },
+        {
+          "id": "axiom",
+          "name": "Axiom",
+          "url": "https://github.com/QingJ01/Axiom",
+          "description": "给 AI 编程助手装上工程化大脑的可持续研发环境，提供长期记忆、可验证流程门禁与多工具统一适配。",
+          "icon": "https://github.com/QingJ01.png?size=128",
+          "githubRepo": "QingJ01/Axiom",
+          "features": [
+            "本地长期记忆系统（.agent/memory）：持久化项目架构决策与用户偏好",
+            "全流程工程质量门禁：规范 Draft -> Review -> Decompose -> Implement 流程",
+            "智能诊断与错误恢复：内置 /analyze-error 自动分析、修复与安全回滚",
+            "多编程助手统一适配：兼容 Gemini CLI、Claude Code、Codex CLI 与 Copilot"
           ]
         },
         {
@@ -1910,27 +1981,15 @@ export const mockData = {
       "order": 6,
       "sites": [
         {
-          "id": "site-1784791896095",
-          "name": "away's API",
-          "url": "https://api.hiing.net/",
-          "description": "个人专属 AI 与工具 API 中转路由服务",
-          "icon": "https://www.faviconextractor.com/favicon/api.hiing.net",
+          "id": "site-1785303472171",
+          "name": "4K壁纸",
+          "url": "https://wallpaper.step.qzz.io/",
+          "description": "精选超清 4K 壁纸图库与视觉灵感画廊",
+          "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io",
           "features": [
-            "统一接入与多渠道大模型 API 负载均衡转发",
-            "提供低延迟代理、鉴权管理与安全请求过滤",
-            "支持 OpenAI、Claude、Gemini 等主流客户端协议适配"
-          ]
-        },
-        {
-          "id": "site-1784791930795",
-          "name": "umami站点统计",
-          "url": "https://umami.hiing.net/",
-          "description": "自托管轻量级隐私友好的网站访问分析平台",
-          "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net",
-          "features": [
-            "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
-            "实时监控页面 PV/UV、来源引荐与地理分布",
-            "轻量级服务端架构，极低系统资源占用"
+            "海量 4K/8K 超高清动漫、自然与极简风格壁纸",
+            "支持按色系、标签与分辨率多维筛选",
+            "无压缩原图极速下载与响应式瀑布流浏览"
           ]
         },
         {
@@ -1946,15 +2005,15 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784792072434",
-          "name": "Sublink Worker",
-          "url": "https://sublink1.away.nyc.mn/",
-          "description": "订阅转换与规则定制处理服务",
-          "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn",
+          "id": "site-1785728802288",
+          "name": "模拟黑洞",
+          "url": "https://blackhole.pull.eu.org/",
+          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
+          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
           "features": [
-            "基于 Cloudflare Workers 的边缘无服务器订阅转换",
-            "支持自定义节点分组、过滤规则与分流策略",
-            "兼容 Clash、Sing-box、Surge 等多种主流格式"
+            "基于广义相对论测地线的光线追踪物理渲染",
+            "实时计算吸积盘多普勒效应与爱因斯坦环",
+            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
           ]
         },
         {
@@ -1982,27 +2041,39 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1785303472171",
-          "name": "4K壁纸",
-          "url": "https://wallpaper.step.qzz.io/",
-          "description": "精选超清 4K 壁纸图库与视觉灵感画廊",
-          "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io",
+          "id": "site-1784791896095",
+          "name": "away's API",
+          "url": "https://api.hiing.net/",
+          "description": "个人专属 AI 与工具 API 中转路由服务",
+          "icon": "https://www.faviconextractor.com/favicon/api.hiing.net",
           "features": [
-            "海量 4K/8K 超高清动漫、自然与极简风格壁纸",
-            "支持按色系、标签与分辨率多维筛选",
-            "无压缩原图极速下载与响应式瀑布流浏览"
+            "统一接入与多渠道大模型 API 负载均衡转发",
+            "提供低延迟代理、鉴权管理与安全请求过滤",
+            "支持 OpenAI、Claude、Gemini 等主流客户端协议适配"
           ]
         },
         {
-          "id": "site-1785728802288",
-          "name": "模拟黑洞",
-          "url": "https://blackhole.pull.eu.org/",
-          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
-          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
+          "id": "site-1784792072434",
+          "name": "Sublink Worker",
+          "url": "https://sublink1.away.nyc.mn/",
+          "description": "订阅转换与规则定制处理服务",
+          "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn",
           "features": [
-            "基于广义相对论测地线的光线追踪物理渲染",
-            "实时计算吸积盘多普勒效应与爱因斯坦环",
-            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
+            "基于 Cloudflare Workers 的边缘无服务器订阅转换",
+            "支持自定义节点分组、过滤规则与分流策略",
+            "兼容 Clash、Sing-box、Surge 等多种主流格式"
+          ]
+        },
+        {
+          "id": "site-1784791930795",
+          "name": "umami站点统计",
+          "url": "https://umami.hiing.net/",
+          "description": "自托管轻量级隐私友好的网站访问分析平台",
+          "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net",
+          "features": [
+            "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
+            "实时监控页面 PV/UV、来源引荐与地理分布",
+            "轻量级服务端架构，极低系统资源占用"
           ]
         }
       ]

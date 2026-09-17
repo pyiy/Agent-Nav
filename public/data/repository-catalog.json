@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-16T20:06:33.068Z",
+  "generatedAt": "2026-09-17T05:03:46.497Z",
   "repositoryCount": 143,
   "successfulCount": 143,
   "failedRepositories": [],
@@ -7649,6 +7649,338 @@
       "sourcePushedAt": "2026-09-17T00:12:13Z",
       "contentSource": "github-readme",
       "stars": 1825
+    },
+    "bytedance/deer-flow": {
+      "repository": "bytedance/deer-flow",
+      "htmlUrl": "https://github.com/bytedance/deer-flow",
+      "homepage": "",
+      "pushedAt": "2026-09-17T03:35:14Z",
+      "fetchedAt": "2026-09-17T05:03:46.497Z",
+      "stars": 82554,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "superagent",
+        "harness",
+        "deep-research",
+        "coding-agent",
+        "langchain"
+      ],
+      "latestRelease": {
+        "tagName": "v2.0.0",
+        "name": "DeerFlow 2.0",
+        "publishedAt": "2026-02-28T00:00:00Z",
+        "htmlUrl": "https://github.com/bytedance/deer-flow/releases"
+      },
+      "shortDescription": "字节跳动开源的长流程 SuperAgent Harness，融合沙箱、长期记忆与多子智能体编排，自主处理复杂深度任务。",
+      "detailedDescription": "DeerFlow（Deep Exploration and Efficient Research Flow）是字节跳动开源的超长周期 SuperAgent Harness。系统针对需要数十分钟乃至数小时的深度复杂任务设计，集成了沙箱运行环境、长期记忆管理、工具扩展与多子智能体编排系统。在核心能力方面，系统能够高效支持深度课题研究与复杂代码工程编写，并针对跨子智能体的并行协作与消息网关路由进行了深度打磨。在运行环境与生态集成方面，支持 Docker 沙箱隔离与可扩展的技能协议，无论是应对企业级长时间自主研发，还是嵌入团队前沿的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "长流程自主任务调度：支持从数分钟到数小时的复杂端到端执行",
+        "双层智能体编排：多子智能体（Subagents）并行协作与消息网关路由",
+        "深度研究与代码工程：集学术/行业深度探索、代码编写与多模态创作于一体",
+        "安全隔离运行沙箱与持久化长期记忆系统",
+        "提供 Web 交互界面与多模态可视化工作流"
+      ],
+      "platforms": [
+        "web",
+        "macos",
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：支持跨平台部署与 Docker 容器运行"
+        ],
+        "macos": [
+          "README：支持 macOS 与 Linux 环境自托管"
+        ],
+        "web": [
+          "README：提供 WebUI 交互界面与可视化探索链路"
+        ],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-09-17T03:35:14Z",
+      "contentSource": "github-readme"
+    },
+    "uluckyxh/openmoss": {
+      "repository": "uluckyXH/OpenMOSS",
+      "htmlUrl": "https://github.com/uluckyXH/OpenMOSS",
+      "homepage": "",
+      "pushedAt": "2026-06-22T13:04:48Z",
+      "fetchedAt": "2026-09-17T05:03:46.497Z",
+      "stars": 1327,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "multi-agent",
+        "openclaw",
+        "autonomous-agents",
+        "vue3",
+        "fastapi"
+      ],
+      "latestRelease": null,
+      "shortDescription": "面向 OpenClaw 的自组织多智能体协作平台与 AI 公司操作系统，实现规划、执行、审查全链路零人工干预自主运转。",
+      "detailedDescription": "OpenMOSS 是一套面向 OpenClaw 生态打造的自组织多智能体协作平台与 AI 公司操作系统。系统允许多个专用 Agent 组成高协同的数字团队，涵盖产品规划、代码执行、测试审查与日常巡检，全程无需人工介入即可自主推进项目演进。在交互与运行形态上，后端采用 Python FastAPI 驱动，前端提供响应灵敏的 Vue 3 工作台，数据本地持久化存储。无论是用于多智能体团队的模拟仿真，还是支撑小型数字团队的 7x24 小时全自动研发运作，都能带来扎实的协同增效。",
+      "features": [
+        "自组织多智能体团队：岗位分工、自主派发与多角色协同作业",
+        "研发全链路自闭环：覆盖任务拆解、编码实现、测试审查与日常巡检",
+        "现代化技术栈：基于 Python FastAPI 后端与响应式 Vue 3 前端工作台",
+        "内置健康巡检、异常自动恢复与多渠道即时消息通知",
+        "与 OpenClaw 运行时深度协同"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "web": [
+          "README：基于 Vue 3 + FastAPI 提供响应式 Web 管理工作台"
+        ],
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-06-22T13:04:48Z",
+      "contentSource": "github-readme"
+    },
+    "akarachen/angel-engine": {
+      "repository": "AkaraChen/angel-engine",
+      "htmlUrl": "https://github.com/AkaraChen/angel-engine",
+      "homepage": "",
+      "pushedAt": "2026-09-09T00:58:26Z",
+      "fetchedAt": "2026-09-17T05:03:46.497Z",
+      "stars": 19,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "coding-agent",
+        "rust",
+        "electron",
+        "claude",
+        "codex",
+        "acp"
+      ],
+      "latestRelease": null,
+      "shortDescription": "协议无关的 Coding Agent 驱动引擎与工作台，以 Rust 核心和统一适配器贯通 Codex、ACP、Claude、Cursor 等多种智能体运行时。",
+      "detailedDescription": "Angel Engine 是一款专为 Coding Agent 设计的协议中立驱动引擎与桌面应用。其底层采用纯 Rust 构建高性能状态机引擎与传输层，上层通过统一的 ProtocolAdapter 抽象抹平了 Codex、ACP、Claude Code、Cursor、Cline 等多种 AI 编码智能体运行时的协议差异。在核心能力方面，系统能够高效支持多模型运行时的并发调优与状态流转，并针对多平台客户端和 Electron 桌面端进行了深度优化。对于追求跨平台协议兼容与极低底层开销的智能体开发者而言，是极具价值的底座基础设施。",
+      "features": [
+        "协议中立抽象：统一适配 Codex、ACP、Claude Code、Cursor、Cline 等",
+        "纯 Rust 高性能状态机内核与共享传输层设计",
+        "跨语言生态：提供 Node.js N-API 原生绑定与 TypeScript SDK",
+        "内置 Electron 跨平台桌面客户端与运行时性能 Profiler"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：支持 Windows 平台构建与 Electron 客户端"
+        ],
+        "macos": [
+          "README：支持 macOS 平台构建与本地开发运行"
+        ],
+        "web": [
+          "README：提供 Node.js 与 JS 客户端绑定"
+        ],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-09-09T00:58:26Z",
+      "contentSource": "github-readme"
+    },
+    "poco-ai/poco-claw": {
+      "repository": "poco-ai/poco-claw",
+      "htmlUrl": "https://github.com/poco-ai/poco-claw",
+      "homepage": "https://docs.poco-ai.com",
+      "pushedAt": "2026-08-06T05:55:44Z",
+      "fetchedAt": "2026-09-17T05:03:46.497Z",
+      "stars": 1352,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "openclaw",
+        "claude-code",
+        "docker",
+        "team-collaboration",
+        "chatops"
+      ],
+      "latestRelease": null,
+      "shortDescription": "专注于团队协同的高颜值 OpenClaw 替代方案，提供频道化工作区、安全沙箱运行环境与 Claude Code 驱动的协作智能体。",
+      "detailedDescription": "poco-claw（Poco）是一款更美观易用的 OpenClaw 团队协作替代方案。系统将 AI 智能体包装为身边的“口袋协同伙伴”，采用现代化的类 Slack/Discord 频道与讨论树架构，支持多人及多 Agent 共同驻留交流。在底层能力上，系统结合了 Docker 沙箱环境与 Claude Code 高性能推理内核，保证代码和终端指令在安全隔离环境中执行，并原生支持 IM 即时通信接入。无论是个人开发者组织日常辅助，还是分布式小团队实时共享 Agent 工作流，都能享受到丝滑流畅的交互体验。",
+      "features": [
+        "类 Discord/Slack 风格的持久化服务器与频道讨论树工作区",
+        "安全隔离的 Docker 沙箱执行环境",
+        "底层由 Claude Code 推理核心与多模型路由强力驱动",
+        "原生内置即时通讯（IM）支持与团队协作权限控制"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "web": [
+          "README：基于 Next.js 16 + FastAPI 构建全功能 Web 客户端"
+        ],
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-08-06T05:55:44Z",
+      "contentSource": "github-readme"
+    },
+    "qingj01/axiom": {
+      "repository": "QingJ01/Axiom",
+      "htmlUrl": "https://github.com/QingJ01/Axiom",
+      "homepage": "",
+      "pushedAt": "2026-02-15T05:56:04Z",
+      "fetchedAt": "2026-09-17T05:03:46.497Z",
+      "stars": 21,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Shell",
+      "topics": [
+        "engineering",
+        "coding-assistant",
+        "claude-code",
+        "gemini-cli",
+        "workflows"
+      ],
+      "latestRelease": null,
+      "shortDescription": "给 AI 编程助手装上工程化大脑的可持续研发环境，提供长期记忆、可验证流程门禁与多工具统一适配。",
+      "detailedDescription": "Axiom 专注于为 AI 编程助手赋予可持续的工程化研发能力。不同于每次对话都“重置记忆”的传统模式，Axiom 通过本地 .agent/memory 持久化项目关键架构决策与用户偏好，并引入覆盖从草稿构思、代码审查到拆解执行的标准化工程门禁。在核心能力方面，系统不仅支持多主流编程助手（Gemini CLI、Claude Code、Codex、Copilot）的跨工具行为对齐，还针对异常错误自动诊断与版本回滚进行了细致支持，让 AI 真正从单纯问答升级为有规范、可验证的团队工程大脑。",
+      "features": [
+        "本地长期记忆系统（.agent/memory）：持久化项目架构决策与用户偏好",
+        "全流程工程质量门禁：规范 Draft -> Review -> Decompose -> Implement 流程",
+        "智能诊断与错误恢复：内置 /analyze-error 自动分析、修复与安全回滚",
+        "多编程助手统一适配：兼容 Gemini CLI、Claude Code、Codex CLI 与 Copilot"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：提供 Windows PowerShell setup.ps1 脚本与 GUI 安装器"
+        ],
+        "macos": [
+          "README：提供 macOS / Linux bash setup.sh 脚本"
+        ],
+        "web": [],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-02-15T05:56:04Z",
+      "contentSource": "github-readme"
+    },
+    "skitre/picove": {
+      "repository": "Skitre/PiCove",
+      "htmlUrl": "https://github.com/Skitre/PiCove",
+      "homepage": "",
+      "pushedAt": "2026-09-13T04:57:34Z",
+      "fetchedAt": "2026-09-17T05:03:46.497Z",
+      "stars": 102,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "pi-agent",
+        "coding-agent",
+        "desktop-app",
+        "electron"
+      ],
+      "latestRelease": {
+        "tagName": "v0.3.0",
+        "name": "PiDeck / PiCove v0.3.0",
+        "publishedAt": "2026-09-05T05:15:22Z",
+        "htmlUrl": "https://github.com/Skitre/PiCove/releases/tag/v0.3.0"
+      },
+      "shortDescription": "面向 Pi Coding Agent 的原生可视化桌面工作区（原名 PiDeck），统一管理对话会话、工具调用流、模型与扩展包。",
+      "detailedDescription": "PiCove（原名 PiDeck）是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。",
+      "features": [
+        "提供 Windows 与 macOS 原生桌面工作台体验",
+        "实时可视化呈现智能体对话过程与工具调用链路",
+        "统一管理多会话、多模型与 Agent 扩展包",
+        "深度集成 Pi Coding Agent 协议与运行环境"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 11 x64 PiDeck/PiCove 安装包"
+        ],
+        "macos": [
+          "README：macOS Apple Silicon & Intel 安装包"
+        ],
+        "web": [],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-09-13T04:57:34Z",
+      "contentSource": "github-readme"
+    },
+    "skitre/pideck": {
+      "repository": "Skitre/PiCove",
+      "htmlUrl": "https://github.com/Skitre/PiCove",
+      "homepage": "",
+      "pushedAt": "2026-09-13T04:57:34Z",
+      "fetchedAt": "2026-09-17T05:03:46.497Z",
+      "stars": 102,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "pi-agent",
+        "coding-agent",
+        "desktop-app",
+        "electron"
+      ],
+      "latestRelease": {
+        "tagName": "v0.3.0",
+        "name": "PiDeck / PiCove v0.3.0",
+        "publishedAt": "2026-09-05T05:15:22Z",
+        "htmlUrl": "https://github.com/Skitre/PiCove/releases/tag/v0.3.0"
+      },
+      "shortDescription": "面向 Pi Coding Agent 的原生可视化桌面工作区（原名 PiDeck），统一管理对话会话、工具调用流、模型与扩展包。",
+      "detailedDescription": "PiCove（原名 PiDeck）是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。",
+      "features": [
+        "提供 Windows 与 macOS 原生桌面工作台体验",
+        "实时可视化呈现智能体对话过程与工具调用链路",
+        "统一管理多会话、多模型与 Agent 扩展包",
+        "深度集成 Pi Coding Agent 协议与运行环境"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 11 x64 PiDeck/PiCove 安装包"
+        ],
+        "macos": [
+          "README：macOS Apple Silicon & Intel 安装包"
+        ],
+        "web": [],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-09-13T04:57:34Z",
+      "contentSource": "github-readme"
     }
   }
 }
