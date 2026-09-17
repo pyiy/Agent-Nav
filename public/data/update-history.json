@@ -1,5 +1,41 @@
 [
   {
+    "id": "update-2026-09-17-p3",
+    "date": "2026-09-17",
+    "timestamp": "2026-09-17T05:25:57.695Z",
+    "type": "major",
+    "title": "收录 Rowboat、Memoh 及编程向工作台 Wake，全站按 Star 降序重排",
+    "summary": "Agent 综合类收录 17k+ 星多人协作平台 Rowboat 与云端电脑智能体平台 Memoh；垂直类收录面向编程智能体的一站式会话工作台 Wake（Rust+GPUI）。全站项目总数升至 157 款并完成 Star 序列调整。",
+    "stats": {
+      "totalProjects": 157,
+      "categories": 7,
+      "starsRanked": true
+    },
+    "items": [
+      {
+        "name": "Rowboat",
+        "repo": "rowboatlabs/rowboat",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "YC S24 孵化的开源多人协作 AI 工作伙伴平台，人人拥有专属本地 Agent 与私有工作记忆，在 Space 中无缝协同"
+      },
+      {
+        "name": "Memoh",
+        "repo": "felinics/Memoh",
+        "category": "Agent",
+        "action": "收录",
+        "detail": "开源多智能体托管平台，为每个 Agent 分配独立云端电脑（桌面、网络、浏览器与长期记忆），全天候 7x24 小时自主运行"
+      },
+      {
+        "name": "Wake",
+        "repo": "iAmCorey/Wake",
+        "category": "垂直类Agent",
+        "action": "收录",
+        "detail": "专为编程智能体（Coding Agent）打造的原生极速会话工作台，基于 Rust+GPUI 毫秒级检索与一键恢复 Claude Code/Codex 会话"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-17-p2",
     "date": "2026-09-17",
     "timestamp": "2026-09-17T05:03:46.497Z",

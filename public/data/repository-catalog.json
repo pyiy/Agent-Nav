@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-09-17T05:03:46.497Z",
+  "generatedAt": "2026-09-17T05:25:57.695Z",
   "repositoryCount": 143,
   "successfulCount": 143,
   "failedRepositories": [],
@@ -7980,6 +7980,149 @@
         "ios": []
       },
       "sourcePushedAt": "2026-09-13T04:57:34Z",
+      "contentSource": "github-readme"
+    },
+    "rowboatlabs/rowboat": {
+      "repository": "rowboatlabs/rowboat",
+      "htmlUrl": "https://github.com/rowboatlabs/rowboat",
+      "homepage": "https://www.rowboatlabs.com/",
+      "pushedAt": "2026-09-17T05:02:41Z",
+      "fetchedAt": "2026-09-17T05:25:57.695Z",
+      "stars": 17770,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-coworker",
+        "multi-agent",
+        "team-collaboration",
+        "desktop-app",
+        "long-term-memory",
+        "y-combinator"
+      ],
+      "latestRelease": null,
+      "shortDescription": "支持多人协作的开源 AI 工作伙伴平台（YC S24），每个人拥有本地独立 Agent 与长期记忆，通过共享 Space 实现跨团队无缝协作。",
+      "detailedDescription": "Rowboat 是由 Y Combinator（S24）孵化的开源多人协同 AI 智能体平台。针对传统 AI 工具“只能单人单窗口对话、需要反复手工粘贴上下文”的痛点，Rowboat 提出了多人联机（Multiplayer）智能体架构。团队中的每位成员都在本地运行专属于自己的 Rowboat Agent，沉淀个人工作专属记忆（包括代码、邮件、笔记与会议纪要），并使用自有的模型密钥。而在共同的协作空间（Space）中，成员只需输入 @rowboat，就能唤起个人智能体带着精准的私有上下文共同推进任务并带回方案。系统覆盖桌面端与 Web 协作形态，既守护了个人与企业的数据隐私边界，又打破了孤岛式 AI 交互，为现代研发与知识团队带来前所未有的协同增效。",
+      "features": [
+        "多人协同空间（Multiplayer Space）：每个人拥有独立上下文与工作区",
+        "本地优先长期记忆：深度吸收邮件、会议、笔记与本地代码上下文",
+        "在 Space 中输入 @rowboat 即可唤醒个人 Agent 带着个人上下文协同工作",
+        "跨平台原生桌面应用：提供 macOS、Windows 与 Linux 客户端",
+        "支持自带来模型密钥（BYOK），数据严格保留在个人设备中"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Download for Mac, Windows and Linux: rowboatlabs.com/downloads"
+        ],
+        "macos": [
+          "README：支持 macOS 原生客户端与本地运行"
+        ],
+        "web": [
+          "README：支持 Web 协同 Space 与多人交互"
+        ],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-09-17T05:02:41Z",
+      "contentSource": "github-readme"
+    },
+    "felinics/memoh": {
+      "repository": "felinics/Memoh",
+      "htmlUrl": "https://github.com/felinics/Memoh",
+      "homepage": "https://memoh.ai",
+      "pushedAt": "2026-09-16T17:45:27Z",
+      "fetchedAt": "2026-09-17T05:25:57.695Z",
+      "stars": 2423,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "multi-agent",
+        "cloud-computer",
+        "claude-code",
+        "codex",
+        "long-term-memory"
+      ],
+      "latestRelease": null,
+      "shortDescription": "开源多智能体托管平台，为每个 Agent 分配独立云端电脑（桌面、网络、浏览器与长期记忆），全天候 7x24 小时自主运行不停歇。",
+      "detailedDescription": "Memoh 是一套开源的云端多智能体运行与托管平台。系统的核心理念是“为每个 AI Agent 配备一台专属云端电脑”，在独立的 Workspace 中为智能体提供完整的文件系统、桌面视窗、无头浏览器、网络访问与跨会话长期记忆。不同于传统依赖本地终端会话的临时运行方式，部署在 Memoh 上的 Agent 具备 7x24 小时全天候长周期运行能力，即便开发者合上笔记本离线，智能体依然能在云端持续执行复杂的编码、数据调研与定期巡检任务。此外，系统原生支持集成 Claude Code、Codex 等第三方 Coding Agent，并打通了飞书、微信、Telegram、Discord 等全平台消息网关，让开发者随时随地调配属于自己的常驻数字员工。",
+      "features": [
+        "为每个 Agent 提供独立云端电脑（Workspace），配备文件系统、浏览器与桌面环境",
+        "7x24 小时全天候在后台运行，合上笔记本或离线也能自主执行长周期任务",
+        "支持托管自建 Coding Agent，包括 Claude Code、Codex 等多种运行时",
+        "支持 Telegram、Discord、飞书、微信与 WebUI 等多渠道随时交互唤醒",
+        "支持跨会话、跨平台的结构化长期记忆管理与自带来模型密钥（BYOK）"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "web": [
+          "README：提供云端全功能 Web 控制台与远程视窗"
+        ],
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-09-16T17:45:27Z",
+      "contentSource": "github-readme"
+    },
+    "iamcorey/wake": {
+      "repository": "iAmCorey/Wake",
+      "htmlUrl": "https://github.com/iAmCorey/Wake",
+      "homepage": "",
+      "pushedAt": "2026-09-16T14:43:54Z",
+      "fetchedAt": "2026-09-17T05:25:57.695Z",
+      "stars": 923,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "coding-agent",
+        "rust",
+        "gpui",
+        "claude-code",
+        "codex",
+        "developer-tools"
+      ],
+      "latestRelease": null,
+      "shortDescription": "专为编程智能体（Coding Agent）打造的原生极速会话工作台，基于 Rust + GPUI 构建，一站式检索、回放与秒级恢复 Claude Code、Codex 等全量终端编码历史。",
+      "detailedDescription": "Wake 是一款专为编程智能体（Coding Agent）深度研发工作流打造的原生桌面管理工作台。在当前 AI 辅助研发中，开发者的智能体会话往往散落在 ~/.claude、~/.codex 以及各类终端私有目录下，难以检索与复盘。Wake 底层采用纯 Rust 与 Zed 同源的 GPUI 引擎构建，以极低的内存开销与毫秒级速度，将本地分散的 Claude Code、Codex、Pi、Cline、Aider 等所有编程智能体会话统一聚合管理。在核心能力方面，系统内置 SQLite FTS5 全文索引，不仅支持对复杂代码片段（如代码符号、函数调用与配置语法）的高速精准检索，还能以结构化气泡完整复现智能体的思考过程、折叠工具调用与 30+ 种语言的代码高亮。最关键的是，开发者只需轻点一下，即可在原始项目目录中瞬间无缝恢复（Resume）终端编码会话，彻底解决了多智能体并行编程时上下文丢失与会话断层的痛点。",
+      "features": [
+        "专为编程智能体设计：统一归集并聚合本地所有 Coding Agent 会话历史",
+        "原生极速 Rust + GPUI 架构：极低内存开销与丝滑 120FPS 响应渲染",
+        "毫秒级全文检索（SQLite FTS5）：精准搜索中英文、函数名与代码切片（如 useEffect 等）",
+        "终端会话一键无缝恢复（One-click Resume）：原目录秒级拉起对应 Coding Agent",
+        "精细化代码与工具调用回放：支持 30+ 种语言 Tree-sitter 高亮与折叠工具调用追踪"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "web"
+      ],
+      "platformEvidence": {
+        "macos": [
+          "README：macOS 14+ native app"
+        ],
+        "windows": [
+          "README：Windows beta setup 支持"
+        ],
+        "web": [
+          "README：支持跨端会话归集与检索"
+        ],
+        "android": [],
+        "ios": []
+      },
+      "sourcePushedAt": "2026-09-16T14:43:54Z",
       "contentSource": "github-readme"
     }
   }

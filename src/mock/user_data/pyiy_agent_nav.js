@@ -224,6 +224,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "rowboat",
+          "name": "Rowboat",
+          "url": "https://www.rowboatlabs.com/",
+          "description": "支持多人协作的开源 AI 工作伙伴平台（YC S24），每个人拥有本地独立 Agent 与长期记忆，通过共享 Space 实现跨团队无缝协作。",
+          "icon": "https://github.com/rowboatlabs.png?size=128",
+          "githubRepo": "rowboatlabs/rowboat",
+          "features": [
+            "多人协同空间（Multiplayer Space）：每个人拥有独立上下文与工作区",
+            "本地优先长期记忆：深度吸收邮件、会议、笔记与本地代码上下文",
+            "在 Space 中输入 @rowboat 即可唤醒个人 Agent 带着个人上下文协同工作",
+            "跨平台原生桌面应用：提供 macOS、Windows 与 Linux 客户端",
+            "支持自带来模型密钥（BYOK），数据严格保留在个人设备中"
+          ]
+        },
+        {
           "id": "paseo",
           "name": "Paseo",
           "url": "https://paseo.sh",
@@ -487,6 +502,21 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "memoh",
+          "name": "Memoh",
+          "url": "https://memoh.ai",
+          "description": "开源多智能体托管平台，为每个 Agent 分配独立云端电脑（桌面、网络、浏览器与长期记忆），全天候 7x24 小时自主运行不停歇。",
+          "icon": "https://github.com/felinics.png?size=128",
+          "githubRepo": "felinics/Memoh",
+          "features": [
+            "为每个 Agent 提供独立云端电脑（Workspace），配备文件系统、浏览器与桌面环境",
+            "7x24 小时全天候在后台运行，合上笔记本或离线也能自主执行长周期任务",
+            "支持托管自建 Coding Agent，包括 Claude Code、Codex 等多种运行时",
+            "支持 Telegram、Discord、飞书、微信与 WebUI 等多渠道随时交互唤醒",
+            "支持跨会话、跨平台的结构化长期记忆管理与自带来模型密钥（BYOK）"
           ]
         },
         {
@@ -1339,6 +1369,21 @@ export const mockData = {
             "兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent",
             "从桌面、手机、Web 或 CLI 调度连接的机器执行任务",
             "共享完整对话、运行状态、文件和代码变更，并保留机器私有边界"
+          ]
+        },
+        {
+          "id": "wake",
+          "name": "Wake",
+          "url": "https://github.com/iAmCorey/Wake",
+          "description": "专为编程智能体（Coding Agent）打造的原生极速会话工作台，基于 Rust + GPUI 构建，一站式检索、回放与秒级恢复 Claude Code、Codex 等全量终端编码历史。",
+          "icon": "https://github.com/iAmCorey.png?size=128",
+          "githubRepo": "iAmCorey/Wake",
+          "features": [
+            "专为编程智能体设计：统一归集并聚合本地所有 Coding Agent 会话历史",
+            "原生极速 Rust + GPUI 架构：极低内存开销与丝滑 120FPS 响应渲染",
+            "毫秒级全文检索（SQLite FTS5）：精准搜索中英文、函数名与代码切片（如 useEffect 等）",
+            "终端会话一键无缝恢复（One-click Resume）：原目录秒级拉起对应 Coding Agent",
+            "精细化代码与工具调用回放：支持 30+ 种语言 Tree-sitter 高亮与折叠工具调用追踪"
           ]
         },
         {
