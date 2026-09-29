@@ -1,16 +1,60 @@
 [
   {
+    "id": "update-2026-09-29-new-agents",
+    "date": "2026-09-29",
+    "timestamp": "2026-09-29T05:12:00.000Z",
+    "type": "major",
+    "title": "新增 4 款热门开源 AI Agent：Paperclip、OpenSwarm、Lorca (Bot) 与 Runner",
+    "summary": "Agent 分类全新引入 4 款优质开源项目：涵盖企业级组织协同治理 Paperclip (93k★)、蜂群并行调度 OpenSwarm、端到端加密 Bot 协同平台 Lorca（打上专属 Bot 标识），以及 Rust+GPUI 原生多终端工作区 Runner，并完成全站 Star 降序重排。",
+    "stats": {
+      "totalProjects": 159,
+      "categories": 7,
+      "starsRanked": true,
+      "synced": 159
+    },
+    "items": [
+      {
+        "name": "Paperclip",
+        "repo": "paperclipai/paperclip",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "开源多智能体团队组织与业务协同控制台（93k★），以组织架构（Org Charts）、商业目标与预算治理驱动 AI 团队自主运转"
+      },
+      {
+        "name": "OpenSwarm",
+        "repo": "openswarm-ai/openswarm",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "本地优先的并行多智能体编排中心（800+★），在统一控制面板中并发启动、监控与协调编码 Agent 蜂群协同作业"
+      },
+      {
+        "name": "Lorca",
+        "repo": "egoist/lorca",
+        "category": "Agent",
+        "action": "收录上线 (Bot)",
+        "detail": "类 Grok Bot 体验的端到端加密智能体平台（打上专属「Bot」标识），以原生桌面与移动端为入口，支持 1v1 对话与 Bot 群聊协同"
+      },
+      {
+        "name": "Runner",
+        "repo": "yicheng47/runner",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "面向终端编码智能体的原生桌面协同工作区（Rust + GPUI），统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-29-ekko-rename",
     "date": "2026-09-29",
-    "timestamp": "2026-09-29T02:55:44.460Z",
+    "timestamp": "2026-09-29T05:11:21.625Z",
     "type": "major",
     "title": "全站品牌与仓库路径校准：Ekko Studio、OpenBitFun 与 DSH Desktop 全面更新",
     "summary": "全面核查全站 155 款开源项目，对官方发生更名、仓库迁移与版本跃迁的重点项目进行同步升级：Hermes Studio 升级为 Ekko Studio、BitFun 升级为 OpenBitFun 1.0、DSH Desktop 仓库路径对齐规范，并完成全站分类 Star 降序重排。",
     "stats": {
-      "totalProjects": 155,
+      "totalProjects": 159,
       "categories": 7,
       "starsRanked": true,
-      "synced": 155
+      "synced": 159
     },
     "items": [
       {

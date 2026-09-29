@@ -61,6 +61,7 @@
                   <div class="item-content">
                     <div class="item-title-row">
                       <span class="item-title">{{ item.name }}</span>
+                      <span v-if="item.tag" class="item-tag-badge">{{ item.tag }}</span>
                       <span v-if="item.badge" class="item-badge" :class="`badge-${item.type}`">
                         {{ item.badge }}
                       </span>
@@ -140,6 +141,7 @@ const allAgents = computed(() => {
         icon: site.icon || '🤖',
         type: 'agent',
         badge: cat.name,
+        tag: site.tag || '',
         actionText: '查看产品详情',
         url: site.url,
       })
@@ -250,7 +252,7 @@ const flatFilteredResults = computed(() => {
   }
 
   return pool.filter((item) => {
-    const text = `${item.name} ${item.description} ${item.badge || ''}`.toLowerCase()
+    const text = `${item.name} ${item.description} ${item.badge || ''} ${item.tag || ''}`.toLowerCase()
     return text.includes(q)
   })
 })
@@ -559,6 +561,17 @@ defineExpose({
   font-size: 13.5px;
   font-weight: 700;
   color: var(--color-heading);
+}
+
+.item-tag-badge {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #6366f1;
+  font-weight: 600;
+  line-height: 1.2;
+  border: 1px solid rgba(99, 102, 241, 0.25);
 }
 
 .item-badge {

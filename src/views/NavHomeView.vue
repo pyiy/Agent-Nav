@@ -305,6 +305,7 @@ const searchableSites = computed(() =>
         searchText: [
           site.url,
           site.githubRepo,
+          site.tag,
           catalogInfo.detailedDescription,
           ...platformAliases,
         ].filter(Boolean).join(' '),

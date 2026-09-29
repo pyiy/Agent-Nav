@@ -98,7 +98,10 @@
             <span>{{ category.icon }}</span>
             <span>{{ category.name }}</span>
           </p>
-          <h1 id="product-detail-title">{{ product.name }}</h1>
+          <div class="product-title-row">
+            <h1 id="product-detail-title">{{ product.name }}</h1>
+            <span v-if="product.tag" class="product-tag-badge">{{ product.tag }}</span>
+          </div>
           <p class="product-detail-summary">{{ displayDescription }}</p>
 
           <div class="hero-actions">
@@ -571,12 +574,32 @@ watch(
   border: 1px solid var(--color-border);
 }
 
-.product-detail-hero h1 {
+.product-title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
   margin: 0 0 12px;
+}
+
+.product-detail-hero h1 {
+  margin: 0;
   font-size: 32px;
   font-weight: 800;
   color: var(--color-heading);
   letter-spacing: -0.02em;
+}
+
+.product-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #6366f1;
+  border: 1px solid rgba(99, 102, 241, 0.25);
 }
 
 .product-detail-summary {

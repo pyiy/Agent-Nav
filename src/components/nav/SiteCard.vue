@@ -31,12 +31,15 @@
 
       <div class="site-info">
         <div class="site-header-line">
-          <h3 class="site-name">
-            <template v-for="(seg, idx) in getNameSegments()" :key="idx">
-              <mark v-if="seg.match" class="search-mark">{{ seg.text }}</mark>
-              <template v-else>{{ seg.text }}</template>
-            </template>
-          </h3>
+          <div class="site-title-wrapper">
+            <h3 class="site-name">
+              <template v-for="(seg, idx) in getNameSegments()" :key="idx">
+                <mark v-if="seg.match" class="search-mark">{{ seg.text }}</mark>
+                <template v-else>{{ seg.text }}</template>
+              </template>
+            </h3>
+            <span v-if="site.tag" class="site-tag-badge">{{ site.tag }}</span>
+          </div>
           <span v-if="category" class="site-category-badge">{{ category.name }}</span>
         </div>
 
@@ -302,6 +305,14 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   gap: 8px;
 }
 
+.site-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  flex: 1;
+}
+
 .site-name {
   margin: 0;
   font-size: 15px;
@@ -311,6 +322,20 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+
+.site-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(99, 102, 241, 0.12);
+  color: #6366f1;
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  flex-shrink: 0;
 }
 
 .site-category-badge {

@@ -120,6 +120,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "paperclip",
+          "name": "Paperclip",
+          "url": "https://paperclip.ing",
+          "description": "开源多智能体团队组织与业务协同控制台，以组织架构、商业目标与预算治理驱动 AI 团队自主运转。",
+          "icon": "https://github.com/paperclipai.png?size=128",
+          "githubRepo": "paperclipai/paperclip",
+          "features": [
+            "多 Agent 团队组织化编排：支持构建类似公司的组织架构（Org Charts），分配各岗位职能",
+            "商业目标与预算治理：从宏观商业目标驱动各智能体协作，统一监控任务预算与 API 开销",
+            "全兼容 Agent 运行时：适配各类开源与商业智能体，统一在仪表盘中协同调度",
+            "完备的人工审批门禁与任务看板，保障执行可信治理"
+          ]
+        },
+        {
           "id": "odysseus",
           "name": "Odysseus",
           "url": "https://odysseus-dev.github.io/odysseus",
@@ -762,6 +776,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openswarm",
+          "name": "OpenSwarm",
+          "url": "https://openswarm.com",
+          "description": "本地运行的并行多智能体编排中心，在统一界面启动、监控与协调编码 Agent 蜂群协同作业。",
+          "icon": "https://github.com/openswarm-ai.png?size=128",
+          "githubRepo": "openswarm-ai/openswarm",
+          "features": [
+            "蜂群式多 Agent 并行调度：支持在统一控制面板中并发启动与编排多组编码智能体",
+            "本地优先控制中心：纯本地掌控智能体执行进度与代码生命周期，保护核心资产隐私",
+            "代码修改与工件实时捕获：深度适配开发流程，实时呈现多智能体执行日志与文件产物",
+            "任务流可视化追踪：清晰展示各 Agent 的协作链路与状态节点"
+          ]
+        },
+        {
           "id": "openteams",
           "name": "OpenTeams",
           "url": "https://openteams-lab.com",
@@ -837,6 +865,35 @@ export const mockData = {
             "自主规划任务并在执行中自我纠正",
             "提供可视化 Agent 工作流与生成式 UI",
             "内置百余种可离线使用的工具"
+          ]
+        },
+        {
+          "id": "lorca",
+          "name": "Lorca",
+          "url": "https://lorca.app",
+          "tag": "Bot",
+          "description": "类 Grok Bot 体验的端到端加密智能体平台，以原生桌面与移动端为入口，支持 1v1 对话与 Bot 群聊协同。",
+          "icon": "https://github.com/egoist.png?size=128",
+          "githubRepo": "egoist/lorca",
+          "features": [
+            "【Bot 机器人】支持创建多个独立 Bot 机器人，并进行 1v1 对话或群聊协作",
+            "机器人任务接力与编排：群聊中 Bot 可相互委派任务，自主协同达成目标",
+            "端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密",
+            "原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持"
+          ]
+        },
+        {
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
+          "features": [
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
