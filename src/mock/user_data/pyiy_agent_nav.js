@@ -534,16 +534,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "bitfun",
-          "name": "BitFun",
-          "url": "https://github.com/GCWing/BitFun",
-          "description": "融合 Rust Agent 运行时与桌面体验的通用智能工作台。",
+          "id": "openbitfun",
+          "name": "OpenBitFun (原 BitFun)",
+          "url": "https://openbitfun.com",
+          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
           "icon": "https://github.com/GCWing.png?size=128",
-          "githubRepo": "GCWing/BitFun",
+          "githubRepo": "GCWing/OpenBitFun",
           "features": [
-            "高性能 Rust Agent 运行时",
-            "覆盖编程及通用知识工作",
-            "提供桌面端多智能体协作体验"
+            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
+            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
+            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
+            "从 Mini App 插件市场到核心源码全方位可定制"
           ]
         },
         {
@@ -1953,13 +1954,14 @@ export const mockData = {
           "id": "anywhere-dsh-desktop",
           "name": "DSH Desktop (Anywhere Labs)",
           "url": "https://dshdesktop.cn",
-          "description": "基于 DeepSeek Harness 构建的 Windows 和 macOS 原生开源桌面客户端。",
+          "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端，万物皆插件。",
           "icon": "https://github.com/anywhere-labs.png?size=128",
-          "githubRepo": "anywhere-labs/deepseek-harness-desktop",
+          "githubRepo": "anywhere-labs/dsh-desktop",
           "features": [
-            "自动管理本地 DeepSeek Harness Web UI 与 Host 服务",
-            "提供桌面窗口、系统托盘、终端与工作区管理",
-            "通过公开插件机制扩展模型、工具和界面"
+            "现代化的 DeepSeek Harness 桌面端，自动管理本地 Web UI 与 Host 运行时",
+            "万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态",
+            "提供桌面窗口、系统托盘、嵌入式终端与多工作区统一管理",
+            "支持 Windows 与 macOS 跨平台开箱即用"
           ]
         },
         {

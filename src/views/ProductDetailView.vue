@@ -237,7 +237,11 @@ const routeSiteId = computed(() => String(route.params.siteId || ''))
 const productKey = computed(() => `${routeCategoryId.value}:${routeSiteId.value}`)
 
 const category = computed(() => categories.value.find((item) => String(item.id) === routeCategoryId.value) || null)
-const product = computed(() => category.value?.sites?.find((item) => String(item.id) === routeSiteId.value || (routeSiteId.value === 'hermes-studio' && item.id === 'ekko-studio')) || null)
+const product = computed(() => category.value?.sites?.find((item) =>
+  String(item.id) === routeSiteId.value ||
+  (routeSiteId.value === 'hermes-studio' && item.id === 'ekko-studio') ||
+  (routeSiteId.value === 'bitfun' && item.id === 'openbitfun')
+) || null)
 const repository = computed(() => normalizeGitHubRepository(product.value?.githubRepo || product.value?.github || product.value?.url))
 const catalogInfo = computed(() => getRepositoryRecord(repository.value))
 const displayDescription = computed(() => catalogInfo.value?.shortDescription || product.value?.description || '暂未提供产品介绍。')
