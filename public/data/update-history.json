@@ -1,16 +1,53 @@
 [
   {
+    "id": "update-2026-09-29-design-and-pi",
+    "date": "2026-09-29",
+    "timestamp": "2026-09-29T05:32:00.000Z",
+    "type": "major",
+    "title": "新建「Design Agent」分类并收录 OpenDesign、OpenPencil；Pi类Agent 新增 PI-Desktop",
+    "summary": "重磅上线全新「Design Agent」特色分类，收录开源 Claude Design 替代方案 OpenDesign (98.5k★) 与 AI 原生 Figma 替代方案 OpenPencil；同时在「Pi类Agent」引入高赞本地工作台 PI-Desktop (6k★)，全站开源项目扩展至 162 款并完成 Star 降序重排。",
+    "stats": {
+      "totalProjects": 162,
+      "categories": 8,
+      "starsRanked": true,
+      "synced": 162
+    },
+    "items": [
+      {
+        "name": "OpenDesign",
+        "repo": "nexu-io/open-design",
+        "category": "Design Agent",
+        "action": "新建分类并收录",
+        "detail": "开源 Claude Design 替代方案（98.5k★），本地优先桌面端，将 DeepSeek Harness、Claude Code、Cursor 等 20+ 编码智能体转化为专业设计引擎"
+      },
+      {
+        "name": "OpenPencil",
+        "repo": "open-pencil/open-pencil",
+        "category": "Design Agent",
+        "action": "新建分类并收录",
+        "detail": "开源 AI 原生设计编辑器（8.6k★），直接兼容读写 Figma (.fig) 与 Pencil (.pen) 文件，提供自然语言驱动的交互式设计引擎"
+      },
+      {
+        "name": "PI-Desktop",
+        "repo": "vastsa/PI-Desktop",
+        "category": "Pi类Agent",
+        "action": "收录上线",
+        "detail": "可拆卸的本地优先 AI Agent 桌面工作台（6k★），集成 Rust 主机核心、Pi Agent Harness 编排与插件驱动扩展生态，排名跃升至 Pi 类第 2 位"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-29-new-agents",
     "date": "2026-09-29",
-    "timestamp": "2026-09-29T05:12:00.000Z",
+    "timestamp": "2026-09-29T05:31:43.681Z",
     "type": "major",
     "title": "新增 4 款热门开源 AI Agent：Paperclip、OpenSwarm、Lorca (Bot) 与 Runner",
     "summary": "Agent 分类全新引入 4 款优质开源项目：涵盖企业级组织协同治理 Paperclip (93k★)、蜂群并行调度 OpenSwarm、端到端加密 Bot 协同平台 Lorca（打上专属 Bot 标识），以及 Rust+GPUI 原生多终端工作区 Runner，并完成全站 Star 降序重排。",
     "stats": {
-      "totalProjects": 159,
+      "totalProjects": 162,
       "categories": 7,
       "starsRanked": true,
-      "synced": 159
+      "synced": 162
     },
     "items": [
       {

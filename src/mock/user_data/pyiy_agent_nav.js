@@ -1067,6 +1067,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "pi-desktop",
+          "name": "PI-Desktop",
+          "url": "https://pi-docs.aiuo.net",
+          "description": "可拆卸的本地优先 AI Agent 桌面工作台，集成 Rust 主机核心、Pi Agent 编排与插件驱动扩展生态。",
+          "icon": "https://github.com/vastsa.png?size=128",
+          "githubRepo": "vastsa/PI-Desktop",
+          "features": [
+            "独立桌面工作空间：为 Project、Session、Review 与 Preview 提供独立的桌面工作环境，不依附于特定 IDE 或终端",
+            "深度支持 Pi 智能体编排：内置 Pi Agent Harness 与 Subagent 协作调度，支持复杂编程任务分解与执行",
+            "本地优先与模型自由：工程资产与执行状态完整留存本地，任意切换与接入各类开源与商业大模型",
+            "全方位插件驱动生态：面板、视图、Widget、MCP 工具与后台服务均支持用户按需插件化扩展"
+          ]
+        },
+        {
           "id": "apache-maka",
           "name": "Apache Maka",
           "url": "https://github.com/apache/maka",
@@ -2172,10 +2186,46 @@ export const mockData = {
       ]
     },
     {
+      "id": "design-agents",
+      "icon": "🎨",
+      "name": "Design Agent",
+      "order": 6,
+      "sites": [
+        {
+          "id": "open-design",
+          "name": "OpenDesign",
+          "url": "https://open-design.ai",
+          "description": "开源 Claude Design 替代方案，本地优先的 AI 设计智能体桌面工作台，将 Coding Agent 转化为专业设计引擎。",
+          "icon": "https://github.com/nexu-io.png?size=128",
+          "githubRepo": "nexu-io/open-design",
+          "features": [
+            "开源 Claude Design 级原生设计体验：本地优先的 macOS / Windows 桌面工作台，提供沙箱实时预览与多格式导出",
+            "将 Coding Agent 转化为设计引擎：深度适配 DeepSeek Harness (dsh)、Claude Code、Codex、Cursor、Hermes 等 20+ 终端智能体",
+            "全方位设计产物生成：支持生成 Web/移动端高保真交互原型、落地页、仪表盘、演示文稿 (PPTX) 与动效视觉",
+            "系统化 DESIGN.md 与组件生态：内置品牌级设计规范体系，支持按需组合 Agent Skills 与设计插件"
+          ]
+        },
+        {
+          "id": "open-pencil",
+          "name": "OpenPencil",
+          "url": "https://openpencil.dev",
+          "description": "开源 AI 原生设计编辑器，直接兼容读写 Figma (.fig) 与 Pencil (.pen) 文件，提供自然语言驱动的交互式设计引擎。",
+          "icon": "https://github.com/open-pencil.png?size=128",
+          "githubRepo": "open-pencil/open-pencil",
+          "features": [
+            "深度兼容 Figma 与 Pencil 格式：直接打开、编辑与导出 .fig 和 .pen 设计文件，支持跨应用复制粘贴设计图层与节点",
+            "AI 驱动自然语言设计：在对话中通过自然语言描述界面诉求，内置 100+ 专用设计工具实时生成与修改设计节点",
+            "多模型自由接入：支持灵活配置 Anthropic、OpenAI、DeepSeek、Google AI 等主流大模型驱动设计生成",
+            "可编程设计工具箱：提供 Headless Vue SDK，支持开发者基于底层渲染引擎定制专属设计编辑器与插件"
+          ]
+        }
+      ]
+    },
+    {
       "id": "category-1784791842398",
       "icon": "🛠️",
       "name": "自建工具",
-      "order": 6,
+      "order": 7,
       "sites": [
         {
           "id": "site-1785303472171",
