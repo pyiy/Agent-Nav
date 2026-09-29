@@ -71,7 +71,7 @@ defineProps({
 defineEmits(['open-details', 'remove-pin', 'clear-pinned'])
 
 const handleImageError = (e) => {
-  e.target.src = 'https://agent.hiing.net/logo.png'
+  e.target.src = '/logo.png'
 }
 </script>
 

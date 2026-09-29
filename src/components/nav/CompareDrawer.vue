@@ -118,7 +118,7 @@ const formatLastUpdate = (val) => {
 }
 
 const handleImageError = (e) => {
-  e.target.src = 'https://agent.hiing.net/logo.png'
+  e.target.src = '/logo.png'
 }
 </script>
 

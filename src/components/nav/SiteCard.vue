@@ -202,7 +202,7 @@ const formatDate = (val) => {
 }
 
 const handleImageError = (e) => {
-  e.target.src = 'https://agent.hiing.net/logo.png'
+  e.target.src = '/logo.png'
 }
 
 // 关键词高亮分割

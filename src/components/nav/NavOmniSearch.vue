@@ -2,7 +2,7 @@
   <header class="omni-header">
     <!-- 移动端专属 Brand -->
     <div class="mobile-brand">
-      <img src="https://agent.hiing.net/logo.png" alt="logo" class="mobile-logo" @error="handleLogoError" />
+      <img src="/logo.png" alt="logo" class="mobile-logo" @error="handleLogoError" />
       <span class="mobile-title">{{ title || 'away Nav' }}</span>
     </div>
 
@@ -317,7 +317,7 @@ const handleDocumentClick = (e) => {
 }
 
 const handleLogoError = (e) => {
-  e.target.src = 'https://agent.hiing.net/logo.png'
+  e.target.src = '/logo.png'
 }
 
 onMounted(() => {

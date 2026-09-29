@@ -444,7 +444,7 @@ const searchEngineOptions = [
 const logoFileInput = ref(null)
 const selectedLogoFile = ref(null)
 const logoPreview = ref('')
-const currentLogo = ref('https://agent.hiing.net/logo.png')
+const currentLogo = ref('/logo.png')
 const logoSaving = ref(false)
 
 // 自定义弹框状态

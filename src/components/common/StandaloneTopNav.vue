@@ -3,7 +3,7 @@
     <div class="nav-container">
       <!-- 左侧：品牌 Logo 与标题 -->
       <router-link to="/" class="brand-link">
-        <img src="https://agent.hiing.net/logo.png" alt="logo" class="brand-logo" @error="handleLogoError" />
+        <img src="/logo.png" alt="logo" class="brand-logo" @error="handleLogoError" />
         <div class="brand-text">
           <span class="brand-title">AI Agent 导航</span>
           <span class="brand-subtitle">{{ subtitle || '精选专区' }}</span>

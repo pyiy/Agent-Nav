@@ -326,7 +326,7 @@ const formatLastUpdate = (value) => {
 }
 
 const handleImageError = (event) => {
-  event.target.src = 'https://agent.hiing.net/logo.png'
+  event.target.src = '/logo.png'
   event.target.onerror = null
 }
 

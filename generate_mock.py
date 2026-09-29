@@ -224,7 +224,7 @@ class ChromeBookmarkParser:
                 icon_name = domain
             return f"https://www.faviconextractor.com/favicon/{icon_name}"
         except:
-            return "https://agent.hiing.net/logo.png"
+            return "/logo.png"
     
     def clean_category_name(self, name):
         """清理分类名称"""

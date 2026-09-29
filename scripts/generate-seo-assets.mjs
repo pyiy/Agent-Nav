@@ -45,7 +45,7 @@ const formatStars = (num) => {
 const getAmpIconUrl = (site) => {
   if (site.icon && !site.icon.startsWith('data:')) return site.icon
   if (site.githubRepo) return `https://github.com/${site.githubRepo.split('/')[0]}.png?size=128`
-  return 'https://agent.hiing.net/logo.png'
+  return '/logo.png'
 }
 
 const platformLabels = {
@@ -523,8 +523,8 @@ const renderAmpPage = ({ title, description, canonicalPath, body, jsonLd }) => {
     <link rel="canonical" href="${escapeAttribute(canonical)}">
     <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
     <meta name="description" content="${escapeAttribute(description)}">
-    <link rel="icon" type="image/png" href="https://agent.hiing.net/logo.png">
-    <link rel="apple-touch-icon" href="https://agent.hiing.net/logo.png">
+    <link rel="icon" type="image/png" href="/logo.png">
+    <link rel="apple-touch-icon" href="/logo.png">
     ${ampBoilerplate}
     <script async src="https://cdn.ampproject.org/v0.js"></script>
     ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ''}
@@ -596,7 +596,7 @@ const buildHomeAmpBody = () => {
       return `<a class="amp-card" href="${escapeAttribute(ampProductPath(cat, site))}">
         <div class="amp-card-top">
           <amp-img class="amp-card-icon" src="${escapeAttribute(iconUrl)}" width="40" height="40" layout="fixed" alt="${escapeAttribute(site.name)}">
-            <amp-img fallback src="https://agent.hiing.net/logo.png" width="40" height="40" layout="fixed" alt="icon"></amp-img>
+            <amp-img fallback src="/logo.png" width="40" height="40" layout="fixed" alt="icon"></amp-img>
           </amp-img>
           <div class="amp-card-meta">
             <div class="amp-card-name-row">
@@ -626,8 +626,8 @@ const buildHomeAmpBody = () => {
   return `
     <header class="amp-header">
       <a href="/amp" class="amp-brand">
-        <amp-img src="https://agent.hiing.net/logo.png" width="28" height="28" layout="fixed" alt="Logo">
-          <amp-img fallback src="https://agent.hiing.net/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
+        <amp-img src="/logo.png" width="28" height="28" layout="fixed" alt="Logo">
+          <amp-img fallback src="/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
         </amp-img>
         <div><span class="amp-brand-title">AI Agent 导航 <span class="amp-badge-tag">⚡ 极速版</span></span></div>
       </a>
@@ -693,8 +693,8 @@ const buildProductAmpBody = ({ category, site, record, canonicalPath }) => {
   return `
     <header class="amp-header">
       <a href="/amp" class="amp-brand">
-        <amp-img src="https://agent.hiing.net/logo.png" width="28" height="28" layout="fixed" alt="Logo">
-          <amp-img fallback src="https://agent.hiing.net/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
+        <amp-img src="/logo.png" width="28" height="28" layout="fixed" alt="Logo">
+          <amp-img fallback src="/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
         </amp-img>
         <div><span class="amp-brand-title">AI Agent 导航 <span class="amp-badge-tag">⚡ 极速版</span></span></div>
       </a>
@@ -707,7 +707,7 @@ const buildProductAmpBody = ({ category, site, record, canonicalPath }) => {
 
       <div class="amp-hero">
         <amp-img class="amp-hero-icon" src="${escapeAttribute(iconUrl)}" width="64" height="64" layout="fixed" alt="${escapeAttribute(site.name)}">
-          <amp-img fallback src="https://agent.hiing.net/logo.png" width="64" height="64" layout="fixed" alt="icon"></amp-img>
+          <amp-img fallback src="/logo.png" width="64" height="64" layout="fixed" alt="icon"></amp-img>
         </amp-img>
         <h1>${escapeHtml(site.name)}</h1>
         ${stars ? `<span class="amp-star-badge">★ ${formatStars(stars)} GitHub Stars</span>` : ''}
@@ -881,8 +881,8 @@ try {
   updatesAmpBody = `
     <header class="amp-header">
       <a href="/amp" class="amp-brand">
-        <amp-img src="https://agent.hiing.net/logo.png" width="28" height="28" layout="fixed" alt="Logo">
-          <amp-img fallback src="https://agent.hiing.net/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
+        <amp-img src="/logo.png" width="28" height="28" layout="fixed" alt="Logo">
+          <amp-img fallback src="/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
         </amp-img>
         <div><span class="amp-brand-title">更新记录 (AMP)</span></div>
       </a>

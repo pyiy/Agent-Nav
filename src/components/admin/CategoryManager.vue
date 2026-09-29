@@ -276,7 +276,7 @@ const closeModal = () => {
 // 处理图片错误
 const handleImageError = (event) => {
   // 设置默认的 logo 作为 fallback 图片
-  event.target.src = 'https://agent.hiing.net/logo.png'
+  event.target.src = '/logo.png'
   event.target.onerror = null // 防止无限循环
 }
 </script>

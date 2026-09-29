@@ -2,7 +2,7 @@
   <aside class="sidebar">
     <!-- Logo区域 -->
     <div class="logo-section">
-      <img src="https://agent.hiing.net/logo.png" alt="logo" class="logo" @error="handleLogoError" />
+      <img src="/logo.png" alt="logo" class="logo" @error="handleLogoError" />
       <div class="site-branding">
         <h1 class="site-title">{{ title || 'AI Agent 导航' }}</h1>
         <span class="site-tag">开源智能体精选</span>
