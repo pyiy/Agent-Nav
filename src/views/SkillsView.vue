@@ -1652,6 +1652,39 @@ onUnmounted(() => {
 }
 
 @media (max-width: 900px) {
+  .skills-toolbar-section {
+    padding: 10px 12px;
+    top: 50px;
+  }
+  .toolbar-primary-row {
+    gap: 10px;
+  }
+  .category-tabs-group {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .category-tabs-group::-webkit-scrollbar {
+    display: none;
+  }
+  .category-tab-btn {
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+  .search-box {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+  .toolbar-right-actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .grid-view-main {
+    padding: 16px 12px 32px;
+  }
   .workbench-container {
     flex-direction: column;
     height: auto;

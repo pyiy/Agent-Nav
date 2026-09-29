@@ -486,4 +486,11 @@ const handleLogoError = (e) => {
 .footer-link:active {
   transform: scale(0.96);
 }
+
+/* 移动端与平板隐藏侧边栏，由顶部 Omnibox 抽屉接管 */
+@media (max-width: 1024px) {
+  .sidebar {
+    display: none !important;
+  }
+}
 </style>

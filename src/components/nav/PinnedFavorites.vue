@@ -223,4 +223,15 @@ const handleImageError = (e) => {
   background: rgba(255, 77, 79, 0.1);
   color: #ff4d4f;
 }
+
+@media (max-width: 640px) {
+  .pinned-favorites-section {
+    padding: 12px;
+    margin-bottom: 16px;
+  }
+  .pinned-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
 </style>

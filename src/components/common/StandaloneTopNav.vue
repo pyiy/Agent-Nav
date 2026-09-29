@@ -344,8 +344,39 @@ const handleLogoError = (e) => {
 }
 
 @media (max-width: 680px) {
+  .nav-container {
+    flex-wrap: wrap;
+    padding: 8px 12px;
+    gap: 8px;
+  }
+
   .nav-segmented-tabs {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 3px;
+  }
+
+  .nav-segmented-tabs::-webkit-scrollbar {
     display: none;
+  }
+
+  .tab-link {
+    flex-shrink: 0;
+    padding: 5px 10px;
+    font-size: 12px;
+  }
+
+  .tab-badge {
+    display: none;
+  }
+
+  .back-home-btn {
+    font-size: 12px;
+    padding: 4px 8px;
   }
 }
 </style>

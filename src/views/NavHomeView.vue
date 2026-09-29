@@ -673,8 +673,25 @@ onMounted(async () => {
   to { transform: rotate(360deg); }
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1024px) {
+  .nav-layout {
+    display: block;
+    width: 100%;
+    min-height: 100vh;
+  }
+
+  .main-content {
+    width: 100%;
+    min-width: 0;
+    height: auto;
+    min-height: 100vh;
+    overflow: visible;
+    display: block;
+  }
+
   .content-scroll-area {
+    overflow: visible;
+    height: auto;
     padding: 0 16px 32px;
   }
 }
@@ -689,6 +706,12 @@ onMounted(async () => {
   }
   .category-section-header {
     margin-bottom: 12px;
+  }
+  .category-section {
+    margin-bottom: 24px;
+  }
+  .cat-name {
+    font-size: 17px;
   }
 }
 </style>

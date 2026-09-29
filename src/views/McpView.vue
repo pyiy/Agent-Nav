@@ -834,10 +834,18 @@ const copyText = async (text, target) => {
   .workbench-container {
     flex-direction: column;
     height: auto;
+    margin: 12px 10px 32px;
+    border-radius: 12px;
   }
   .left-pane {
     width: 100%;
+    min-width: 0;
     max-width: none;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .skills-scroll-list {
+    max-height: 380px;
   }
 }
 </style>

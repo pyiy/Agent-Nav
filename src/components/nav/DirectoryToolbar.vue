@@ -512,4 +512,120 @@ defineEmits([
   color: #ff4d4f;
   border-color: #ff4d4f;
 }
+
+@media (max-width: 768px) {
+  .directory-hero {
+    padding: 16px 0 12px;
+    gap: 12px;
+  }
+
+  .hero-title {
+    font-size: 19px;
+    line-height: 1.35;
+    margin: 0 0 6px;
+  }
+
+  .directory-intro {
+    font-size: 13px;
+  }
+
+  .showcase-quick-triggers {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .quick-showcase-btn {
+    justify-content: center;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+
+  .directory-toolbar {
+    padding: 12px;
+    gap: 10px;
+    border-radius: 12px;
+  }
+
+  .quick-filters-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .directory-quick-filters {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 2px;
+    scrollbar-width: none;
+  }
+
+  .directory-quick-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .filter-pill {
+    flex-shrink: 0;
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+
+  .directory-view-toggle {
+    align-self: flex-start;
+  }
+
+  .capability-pills-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding-top: 8px;
+  }
+
+  .pills-container {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .pills-container::-webkit-scrollbar {
+    display: none;
+  }
+
+  .cap-pill {
+    flex-shrink: 0;
+    padding: 4px 8px;
+    font-size: 11.5px;
+  }
+
+  .filter-dropdowns-row {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-top: 8px;
+  }
+
+  .toolbar-select-label {
+    flex: 1;
+    min-width: 120px;
+    font-size: 12px;
+  }
+
+  .toolbar-select {
+    width: 100%;
+    font-size: 13px;
+    padding: 6px 8px;
+  }
+
+  .clear-filters-btn {
+    width: 100%;
+    text-align: center;
+    margin-left: 0;
+    margin-top: 4px;
+    padding: 6px;
+  }
+}
 </style>

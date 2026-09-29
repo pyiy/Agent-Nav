@@ -112,6 +112,15 @@
         </router-link>
       </div>
 
+      <!-- 移动端 AMP 极速版快速跳转按钮 -->
+      <a
+        href="/amp/"
+        class="mobile-amp-btn"
+        title="切换到 Google AMP 极速浏览模式"
+      >
+        ⚡ AMP
+      </a>
+
       <!-- 主题切换按钮 -->
       <button
         type="button"
@@ -146,10 +155,17 @@
     <div v-if="showMobileMenu" class="mobile-drawer-overlay" @click="showMobileMenu = false">
       <div class="mobile-drawer" @click.stop>
         <div class="drawer-header">
-          <h3>分类导航</h3>
+          <h3>全部分类与专区</h3>
           <button class="drawer-close-btn" @click="showMobileMenu = false">✕</button>
         </div>
         <ul class="drawer-category-list">
+          <li
+            class="drawer-category-item"
+            @click="$emit('select-category', 'all'); showMobileMenu = false"
+          >
+            <span class="drawer-icon">🌐</span>
+            <span class="drawer-name">全站 Agents 总览</span>
+          </li>
           <li
             v-for="cat in categories"
             :key="cat.id"
@@ -162,9 +178,18 @@
           </li>
         </ul>
         <div class="drawer-footer">
-          <router-link to="/updates" class="drawer-updates-link" @click="showMobileMenu = false">
-            📜 更新记录
+          <router-link to="/skills" class="drawer-updates-link" @click="showMobileMenu = false">
+            ⚡ 精选 Skills 专区
           </router-link>
+          <router-link to="/mcp" class="drawer-updates-link" @click="showMobileMenu = false">
+            🔌 精选 MCP 协议中心
+          </router-link>
+          <router-link to="/updates" class="drawer-updates-link" @click="showMobileMenu = false">
+            📜 抓取更新记录
+          </router-link>
+          <a href="/amp/" class="drawer-amp-link" @click="showMobileMenu = false">
+            ⚡ Google AMP 极速版
+          </a>
           <router-link to="/admin" class="drawer-admin-link" @click="showMobileMenu = false">
             ⚙️ 管理后台
           </router-link>
@@ -721,10 +746,33 @@ defineExpose({ focusSearch })
   transition: all 0.15s ease;
 }
 
+.drawer-amp-link {
+  display: block;
+  text-align: center;
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(30, 102, 209, 0.08);
+  border: 1px solid rgba(30, 102, 209, 0.2);
+  color: var(--color-accent);
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.drawer-amp-link:hover {
+  background: var(--color-accent);
+  color: #ffffff;
+}
+
 .drawer-updates-link:hover,
 .drawer-admin-link:hover {
   background: var(--color-border);
   color: var(--color-accent);
+}
+
+.mobile-amp-btn {
+  display: none;
 }
 
 @media (max-width: 1280px) {
@@ -752,14 +800,69 @@ defineExpose({ focusSearch })
   }
 }
 
-@media (max-width: 640px) {
+@media (max-width: 768px) {
   .omni-header {
-    padding: 10px 14px;
+    flex-wrap: wrap;
+    padding: 10px 14px 10px;
+    gap: 8px;
+    min-height: auto;
   }
-  .shortcut-badge {
+
+  .mobile-brand {
+    order: 1;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .mobile-logo {
+    width: 28px;
+    height: 28px;
+  }
+
+  .mobile-title {
+    font-size: 15px;
+    font-weight: 700;
+  }
+
+  .header-right {
+    order: 2;
+    margin-left: auto;
+    gap: 8px;
+  }
+
+  .status-cluster {
     display: none;
   }
-  .status-cluster {
+
+  .mobile-amp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--color-accent);
+    background: rgba(30, 102, 209, 0.08);
+    border: 1px solid rgba(30, 102, 209, 0.22);
+    text-decoration: none;
+    line-height: 1;
+  }
+
+  .search-box-wrapper {
+    order: 3;
+    width: 100%;
+    max-width: 100%;
+    flex-basis: 100%;
+    margin-top: 2px;
+  }
+
+  .omni-search-container {
+    padding: 4px 10px;
+  }
+
+  .shortcut-badge {
     display: none;
   }
 }
