@@ -112,13 +112,14 @@ const renderPage = ({ head, body }) => shellHtml
 // Google AMP 样板代码 (AMP Boilerplate)
 const ampBoilerplate = `<style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>`
 
-// Google AMP 移动端优化样式 (严格遵守 AMP 规范：无 !important，单标签内嵌，适配移动端触控与暗色模式)
+// Google AMP 移动端优化样式 (严格遵守 AMP 规范：无 !important，单标签内嵌，遵循 better-ui 设计工程规范)
 const ampCss = `
 :root {
-  --amp-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --amp-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
   --amp-bg: #f8fafc;
   --amp-card-bg: #ffffff;
   --amp-border: #e2e8f0;
+  --amp-border-subtle: #f1f5f9;
   --amp-text: #0f172a;
   --amp-text-muted: #64748b;
   --amp-primary: #1e66d1;
@@ -126,12 +127,16 @@ const ampCss = `
   --amp-star: #d97706;
   --amp-star-bg: #fef3c7;
   --amp-tag-bg: #f1f5f9;
+  --amp-card-shadow: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --amp-card-shadow-hover: 0 6px 16px rgba(0, 0, 0, 0.07);
+  --amp-img-outline: inset 0 0 0 1px rgba(0, 0, 0, 0.08);
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --amp-bg: #0b0f19;
     --amp-card-bg: #131b2e;
     --amp-border: #1e293b;
+    --amp-border-subtle: #182235;
     --amp-text: #f8fafc;
     --amp-text-muted: #94a3b8;
     --amp-primary: #3b82f6;
@@ -139,6 +144,9 @@ const ampCss = `
     --amp-star: #fbbf24;
     --amp-star-bg: #382710;
     --amp-tag-bg: #1e293b;
+    --amp-card-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    --amp-card-shadow-hover: 0 6px 20px rgba(0, 0, 0, 0.4);
+    --amp-img-outline: inset 0 0 0 1px rgba(255, 255, 255, 0.12);
   }
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -148,18 +156,23 @@ body {
   color: var(--amp-text);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
-  padding: 0 0 40px;
+  -webkit-tap-highlight-color: transparent;
+  padding: 0 0 calc(48px + env(safe-area-inset-bottom, 0px));
+}
+button, a {
+  touch-action: manipulation;
 }
 .amp-header {
   background: var(--amp-card-bg);
   border-bottom: 1px solid var(--amp-border);
-  padding: 12px 16px;
+  padding: 10px 16px;
   position: sticky;
   top: 0;
   z-index: 100;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  backdrop-filter: blur(12px);
 }
 .amp-brand {
   display: flex;
@@ -169,20 +182,78 @@ body {
   color: var(--amp-text);
 }
 .amp-brand-title {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 700;
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.amp-badge-tag {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 6px;
+  background: rgba(30, 102, 209, 0.1);
+  color: var(--amp-primary);
+  border: 1px solid rgba(30, 102, 209, 0.22);
 }
 .amp-switch-full {
   font-size: 12px;
+  font-weight: 600;
   color: var(--amp-primary);
   text-decoration: none;
-  padding: 6px 10px;
+  padding: 6px 12px;
   border: 1px solid var(--amp-border);
-  border-radius: 6px;
-  min-height: 32px;
+  border-radius: 8px;
+  min-height: 34px;
   display: flex;
   align-items: center;
+  background: var(--amp-card-bg);
+  transition: transform 0.12s ease, border-color 0.12s ease;
+}
+.amp-switch-full:active {
+  transform: scale(0.96);
+}
+.amp-cat-bar {
+  position: sticky;
+  top: 55px;
+  z-index: 90;
+  background: var(--amp-card-bg);
+  border-bottom: 1px solid var(--amp-border);
+  padding: 8px 16px;
+}
+.amp-cat-scroll {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.amp-cat-scroll::-webkit-scrollbar {
+  display: none;
+}
+.amp-cat-pill {
+  white-space: nowrap;
+  font-size: 12.5px;
+  font-weight: 500;
+  padding: 5px 12px;
+  background: var(--amp-bg);
+  border: 1px solid var(--amp-border);
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--amp-text);
+  flex-shrink: 0;
+  min-height: 30px;
+  display: flex;
+  align-items: center;
+  transition: transform 0.12s ease, background-color 0.12s ease, border-color 0.12s ease;
+}
+.amp-cat-pill:hover {
+  border-color: var(--amp-primary);
+  color: var(--amp-primary);
+}
+.amp-cat-pill:active {
+  transform: scale(0.96);
 }
 .amp-container {
   max-width: 680px;
@@ -198,52 +269,43 @@ body {
   color: var(--amp-primary);
   text-decoration: none;
 }
-.amp-cat-scroll {
-  display: flex;
-  gap: 8px;
-  overflow-x: auto;
-  padding: 4px 0 12px;
-  -webkit-overflow-scrolling: touch;
-}
-.amp-cat-pill {
-  white-space: nowrap;
-  font-size: 13px;
-  padding: 6px 12px;
-  background: var(--amp-card-bg);
-  border: 1px solid var(--amp-border);
-  border-radius: 20px;
-  text-decoration: none;
-  color: var(--amp-text);
-  flex-shrink: 0;
-  min-height: 32px;
-  display: flex;
-  align-items: center;
-}
 .amp-section {
   margin-bottom: 24px;
+  scroll-margin-top: 110px;
 }
 .amp-section-title {
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
   margin-bottom: 12px;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--amp-border);
 }
 .amp-section-count {
   font-size: 12px;
   color: var(--amp-text-muted);
-  font-weight: 400;
+  font-weight: 500;
 }
 .amp-card {
   display: block;
   background: var(--amp-card-bg);
   border: 1px solid var(--amp-border);
   border-radius: 12px;
+  box-shadow: var(--amp-card-shadow);
   padding: 14px;
   margin-bottom: 12px;
   text-decoration: none;
   color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+.amp-card:hover {
+  border-color: var(--amp-primary);
+  box-shadow: var(--amp-card-shadow-hover);
+}
+.amp-card:active {
+  transform: scale(0.985);
 }
 .amp-card-top {
   display: flex;
@@ -255,6 +317,7 @@ body {
   border-radius: 8px;
   overflow: hidden;
   flex-shrink: 0;
+  box-shadow: var(--amp-img-outline);
 }
 .amp-card-meta {
   flex: 1;
@@ -267,21 +330,31 @@ body {
   gap: 8px;
 }
 .amp-card-name {
-  font-size: 16px;
-  font-weight: 600;
+  font-size: 15.5px;
+  font-weight: 700;
   color: var(--amp-text);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+.amp-card-arrow {
+  font-size: 14px;
+  color: var(--amp-text-muted);
+  transition: transform 0.15s ease, color 0.15s ease;
+  margin-left: auto;
+}
+.amp-card:hover .amp-card-arrow {
+  transform: translateX(2px);
+  color: var(--amp-primary);
+}
 .amp-star-badge {
   display: inline-flex;
   align-items: center;
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--amp-star);
   background: var(--amp-star-bg);
-  padding: 2px 7px;
+  padding: 1px 7px;
   border-radius: 10px;
   flex-shrink: 0;
 }
@@ -290,42 +363,50 @@ body {
   color: var(--amp-text-muted);
   line-height: 1.5;
   margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 .amp-card-tags {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 6px;
 }
 .amp-tag {
   font-size: 11px;
-  padding: 2px 6px;
+  padding: 2px 7px;
   background: var(--amp-tag-bg);
   color: var(--amp-text-muted);
-  border-radius: 4px;
+  border-radius: 5px;
 }
 .amp-hero {
   background: var(--amp-card-bg);
   border: 1px solid var(--amp-border);
   border-radius: 14px;
-  padding: 20px;
+  box-shadow: var(--amp-card-shadow);
+  padding: 24px 20px;
   margin-bottom: 20px;
   text-align: center;
 }
 .amp-hero-icon {
-  margin: 0 auto 12px;
-  border-radius: 12px;
+  margin: 0 auto 14px;
+  border-radius: 14px;
   overflow: hidden;
+  box-shadow: var(--amp-img-outline);
 }
 .amp-hero h1 {
   font-size: 24px;
   font-weight: 800;
   margin-bottom: 8px;
+  color: var(--amp-text);
 }
 .amp-hero-desc {
   font-size: 14.5px;
   color: var(--amp-text-muted);
   line-height: 1.6;
-  margin-bottom: 16px;
+  margin: 12px 0 20px;
 }
 .amp-btn-row {
   display: flex;
@@ -343,7 +424,13 @@ body {
   font-size: 15px;
   min-height: 48px;
   padding: 12px 20px;
-  border-radius: 8px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(30, 102, 209, 0.25);
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+.amp-btn-primary:active {
+  transform: scale(0.96);
+  opacity: 0.95;
 }
 .amp-btn-secondary {
   display: flex;
@@ -357,21 +444,27 @@ body {
   font-size: 14px;
   min-height: 44px;
   padding: 10px 18px;
-  border-radius: 8px;
+  border-radius: 10px;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+.amp-btn-secondary:active {
+  transform: scale(0.96);
 }
 .amp-content-box {
   background: var(--amp-card-bg);
   border: 1px solid var(--amp-border);
   border-radius: 12px;
+  box-shadow: var(--amp-card-shadow);
   padding: 18px;
   margin-bottom: 16px;
 }
 .amp-content-box h2 {
-  font-size: 17px;
+  font-size: 16px;
   font-weight: 700;
   margin-bottom: 12px;
   border-bottom: 1px solid var(--amp-border);
   padding-bottom: 8px;
+  color: var(--amp-text);
 }
 .amp-content-box p {
   font-size: 14.5px;
@@ -384,8 +477,9 @@ body {
 .amp-feature-list li {
   font-size: 14px;
   line-height: 1.6;
-  padding: 6px 0;
-  border-bottom: 1px dashed var(--amp-border);
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--amp-border-subtle);
+  color: var(--amp-text);
 }
 .amp-feature-list li:last-child {
   border-bottom: none;
@@ -396,19 +490,20 @@ body {
   font-size: 13.5px;
 }
 .amp-facts-table td {
-  padding: 8px 4px;
-  border-bottom: 1px solid var(--amp-border);
+  padding: 9px 4px;
+  border-bottom: 1px solid var(--amp-border-subtle);
 }
 .amp-facts-table td.label {
   color: var(--amp-text-muted);
   width: 100px;
+  font-weight: 500;
 }
 .amp-footer {
   text-align: center;
   font-size: 12px;
   color: var(--amp-text-muted);
   margin-top: 32px;
-  padding: 16px 0;
+  padding: 20px 0;
   border-top: 1px solid var(--amp-border);
 }
 .amp-footer a {
@@ -489,7 +584,7 @@ const buildHomeBody = () => {
 
 // 首页 AMP 极速移动端视图
 const buildHomeAmpBody = () => {
-  const catNav = `<div class="amp-cat-scroll">${categories.map((c) => `<a href="#cat-${c.id}" class="amp-cat-pill">${escapeHtml(c.name)}</a>`).join('')}</div>`
+  const catNav = `<div class="amp-cat-bar"><div class="amp-cat-scroll">${categories.map((c) => `<a href="#cat-${c.id}" class="amp-cat-pill">${escapeHtml(c.name)}</a>`).join('')}</div></div>`
 
   const sections = categories.map((cat) => {
     const cards = (cat.sites || []).map((site) => {
@@ -506,6 +601,7 @@ const buildHomeAmpBody = () => {
             <div class="amp-card-name-row">
               <span class="amp-card-name">${escapeHtml(site.name)}</span>
               ${stars ? `<span class="amp-star-badge">★ ${formatStars(stars)}</span>` : ''}
+              <span class="amp-card-arrow">→</span>
             </div>
           </div>
         </div>
@@ -532,12 +628,12 @@ const buildHomeAmpBody = () => {
         <amp-img src="/logo.png" width="28" height="28" layout="fixed" alt="Logo">
           <amp-img fallback src="/favicon.ico" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
         </amp-img>
-        <div><span class="amp-brand-title">AI Agent 导航 (AMP)</span></div>
+        <div><span class="amp-brand-title">AI Agent 导航 <span class="amp-badge-tag">⚡ 极速版</span></span></div>
       </a>
       <a href="/" class="amp-switch-full">完整交互版 →</a>
     </header>
+    ${catNav}
     <main class="amp-container">
-      ${catNav}
       ${sections}
     </main>
     <footer class="amp-footer">
@@ -599,7 +695,7 @@ const buildProductAmpBody = ({ category, site, record, canonicalPath }) => {
         <amp-img src="/logo.png" width="28" height="28" layout="fixed" alt="Logo">
           <amp-img fallback src="/favicon.ico" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
         </amp-img>
-        <div><span class="amp-brand-title">AI Agent 导航</span></div>
+        <div><span class="amp-brand-title">AI Agent 导航 <span class="amp-badge-tag">⚡ 极速版</span></span></div>
       </a>
       <a href="${escapeAttribute(canonicalPath)}" class="amp-switch-full">完整交互版 →</a>
     </header>
@@ -616,8 +712,8 @@ const buildProductAmpBody = ({ category, site, record, canonicalPath }) => {
         ${stars ? `<span class="amp-star-badge">★ ${formatStars(stars)} GitHub Stars</span>` : ''}
         <p class="amp-hero-desc">${escapeHtml(shortDescription)}</p>
         <div class="amp-btn-row">
-          ${site.url ? `<a href="${escapeAttribute(site.url)}" class="amp-btn-primary" target="_blank" rel="noopener noreferrer">访问产品官网</a>` : ''}
-          ${repoUrl ? `<a href="${escapeAttribute(repoUrl)}" class="amp-btn-secondary" target="_blank" rel="noopener noreferrer">在 GitHub 查看仓库</a>` : ''}
+          ${site.url ? `<a href="${escapeAttribute(site.url)}" class="amp-btn-primary" target="_blank" rel="noopener noreferrer">访问产品官网 ↗</a>` : ''}
+          ${repoUrl ? `<a href="${escapeAttribute(repoUrl)}" class="amp-btn-secondary" target="_blank" rel="noopener noreferrer">在 GitHub 查看仓库 ↗</a>` : ''}
         </div>
       </div>
 
