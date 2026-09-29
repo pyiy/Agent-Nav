@@ -33,13 +33,13 @@ jobs:
 
       - name: Commit updated catalog
         run: |
-          if git diff --quiet -- public/data/repository-catalog.json; then
-            echo "Repository catalog is unchanged."
+          if git diff --quiet -- public/data/repository-catalog.json public/data/update-history.json src/mock/user_data/pyiy_agent_nav.js; then
+            echo "Repository catalog and metadata are unchanged."
             exit 0
           fi
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/data/repository-catalog.json
-          git commit -m "chore: refresh repository catalog"
+          git add public/data/repository-catalog.json public/data/update-history.json src/mock/user_data/pyiy_agent_nav.js
+          git commit -m "chore: refresh repository catalog, star ranks and update history"
           git push
