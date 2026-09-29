@@ -1241,6 +1241,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "finch-agent",
+          "name": "Finch Agent",
+          "url": "https://www.finchwork.app",
+          "description": "基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。",
+          "icon": "https://github.com/finchtoys.png?size=128",
+          "githubRepo": "finchtoys/finch-releases",
+          "features": [
+            "支持 macOS 与 Windows 桌面应用",
+            "读取授权的本地文件并跨会话记忆上下文",
+            "通过 mini tools、Skills 与 MCP 扩展能力",
+            "支持 13+ 云模型提供商及本地模型"
+          ]
+        },
+        {
           "id": "openpipal",
           "name": "OpenPipal",
           "url": "https://github.com/yuanlang12/OpenPipal",
@@ -1703,20 +1717,6 @@ export const mockData = {
             "将资料问答、笔记与知识回顾集中管理",
             "通过 Wiki 组织可持续积累的个人知识",
             "以本地优先方式提供 Agent 辅助学习"
-          ]
-        },
-        {
-          "id": "finch-agent",
-          "name": "Finch Agent",
-          "url": "https://www.finchwork.app",
-          "description": "基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。",
-          "icon": "https://github.com/finchtoys.png?size=128",
-          "githubRepo": "finchtoys/finch-releases",
-          "features": [
-            "支持 macOS 与 Windows 桌面应用",
-            "读取授权的本地文件并跨会话记忆上下文",
-            "通过 mini tools、Skills 与 MCP 扩展能力",
-            "支持 13+ 云模型提供商及本地模型"
           ]
         },
         {

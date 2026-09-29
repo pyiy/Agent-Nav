@@ -2,10 +2,10 @@
   {
     "id": "update-2026-09-29-design-and-pi",
     "date": "2026-09-29",
-    "timestamp": "2026-09-29T05:32:00.000Z",
+    "timestamp": "2026-09-29T05:35:47.834Z",
     "type": "major",
-    "title": "新建「Design Agent」分类并收录 OpenDesign、OpenPencil；Pi类Agent 新增 PI-Desktop",
-    "summary": "重磅上线全新「Design Agent」特色分类，收录开源 Claude Design 替代方案 OpenDesign (98.5k★) 与 AI 原生 Figma 替代方案 OpenPencil；同时在「Pi类Agent」引入高赞本地工作台 PI-Desktop (6k★)，全站开源项目扩展至 162 款并完成 Star 降序重排。",
+    "title": "新建「Design Agent」分类并收录 OpenDesign、OpenPencil；Pi类Agent 增补与重构",
+    "summary": "重磅上线全新「Design Agent」特色分类，收录开源 Claude Design 替代方案 OpenDesign (98.5k★) 与 AI 原生 Figma 替代方案 OpenPencil；同时在「Pi类Agent」引入高赞本地工作台 PI-Desktop (6k★)，并将 Finch Agent 归类对齐至 Pi类Agent，全站 162 款开源项目完成 Star 降序重排。",
     "stats": {
       "totalProjects": 162,
       "categories": 8,
@@ -33,6 +33,13 @@
         "category": "Pi类Agent",
         "action": "收录上线",
         "detail": "可拆卸的本地优先 AI Agent 桌面工作台（6k★），集成 Rust 主机核心、Pi Agent Harness 编排与插件驱动扩展生态，排名跃升至 Pi 类第 2 位"
+      },
+      {
+        "name": "Finch Agent",
+        "repo": "finchtoys/finch-releases",
+        "category": "Pi类Agent",
+        "action": "分类调整",
+        "detail": "基于 Pi 架构打造，支持本地文件与多模型接入的轻量桌面 Agent，由垂直类对齐归入「Pi类Agent」分类"
       }
     ]
   },
