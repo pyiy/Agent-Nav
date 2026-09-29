@@ -224,3 +224,26 @@ body {
   border: 1px solid var(--color-border);
   gap: 2px;
 }
+
+/* ==========================================================================
+   Mobile & AMP Mobile Ergonomics (符合移动端触控与防溢出体验规范)
+   ========================================================================== */
+
+html {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+@media (max-width: 640px) {
+  body {
+    font-size: 14px;
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  /* 移动端触控按钮优化 */
+  button, a, input, select {
+    touch-action: manipulation;
+  }
+}
+

@@ -800,4 +800,34 @@ watch(
     display: none;
   }
 }
+
+@media (max-width: 640px) {
+  .product-detail-hero {
+    padding: 24px 16px;
+  }
+
+  .product-detail-hero h1 {
+    font-size: 26px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .hero-primary-link,
+  .hero-github-link {
+    width: 100%;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 18px;
+    font-size: 15px;
+  }
+
+  .product-detail-content {
+    padding: 0 16px calc(32px + env(safe-area-inset-bottom, 0px));
+    gap: 20px;
+  }
+}
 </style>

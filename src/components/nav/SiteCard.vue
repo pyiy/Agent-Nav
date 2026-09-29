@@ -482,4 +482,31 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   padding: 12px 16px;
   flex-shrink: 0;
 }
+
+@media (max-width: 640px) {
+  .site-card-body {
+    padding: 14px 14px 10px;
+  }
+
+  .site-card-footer {
+    padding: 8px 14px;
+  }
+
+  .pin-btn,
+  .compare-btn {
+    min-height: 32px;
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+
+  .site-card.is-list-view {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .site-card.is-list-view .site-card-footer {
+    border-left: none;
+    border-top: 1px solid var(--color-border);
+  }
+}
 </style>

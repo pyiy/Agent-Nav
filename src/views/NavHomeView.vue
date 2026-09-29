@@ -678,4 +678,17 @@ onMounted(async () => {
     padding: 0 16px 32px;
   }
 }
+
+@media (max-width: 640px) {
+  .content-scroll-area {
+    padding: 0 12px calc(24px + env(safe-area-inset-bottom, 0px));
+  }
+  .sites-container {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+  .category-section-header {
+    margin-bottom: 12px;
+  }
+}
 </style>
