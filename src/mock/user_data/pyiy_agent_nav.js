@@ -995,16 +995,17 @@ export const mockData = {
       "order": 2,
       "sites": [
         {
-          "id": "hermes-studio",
-          "name": "Hermes Studio",
-          "url": "https://hermes-studio.ai",
-          "description": "围绕 Hermes、Claude Code、Codex 与 Pi 的多 Agent 桌面应用和 Web 控制台。",
+          "id": "ekko-studio",
+          "name": "Ekko Studio (原 Hermes Studio)",
+          "url": "https://ekkostudio.xyz",
+          "description": "本地优先的多 Agent 桌面应用与 Web 控制台，支持 Hermes、Claude Code、Codex、Pi、DSH 等主流智能体与可视化工作流。",
           "icon": "https://github.com/EKKOLearnAI.png?size=128",
-          "githubRepo": "EKKOLearnAI/hermes-studio",
+          "githubRepo": "EKKOLearnAI/ekko-studio",
           "features": [
-            "统一运行聊天、群聊、工作流、编码任务、语音与文件",
-            "提供本地优先会话、工具调用追踪和生成文件预览",
-            "支持 Windows、macOS、Linux、npm CLI 与 Docker 分发"
+            "统一运行对话、多 Agent 群组协作、可视化工作流与编码任务",
+            "提供本地优先会话、工具调用链路追踪与生成文件实时预览",
+            "统一调度 Hermes、Ekko、Claude Code、Codex、Pi 与 DSH 等运行时",
+            "支持跨平台桌面客户端（Windows/macOS）与自托管 Docker/Web 控制台"
           ]
         },
         {

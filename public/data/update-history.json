@@ -1,5 +1,28 @@
 [
   {
+    "id": "update-2026-09-29-ekko-rename",
+    "date": "2026-09-29",
+    "timestamp": "2026-09-29T02:23:06.578Z",
+    "type": "major",
+    "title": "Hermes Studio 品牌全面升级为 Ekko Studio",
+    "summary": "Pi类Agent头部开源项目 Hermes Studio（11.2k★）官方全面升级更名为 Ekko Studio，定位演进为本地优先多 Agent 可视化工作区与工作流平台；同步更新仓库路径、官网链接与全流程中文特性描述。",
+    "stats": {
+      "totalProjects": 155,
+      "categories": 7,
+      "starsRanked": true,
+      "synced": 155
+    },
+    "items": [
+      {
+        "name": "Ekko Studio (原 Hermes Studio)",
+        "repo": "EKKOLearnAI/ekko-studio",
+        "category": "Pi类Agent",
+        "action": "品牌升级",
+        "detail": "Hermes Studio 官方品牌全面更名为 Ekko Studio，统一调度 Hermes、Ekko、Claude Code、Codex、Pi 与 DSH 等主流运行时"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-29",
     "date": "2026-09-29",
     "timestamp": "2026-09-29T02:05:04.135Z",
