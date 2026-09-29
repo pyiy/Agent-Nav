@@ -520,9 +520,19 @@ const getStars = (site) => {
   return key && typeof catalogRepos[key].stars === 'number' ? catalogRepos[key].stars : 0
 }
 
+const isArchived = (site) => {
+  if (site.name?.includes('只读')) return true
+  if (!site.githubRepo) return false
+  const key = Object.keys(catalogRepos).find((k) => k.toLowerCase() === site.githubRepo.toLowerCase())
+  return key && (catalogRepos[key].archived === true || catalogRepos[key].repositoryStatus === 'archived')
+}
+
 for (const category of mockData.categories) {
   if (Array.isArray(category.sites)) {
     category.sites.sort((a, b) => {
+      const archA = isArchived(a) ? 1 : 0
+      const archB = isArchived(b) ? 1 : 0
+      if (archA !== archB) return archA - archB
       const diff = getStars(b) - getStars(a)
       if (diff !== 0) return diff
       return (a.name || '').localeCompare(b.name || '')

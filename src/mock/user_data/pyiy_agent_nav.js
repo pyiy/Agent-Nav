@@ -1184,19 +1184,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "pi-web",
-          "name": "Pi Web",
-          "url": "https://ct-jyjntc.github.io/pi-web/",
-          "description": "将聊天、文件、Git 与终端整合在一起的安静桌面应用。",
-          "icon": "https://github.com/ct-jyjntc.png?size=128",
-          "githubRepo": "ct-jyjntc/pi-web",
-          "features": [
-            "在一个界面整合聊天、文件与终端",
-            "内置 Git 工作流支持",
-            "为 Pi Agent 提供低干扰桌面体验"
-          ]
-        },
-        {
           "id": "agentpod",
           "name": "AgentPod",
           "url": "https://github.com/caicaicai/AgentPod",
@@ -1220,6 +1207,20 @@ export const mockData = {
             "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
             "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
             "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版"
+          ]
+        },
+        {
+          "id": "pi-web",
+          "name": "Pi Web (只读)",
+          "url": "https://ct-jyjntc.github.io/pi-web/",
+          "description": "将聊天、文件、Git 与终端整合在一起的安静桌面应用（仓库已归档只读）。",
+          "icon": "https://github.com/ct-jyjntc.png?size=128",
+          "githubRepo": "ct-jyjntc/pi-web",
+          "features": [
+            "在一个界面整合聊天、文件与终端",
+            "内置 Git 工作流支持",
+            "为 Pi Agent 提供低干扰桌面体验",
+            "官方 GitHub 仓库已归档为只读状态"
           ]
         }
       ]
