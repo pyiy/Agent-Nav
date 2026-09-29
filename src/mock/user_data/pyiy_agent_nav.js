@@ -519,6 +519,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "zeron",
+          "name": "Zeron",
+          "url": "https://zeron.sh",
+          "description": "基于 Rust 与 GPUI 构建的本地优先编码智能体控制中心，统一调度 Claude Code、Codex、Cursor 等主流 Agent，支持实时 Git 分支 Diff 追踪与多设备远程协同。",
+          "icon": "https://github.com/zeronsh.png?size=128",
+          "githubRepo": "zeronsh/zeron",
+          "features": [
+            "统一控制主流编码智能体：无缝调度 Claude Code、Codex、Cursor、Devin 等多种 Agent",
+            "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
+            "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
+            "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
+          ]
+        },
+        {
           "id": "memoh",
           "name": "Memoh",
           "url": "https://memoh.ai",
@@ -531,20 +545,6 @@ export const mockData = {
             "支持托管自建 Coding Agent，包括 Claude Code、Codex 等多种运行时",
             "支持 Telegram、Discord、飞书、微信与 WebUI 等多渠道随时交互唤醒",
             "支持跨会话、跨平台的结构化长期记忆管理与自带来模型密钥（BYOK）"
-          ]
-        },
-        {
-          "id": "zeron",
-          "name": "Zeron",
-          "url": "https://zeron.sh",
-          "description": "基于 Rust 与 GPUI 构建的本地优先编码智能体控制中心，统一调度 Claude Code、Codex、Cursor 等主流 Agent，支持实时 Git 分支 Diff 追踪与多设备远程协同。",
-          "icon": "https://github.com/zeronsh.png?size=128",
-          "githubRepo": "zeronsh/zeron",
-          "features": [
-            "统一控制主流编码智能体：无缝调度 Claude Code、Codex、Cursor、Devin 等多种 Agent",
-            "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
-            "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
-            "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
           ]
         },
         {
@@ -897,6 +897,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "gold-band",
+          "name": "Gold Band",
+          "url": "https://github.com/diodeme/Gold-Band",
+          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
+          "icon": "https://github.com/diodeme.png?size=128",
+          "githubRepo": "diodeme/Gold-Band",
+          "features": [
+            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
+            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
+            "支持可恢复会话、附件产物、权限管理与运行时观测"
+          ]
+        },
+        {
           "id": "mobius",
           "name": "Mobius",
           "url": "https://mobius.nutshellai.cn/",
@@ -908,19 +921,6 @@ export const mockData = {
             "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
             "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
             "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
-          ]
-        },
-        {
-          "id": "gold-band",
-          "name": "Gold Band",
-          "url": "https://github.com/diodeme/Gold-Band",
-          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
-          "icon": "https://github.com/diodeme.png?size=128",
-          "githubRepo": "diodeme/Gold-Band",
-          "features": [
-            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
-            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
-            "支持可恢复会话、附件产物、权限管理与运行时观测"
           ]
         },
         {
@@ -2240,54 +2240,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784791955305",
-          "name": "服务器探针",
-          "url": "https://tz.step.qzz.io/",
-          "description": "多节点服务器运行状态与性能监控探针",
-          "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io",
-          "features": [
-            "实时呈现 CPU、内存、磁盘与带宽负载曲线",
-            "多节点全球网络连通性与延迟探测",
-            "直观的 Web 状态大屏与告警提示"
-          ]
-        },
-        {
-          "id": "site-1785728802288",
-          "name": "模拟黑洞",
-          "url": "https://blackhole.pull.eu.org/",
-          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
-          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
-          "features": [
-            "基于广义相对论测地线的光线追踪物理渲染",
-            "实时计算吸积盘多普勒效应与爱因斯坦环",
-            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
-          ]
-        },
-        {
-          "id": "site-1784792103605",
-          "name": "深度研究",
-          "url": "https://research.away.nyc.mn/",
-          "description": "AI 深度研究分析与自动化检索工作区",
-          "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn",
-          "features": [
-            "多阶段自主搜索、信源交叉验证与综合研报输出",
-            "支持复杂多主题深度发散探索与长文本综述",
-            "全流程可视化追踪 Agent 思考链与检索证据"
-          ]
-        },
-        {
-          "id": "site-1784792128776",
-          "name": "在线画图",
-          "url": "https://draw.away.nyc.mn/",
-          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
-          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
-          "features": [
-            "手绘风格架构图、思维导图与流程拓扑自由绘制",
-            "支持端到端加密在线实时多端协同",
-            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
-          ]
-        },
-        {
           "id": "site-1784791896095",
           "name": "away's API",
           "url": "https://api.hiing.net/",
@@ -2321,6 +2273,54 @@ export const mockData = {
             "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
             "实时监控页面 PV/UV、来源引荐与地理分布",
             "轻量级服务端架构，极低系统资源占用"
+          ]
+        },
+        {
+          "id": "site-1784792128776",
+          "name": "在线画图",
+          "url": "https://draw.away.nyc.mn/",
+          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
+          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
+          "features": [
+            "手绘风格架构图、思维导图与流程拓扑自由绘制",
+            "支持端到端加密在线实时多端协同",
+            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
+          ]
+        },
+        {
+          "id": "site-1784791955305",
+          "name": "服务器探针",
+          "url": "https://tz.step.qzz.io/",
+          "description": "多节点服务器运行状态与性能监控探针",
+          "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io",
+          "features": [
+            "实时呈现 CPU、内存、磁盘与带宽负载曲线",
+            "多节点全球网络连通性与延迟探测",
+            "直观的 Web 状态大屏与告警提示"
+          ]
+        },
+        {
+          "id": "site-1785728802288",
+          "name": "模拟黑洞",
+          "url": "https://blackhole.pull.eu.org/",
+          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
+          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
+          "features": [
+            "基于广义相对论测地线的光线追踪物理渲染",
+            "实时计算吸积盘多普勒效应与爱因斯坦环",
+            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
+          ]
+        },
+        {
+          "id": "site-1784792103605",
+          "name": "深度研究",
+          "url": "https://research.away.nyc.mn/",
+          "description": "AI 深度研究分析与自动化检索工作区",
+          "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn",
+          "features": [
+            "多阶段自主搜索、信源交叉验证与综合研报输出",
+            "支持复杂多主题深度发散探索与长文本综述",
+            "全流程可视化追踪 Agent 思考链与检索证据"
           ]
         }
       ]

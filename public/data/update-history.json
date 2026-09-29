@@ -2,7 +2,7 @@
   {
     "id": "update-2026-09-29-design-and-pi",
     "date": "2026-09-29",
-    "timestamp": "2026-09-29T05:35:47.834Z",
+    "timestamp": "2026-09-29T21:23:49.304Z",
     "type": "major",
     "title": "新建「Design Agent」分类并收录 OpenDesign、OpenPencil；Pi类Agent 增补与重构",
     "summary": "重磅上线全新「Design Agent」特色分类，收录开源 Claude Design 替代方案 OpenDesign (98.5k★) 与 AI 原生 Figma 替代方案 OpenPencil；同时在「Pi类Agent」引入高赞本地工作台 PI-Desktop (6k★)，并将 Finch Agent 归类对齐至 Pi类Agent，全站 162 款开源项目完成 Star 降序重排。",
