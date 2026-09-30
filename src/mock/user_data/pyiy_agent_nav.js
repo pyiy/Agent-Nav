@@ -443,6 +443,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "superplane",
+          "name": "Superplane",
+          "url": "https://superplane.com",
+          "description": "【突出企业工程自动化控制中心】面向企业级一次性工程（One-shot Engineering）的自动化控制中心，连接 AI 智能体、工具链与 CI/CD 流水线，实现复杂工程任务的高可靠编排。",
+          "icon": "https://github.com/superplanehq.png?size=128",
+          "githubRepo": "superplanehq/superplane",
+          "features": [
+            "【核心：企业工程自动化控制中心】企业级一次性工程工厂：为软件研发、运维发布与基础设施构建自动化管控中枢",
+            "AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务",
+            "事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪",
+            "开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成"
+          ]
+        },
+        {
           "id": "kun",
           "name": "Kun",
           "url": "https://www.kun-agent.com",
@@ -2388,6 +2402,20 @@ export const mockData = {
             "以 Electron 封装 DeepSeek Harness 并管理本地运行时",
             "提供供应商、模型、工作区与会话的可视化管理",
             "通过插件扩展主题、文件侧栏、计划摘要与会话导出"
+          ]
+        },
+        {
+          "id": "workdsh",
+          "name": "WorkDSH",
+          "url": "https://techflag.github.io/workdsh/",
+          "description": "基于 DeepSeek Harness (DSH) 插件生态打造的 WorkBuddy 风格桌面级智能体工作台，本地优先管理项目、资产、专家角色与技能。",
+          "icon": "https://github.com/techflag.png?size=128",
+          "githubRepo": "techflag/workdsh",
+          "features": [
+            "DSH 插件生态驱动的桌面工作空间：通过 DeepSeek Harness 插件体系无缝扩展桌面工作台功能",
+            "本地优先与数据资产管理：在桌面端私密管理项目文件、知识资产、专家设定、Skills 与 Connectors",
+            "WorkBuddy 交互体验：直观可视化调度多智能体角色与专家团队，沉浸式协同完成复杂任务",
+            "完全开放与社区可扩展：支持按需加载第三方 DSH 插件并自由定制本地工作流与模型接入"
           ]
         },
         {

@@ -1,8 +1,38 @@
 [
   {
+    "id": "update-2026-09-30-superplane-workdsh",
+    "date": "2026-09-30",
+    "timestamp": "2026-09-30T06:58:25.839Z",
+    "type": "feature",
+    "title": "Agent 与 DSH/Harness 扩容：收录 Superplane (7.5k★) 与 WorkDSH 桌面工作空间",
+    "summary": "全站开源项目总量升至 187 款：Agent 分类新增 7.5k★ 企业工程自动化控制中心 Superplane，统一管控 AI 智能体与一次性工程流水线；DSH/Harness 分类新增 WorkDSH 桌面级工作空间，基于 DeepSeek Harness 插件生态在本地管理项目资产、专家与技能。",
+    "stats": {
+      "totalProjects": 187,
+      "categories": 8,
+      "starsRanked": true,
+      "synced": 187
+    },
+    "items": [
+      {
+        "name": "Superplane",
+        "repo": "superplanehq/superplane",
+        "category": "Agent",
+        "action": "收录上线（企业工程自动化控制中心）",
+        "detail": "【突出企业工程自动化控制中心】面向企业级一次性工程（One-shot Engineering）的自动化控制中心（7.5k★），连接 AI 智能体、工具链与 CI/CD 流水线，实现复杂工程任务的高可靠编排"
+      },
+      {
+        "name": "WorkDSH",
+        "repo": "techflag/workdsh",
+        "category": "DSH/Harness",
+        "action": "收录上线",
+        "detail": "基于 DeepSeek Harness (DSH) 插件生态打造的 WorkBuddy 风格桌面级智能体工作台（147★），本地优先管理项目、资产、专家角色与技能"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-30-agents-design-writing",
     "date": "2026-09-30",
-    "timestamp": "2026-09-30T06:08:03.312Z",
+    "timestamp": "2026-09-30T06:10:00.000Z",
     "type": "major",
     "title": "设计、写作与垂直分类重磅升级：收录 Penpot (60k★)、微舆 (42k★)、Open Notebook (39k★)、Trellis 等 13 款开源项目",
     "summary": "全站完成多分类扩容与重构升级：Agent 类新增 14.8k★ Trellis；垂直类新增 KohakuTerrarium（构建 Agent 的框架）并全面强化 BettaFish 微舆（舆情分析系统）；Design Agent 类重磅收录 60.5k★ Penpot、Open Codesign、Design Studio AI 与 VibeDesign；写作/笔记类全新归集并收录 39.6k★ Open Notebook（Google Notebook LM 替代品）、Tolaria（偏长期记忆库）、LandPPT（PPT应用）、Burner-X（文献识别翻译分析）、Paper AI（真实文献论文写作）与 AI Paper（学术写作辅助），全站开源项目总量达到 185 款并保持 Star 降序排列。",
