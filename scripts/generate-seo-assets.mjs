@@ -7,7 +7,7 @@ import { mockData } from '../src/mock/user_data/pyiy_agent_nav.js'
 
 const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const distDirectory = resolve(rootDirectory, 'dist')
-const siteUrl = (process.env.SITE_URL || 'https://away.nyc.mn').replace(/\/+$/, '')
+const siteUrl = (process.env.SITE_URL || 'https://agent.hiing.net').replace(/\/+$/, '')
 
 // 低于该正文字数的产品页加 noindex，避免薄内容被批量收录。
 const THIN_CONTENT_THRESHOLD = 210

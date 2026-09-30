@@ -11,8 +11,7 @@
 
 ## 🌐 在线体验
 
-* **生产主站**：[https://away.nyc.mn](https://away.nyc.mn)
-* **专属访问**：[https://agent.hiing.net](https://agent.hiing.net)
+* **官方主站**：[https://agent.hiing.net](https://agent.hiing.net)
 * **Cloudflare Pages**：[https://agent.hiing.net](https://agent.hiing.net)
 
 ---
