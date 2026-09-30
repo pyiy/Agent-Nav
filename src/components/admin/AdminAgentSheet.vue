@@ -1,0 +1,639 @@
+<template>
+  <div v-if="isOpen" class="sheet-backdrop" @click="handleBackdropClick">
+    <div class="sheet-panel" @click.stop>
+      <!-- Sheet Header -->
+      <div class="sheet-header">
+        <div class="sheet-title-group">
+          <h3>{{ isEditing ? '编辑 Agent 智能体' : '录入新 Agent 智能体' }}</h3>
+          <p class="sheet-subtitle">
+            {{ isEditing ? '修改项目元数据、分类归属与特性描述' : '录入新的开源智能体并支持从 GitHub 自动提取元数据' }}
+          </p>
+        </div>
+        <button type="button" class="sheet-close-btn" @click="close">
+          ✕
+        </button>
+      </div>
+
+      <!-- Sheet Form Body -->
+      <form @submit.prevent="handleSubmit" class="sheet-body">
+        <!-- GitHub Auto Fetch Bar -->
+        <div class="fetch-card">
+          <div class="fetch-input-box">
+            <span class="gh-prefix">github.com/</span>
+            <input
+              v-model="formData.githubRepo"
+              type="text"
+              placeholder="owner/repo (如 OpenHands/OpenHands)"
+              class="fetch-input"
+            />
+          </div>
+          <button
+            type="button"
+            class="fetch-btn"
+            :disabled="isFetchingGh || !formData.githubRepo"
+            @click="fetchGitHubMetadata"
+          >
+            <span v-if="isFetchingGh" class="spin-icon"></span>
+            <span>{{ isFetchingGh ? '提取中...' : '⚡ 提取元数据' }}</span>
+          </button>
+        </div>
+
+        <div v-if="fetchError" class="fetch-alert error">
+          ⚠️ {{ fetchError }}
+        </div>
+        <div v-if="fetchSuccessMsg" class="fetch-alert success">
+          ✓ {{ fetchSuccessMsg }}
+        </div>
+
+        <!-- Basic Info Group -->
+        <div class="form-row">
+          <div class="form-group flex-1">
+            <label class="form-label required">Agent 名称</label>
+            <input
+              v-model="formData.name"
+              type="text"
+              required
+              placeholder="如：OpenHands"
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-group flex-1">
+            <label class="form-label required">所属分类</label>
+            <select v-model="formData.categoryId" required class="form-select">
+              <option value="" disabled>请选择分类</option>
+              <option v-for="cat in categories" :key="cat.id" :value="cat.id">
+                {{ cat.icon }} {{ cat.name }}
+              </option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label required">官网 / 演示地址 (URL)</label>
+          <input
+            v-model="formData.url"
+            type="url"
+            required
+            placeholder="https://..."
+            class="form-input"
+          />
+        </div>
+
+        <!-- Icon URL with preview -->
+        <div class="form-group">
+          <label class="form-label required">Logo 图标 URL</label>
+          <div class="icon-input-wrap">
+            <input
+              v-model="formData.icon"
+              type="url"
+              required
+              placeholder="https://github.com/owner.png?size=128"
+              class="form-input"
+            />
+            <div class="icon-preview-box">
+              <img :src="formData.icon" alt="预览" @error="handleImgErr" />
+            </div>
+          </div>
+        </div>
+
+        <!-- One-sentence Description -->
+        <div class="form-group">
+          <label class="form-label required">一句话简介</label>
+          <textarea
+            v-model="formData.description"
+            rows="3"
+            required
+            placeholder="请简要概括该 Agent 的核心定位与特色（如需突出特性，可在开头添加【突出...】）"
+            class="form-textarea"
+          ></textarea>
+        </div>
+
+        <!-- Features list -->
+        <div class="form-group">
+          <div class="features-label-row">
+            <label class="form-label">核心特性摘要 (Features)</label>
+            <button type="button" class="add-feature-btn" @click="addFeature">
+              + 添加特性条目
+            </button>
+          </div>
+          <div class="features-list">
+            <div
+              v-for="(feat, index) in formData.features"
+              :key="index"
+              class="feature-row"
+            >
+              <span class="feat-num">{{ index + 1 }}</span>
+              <input
+                v-model="formData.features[index]"
+                type="text"
+                placeholder="特性亮点或技术支撑..."
+                class="form-input flex-1"
+              />
+              <button
+                type="button"
+                class="del-feat-btn"
+                title="删除该特性"
+                @click="removeFeature(index)"
+              >
+                ✕
+              </button>
+            </div>
+            <div v-if="!formData.features.length" class="no-features-tip">
+              暂未添加特性条目，点击上方“+ 添加特性条目”即可补充。
+            </div>
+          </div>
+        </div>
+
+        <!-- Sheet Footer -->
+        <div class="sheet-footer">
+          <button type="button" class="btn-cancel" @click="close">
+            取消
+          </button>
+          <button type="submit" class="btn-submit">
+            {{ isEditing ? '保存修改' : '确认录入' }}
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import { ref, reactive, watch } from 'vue'
+
+const props = defineProps({
+  isOpen: { type: Boolean, default: false },
+  site: { type: Object, default: null },
+  categories: { type: Array, default: () => [] },
+  defaultCategoryId: { type: String, default: '' }
+})
+
+const emit = defineEmits(['close', 'save'])
+
+const isEditing = ref(false)
+const isFetchingGh = ref(false)
+const fetchError = ref('')
+const fetchSuccessMsg = ref('')
+
+const formData = reactive({
+  id: '',
+  name: '',
+  url: '',
+  description: '',
+  githubRepo: '',
+  icon: '',
+  categoryId: '',
+  features: []
+})
+
+watch(() => props.isOpen, (open) => {
+  if (open) {
+    fetchError.value = ''
+    fetchSuccessMsg.value = ''
+    if (props.site) {
+      isEditing.value = true
+      formData.id = props.site.id || ''
+      formData.name = props.site.name || ''
+      formData.url = props.site.url || ''
+      formData.description = props.site.description || ''
+      formData.githubRepo = props.site.githubRepo || ''
+      formData.icon = props.site.icon || ''
+      formData.categoryId = props.site.categoryId || props.defaultCategoryId || (props.categories[0]?.id || '')
+      formData.features = Array.isArray(props.site.features) ? [...props.site.features] : []
+    } else {
+      isEditing.value = false
+      formData.id = 'site-' + Date.now()
+      formData.name = ''
+      formData.url = ''
+      formData.description = ''
+      formData.githubRepo = ''
+      formData.icon = ''
+      formData.categoryId = props.defaultCategoryId || (props.categories[0]?.id || '')
+      formData.features = []
+    }
+  }
+})
+
+const addFeature = () => {
+  formData.features.push('')
+}
+
+const removeFeature = (index) => {
+  formData.features.splice(index, 1)
+}
+
+const close = () => {
+  emit('close')
+}
+
+const handleBackdropClick = () => {
+  close()
+}
+
+// Auto fetch GitHub repo info
+const fetchGitHubMetadata = async () => {
+  const repo = formData.githubRepo.trim().replace(/^https?:\/\/github\.com\//, '').replace(/\/$/, '')
+  if (!repo || !repo.includes('/')) {
+    fetchError.value = '请输入正确的 GitHub 仓库地址，如 owner/repo'
+    return
+  }
+
+  isFetchingGh.value = true
+  fetchError.value = ''
+  fetchSuccessMsg.value = ''
+
+  try {
+    const res = await fetch(`https://api.github.com/repos/${repo}`, {
+      headers: { 'Accept': 'application/vnd.github+json' }
+    })
+
+    if (!res.ok) {
+      throw new Error(`GitHub 仓库未找到或 API 受限 (${res.status})`)
+    }
+
+    const data = await res.json()
+    if (!formData.name) formData.name = data.name
+    if (!formData.description && data.description) formData.description = data.description
+    if (!formData.url) formData.url = data.homepage || data.html_url
+    if (!formData.icon && data.owner?.avatar_url) formData.icon = `${data.owner.avatar_url}&size=128`
+    formData.githubRepo = data.full_name
+
+    fetchSuccessMsg.value = `成功提取 ${data.full_name} (${data.stargazers_count}★)`
+  } catch (err) {
+    fetchError.value = err.message || '获取 GitHub 信息失败'
+  } finally {
+    isFetchingGh.value = false
+  }
+}
+
+const handleSubmit = () => {
+  if (!formData.id) {
+    formData.id = formData.name.toLowerCase().replace(/[^a-z0-9]/g, '-') || ('site-' + Date.now())
+  }
+
+  const payload = {
+    ...formData,
+    features: formData.features.map(f => f.trim()).filter(Boolean)
+  }
+
+  emit('save', payload)
+  close()
+}
+
+const handleImgErr = (e) => {
+  e.target.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="%2364748b"><circle cx="12" cy="12" r="10"/></svg>'
+}
+</script>
+
+<style scoped>
+.sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(4px);
+  z-index: 9998;
+  display: flex;
+  justify-content: flex-end;
+  animation: fadeIn 0.15s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.sheet-panel {
+  background: var(--surface, #0f172a);
+  border-left: 1px solid var(--surface-border, #1e293b);
+  width: 100%;
+  max-width: 580px;
+  height: 100vh;
+  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  animation: slideInRight 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideInRight {
+  from { transform: translateX(100%); }
+  to { transform: translateX(0); }
+}
+
+.sheet-header {
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--surface-border, #1e293b);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.sheet-title-group h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-main, #f8fafc);
+  letter-spacing: -0.3px;
+  margin-bottom: 4px;
+}
+
+.sheet-subtitle {
+  font-size: 12px;
+  color: var(--text-muted, #94a3b8);
+}
+
+.sheet-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted, #94a3b8);
+  font-size: 16px;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: all 0.15s;
+}
+
+.sheet-close-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-main, #f8fafc);
+}
+
+.sheet-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* GitHub auto fetch */
+.fetch-card {
+  background: rgba(59, 130, 246, 0.08);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 10px;
+  padding: 10px 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.fetch-input-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  font-size: 13px;
+  min-width: 0;
+}
+
+.gh-prefix {
+  color: var(--text-muted, #94a3b8);
+  font-family: monospace;
+}
+
+.fetch-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #38bdf8;
+  font-size: 13px;
+  font-weight: 500;
+  min-width: 0;
+}
+
+.fetch-btn {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  transition: all 0.15s;
+}
+
+.fetch-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.fetch-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.fetch-alert {
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.fetch-alert.error {
+  background: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.fetch-alert.success {
+  background: rgba(16, 185, 129, 0.15);
+  color: #34d399;
+  border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+/* Forms */
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.flex-1 { flex: 1; }
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text-main, #f8fafc);
+}
+
+.form-label.required::after {
+  content: " *";
+  color: #ef4444;
+}
+
+.form-input, .form-select, .form-textarea {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--surface-border, #334155);
+  border-radius: 8px;
+  padding: 9px 12px;
+  color: var(--text-main, #f8fafc);
+  font-size: 13.5px;
+  outline: none;
+  transition: all 0.15s;
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: #38bdf8;
+  background: rgba(255, 255, 255, 0.07);
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+}
+
+.icon-input-wrap {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.icon-input-wrap .form-input {
+  flex: 1;
+}
+
+.icon-preview-box {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid var(--surface-border, #334155);
+  background: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.icon-preview-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Features */
+.features-label-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-feature-btn {
+  background: transparent;
+  border: none;
+  color: #38bdf8;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-feature-btn:hover {
+  text-decoration: underline;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.feature-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.feat-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted, #64748b);
+  width: 20px;
+  text-align: center;
+}
+
+.del-feat-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-muted, #94a3b8);
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 13px;
+  transition: all 0.15s;
+}
+
+.del-feat-btn:hover {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+.no-features-tip {
+  font-size: 12px;
+  color: var(--text-muted, #64748b);
+  padding: 10px 0;
+  text-align: center;
+  border: 1px dashed var(--surface-border, #334155);
+  border-radius: 8px;
+}
+
+/* Footer */
+.sheet-footer {
+  margin-top: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--surface-border, #1e293b);
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.btn-cancel {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--surface-border, #334155);
+  color: var(--text-main, #f8fafc);
+  padding: 8px 18px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn-cancel:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.btn-submit {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 8px 22px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-submit:hover {
+  background: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+
+.spin-icon {
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+</style>

@@ -1,0 +1,636 @@
+<template>
+  <div class="admin-dashboard-view">
+    <!-- Page Header Banner -->
+    <div class="dashboard-banner">
+      <div class="banner-content">
+        <h2>👋 欢迎来到 Agent-Nav 管理中枢</h2>
+        <p>集中管控全站 189+ 开源 AI Agent 智能体、8 大核心分类矩阵与自动化流水线</p>
+      </div>
+      <div class="banner-actions">
+        <button type="button" class="btn-primary" @click="$emit('quick-add-site')">
+          <span>➕ 录入新 Agent</span>
+        </button>
+        <button type="button" class="btn-outline" @click="$emit('switch-tab', 'sync')">
+          <span>🔄 同步工作流</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- 4 KPI Metric Cards -->
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-title">收录智能体</span>
+          <span class="kpi-icon">🤖</span>
+        </div>
+        <div class="kpi-value">{{ totalSites }}</div>
+        <div class="kpi-footer">
+          <span class="trend-up">↑ 持续收录</span>
+          <span class="kpi-sub">覆盖全域智能体生态</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-title">分类矩阵</span>
+          <span class="kpi-icon">📁</span>
+        </div>
+        <div class="kpi-value">{{ totalCategories }}</div>
+        <div class="kpi-footer">
+          <span class="kpi-pill">8 大垂直方向</span>
+          <span class="kpi-sub">头部/Pi/DSH/设计/写作</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-title">全网 Star 累计关注</span>
+          <span class="kpi-icon">⭐</span>
+        </div>
+        <div class="kpi-value">{{ formattedTotalStars }}</div>
+        <div class="kpi-footer">
+          <span class="trend-up">★ 权威衡量</span>
+          <span class="kpi-sub">每日自动从 GitHub 同步</span>
+        </div>
+      </div>
+
+      <div class="kpi-card">
+        <div class="kpi-header">
+          <span class="kpi-title">自动化同步状态</span>
+          <span class="kpi-icon">⚡</span>
+        </div>
+        <div class="kpi-value status-active">100% 就绪</div>
+        <div class="kpi-footer">
+          <span class="status-live">● 每日 17:15 UTC</span>
+          <span class="kpi-sub">GitHub Actions 定时巡检</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content 2 Columns -->
+    <div class="dashboard-columns">
+      <!-- Left: Top 10 Stars Ranking -->
+      <div class="dash-panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>🏆 全站 Star 关注 TOP 10</span>
+          </div>
+          <button type="button" class="panel-link" @click="$emit('switch-tab', 'sites')">
+            查看全部 189 款 →
+          </button>
+        </div>
+
+        <div class="top-list">
+          <div
+            v-for="(site, index) in topSites"
+            :key="site.id"
+            class="top-item"
+            @click="$emit('edit-site', site)"
+          >
+            <div class="rank-badge" :class="'rank-' + (index + 1)">
+              {{ index + 1 }}
+            </div>
+            <img :src="site.icon" :alt="site.name" class="top-avatar" @error="handleImgErr" />
+            <div class="top-info">
+              <div class="top-name-row">
+                <span class="top-name">{{ site.name }}</span>
+                <span class="top-category-badge">{{ site.categoryName }}</span>
+              </div>
+              <span class="top-repo">{{ site.githubRepo || site.url }}</span>
+            </div>
+            <div class="top-stars">
+              <span class="star-icon">⭐</span>
+              <span class="star-num">{{ formatStars(site.stars) }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Category Distribution -->
+      <div class="dash-panel">
+        <div class="panel-header">
+          <div class="panel-title">
+            <span>📊 分类项目分布</span>
+          </div>
+          <button type="button" class="panel-link" @click="$emit('switch-tab', 'categories')">
+            管理分类 →
+          </button>
+        </div>
+
+        <div class="category-breakdown">
+          <div
+            v-for="cat in categoryStats"
+            :key="cat.id"
+            class="cat-stat-row"
+            @click="$emit('filter-category', cat.id)"
+          >
+            <div class="cat-stat-meta">
+              <div class="cat-name-box">
+                <span class="cat-icon">{{ cat.icon }}</span>
+                <span class="cat-name">{{ cat.name }}</span>
+              </div>
+              <div class="cat-numbers">
+                <span class="cat-count">{{ cat.count }} 款</span>
+                <span class="cat-pct">{{ cat.percent }}%</span>
+              </div>
+            </div>
+            <div class="cat-bar-track">
+              <div
+                class="cat-bar-fill"
+                :style="{ width: cat.percent + '%' }"
+              ></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Updates Card inside panel -->
+        <div class="recent-updates-box">
+          <div class="recent-title">
+            <span>📅 最新一次大版本收录</span>
+          </div>
+          <p class="recent-summary">
+            已成功收录 <strong>OpenGhost</strong>（结果直画图表与流程图）与 <strong>Raven</strong>（自进化 Agent Harness），全站收录开源项目总数增至 <strong>189 款</strong>。
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</template>
+
+<script setup>
+import { computed } from 'vue'
+
+const props = defineProps({
+  categories: { type: Array, default: () => [] },
+  catalogData: { type: Object, default: () => ({}) }
+})
+
+defineEmits(['quick-add-site', 'switch-tab', 'edit-site', 'filter-category'])
+
+const totalCategories = computed(() => props.categories.length)
+
+const allSites = computed(() => {
+  return props.categories.flatMap(c => (c.sites || []).map(s => {
+    const key = Object.keys(props.catalogData?.repositories || {}).find(
+      k => k.toLowerCase() === (s.githubRepo || '').toLowerCase()
+    )
+    const stars = key ? (props.catalogData.repositories[key]?.stars || 0) : 0
+    return {
+      ...s,
+      categoryId: c.id,
+      categoryName: c.name,
+      stars
+    }
+  }))
+})
+
+const totalSites = computed(() => allSites.value.length)
+
+const totalStars = computed(() => {
+  return allSites.value.reduce((acc, curr) => acc + (curr.stars || 0), 0)
+})
+
+const formattedTotalStars = computed(() => {
+  const sum = totalStars.value
+  if (sum >= 1000000) return (sum / 1000000).toFixed(2) + 'M+'
+  if (sum >= 1000) return (sum / 1000).toFixed(1) + 'k+'
+  return sum.toString()
+})
+
+const topSites = computed(() => {
+  return [...allSites.value]
+    .sort((a, b) => (b.stars || 0) - (a.stars || 0))
+    .slice(0, 10)
+})
+
+const categoryStats = computed(() => {
+  const total = totalSites.value || 1
+  return props.categories.map(c => {
+    const count = c.sites?.length || 0
+    const percent = Math.round((count / total) * 100)
+    return {
+      id: c.id,
+      name: c.name,
+      icon: c.icon,
+      count,
+      percent
+    }
+  })
+})
+
+const formatStars = (num) => {
+  if (!num) return '0'
+  if (num >= 1000) return (num / 1000).toFixed(1) + 'k'
+  return num.toString()
+}
+
+const handleImgErr = (e) => {
+  e.target.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="%2364748b"><circle cx="12" cy="12" r="10"/></svg>'
+}
+</script>
+
+<style scoped>
+.admin-dashboard-view {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+/* Banner */
+.dashboard-banner {
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.12) 0%, rgba(99, 102, 241, 0.08) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 14px;
+  padding: 24px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+@media (max-width: 768px) {
+  .dashboard-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.banner-content h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-main, #f8fafc);
+  letter-spacing: -0.3px;
+  margin-bottom: 6px;
+}
+
+.banner-content p {
+  font-size: 13px;
+  color: var(--text-muted, #94a3b8);
+}
+
+.banner-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--surface-border, #334155);
+  color: var(--text-main, #f8fafc);
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: var(--primary, #38bdf8);
+}
+
+/* KPI Grid */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+@media (max-width: 1024px) {
+  .kpi-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+  .kpi-grid { grid-template-columns: 1fr; }
+}
+
+.kpi-card {
+  background: var(--surface, #1e293b);
+  border: 1px solid var(--surface-border, #334155);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.2s;
+}
+
+.kpi-card:hover {
+  border-color: rgba(59, 130, 246, 0.5);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.kpi-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.kpi-title {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-muted, #94a3b8);
+}
+
+.kpi-icon {
+  font-size: 18px;
+}
+
+.kpi-value {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  color: var(--text-main, #f8fafc);
+  margin-bottom: 12px;
+}
+
+.kpi-value.status-active {
+  color: #10b981;
+}
+
+.kpi-footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+}
+
+.trend-up {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.status-live {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.kpi-pill {
+  background: rgba(99, 102, 241, 0.15);
+  color: #818cf8;
+  padding: 1px 6px;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.kpi-sub {
+  color: var(--text-muted, #64748b);
+}
+
+/* Two Columns */
+.dashboard-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-columns {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dash-panel {
+  background: var(--surface, #1e293b);
+  border: 1px solid var(--surface-border, #334155);
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.panel-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-main, #f8fafc);
+}
+
+.panel-link {
+  background: transparent;
+  border: none;
+  color: #38bdf8;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.panel-link:hover {
+  text-decoration: underline;
+}
+
+/* Top list */
+.top-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.top-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.top-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(59, 130, 246, 0.3);
+  transform: translateX(2px);
+}
+
+.rank-badge {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--text-muted, #94a3b8);
+  flex-shrink: 0;
+}
+
+.rank-badge.rank-1 { background: #fbbf24; color: #78350f; }
+.rank-badge.rank-2 { background: #94a3b8; color: #1e293b; }
+.rank-badge.rank-3 { background: #b45309; color: #fef3c7; }
+
+.top-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  object-fit: cover;
+  background: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  flex-shrink: 0;
+}
+
+.top-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.top-name-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.top-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--text-main, #f8fafc);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top-category-badge {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 4px;
+  background: rgba(59, 130, 246, 0.12);
+  color: #60a5fa;
+  white-space: nowrap;
+}
+
+.top-repo {
+  font-size: 11px;
+  color: var(--text-muted, #64748b);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.top-stars {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #fbbf24;
+  flex-shrink: 0;
+}
+
+/* Category breakdown */
+.category-breakdown {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cat-stat-row {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+  transition: background 0.15s;
+}
+
+.cat-stat-row:hover {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.cat-stat-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cat-name-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-main, #f8fafc);
+}
+
+.cat-numbers {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+}
+
+.cat-count {
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.cat-pct {
+  color: var(--text-muted, #64748b);
+}
+
+.cat-bar-track {
+  height: 6px;
+  background: rgba(255, 255, 255, 0.06);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.cat-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #3b82f6, #6366f1);
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.recent-updates-box {
+  margin-top: 20px;
+  padding: 14px 16px;
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px dashed var(--surface-border, #334155);
+  border-radius: 10px;
+}
+
+.recent-title {
+  font-size: 12px;
+  font-weight: 600;
+  color: #818cf8;
+  margin-bottom: 6px;
+}
+
+.recent-summary {
+  font-size: 12px;
+  color: var(--text-muted, #94a3b8);
+  line-height: 1.5;
+}
+</style>
