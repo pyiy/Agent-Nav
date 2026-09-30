@@ -1,5 +1,112 @@
 [
   {
+    "id": "update-2026-09-30-agents-design-writing",
+    "date": "2026-09-30",
+    "timestamp": "2026-09-30T06:08:03.312Z",
+    "type": "major",
+    "title": "设计、写作与垂直分类重磅升级：收录 Penpot (60k★)、微舆 (42k★)、Open Notebook (39k★)、Trellis 等 13 款开源项目",
+    "summary": "全站完成多分类扩容与重构升级：Agent 类新增 14.8k★ Trellis；垂直类新增 KohakuTerrarium（构建 Agent 的框架）并全面强化 BettaFish 微舆（舆情分析系统）；Design Agent 类重磅收录 60.5k★ Penpot、Open Codesign、Design Studio AI 与 VibeDesign；写作/笔记类全新归集并收录 39.6k★ Open Notebook（Google Notebook LM 替代品）、Tolaria（偏长期记忆库）、LandPPT（PPT应用）、Burner-X（文献识别翻译分析）、Paper AI（真实文献论文写作）与 AI Paper（学术写作辅助），全站开源项目总量达到 185 款并保持 Star 降序排列。",
+    "stats": {
+      "totalProjects": 185,
+      "categories": 8,
+      "starsRanked": true,
+      "synced": 185
+    },
+    "items": [
+      {
+        "name": "Penpot",
+        "repo": "penpot/penpot",
+        "category": "Design Agent",
+        "action": "收录上线",
+        "detail": "专为产品与设计研发团队打造的开源协同设计平台（60.5k★），原生基于 Web 标准与 SVG，连接设计原型与代码交付"
+      },
+      {
+        "name": "BettaFish (微舆)",
+        "repo": "666ghj/BettaFish",
+        "category": "垂直类Agent",
+        "action": "特性重构（舆情分析系统）",
+        "detail": "【突出舆情分析系统】人人可用的多 Agent 舆情分析系统与热点趋势预测平台（42.3k★），从零构建不依赖第三方框架，打破信息茧房并辅助决策"
+      },
+      {
+        "name": "Open Notebook",
+        "repo": "lfnovo/open-notebook",
+        "category": "写作/笔记类Agent",
+        "action": "分类归集与强化（NotebookLM替代品）",
+        "detail": "【突出 Google Notebook LM 的替代品】开源、高自由度的 Google NotebookLM 替代品（39.6k★），支持自托管、多格式资料研读、智能播客音频生成与私有化知识库问答"
+      },
+      {
+        "name": "Tolaria",
+        "repo": "refactoringhq/tolaria",
+        "category": "写作/笔记类Agent",
+        "action": "特性强化（偏长期记忆库）",
+        "detail": "【突出偏长期记忆库的笔记应用】面向个人与智能体的长期记忆库笔记应用（19.9k★），基于 Markdown 管理持久知识图谱与双链笔记，打造私有化外部大脑"
+      },
+      {
+        "name": "Trellis",
+        "repo": "mindfold-ai/Trellis",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "面向生产环境与复杂任务的高性能 AI Agent Harness 框架（14.8k★），提供统一的执行运行时与工具调用评测体系"
+      },
+      {
+        "name": "Open Codesign",
+        "repo": "OpenCoworkAI/open-codesign",
+        "category": "Design Agent",
+        "action": "收录上线",
+        "detail": "开源 Claude Design 替代方案（8.0k★），一键导入 Coding Agent 密钥，通过自然语言对话生成高保真原型、幻灯片与 PDF，本地优先且支持多模型"
+      },
+      {
+        "name": "LandPPT",
+        "repo": "sligter/LandPPT",
+        "category": "写作/笔记类Agent",
+        "action": "分类归集与强化（PPT应用）",
+        "detail": "【突出PPT应用】基于大语言模型的一站式 AI PPT 演示文稿生成平台与应用（3.6k★），自动将长文档与主题转化为高颜值、专业排版的演示文稿"
+      },
+      {
+        "name": "Burner-X",
+        "repo": "Feather-2/Burner-X",
+        "category": "写作/笔记类Agent",
+        "action": "分类归集与强化（文献识别翻译分析）",
+        "detail": "【突出文献识别、翻译、阅读与智能分析工具】浏览器即开即用的学术文献助手（1.8k★），提供全文识别、批量高保真翻译、沉浸式文献精读与 AI 智能解析"
+      },
+      {
+        "name": "Paper AI",
+        "repo": "14790897/paper-ai",
+        "category": "写作/笔记类Agent",
+        "action": "收录上线（真实文献论文写作）",
+        "detail": "【突出使用真实文献撰写论文的应用】专为学术科研打造的论文智能写作系统（1.7k★），基于真实权威学术文献检索与引用，从源头杜绝 AI 幻觉"
+      },
+      {
+        "name": "AI Paper",
+        "repo": "Abnerla/AI_paper",
+        "category": "写作/笔记类Agent",
+        "action": "特性强化（学术写作辅助工具）",
+        "detail": "【突出学术写作辅助工具】一站式 AI 学术论文写作辅助工具（750★），支持从开题定题到初稿生成全过程，涵盖降 AIGC 痕迹、查重降重、行文润色与学术纠错"
+      },
+      {
+        "name": "KohakuTerrarium",
+        "repo": "Kohaku-Lab/KohakuTerrarium",
+        "category": "垂直类Agent",
+        "action": "收录上线（构建 Agent 的框架）",
+        "detail": "【突出构建 Agent 的框架】全功能通用 AI Agent 开发框架与一体化应用（511★），内置工具链、子智能体协作、持久化会话、TUI 与 Web UI"
+      },
+      {
+        "name": "Design Studio AI",
+        "repo": "bestagentkits/design-studio-ai",
+        "category": "Design Agent",
+        "action": "收录上线",
+        "detail": "面向 AI Agent 与人类设计师的开源协同设计工作区（216★），集成云端编辑、3D 渲染、动态交互、MCP/WebMCP 协议与命令行工具"
+      },
+      {
+        "name": "VibeDesign",
+        "repo": "dandandujie/vibedesign",
+        "category": "Design Agent",
+        "action": "收录上线",
+        "detail": "本地优先的对话驱动设计工作台（Claude Design 体验复刻，72★），支持 Web 与 Electron 跨平台（Win/Mac），BYOK 自由接入模型"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-30-featured-and-vertical",
     "date": "2026-09-30",
     "timestamp": "2026-09-30T05:10:00.000Z",

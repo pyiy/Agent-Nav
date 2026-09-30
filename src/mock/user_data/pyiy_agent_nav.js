@@ -364,6 +364,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "trellis",
+          "name": "Trellis",
+          "url": "https://docs.trytrellis.app",
+          "description": "面向生产环境与复杂任务的高性能 AI Agent Harness 框架，提供统一的执行运行时与工具调用评测体系。",
+          "icon": "https://github.com/mindfold-ai.png?size=128",
+          "githubRepo": "mindfold-ai/Trellis",
+          "features": [
+            "生产级 Agent 运行底座与执行 Harness",
+            "支持标准化的工具调度、子任务拆解与上下文控制",
+            "内置评测与观测指标，确保 Agent 复杂任务高保真落地"
+          ]
+        },
+        {
           "id": "generic-agent",
           "name": "GenericAgent",
           "url": "https://github.com/lsdefine/GenericAgent",
@@ -1119,19 +1132,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "touchai",
-          "name": "TouchAI",
-          "url": "https://Touch-AI.org",
-          "description": "随时待命、面向日常任务的跨平台桌面 AI Agent。",
-          "icon": "https://github.com/TouchAI-org.png?size=128",
-          "githubRepo": "TouchAI-org/TouchAI",
-          "features": [
-            "提供常驻桌面的 Agent 入口",
-            "基于 Tauri 构建轻量跨平台客户端",
-            "面向日常操作提供快速任务执行"
-          ]
-        },
-        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1144,6 +1144,19 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
+          ]
+        },
+        {
+          "id": "touchai",
+          "name": "TouchAI",
+          "url": "https://Touch-AI.org",
+          "description": "随时待命、面向日常任务的跨平台桌面 AI Agent。",
+          "icon": "https://github.com/TouchAI-org.png?size=128",
+          "githubRepo": "TouchAI-org/TouchAI",
+          "features": [
+            "提供常驻桌面的 Agent 入口",
+            "基于 Tauri 构建轻量跨平台客户端",
+            "面向日常操作提供快速任务执行"
           ]
         },
         {
@@ -1515,15 +1528,16 @@ export const mockData = {
         },
         {
           "id": "bettafish",
-          "name": "BettaFish",
+          "name": "BettaFish (微舆)",
           "url": "https://github.com/666ghj/BettaFish",
-          "description": "用于舆情分析、趋势预测与辅助决策的多 Agent 系统。",
+          "description": "【突出舆情分析系统】微舆（BettaFish）：人人可用的多 Agent 舆情分析系统与热点趋势预测平台，从零构建不依赖第三方框架，打破信息茧房并辅助决策。",
           "icon": "https://github.com/666ghj.png?size=128",
           "githubRepo": "666ghj/BettaFish",
           "features": [
-            "由多个专业 Agent 协作完成信息分析",
-            "聚合多渠道数据并识别舆情趋势",
-            "输出可用于研判与决策的结构化报告"
+            "【核心：舆情分析系统】人人可用的多 Agent 协同舆情分析系统：全自动打破信息茧房，精准还原舆情全貌与发展脉络",
+            "多渠道全网数据实时聚合：覆盖主流社交媒体、资讯与社区论坛，自动化感知突发热点并进行情感倾向研判",
+            "趋势预测与推演模型：基于多维度分析推演舆情发酵走向，输出具有参考价值的研判报告与应对策略建议",
+            "零依赖轻量原生实现：从零自主实现 Agent 核心通信与任务调度，无需臃肿框架即可私有化低成本部署"
           ]
         },
         {
@@ -1538,19 +1552,6 @@ export const mockData = {
             "启发式交互教学与答疑：采用引导式提问（苏格拉底教学法）而非直接抛出答案，培养自主思考与解题能力",
             "多智能体协同教学生态：调度学科专家、教学策略、知识检索与进度评估等多角色 Agent 共同参与辅导",
             "深度检索与知识点掌握追踪：结合领域知识库 RAG 与长效记忆，精准绘制学习者知识图谱并查漏补缺"
-          ]
-        },
-        {
-          "id": "open-notebook",
-          "name": "Open Notebook",
-          "url": "https://www.open-notebook.ai",
-          "description": "灵活、可自托管的开源 NotebookLM 替代方案。",
-          "icon": "https://github.com/lfnovo.png?size=128",
-          "githubRepo": "lfnovo/open-notebook",
-          "features": [
-            "围绕来源资料开展对话、研究与内容整理",
-            "支持多模型接入及语音、视频等多种内容",
-            "可自托管并保留对数据与工作流的控制"
           ]
         },
         {
@@ -1652,19 +1653,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "landppt",
-          "name": "LandPPT",
-          "url": "https://github.com/sligter/LandPPT",
-          "description": "由大语言模型驱动、可将文档转为专业演示文稿的平台。",
-          "icon": "https://github.com/sligter.png?size=128",
-          "githubRepo": "sligter/LandPPT",
-          "features": [
-            "从主题或现有文档生成演示文稿",
-            "自动规划内容结构与页面布局",
-            "支持多模型和自定义模板配置"
-          ]
-        },
-        {
           "id": "openbiliclaw",
           "name": "OpenBiliClaw",
           "url": "https://whiteguo233.github.io/OpenBiliClaw/",
@@ -1703,19 +1691,6 @@ export const mockData = {
             "在 Claude Code、Codex、DeepSeek Harness、Hermes、OpenCode 与 Pi 之间共享记忆",
             "从本地协作历史提取项目背景、用户偏好、进度和结构化长期记忆",
             "提供桌面应用、CLI/TUI 和 Agent 运行时，并支持由用户控制的数据与模型配置"
-          ]
-        },
-        {
-          "id": "burner-x",
-          "name": "Burner-X",
-          "url": "https://github.com/Feather-2/Burner-X",
-          "description": "在浏览器中完成文献识别、批量翻译、阅读与智能分析的工具。",
-          "icon": "https://github.com/Feather-2.png?size=128",
-          "githubRepo": "Feather-2/Burner-X",
-          "features": [
-            "识别网页与文档中的学术内容",
-            "支持批量翻译和沉浸式文献阅读",
-            "使用 AI 提取重点并辅助理解"
           ]
         },
         {
@@ -1823,6 +1798,20 @@ export const mockData = {
             "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
             "集中显示 Agent 状态并管理项目、会话与 Git worktree",
             "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
+          ]
+        },
+        {
+          "id": "kohakuterrarium",
+          "name": "KohakuTerrarium",
+          "url": "https://terrarium.kohaku-lab.org/",
+          "description": "【突出构建 Agent 的框架】全功能通用 AI Agent 开发框架与一体化应用，内置工具链、子智能体协作、持久化会话、TUI 与 Web UI。",
+          "icon": "https://github.com/Kohaku-Lab.png?size=128",
+          "githubRepo": "Kohaku-Lab/KohakuTerrarium",
+          "features": [
+            "【核心：构建 Agent 的框架】开箱即用的通用 Agent 开发框架：支持快速构建、运行与编排自包含智能体与多 Agent 协作团队",
+            "丰富内置工具与子智能体系统：内置文件、网络、代码执行等多维度工具，并支持无限级递归派生 Sub-agents 协同",
+            "持久化多会话管理与上下文隔离：支持状态快照、历史回溯、跨会话长期记忆与数据安全隔离",
+            "双界面开箱即用：原生提供沉浸式终端 TUI 与现代响应式 Web UI，开发调试与日常使用两相宜"
           ]
         },
         {
@@ -1994,16 +1983,31 @@ export const mockData = {
       "order": 4,
       "sites": [
         {
+          "id": "open-notebook",
+          "name": "Open Notebook",
+          "url": "https://www.open-notebook.ai",
+          "description": "【突出 Google Notebook LM 的替代品】开源、高自由度的 Google NotebookLM 替代品，支持自托管、多格式资料研读、智能播客音频生成与私有化知识库问答。",
+          "icon": "https://github.com/lfnovo.png?size=128",
+          "githubRepo": "lfnovo/open-notebook",
+          "features": [
+            "【核心：Google Notebook LM 的替代品】开源可自托管的 NotebookLM：提供更自由的模型选择、更强大的定制能力且保障数据私有安全",
+            "全格式资料研读与深度问答：支持导入 PDF、文档、网页、音频及 YouTube 视频，围绕多源资料开展严谨上下文问答",
+            "AI 对谈式音频播客生成：一键将多篇笔记资料转化为生动的双人对谈式音频节目（Audio Overview），随时随地听文献",
+            "完全自托管与跨模型驱动：支持本地部署与私有化运行，可自由接入 OpenAI、Anthropic、Ollama 等各类大模型"
+          ]
+        },
+        {
           "id": "tolaria",
           "name": "Tolaria",
-          "url": "https://github.com/refactoringhq/tolaria",
-          "description": "用于管理 Markdown 知识库与写作资料的桌面应用。",
+          "url": "https://tolaria.md",
+          "description": "【突出偏长期记忆库的笔记应用】面向个人与智能体的长期记忆库笔记应用，基于 Markdown 管理持久知识图谱与双链笔记，打造私有化外部大脑。",
           "icon": "https://github.com/refactoringhq.png?size=128",
           "githubRepo": "refactoringhq/tolaria",
           "features": [
-            "以 Markdown 文件组织知识与文本",
-            "在桌面界面中浏览、编辑和关联内容",
-            "保留开放文件格式便于迁移与版本管理"
+            "【核心：偏长期记忆库的笔记应用】构建持久知识记忆库：以 Markdown 开放纯文本为基础，将碎片化灵感沉淀为长效持久的记忆资产",
+            "双向链接与网状知识图谱：支持卡片盒双链笔记法，自动建立知识节点间的关联网络，辅助知识涌现与深层思考",
+            "面向 Agent 上下文深度优化：可作为外部 AI Agent 的长期记忆库与本地知识库（RAG）源，随时供智能体调用",
+            "桌面优先与数据主权完全可控：本地优先存储，拒绝云端厂商锁定，支持 Git 统一版本控制与跨平台数据同步"
           ]
         },
         {
@@ -2017,6 +2021,20 @@ export const mockData = {
             "为小说和剧本提供结构化 AI 创作",
             "支持翻译、互动叙事与游戏内容生产",
             "围绕角色和世界观复用 IP 资产"
+          ]
+        },
+        {
+          "id": "landppt",
+          "name": "LandPPT",
+          "url": "https://landppt.com",
+          "description": "【突出PPT应用】基于大语言模型的一站式 AI PPT 演示文稿生成平台与应用，自动将长文档与主题转化为高颜值、专业排版的演示文稿。",
+          "icon": "https://github.com/sligter.png?size=128",
+          "githubRepo": "sligter/LandPPT",
+          "features": [
+            "【核心：PPT应用】由大模型驱动的专业 PPT 生成应用：输入主题或上传现有长文档，自动提取核心观点并排版为演示文稿",
+            "内容大纲与页面布局智能规划：自动梳理演示逻辑、生成结构化大纲并匹配清晰的视觉层级与图文排版",
+            "丰富设计模板与风格样式：提供商务、学术、简约等多种设计模板，自由定制字体配色与排版风格",
+            "多大模型兼容与标准格式导出：支持自由切换各类国内外主流 LLM，一键导出为标准 PPTX 格式并支持二次编辑"
           ]
         },
         {
@@ -2043,6 +2061,34 @@ export const mockData = {
             "由多个专业 Agent 协作生成小说",
             "自动推进从规划到章节成稿的流程",
             "以 Go 实现便于部署的命令行体验"
+          ]
+        },
+        {
+          "id": "burner-x",
+          "name": "Burner-X",
+          "url": "https://www.paperburner.site/",
+          "description": "【突出文献识别、翻译、阅读与智能分析工具】浏览器即开即用的学术文献助手，提供全文识别、批量高保真翻译、沉浸式文献精读与 AI 智能解析。",
+          "icon": "https://github.com/Feather-2.png?size=128",
+          "githubRepo": "Feather-2/Burner-X",
+          "features": [
+            "【核心：文献识别、翻译、阅读与智能分析工具】浏览器即开即用：无须繁琐安装，开箱即完成论文识别、翻译、精读与分析全流程",
+            "学术级高保真批量翻译：专业保留学术论文复杂的排版、数学公式、图表布局与专业术语，双语沉浸对照",
+            "深度文献智能分析与要点提炼：AI 快速解构论文研究方法、创新点、实验结论与不足，一键生成结构化速读摘要",
+            "BYOK 自带密钥与隐私保护：用户自主配置 API Key，文献数据直接在本地解析，不经第三方服务器持久化"
+          ]
+        },
+        {
+          "id": "paper-ai",
+          "name": "Paper AI",
+          "url": "https://paperai.sixiangjia.de",
+          "description": "【突出使用真实文献撰写论文的应用】专为学术科研打造的论文智能写作系统，基于真实权威学术文献检索与引用，从源头杜绝 AI 幻觉。",
+          "icon": "https://github.com/14790897.png?size=128",
+          "githubRepo": "14790897/paper-ai",
+          "features": [
+            "【核心：使用真实文献撰写论文的应用】真实文献检索与引用关联：直接连接学术数据库搜索权威真实文献，自动建立正文引用锚点",
+            "严谨学术论文全生命周期创作：支持开题方向确立、文献综述撰写、论文大纲梳理与正文逻辑化生成",
+            "强防幻觉与学术规范保障：严格限制生成内容必须有真实学术出处支撑，告别编造文献与虚假引用风险",
+            "专业排版与标准格式导出：支持自动生成学术参考文献列表（BibTeX/APA 等），一键导出标准学术排版文档"
           ]
         },
         {
@@ -2114,13 +2160,14 @@ export const mockData = {
           "id": "ai-paper",
           "name": "AI Paper",
           "url": "https://github.com/Abnerla/AI_paper",
-          "description": "覆盖定题、出稿、润色、纠错与降 AIGC 的学术论文助手。",
+          "description": "【突出学术写作辅助工具】一站式 AI 学术论文写作辅助工具，支持从开题定题到初稿生成全过程，涵盖降 AIGC 痕迹、查重降重、行文润色与学术纠错。",
           "icon": "https://github.com/Abnerla.png?size=128",
           "githubRepo": "Abnerla/AI_paper",
           "features": [
-            "辅助选题、结构规划与论文初稿生成",
-            "执行语言润色、错误检查和格式优化",
-            "提供降低生成痕迹的文本调整能力"
+            "【核心：学术写作辅助工具】一站式学术全流程辅助：覆盖开题定题、大纲拟定、文献脉络梳理到初稿智能生成的写作全周期",
+            "精准降 AIGC 痕迹与查重率优化：内置算法针对 AI 生成文本的句式结构进行深度改写，有效降低 AIGC 检出率与查重率",
+            "学术级行文润色与语法纠错：纠正中英文学术论文中的语法语病、标点规范与用词不当，显著提升论文专业度",
+            "格式规范与学术标准化：支持常见学术期刊与毕业论文的标准格式自动校验与段落结构优化"
           ]
         },
         {
@@ -2432,6 +2479,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "penpot",
+          "name": "Penpot",
+          "url": "https://penpot.app",
+          "description": "专为产品与设计研发团队打造的开源协同设计平台，原生基于 Web 标准与 SVG，连接设计原型与代码开发。",
+          "icon": "https://github.com/penpot.png?size=128",
+          "githubRepo": "penpot/penpot",
+          "features": [
+            "原生 Web 标准与 SVG 架构：基于开放 Web 技术栈，设计资产无损还原并直接映射为前端代码",
+            "多人实时协同设计与原型制作：支持跨团队高并发实时协同、交互式原型演示与设计系统管理",
+            "强大的开发交付模式：提供精准 CSS/SVG 样式代码检查与资源一键导出，彻底打通设计与研发",
+            "开放插件体系与自托管支持：支持 Docker 容器化私有化部署，可扩展社区插件与自动化设计工作流"
+          ]
+        },
+        {
           "id": "open-pencil",
           "name": "OpenPencil",
           "url": "https://openpencil.dev",
@@ -2443,6 +2504,48 @@ export const mockData = {
             "AI 驱动自然语言设计：在对话中通过自然语言描述界面诉求，内置 100+ 专用设计工具实时生成与修改设计节点",
             "多模型自由接入：支持灵活配置 Anthropic、OpenAI、DeepSeek、Google AI 等主流大模型驱动设计生成",
             "可编程设计工具箱：提供 Headless Vue SDK，支持开发者基于底层渲染引擎定制专属设计编辑器与插件"
+          ]
+        },
+        {
+          "id": "open-codesign",
+          "name": "Open Codesign",
+          "url": "https://opencoworkai.github.io/open-codesign/",
+          "description": "开源 Claude Design 替代方案，一键导入 Coding Agent 密钥，通过自然语言对话生成高保真原型、幻灯片与 PDF，本地优先且支持多模型。",
+          "icon": "https://github.com/OpenCoworkAI.png?size=128",
+          "githubRepo": "OpenCoworkAI/open-codesign",
+          "features": [
+            "开源 Claude Design 替代工作流：一键复用 Claude Code / Codex API Key，无需复杂配置即可体验自然语言设计",
+            "提示词一键生成多端设计：支持从自然语言直接生成交互原型、演示文稿与出版级 PDF",
+            "多模型自由适配与 BYOK：全面支持 Claude、GPT、Gemini、Kimi、GLM 与 Ollama 本地开源模型",
+            "本地优先与完全开源：MIT 开源协议，数据和设计项目全部存储在本地环境，保护核心设计资产与隐私安全"
+          ]
+        },
+        {
+          "id": "design-studio-ai",
+          "name": "Design Studio AI",
+          "url": "https://studio.agentkit.best",
+          "description": "面向 AI Agent 与人类设计师的开源协同设计工作区，集成云端编辑、3D 渲染、动态交互、MCP/WebMCP 协议与命令行工具。",
+          "icon": "https://github.com/bestagentkits.png?size=128",
+          "githubRepo": "bestagentkits/design-studio-ai",
+          "features": [
+            "人类与 AI Agent 协同工作区：支持人类设计师与各类 AI 智能体在同一画布中实时双向编辑与生成",
+            "3D 与动态交互能力：内置 WebGL 3D 渲染视口与动态动画编辑器，扩展界面设计的视觉表现力",
+            "原生 MCP 与 WebMCP 协议打通：通过标准 MCP 协议将设计工具暴露给外部智能体直接调用",
+            "CLI 命令行与 BYOK 支持：支持终端自动化构建与自定义大模型 API Key 接入，灵活嵌入 CI/CD 与本地流程"
+          ]
+        },
+        {
+          "id": "vibedesign",
+          "name": "VibeDesign",
+          "url": "https://github.com/dandandujie/vibedesign",
+          "description": "本地优先的对话驱动设计工作台（Claude Design 体验复刻），支持 Web 与 Electron 跨平台（Win/Mac），BYOK 自由接入模型。",
+          "icon": "https://github.com/dandandujie.png?size=128",
+          "githubRepo": "dandandujie/vibedesign",
+          "features": [
+            "Claude Design 本地复刻体验：以对话驱动的交互设计工作台，在自然语言交流中实时生成并微调界面设计",
+            "Web + Electron 双形态支持：提供浏览器网页版与 Windows/macOS 桌面应用双端，开箱即用",
+            "BYOK 模式与多模型接入：用户自带 API Key，自由配置国内外主流大模型作为设计生成引擎",
+            "实时沙箱预览与成果导出：设计产物支持即时高保真交互预览并可导出为标准代码及静态资源"
           ]
         }
       ]
