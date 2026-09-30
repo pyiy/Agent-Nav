@@ -1,5 +1,63 @@
 [
   {
+    "id": "update-2026-09-30-agents-and-vertical",
+    "date": "2026-09-30",
+    "timestamp": "2026-09-30T03:38:00.000Z",
+    "type": "major",
+    "title": "新增收录 6 款优质开源项目：涵盖 Plane (60k★)、LoopX、OpenMuse 及垂直领域法律与 AI 代码审查",
+    "summary": "Agent 核心分类全新引入 4 款高热度开源项目：包括 60k★ 现代敏捷项目管理协作平台 Plane、长周期任务控制面 LoopX、全能个人智能体 OpenMuse 与多 Agent 协同工作区 Intent；同时在垂直类 Agent 中新增专业法律 AI 操作系统 Prism Legal OS（聚焦法律合同与合规诉讼）与原生 AI 代码审查桌面应用 Reviu（聚焦智能体代码审核），全站项目扩展至 168 款并完成 Star 降序重排。",
+    "stats": {
+      "totalProjects": 168,
+      "categories": 8,
+      "starsRanked": true,
+      "synced": 168
+    },
+    "items": [
+      {
+        "name": "Plane",
+        "repo": "makeplane/plane",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "开源现代化项目管理与智能工作流平台（60.1k★），Jira 与 Linear 的开源替代品，支持任务看板、需求规划、周期循环与智能 Triage 分流"
+      },
+      {
+        "name": "LoopX",
+        "repo": "loopx-project/loopx",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "面向长周期任务与个人 Agent 团队的本地优先控制平面（6.1k★），具备持久状态内核，广泛适配 Codex、Claude Code 与 DSH 运行时"
+      },
+      {
+        "name": "OpenMuse",
+        "repo": "CopilotKit/openmuse",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体（3.2k★），内置浏览器自动化、交互式终端与本地文件读写环境，支持多端跨设备持续运行"
+      },
+      {
+        "name": "Intent",
+        "repo": "intent-hq/intent",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "面向大规模编码智能体协同的桌面应用与控制中枢（250+★），统一管理工作区、任务看板、Git 分支版本控制与终端 Agent 调度"
+      },
+      {
+        "name": "Prism Legal OS",
+        "repo": "FuturixAI-and-Quantum-Works/Prism-Legal-OS",
+        "category": "垂直类Agent",
+        "action": "收录上线（法律行业）",
+        "detail": "【法律行业专业定制】开源 Legal AI 操作系统（260★），专为法律合同智能起草审查、红线比对、法务合规检索与诉讼案件智能化管理打造"
+      },
+      {
+        "name": "Reviu",
+        "repo": "reviu-dev/reviu",
+        "category": "垂直类Agent",
+        "action": "收录上线（AI代码审查）",
+        "detail": "【核心：AI 代码审查 (Code Review)】专为智能体编程设计的原生桌面应用（Rust + GPUI），深度闭环逐行审查 Agent 生成的代码与 Git 变更"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-29-design-and-pi",
     "date": "2026-09-29",
     "timestamp": "2026-09-29T21:23:49.304Z",

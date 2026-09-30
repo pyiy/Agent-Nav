@@ -147,6 +147,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "plane",
+          "name": "Plane",
+          "url": "https://plane.so",
+          "description": "开源现代项目管理与团队智能协作平台，Jira 与 Linear 的开源替代品，支持任务看板、需求规划与智能分流。",
+          "icon": "https://github.com/makeplane.png?size=128",
+          "githubRepo": "makeplane/plane",
+          "features": [
+            "现代化项目与任务流管理：支持敏捷看板、周期循环（Cycles）、里程碑与产品规划路线图",
+            "文档与知识中心集成：内置沉浸式编辑器，将需求文档、会议记录与开发任务紧密关联",
+            "智能分流与自动化 Triage：支持问题自动归类、指派与状态流转，协同工程团队高效响应",
+            "云端协同与灵活自托管：提供安全的数据隔离与完整的 Docker 私有化自托管部署支持"
+          ]
+        },
+        {
           "id": "goose",
           "name": "Goose",
           "url": "https://goose-docs.ai/",
@@ -358,6 +372,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "loopx",
+          "name": "LoopX",
+          "url": "https://loopx-project.github.io/loopx/",
+          "description": "面向长周期任务与个人 Agent 团队的本地优先控制平面，具备持久状态内核，让智能体持续自主推进工作。",
+          "icon": "https://github.com/loopx-project.png?size=128",
+          "githubRepo": "loopx-project/loopx",
+          "features": [
+            "长周期任务持久编排：跨会话保存目标、决策与证据链，实现无损任务交接与可恢复续跑",
+            "本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对",
+            "广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime",
+            "团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）"
+          ]
+        },
+        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -476,6 +504,20 @@ export const mockData = {
             "一键安装 Claude Code、Codex、OpenCode 等工具",
             "集中切换模型与命令行 Agent",
             "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
+          ]
+        },
+        {
+          "id": "openmuse",
+          "name": "OpenMuse",
+          "url": "https://github.com/CopilotKit/OpenMuse",
+          "description": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。",
+          "icon": "https://github.com/CopilotKit.png?size=128",
+          "githubRepo": "CopilotKit/OpenMuse",
+          "features": [
+            "全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作",
+            "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
+            "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
+            "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
           ]
         },
         {
@@ -852,6 +894,20 @@ export const mockData = {
             "浏览和搜索本地 Agent 会话",
             "在一个桌面应用中驱动多种编码引擎",
             "支持 macOS 与 Windows"
+          ]
+        },
+        {
+          "id": "intent",
+          "name": "Intent",
+          "url": "https://intentapp.dev",
+          "description": "面向大规模编码智能体协同的桌面应用与控制中枢，统一管理工作区、任务、Git 与终端 Agent 协作。",
+          "icon": "https://github.com/intent-hq.png?size=128",
+          "githubRepo": "intent-hq/intent",
+          "features": [
+            "大规模编码智能体协同：统一管理多个工作区中的 Coding Agent，并发调度复杂软件开发工作流",
+            "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
+            "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
+            "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
           ]
         },
         {
@@ -1694,6 +1750,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "prism-legal-os",
+          "name": "Prism Legal OS",
+          "url": "https://prism.futurixai.com/",
+          "description": "面向法律行业的开源 Legal AI 操作系统，专为法律合同智能起草审查、法务合规检索与诉讼案件管理打造。",
+          "icon": "https://github.com/FuturixAI-and-Quantum-Works.png?size=128",
+          "githubRepo": "FuturixAI-and-Quantum-Works/Prism-Legal-OS",
+          "features": [
+            "【法律行业专业定制】专注法律行业痛点，提供合同起草、协议对比、法务合规与诉讼全流程智能协同",
+            "合同智能审查与红线对比：秒级提取合同关键条款、履约义务与合规风险，直观对比不同版本条款变动",
+            "内置 Luna 法律专属 AI 助手：深度针对法律工作流调优，支持法律文书检索、条款解读与法条引用",
+            "案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全"
+          ]
+        },
+        {
           "id": "creed",
           "name": "Creed",
           "url": "https://creed.md",
@@ -1717,6 +1787,20 @@ export const mockData = {
             "将资料问答、笔记与知识回顾集中管理",
             "通过 Wiki 组织可持续积累的个人知识",
             "以本地优先方式提供 Agent 辅助学习"
+          ]
+        },
+        {
+          "id": "reviu",
+          "name": "Reviu",
+          "url": "https://reviu.dev",
+          "description": "专为智能体编程打造的原生 AI 代码审查（Code Review）桌面应用，深度闭环审查 Agent 生成的每一行代码与 Git 变更。",
+          "icon": "https://github.com/reviu-dev.png?size=128",
+          "githubRepo": "reviu-dev/reviu",
+          "features": [
+            "【核心：AI 代码审查 (Code Review)】针对 Claude Code、Codex、Gemini CLI 等智能体生成的代码进行逐行审查、差异对比与行级反馈",
+            "无缝融入真实 Git 工作流：直接在桌面端完成分支切换、Diff 审阅、Stage 暂存、Rebase 与 Commit 提交",
+            "ACP 协议与多 Agent 联动：兼容 Agent Control Protocol，统一在一个原生应用中监控会话与分发审查建议",
+            "Rust + GPUI 极速原生桌面体验：轻量、秒级响应，为专业开发者打造低延迟的 Agent 代码审查工作台"
           ]
         },
         {
@@ -2240,54 +2324,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784791896095",
-          "name": "away's API",
-          "url": "https://api.hiing.net/",
-          "description": "个人专属 AI 与工具 API 中转路由服务",
-          "icon": "https://www.faviconextractor.com/favicon/api.hiing.net",
-          "features": [
-            "统一接入与多渠道大模型 API 负载均衡转发",
-            "提供低延迟代理、鉴权管理与安全请求过滤",
-            "支持 OpenAI、Claude、Gemini 等主流客户端协议适配"
-          ]
-        },
-        {
-          "id": "site-1784792072434",
-          "name": "Sublink Worker",
-          "url": "https://sublink1.away.nyc.mn/",
-          "description": "订阅转换与规则定制处理服务",
-          "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn",
-          "features": [
-            "基于 Cloudflare Workers 的边缘无服务器订阅转换",
-            "支持自定义节点分组、过滤规则与分流策略",
-            "兼容 Clash、Sing-box、Surge 等多种主流格式"
-          ]
-        },
-        {
-          "id": "site-1784791930795",
-          "name": "umami站点统计",
-          "url": "https://umami.hiing.net/",
-          "description": "自托管轻量级隐私友好的网站访问分析平台",
-          "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net",
-          "features": [
-            "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
-            "实时监控页面 PV/UV、来源引荐与地理分布",
-            "轻量级服务端架构，极低系统资源占用"
-          ]
-        },
-        {
-          "id": "site-1784792128776",
-          "name": "在线画图",
-          "url": "https://draw.away.nyc.mn/",
-          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
-          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
-          "features": [
-            "手绘风格架构图、思维导图与流程拓扑自由绘制",
-            "支持端到端加密在线实时多端协同",
-            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
-          ]
-        },
-        {
           "id": "site-1784791955305",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
@@ -2321,6 +2357,54 @@ export const mockData = {
             "多阶段自主搜索、信源交叉验证与综合研报输出",
             "支持复杂多主题深度发散探索与长文本综述",
             "全流程可视化追踪 Agent 思考链与检索证据"
+          ]
+        },
+        {
+          "id": "site-1784792128776",
+          "name": "在线画图",
+          "url": "https://draw.away.nyc.mn/",
+          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
+          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
+          "features": [
+            "手绘风格架构图、思维导图与流程拓扑自由绘制",
+            "支持端到端加密在线实时多端协同",
+            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
+          ]
+        },
+        {
+          "id": "site-1784791896095",
+          "name": "away's API",
+          "url": "https://api.hiing.net/",
+          "description": "个人专属 AI 与工具 API 中转路由服务",
+          "icon": "https://www.faviconextractor.com/favicon/api.hiing.net",
+          "features": [
+            "统一接入与多渠道大模型 API 负载均衡转发",
+            "提供低延迟代理、鉴权管理与安全请求过滤",
+            "支持 OpenAI、Claude、Gemini 等主流客户端协议适配"
+          ]
+        },
+        {
+          "id": "site-1784792072434",
+          "name": "Sublink Worker",
+          "url": "https://sublink1.away.nyc.mn/",
+          "description": "订阅转换与规则定制处理服务",
+          "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn",
+          "features": [
+            "基于 Cloudflare Workers 的边缘无服务器订阅转换",
+            "支持自定义节点分组、过滤规则与分流策略",
+            "兼容 Clash、Sing-box、Surge 等多种主流格式"
+          ]
+        },
+        {
+          "id": "site-1784791930795",
+          "name": "umami站点统计",
+          "url": "https://umami.hiing.net/",
+          "description": "自托管轻量级隐私友好的网站访问分析平台",
+          "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net",
+          "features": [
+            "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
+            "实时监控页面 PV/UV、来源引荐与地理分布",
+            "轻量级服务端架构，极低系统资源占用"
           ]
         }
       ]
