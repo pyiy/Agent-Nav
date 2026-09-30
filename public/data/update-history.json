@@ -1,8 +1,38 @@
 [
   {
+    "id": "update-2026-09-30-openghost-raven",
+    "date": "2026-09-30",
+    "timestamp": "2026-09-30T07:46:46.565Z",
+    "type": "feature",
+    "title": "Agent 与 DSH/Harness 扩容：收录 Raven (4.9k★) 与 OpenGhost 可视化桌面智能体",
+    "summary": "全站开源项目总量升至 189 款：Agent 分类新增 OpenGhost 桌面级智能体，原生支持将分析结果与执行方案直接绘制为交互式图表与流程图；DSH/Harness 分类新增 4.9k★ 自进化 Harness Raven，以记忆为核心支持主动行为、上下文精细治理与跨域技能网络演化。",
+    "stats": {
+      "totalProjects": 189,
+      "categories": 8,
+      "starsRanked": true,
+      "synced": 189
+    },
+    "items": [
+      {
+        "name": "Raven",
+        "repo": "EverMind-AI/Raven",
+        "category": "DSH/Harness",
+        "action": "收录上线",
+        "detail": "以记忆为核心、可自我改进的 Agent Harness（4.9k★），支持主动行为、上下文控制与技能演化，构建面向全域协作的自进化多智能体生态"
+      },
+      {
+        "name": "OpenGhost",
+        "repo": "ANDRETRIPOL/OpenGhost",
+        "category": "Agent",
+        "action": "收录上线（结果直画图表与流程图）",
+        "detail": "【突出把结果直接画成图表和流程图的特性】开源跨平台桌面 Agent（126★），原生支持将推理分析、数据流通与执行方案直接可视化渲染为动态图表与交互式流程图"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-30-superplane-workdsh",
     "date": "2026-09-30",
-    "timestamp": "2026-09-30T06:58:25.839Z",
+    "timestamp": "2026-09-30T06:58:00.000Z",
     "type": "feature",
     "title": "Agent 与 DSH/Harness 扩容：收录 Superplane (7.5k★) 与 WorkDSH 桌面工作空间",
     "summary": "全站开源项目总量升至 187 款：Agent 分类新增 7.5k★ 企业工程自动化控制中心 Superplane，统一管控 AI 智能体与一次性工程流水线；DSH/Harness 分类新增 WorkDSH 桌面级工作空间，基于 DeepSeek Harness 插件生态在本地管理项目资产、专家与技能。",

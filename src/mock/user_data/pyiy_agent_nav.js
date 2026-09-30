@@ -1092,6 +1092,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openghost",
+          "name": "OpenGhost",
+          "url": "https://github.com/ANDRETRIPOL/OpenGhost",
+          "description": "【突出把结果直接画成图表和流程图的特性】开源跨平台桌面 Agent，原生支持将推理分析、数据流通与执行方案直接可视化渲染为动态图表与交互式流程图。",
+          "icon": "https://github.com/ANDRETRIPOL.png?size=128",
+          "githubRepo": "ANDRETRIPOL/OpenGhost",
+          "features": [
+            "【核心特性：结果直画图表与流程图】可视化优先渲染引擎：自动将数字份额、价格走势、系统架构与执行计划实时绘制为精美图表和流程图",
+            "原生就地交互与图表编辑：生成的流程图与图表支持就地展开二次调整，自由拖拽节点排版并无缝导出",
+            "开源跨平台桌面应用：全自主从零编写 Agent 引擎与渲染层，支持 Windows、macOS 与 Linux 跨平台运行",
+            "本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器"
+          ]
+        },
+        {
           "id": "rovai-ai",
           "name": "Rovai AI",
           "url": "https://github.com/murray17/rovai-ai",
@@ -2336,6 +2350,20 @@ export const mockData = {
             "内置可编辑 PPTX 生成引擎：预置 16 套高质感模板与 192 种版式，将素材直接交付为真实 PowerPoint 文件",
             "多端漫游与手机接力：支持局域网扫码或临时 Cloudflare 隧道，用手机无缝接力桌面端 Harness 会话",
             "故障自愈与安全隔离模式：提供第三方插件异常屏蔽安全模式与 harness.log 诊断引导，已完成双端代码签名认证"
+          ]
+        },
+        {
+          "id": "raven",
+          "name": "Raven",
+          "url": "https://raven.evermind.ai",
+          "description": "以记忆为核心、可自我改进的 Agent Harness，支持主动行为、上下文控制与技能演化，构建面向全域协作的自进化多智能体生态。",
+          "icon": "https://github.com/EverMind-AI.png?size=128",
+          "githubRepo": "EverMind-AI/Raven",
+          "features": [
+            "以记忆为核心与自我演化（RSI）：面向递归自我改进设计，沉淀长效记忆与成功经验，驱动智能体持续自我升级",
+            "上下文精准控制与主动行为：具备主动环境感知、动态 DAG 任务编排与长短期上下文精细化治理能力",
+            "技能进化与工具自主扩容：支持在真实任务中探索、提炼并沉淀新技能，实现跨域技能网络自我进化",
+            "多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同"
           ]
         },
         {
