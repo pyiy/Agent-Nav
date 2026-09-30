@@ -364,7 +364,14 @@ const saveToGitHub = async () => {
     await saveCategoriesToGitHub(dataToSave)
     showDialog('success', '保存成功', '全站分类与 Agent 数据已通过 GitHub API 同步提交！')
   } catch (error) {
-    showDialog('error', '保存失败', error.message || 'GitHub 保存失败，请检查服务端配置与权限。')
+    if (error.message && (error.message.includes('认证失败') || error.message.includes('401') || error.message.includes('重新登录'))) {
+      clearAuthToken()
+      isAuthenticated.value = false
+      loginError.value = '认证凭证已过期或无效，请重新登录'
+      showDialog('error', '认证失效', '管理员身份验证已过期，请重新输入管理员密钥登录。')
+    } else {
+      showDialog('error', '保存失败', error.message || 'GitHub 保存失败，请检查服务端配置与权限。')
+    }
   } finally {
     saving.value = false
   }
@@ -382,10 +389,48 @@ onMounted(() => {
 
 <style scoped>
 .shadcn-admin-root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-border: #e2e8f0;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --surface-subtle: #f1f5f9;
+  --surface-hover: rgba(0, 0, 0, 0.04);
+  --border-subtle: #e2e8f0;
+  --input-bg: #ffffff;
+  --card-bg: #ffffff;
+  --tag-bg: rgba(37, 99, 235, 0.08);
+  --tag-text: #2563eb;
+  --stat-box-bg: #f8fafc;
+  --chip-bg: #f1f5f9;
+
   min-height: 100vh;
   background: var(--bg, #0b0f19);
   color: var(--text-main, #f8fafc);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.shadcn-admin-root.dark,
+:global(.dark) .shadcn-admin-root {
+  --bg: #0b0f19;
+  --surface: #111827;
+  --surface-border: #1f293d;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --primary: #38bdf8;
+  --primary-hover: #0284c7;
+  --surface-subtle: rgba(255, 255, 255, 0.03);
+  --surface-hover: rgba(255, 255, 255, 0.06);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --input-bg: rgba(255, 255, 255, 0.04);
+  --card-bg: #111827;
+  --tag-bg: rgba(56, 189, 248, 0.15);
+  --tag-text: #38bdf8;
+  --stat-box-bg: rgba(255, 255, 255, 0.02);
+  --chip-bg: rgba(255, 255, 255, 0.05);
 }
 
 /* 1. Login Wrapper */
@@ -395,7 +440,7 @@ onMounted(() => {
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background: radial-gradient(circle at 50% 20%, rgba(37, 99, 235, 0.15) 0%, transparent 60%), #0b0f19;
+  background: radial-gradient(circle at 50% 20%, rgba(37, 99, 235, 0.12) 0%, transparent 60%), var(--bg, #0b0f19);
 }
 
 .login-card {
@@ -405,7 +450,7 @@ onMounted(() => {
   border: 1px solid var(--surface-border, #1f293d);
   border-radius: 16px;
   padding: 36px 32px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 0 0 1px var(--surface-border, rgba(255, 255, 255, 0.05));
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -469,7 +514,7 @@ onMounted(() => {
 .hint-tag {
   font-size: 11px;
   color: var(--text-muted, #64748b);
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.05));
   padding: 1px 6px;
   border-radius: 4px;
 }
@@ -482,7 +527,7 @@ onMounted(() => {
 
 .form-input {
   width: 100%;
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--input-bg, #ffffff);
   border: 1px solid var(--surface-border, #334155);
   border-radius: 8px;
   padding: 10px 42px 10px 14px;
@@ -493,8 +538,8 @@ onMounted(() => {
 }
 
 .form-input:focus {
-  border-color: #38bdf8;
-  background: rgba(255, 255, 255, 0.07);
+  border-color: var(--primary, #38bdf8);
+  background: var(--input-bg, rgba(255, 255, 255, 0.07));
   box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
 }
 
@@ -507,6 +552,7 @@ onMounted(() => {
   font-size: 14px;
   padding: 4px;
   opacity: 0.7;
+  color: var(--text-muted, #94a3b8);
   transition: opacity 0.15s;
 }
 
@@ -686,7 +732,7 @@ onMounted(() => {
 }
 
 :deep(.category-filter), :deep(.form-select), :deep(.form-input), :deep(.title-input) {
-  background: var(--surface, #1e293b) !important;
+  background: var(--input-bg, #ffffff) !important;
   border: 1px solid var(--surface-border, #334155) !important;
   color: var(--text-main, #f8fafc) !important;
   border-radius: 8px !important;
@@ -737,7 +783,7 @@ onMounted(() => {
 }
 
 :deep(.stat-number) {
-  color: #38bdf8 !important;
+  color: var(--primary, #38bdf8) !important;
   font-size: 22px !important;
   font-weight: 700 !important;
 }
@@ -748,10 +794,10 @@ onMounted(() => {
 }
 
 :deep(.stat-info), :deep(.drag-tip) {
-  background: rgba(59, 130, 246, 0.08) !important;
-  border: 1px solid rgba(59, 130, 246, 0.25) !important;
+  background: var(--tag-bg, rgba(59, 130, 246, 0.08)) !important;
+  border: 1px solid var(--border-subtle, rgba(59, 130, 246, 0.25)) !important;
   border-radius: 8px !important;
-  color: #60a5fa !important;
+  color: var(--primary, #60a5fa) !important;
   padding: 12px 16px !important;
   font-size: 12.5px !important;
 }
@@ -763,11 +809,11 @@ onMounted(() => {
   border-radius: 12px !important;
   padding: 16px !important;
   transition: all 0.2s ease !important;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
 }
 
 :deep(.site-item:hover), :deep(.category-item:hover) {
-  border-color: rgba(56, 189, 248, 0.4) !important;
+  border-color: var(--primary, rgba(56, 189, 248, 0.4)) !important;
   transform: translateY(-1px) !important;
 }
 
@@ -783,15 +829,15 @@ onMounted(() => {
 }
 
 :deep(.site-category) {
-  background: rgba(59, 130, 246, 0.15) !important;
-  color: #60a5fa !important;
+  background: var(--tag-bg, rgba(59, 130, 246, 0.15)) !important;
+  color: var(--tag-text, #60a5fa) !important;
   border-radius: 4px !important;
   font-size: 11px !important;
   padding: 2px 8px !important;
 }
 
 :deep(.edit-btn) {
-  background: rgba(255, 255, 255, 0.06) !important;
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.06)) !important;
   border: 1px solid var(--surface-border, #334155) !important;
   color: var(--text-main, #f8fafc) !important;
   border-radius: 6px !important;
@@ -801,8 +847,8 @@ onMounted(() => {
 }
 
 :deep(.edit-btn:hover) {
-  background: rgba(255, 255, 255, 0.1) !important;
-  border-color: #38bdf8 !important;
+  background: var(--surface-hover, rgba(255, 255, 255, 0.1)) !important;
+  border-color: var(--primary, #38bdf8) !important;
 }
 
 :deep(.delete-btn) {

@@ -186,7 +186,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   display: flex;
   align-items: center;
   gap: 10px;
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.04));
   border: 1px solid var(--surface-border, #334155);
   border-radius: 8px;
   padding: 7px 12px;
@@ -198,7 +198,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 
 .cmd-trigger-btn:hover {
   border-color: var(--primary, #38bdf8);
-  background: rgba(255, 255, 255, 0.07);
+  background: var(--surface-hover, rgba(255, 255, 255, 0.07));
   color: var(--text-main, #f8fafc);
 }
 
@@ -208,8 +208,8 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .cmd-shortcut {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.08));
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.15));
   border-radius: 4px;
   padding: 1px 6px;
   font-size: 10px;
@@ -232,7 +232,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   color: var(--text-muted, #94a3b8);
   padding: 4px 10px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.03));
   border: 1px solid var(--surface-border, #1e293b);
 }
 
@@ -254,7 +254,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   display: flex;
   align-items: center;
   gap: 6px;
-  background: #2563eb;
+  background: var(--primary, #2563eb);
   color: #fff;
   border: none;
   border-radius: 7px;
@@ -266,7 +266,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .save-gh-btn:hover:not(:disabled) {
-  background: #1d4ed8;
+  background: var(--primary-hover, #1d4ed8);
   box-shadow: 0 0 12px rgba(37, 99, 235, 0.4);
 }
 
@@ -292,7 +292,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .icon-action-btn:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--surface-hover, rgba(255, 255, 255, 0.08));
   border-color: var(--primary, #38bdf8);
 }
 

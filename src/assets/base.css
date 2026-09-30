@@ -45,6 +45,24 @@
   --color-accent-fill: #1e66d1;
 
   --section-gap: 160px;
+
+  /* Workspace & Admin design tokens (Light Mode 浅色基准) */
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-border: #e2e8f0;
+  --text-main: #0f172a;
+  --text-muted: #64748b;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --surface-subtle: #f1f5f9;
+  --surface-hover: rgba(0, 0, 0, 0.04);
+  --border-subtle: #e2e8f0;
+  --input-bg: #ffffff;
+  --card-bg: #ffffff;
+  --tag-bg: rgba(37, 99, 235, 0.08);
+  --tag-text: #2563eb;
+  --stat-box-bg: #f8fafc;
+  --chip-bg: #f1f5f9;
 }
 
 /* 暗色模式 CSS Variables */
@@ -66,6 +84,24 @@
   --color-accent: #8cb9fe;
   --color-accent-strong: #b0cfff;
   --color-accent-fill: #2563c9;
+
+  /* Workspace & Admin design tokens (Dark Mode 深色基准) */
+  --bg: #0b0f19;
+  --surface: #111827;
+  --surface-border: #1f293d;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --primary: #38bdf8;
+  --primary-hover: #0284c7;
+  --surface-subtle: rgba(255, 255, 255, 0.03);
+  --surface-hover: rgba(255, 255, 255, 0.06);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --input-bg: rgba(255, 255, 255, 0.04);
+  --card-bg: #111827;
+  --tag-bg: rgba(56, 189, 248, 0.15);
+  --tag-text: #38bdf8;
+  --stat-box-bg: rgba(255, 255, 255, 0.02);
+  --chip-bg: rgba(255, 255, 255, 0.05);
 }
 
 *,

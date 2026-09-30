@@ -470,7 +470,7 @@ const handleImgErr = (e) => {
 }
 
 .form-input, .form-select, .form-textarea {
-  background: rgba(255, 255, 255, 0.04);
+  background: var(--input-bg, rgba(255, 255, 255, 0.04));
   border: 1px solid var(--surface-border, #334155);
   border-radius: 8px;
   padding: 9px 12px;
@@ -481,8 +481,8 @@ const handleImgErr = (e) => {
 }
 
 .form-input:focus, .form-select:focus, .form-textarea:focus {
-  border-color: #38bdf8;
-  background: rgba(255, 255, 255, 0.07);
+  border-color: var(--primary, #38bdf8);
+  background: var(--input-bg, rgba(255, 255, 255, 0.07));
   box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
 }
 

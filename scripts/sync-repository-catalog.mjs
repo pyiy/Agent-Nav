@@ -54,7 +54,7 @@ const sanitizeReadme = (value) => value
 
 const cleanFeatureText = (str) =>
   str.replace(/^【[^】]+】/, '')
-    .replace(/^[\d+.\s*✓\-]+/, '')
+    .replace(/^[\d+.\s*✓-]+/, '')
     .replace(/[。；;]+$/, '')
     .trim()
 

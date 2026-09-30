@@ -457,14 +457,14 @@ const handleImgErr = (e) => {
   gap: 12px;
   padding: 10px 12px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.02);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.02));
   border: 1px solid transparent;
   cursor: pointer;
   transition: all 0.15s;
 }
 
 .top-item:hover {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface-hover, rgba(255, 255, 255, 0.05));
   border-color: rgba(59, 130, 246, 0.3);
   transform: translateX(2px);
 }
@@ -478,7 +478,7 @@ const handleImgErr = (e) => {
   justify-content: center;
   font-size: 11px;
   font-weight: 700;
-  background: rgba(255, 255, 255, 0.07);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.07));
   color: var(--text-muted, #94a3b8);
   flex-shrink: 0;
 }

@@ -26,7 +26,7 @@ function getUserDataPath() {
   return CANONICAL_USER_DATA_PATH
 }
 
-// Call the server-side proxy (works on both CF Pages and Vercel)
+// Call the server-side proxy (works on both CF Pages, Vercel, and local dev)
 async function callProxy(action, params = {}) {
   const token = getAuthToken()
   const repoConfig = getRepoConfig()
@@ -40,7 +40,21 @@ async function callProxy(action, params = {}) {
     body: JSON.stringify({ action, ...repoConfig, ...params }),
   })
 
-  const result = await response.json()
+  let result
+  try {
+    result = await response.json()
+  } catch (err) {
+    if (response.status === 401) {
+      clearAuthToken()
+      throw new Error('认证失败，请重新登录')
+    }
+    throw new Error(`服务响应异常 (${response.status}): ${err.message || '无法解析响应数据'}`)
+  }
+
+  if (response.status === 401 || (result && !result.success && result.error && result.error.includes('认证失败'))) {
+    clearAuthToken()
+    throw new Error('认证失败，请重新登录')
+  }
 
   if (!result.success) {
     throw new Error(result.error || '请求失败')
@@ -126,10 +140,16 @@ export function useGitHubAPI() {
     )
   }
 
+  // Trigger GitHub Actions workflow
+  const triggerWorkflowDispatch = async (workflowId = 'sync-repository-catalog.yml', ref = 'master') => {
+    return await callProxy('dispatchWorkflow', { workflow_id: workflowId, ref })
+  }
+
   return {
     loadCategoriesFromGitHub,
     saveCategoriesToGitHub,
     verifyGitHubConnection,
+    triggerWorkflowDispatch,
     getFileContent,
     updateFileContent,
     uploadBinaryFile,

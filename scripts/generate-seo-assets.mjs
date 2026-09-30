@@ -1004,13 +1004,10 @@ const sampleAmpFiles = [
   resolve(distDirectory, 'amp', 'product', 'vertical-agents', 'graft', 'index.html'),
 ]
 
-let ampPassed = 0
 for (const file of sampleAmpFiles) {
   const content = await readFile(file, 'utf8')
   const valResult = validatorInstance.validateString(content)
-  if (valResult.status === 'PASS') {
-    ampPassed += 1
-  } else {
+  if (valResult.status !== 'PASS') {
     console.error(`❌ [Google AMP Error] ${file}:`)
     for (const err of valResult.errors) {
       console.error(`   [${err.severity}] Line ${err.line}, Col ${err.col}: ${err.message}`)

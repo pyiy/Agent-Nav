@@ -109,10 +109,12 @@
 
 <script setup>
 import { ref, onMounted } from 'vue'
+import { useGitHubAPI } from '@/apis/useGitHubAPI.js'
 
 const isTriggering = ref(false)
 const actionNotice = ref(null)
 const historyList = ref([])
+const { triggerWorkflowDispatch } = useGitHubAPI()
 
 const loadHistory = async () => {
   try {
@@ -133,19 +135,17 @@ const triggerSync = async () => {
   }
 
   try {
-    // 模拟或调用 GitHub proxy
-    setTimeout(() => {
-      actionNotice.value = {
-        type: 'success',
-        message: '✓ 同步工作流已触发！GitHub Actions 正在运行全量 189 仓库抓取并重排。稍后刷新即可获取最新 Star 数据。'
-      }
-      isTriggering.value = false
-    }, 1500)
+    await triggerWorkflowDispatch('sync-repository-catalog.yml', 'master')
+    actionNotice.value = {
+      type: 'success',
+      message: '✓ 同步工作流已成功触发！GitHub Actions 正在运行全量仓库数据同步与 Star 重排。'
+    }
   } catch (err) {
     actionNotice.value = {
       type: 'error',
-      message: '触发失败：' + (err.message || '网络异常')
+      message: '触发失败：' + (err.message || '请检查 GitHub Token 权限与配置')
     }
+  } finally {
     isTriggering.value = false
   }
 }
@@ -444,7 +444,7 @@ onMounted(() => {
   display: flex;
   align-items: center;
   gap: 6px;
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--chip-bg, rgba(255, 255, 255, 0.05));
   border: 1px solid var(--surface-border, #334155);
   padding: 3px 8px;
   border-radius: 6px;

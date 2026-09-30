@@ -141,6 +141,25 @@ const actions = {
     const repoInfo = await response.json()
     return { connected: true, repo: repoInfo.full_name, permissions: repoInfo.permissions }
   },
+
+  async dispatchWorkflow({ workflow_id = 'sync-repository-catalog.yml', ref = 'master' }, token, { owner, repo }) {
+    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/actions/workflows/${workflow_id}/dispatches`
+    const response = await githubFetch(url, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: 'application/vnd.github.v3+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ ref }),
+    })
+    if (!response.ok) {
+      const error = await response.json().catch(() => ({}))
+      throw new Error(error.message || `HTTP ${response.status}: 触发工作流失败`)
+    }
+    return { success: true }
+  },
 }
 
 export default async function handler(req, res) {

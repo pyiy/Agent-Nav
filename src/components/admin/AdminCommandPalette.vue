@@ -282,8 +282,8 @@ onBeforeUnmount(() => {
 }
 
 .cmd-esc-badge {
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.08));
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.15));
   padding: 2px 7px;
   border-radius: 5px;
   font-size: 11px;
@@ -321,8 +321,8 @@ onBeforeUnmount(() => {
 }
 
 .cmd-item.active, .cmd-item:hover {
-  background: rgba(59, 130, 246, 0.15);
-  color: #38bdf8;
+  background: var(--tag-bg, rgba(59, 130, 246, 0.15));
+  color: var(--tag-text, #38bdf8);
 }
 
 .cmd-item-icon {
@@ -338,8 +338,8 @@ onBeforeUnmount(() => {
   height: 24px;
   border-radius: 6px;
   object-fit: cover;
-  background: #0f172a;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--surface, #0f172a);
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
 }
 
 .cmd-item-info {
@@ -364,8 +364,8 @@ onBeforeUnmount(() => {
 
 .cmd-repo-tag {
   font-size: 11px;
-  color: var(--primary, #38bdf8);
-  background: rgba(59, 130, 246, 0.1);
+  color: var(--tag-text, #38bdf8);
+  background: var(--tag-bg, rgba(59, 130, 246, 0.1));
   padding: 1px 6px;
   border-radius: 4px;
 }
@@ -391,7 +391,7 @@ onBeforeUnmount(() => {
 .cmd-footer {
   border-top: 1px solid var(--surface-border, #334155);
   padding: 10px 16px;
-  background: rgba(0, 0, 0, 0.15);
+  background: var(--surface-subtle, rgba(0, 0, 0, 0.15));
 }
 
 .cmd-keys-tip {
@@ -402,8 +402,8 @@ onBeforeUnmount(() => {
 }
 
 .cmd-keys-tip kbd {
-  background: rgba(255, 255, 255, 0.1);
-  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.1));
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.15));
   border-radius: 4px;
   padding: 1px 5px;
   font-family: inherit;

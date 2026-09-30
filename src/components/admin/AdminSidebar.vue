@@ -163,7 +163,7 @@
 <script setup>
 import { ref } from 'vue'
 
-const props = defineProps({
+defineProps({
   currentTab: { type: String, default: 'dashboard' },
   totalSites: { type: Number, default: 0 },
   totalCategories: { type: Number, default: 0 }
@@ -270,7 +270,7 @@ const selectTab = (tab) => {
 }
 
 .collapse-btn:hover {
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--surface-hover, rgba(255, 255, 255, 0.06));
   color: var(--text-main, #f8fafc);
   border-color: var(--primary, #38bdf8);
 }
@@ -329,13 +329,13 @@ const selectTab = (tab) => {
 }
 
 .nav-item:hover {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface-hover, rgba(255, 255, 255, 0.05));
   color: var(--text-main, #f8fafc);
 }
 
 .nav-item.active {
-  background: rgba(59, 130, 246, 0.15);
-  color: #38bdf8;
+  background: var(--tag-bg, rgba(59, 130, 246, 0.15));
+  color: var(--tag-text, #38bdf8);
   font-weight: 600;
 }
 
@@ -346,7 +346,7 @@ const selectTab = (tab) => {
   top: 6px;
   bottom: 6px;
   width: 3px;
-  background: #38bdf8;
+  background: var(--primary, #38bdf8);
   border-radius: 0 4px 4px 0;
 }
 
@@ -369,13 +369,13 @@ const selectTab = (tab) => {
   font-weight: 600;
   padding: 1px 7px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.08));
   color: var(--text-muted, #94a3b8);
 }
 
 .nav-item.active .nav-count-badge {
-  background: rgba(59, 130, 246, 0.25);
-  color: #38bdf8;
+  background: var(--tag-bg, rgba(59, 130, 246, 0.25));
+  color: var(--tag-text, #38bdf8);
 }
 
 .nav-ext-icon {
