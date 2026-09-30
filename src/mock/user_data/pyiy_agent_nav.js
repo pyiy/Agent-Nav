@@ -7,6 +7,20 @@ export const mockData = {
       "order": 0,
       "sites": [
         {
+          "id": "openhands",
+          "name": "OpenHands",
+          "url": "https://openhands.dev",
+          "description": "顶尖开源 AI 软件开发智能体，能够自主理解需求、编写代码、修复缺陷并与真实开发环境和 GitHub 协同交互。",
+          "icon": "https://github.com/OpenHands.png?size=128",
+          "githubRepo": "OpenHands/OpenHands",
+          "features": [
+            "全自主端到端软件开发：在隔离沙箱环境中自主读写代码、运行终端命令与修复 Bug",
+            "深度集成 GitHub 工作流：支持自动化解决 Issue、审查代码并创建高质量 Pull Request",
+            "支持多模型与自托管：兼容各类商业前沿与本地大模型，提供完整 Docker 容器化运行保障",
+            "交互式 Web 与 Headless 双模式：支持工程师在网页界面协同指导或无头自动化批量运行"
+          ]
+        },
+        {
           "id": "deer-flow",
           "name": "DeerFlow",
           "url": "https://github.com/bytedance/deer-flow",
@@ -31,6 +45,20 @@ export const mockData = {
             "并行运行与管理一组编码 Agent",
             "支持自有订阅及多种 Agent CLI",
             "覆盖桌面、移动设备与 VPS"
+          ]
+        },
+        {
+          "id": "cherry-studio",
+          "name": "Cherry Studio",
+          "url": "https://cherryai.com",
+          "description": "多模型桌面 AI 生产力工作台，集成自主智能体、300+ 专属智能助手与统一的前沿大模型服务接入。",
+          "icon": "https://github.com/CherryHQ.png?size=128",
+          "githubRepo": "CherryHQ/cherry-studio",
+          "features": [
+            "全模型聚合接入：统一管理 OpenAI、Claude、DeepSeek、Gemini 及本地 Ollama 等多种模型服务",
+            "自主智能体与多助手生态：内置 300+ 开箱即用的专业智能体助手，覆盖开发、翻译、写作与数据分析",
+            "支持 Agent Skills 与 MCP 扩展：无缝接入 MCP 工具协议与自定义技能库，扩展本地工具调用能力",
+            "精美跨平台桌面体验：提供 macOS、Windows 与 Linux 原生级客户端，支持数据完全本地存储与端到端隐私保护"
           ]
         },
         {
@@ -96,6 +124,20 @@ export const mockData = {
             "以单进程提供 Web 控制台、CLI、IM 渠道与定时自动化",
             "支持多用户隔离、专家库、MBTI 人格与多 Agent 协同",
             "内置长期记忆、MCP/ACP 连接器、浏览器自动化与远程桌面能力"
+          ]
+        },
+        {
+          "id": "vibesdk",
+          "name": "VibeSDK",
+          "url": "https://build.cloudflare.dev",
+          "description": "Cloudflare 官方开源的自然语言编程（Vibe Coding）智能体全栈平台，一键将创意转化为边缘高可用 Web 应用。",
+          "icon": "https://github.com/cloudflare.png?size=128",
+          "githubRepo": "cloudflare/vibesdk",
+          "features": [
+            "纯自然语言生成完整应用：通过自然语言提示词自动生成、调试并实时预览全栈 Web 应用程序",
+            "Cloudflare 原生无服务器架构：基于 Workers 与 Durable Objects 构建，原生具备毫秒级冷启动与边缘高并发",
+            "完整的 Vibe Coding 开发者套件：支持开发者基于该平台构建自己的“文本到应用”（Text-to-App）专属平台",
+            "内置沙箱与一键全球发布：生成的代码直接在沙箱中热更新运行，并支持一键发布到全球边缘网络"
           ]
         }
       ]
@@ -184,6 +226,21 @@ export const mockData = {
             "通过看板分配任务并跟踪 Agent 进度与阻塞",
             "兼容多种 Agent CLI，支持团队、项目与技能管理",
             "支持自托管及 Web、桌面和移动端协作"
+          ]
+        },
+        {
+          "id": "cowagent",
+          "name": "CowAgent",
+          "url": "https://cowagent.ai",
+          "tag": "Bot",
+          "description": "开源全渠道个人 AI 助手与智能体 Harness（支持微信等 Bot 接入），具备任务规划、记忆演化与工具调用能力。",
+          "icon": "https://github.com/zhayujie.png?size=128",
+          "githubRepo": "zhayujie/CowAgent",
+          "features": [
+            "【Bot 机器人】全渠道 Bot 接入支持：无缝打通微信、钉钉、飞书、企业微信与 Telegram 等多种主流 IM 渠道",
+            "自主任务规划与执行：支持将复杂目标自主拆解为子任务并调用外部工具与 Skills 落地执行",
+            "记忆与知识自我进化：具备长期对话记忆机制与知识库检索，伴随使用持续迭代个性化能力",
+            "轻量易扩展与一键部署：提供极简的单行脚本安装体验，全面兼容开源大模型与商业 API"
           ]
         },
         {
@@ -317,6 +374,20 @@ export const mockData = {
             "以 9 个原子工具和精简 Agent Loop 驱动任务",
             "可操作浏览器、终端、文件系统、键鼠与屏幕",
             "通过 ADB 控制 Android 移动设备"
+          ]
+        },
+        {
+          "id": "bisheng",
+          "name": "毕昇 BISHENG",
+          "url": "http://www.bisheng.ai",
+          "description": "【主攻企业场景】面向企业级下一代 AI 应用的开源大模型开发运维平台（LLM DevOps），主攻企业级 RAG、复杂业务流程编排与企业 Agent。",
+          "icon": "https://github.com/dataelement.png?size=128",
+          "githubRepo": "dataelement/bisheng",
+          "features": [
+            "【主攻企业场景】专为企业复杂业务打造：提供企业级权限控制、组织管理、多租户隔离与审计可观测性",
+            "高可用 GenAI 流程与 Agent 编排：以低代码/可视化画布自由串联大模型、工具、条件分支与多智能体",
+            "企业级高质量知识库 RAG：深度结合高精度 OCR、多格式文档切分与混合检索，破解企业非结构化数据落地难题",
+            "模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署"
           ]
         },
         {
@@ -494,19 +565,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "echobird",
-          "name": "EchoBird",
-          "url": "https://Echobird.ai",
-          "description": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
-          "icon": "https://github.com/edison7009.png?size=128",
-          "githubRepo": "edison7009/EchoBird",
-          "features": [
-            "一键安装 Claude Code、Codex、OpenCode 等工具",
-            "集中切换模型与命令行 Agent",
-            "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -518,6 +576,19 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "echobird",
+          "name": "EchoBird",
+          "url": "https://Echobird.ai",
+          "description": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
+          "icon": "https://github.com/edison7009.png?size=128",
+          "githubRepo": "edison7009/EchoBird",
+          "features": [
+            "一键安装 Claude Code、Codex、OpenCode 等工具",
+            "集中切换模型与命令行 Agent",
+            "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
           ]
         },
         {
@@ -707,6 +778,20 @@ export const mockData = {
             "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
             "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
             "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
+          "id": "neovate-code",
+          "name": "Neovate Code",
+          "url": "https://neovateai.dev/",
+          "description": "专为软件研发打造的增强型编码智能体，支持交互式与无头 Headless 模式，自主生成代码、修复缺陷与编写单测。",
+          "icon": "https://github.com/neovateai.png?size=128",
+          "githubRepo": "neovateai/neovate-code",
+          "features": [
+            "端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现",
+            "自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证",
+            "交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务",
+            "智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码"
           ]
         },
         {
@@ -1047,6 +1132,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "douchat",
+          "name": "DouChat",
+          "url": "https://douchat.ai",
+          "tag": "Bot",
+          "description": "将主流大模型与自主智能体整合在统一工作空间的协作平台，支持 1v1 对话与多 Bot 机器人协同调度。",
+          "icon": "https://github.com/thinkany-ai.png?size=128",
+          "githubRepo": "thinkany-ai/douchat",
+          "features": [
+            "【Bot 机器人】支持快速创建与装配多个专注不同业务方向的独立 AI Bot 机器人",
+            "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
+            "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
+            "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
+          ]
+        },
+        {
           "id": "strado",
           "name": "Strado",
           "url": "https://strado.io",
@@ -1085,6 +1185,20 @@ export const mockData = {
             "30+ 内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展",
             "深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama",
             "全平台终端命令行与对话支持（macOS / Windows / Linux）"
+          ]
+        },
+        {
+          "id": "threadlane",
+          "name": "Threadlane",
+          "url": "https://github.com/wheregmis/threadlane",
+          "description": "基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、会话持久化、智能体执行与沙箱 WASI 扩展。",
+          "icon": "https://github.com/wheregmis.png?size=128",
+          "githubRepo": "wheregmis/threadlane",
+          "features": [
+            "原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境",
+            "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
+            "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
+            "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
           ]
         },
         {
@@ -1386,6 +1500,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "gpt-academic",
+          "name": "GPT 学术优化 (gpt_academic)",
+          "url": "https://github.com/binary-husky/gpt_academic",
+          "description": "【突出学术优化】专为科研与学术论文打造的实用化大模型交互智能体，深度优化学术论文润色、精读翻译、文献解析与代码自译解。",
+          "icon": "https://github.com/binary-husky.png?size=128",
+          "githubRepo": "binary-husky/gpt_academic",
+          "features": [
+            "【核心：学术全流程优化】专为学术科研深度定制：支持论文一键语法纠错、学术行文润色、段落翻译与全文研读",
+            "PDF 与 LaTeX 论文深度解析：一键翻译与精简总结 PDF/LaTeX 论文，保留公式与文献排版结构",
+            "代码工程项目自译解剖析：支持对 Python、C++ 等复杂开源项目进行全仓函数调用链分析与自动化架构总结",
+            "模块化函数插件与多模型并行：支持并行问询多种大模型对比学术论点，全面兼容云端商业与本地开源大模型"
+          ]
+        },
+        {
           "id": "bettafish",
           "name": "BettaFish",
           "url": "https://github.com/666ghj/BettaFish",
@@ -1396,6 +1524,20 @@ export const mockData = {
             "由多个专业 Agent 协作完成信息分析",
             "聚合多渠道数据并识别舆情趋势",
             "输出可用于研判与决策的结构化报告"
+          ]
+        },
+        {
+          "id": "deeptutor",
+          "name": "DeepTutor",
+          "url": "https://deeptutor.info",
+          "description": "【突出学习辅导导师】香港大学开源的终身个性化 AI 学习辅导导师智能体系统，通过多智能体协同提供启发式全天候个性化教学辅导。",
+          "icon": "https://github.com/HKUDS.png?size=128",
+          "githubRepo": "HKUDS/DeepTutor",
+          "features": [
+            "【核心：学习辅导导师】终身个性化私人导师：根据学生的知识储备与认知节奏，动态制定循序渐进的辅导路径",
+            "启发式交互教学与答疑：采用引导式提问（苏格拉底教学法）而非直接抛出答案，培养自主思考与解题能力",
+            "多智能体协同教学生态：调度学科专家、教学策略、知识检索与进度评估等多角色 Agent 共同参与辅导",
+            "深度检索与知识点掌握追踪：结合领域知识库 RAG 与长效记忆，精准绘制学习者知识图谱并查漏补缺"
           ]
         },
         {

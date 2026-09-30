@@ -1,16 +1,102 @@
 [
   {
+    "id": "update-2026-09-30-featured-and-vertical",
+    "date": "2026-09-30",
+    "timestamp": "2026-09-30T05:10:00.000Z",
+    "type": "major",
+    "title": "头部、通用与垂直分类重磅扩容：收录 OpenHands (89k★)、GPT学术优化 (71k★)、Cherry Studio (52k★) 等 10 款热门开源项目",
+    "summary": "全站迎来大规模收录升级：头部 Agent 新增 89k★ 软件开发智能体 OpenHands、52k★ 桌面工作台 Cherry Studio 与 Cloudflare 官方 VibeSDK；Agent 分类引入全渠道 Bot 助手 CowAgent (47k★)、企业级平台毕昇 (12k★)、Neovate Code、DouChat (Bot) 与 Threadlane；垂直类新增 71k★ GPT 学术优化与 40k★ 港大 DeepTutor 学习辅导导师，全站开源项目总量达到 178 款并完成 Star 降序重排。",
+    "stats": {
+      "totalProjects": 178,
+      "categories": 8,
+      "starsRanked": true,
+      "synced": 178
+    },
+    "items": [
+      {
+        "name": "OpenHands",
+        "repo": "OpenHands/OpenHands",
+        "category": "头部Agent",
+        "action": "收录上线",
+        "detail": "顶尖开源 AI 软件开发智能体（89.5k★），位居头部榜首，能够在隔离沙箱中全自主编写代码、修复缺陷、执行终端命令并与 GitHub 深度协同"
+      },
+      {
+        "name": "Cherry Studio",
+        "repo": "CherryHQ/cherry-studio",
+        "category": "头部Agent",
+        "action": "收录上线",
+        "detail": "桌面 AI 生产力工作台（52.2k★），集成自主智能体、300+ 专属智能助手与全模型聚合接入，支持 Agent Skills 与 MCP 协议扩展"
+      },
+      {
+        "name": "VibeSDK",
+        "repo": "cloudflare/vibesdk",
+        "category": "头部Agent",
+        "action": "收录上线",
+        "detail": "Cloudflare 官方开源的自然语言编程（Vibe Coding）平台（5.3k★），基于 Workers 与 Durable Objects 实现文本到全栈 Web 应用的一键生成与边缘发布"
+      },
+      {
+        "name": "CowAgent",
+        "repo": "zhayujie/CowAgent",
+        "category": "Agent",
+        "action": "收录上线 (Bot)",
+        "detail": "开源全渠道个人 AI 助手与智能体 Harness（47.1k★，打上专属「Bot」标识），支持微信、企微、飞书、钉钉等多渠道接入与记忆自我进化"
+      },
+      {
+        "name": "毕昇 BISHENG",
+        "repo": "dataelement/bisheng",
+        "category": "Agent",
+        "action": "收录上线（企业场景）",
+        "detail": "【主攻企业场景】开源企业级大模型应用开发与运维平台（12.0k★），主攻企业级复杂业务流程编排、高质量 RAG 与高可用企业 Agent 治理"
+      },
+      {
+        "name": "Neovate Code",
+        "repo": "neovateai/neovate-code",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "专为软件研发打造的增强型编码智能体（1.5k★），支持交互式与 Headless 无头模式，自主生成代码、修复缺陷与编写单测"
+      },
+      {
+        "name": "DouChat",
+        "repo": "thinkany-ai/douchat",
+        "category": "Agent",
+        "action": "收录上线 (Bot)",
+        "detail": "多模型与多智能体聚合的 Bot 协作工作台（打上专属「Bot」标识），支持 1v1 对话与多 Bot 机器人协同调度"
+      },
+      {
+        "name": "Threadlane",
+        "repo": "wheregmis/threadlane",
+        "category": "Agent",
+        "action": "收录上线",
+        "detail": "基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、持久化会话、ACP 外部智能体与沙箱化 WASI 扩展"
+      },
+      {
+        "name": "GPT 学术优化 (gpt_academic)",
+        "repo": "binary-husky/gpt_academic",
+        "category": "垂直类Agent",
+        "action": "收录上线（学术优化）",
+        "detail": "【突出学术优化】科研学术交互智能体（71.3k★），深度优化学术论文语法润色、精读翻译、PDF/LaTeX 格式保留解析与代码仓库自译解剖析"
+      },
+      {
+        "name": "DeepTutor",
+        "repo": "HKUDS/DeepTutor",
+        "category": "垂直类Agent",
+        "action": "收录上线（学习辅导导师）",
+        "detail": "【突出学习辅导导师】香港大学开源终身个性化 AI 导师系统（40.5k★），采用苏格拉底启发式教学与多智能体协同，提供全天候个性化交互辅导"
+      }
+    ]
+  },
+  {
     "id": "update-2026-09-30-agents-and-vertical",
     "date": "2026-09-30",
-    "timestamp": "2026-09-30T03:38:00.000Z",
+    "timestamp": "2026-09-30T05:09:06.073Z",
     "type": "major",
     "title": "新增收录 6 款优质开源项目：涵盖 Plane (60k★)、LoopX、OpenMuse 及垂直领域法律与 AI 代码审查",
     "summary": "Agent 核心分类全新引入 4 款高热度开源项目：包括 60k★ 现代敏捷项目管理协作平台 Plane、长周期任务控制面 LoopX、全能个人智能体 OpenMuse 与多 Agent 协同工作区 Intent；同时在垂直类 Agent 中新增专业法律 AI 操作系统 Prism Legal OS（聚焦法律合同与合规诉讼）与原生 AI 代码审查桌面应用 Reviu（聚焦智能体代码审核），全站项目扩展至 168 款并完成 Star 降序重排。",
     "stats": {
-      "totalProjects": 168,
+      "totalProjects": 178,
       "categories": 8,
       "starsRanked": true,
-      "synced": 168
+      "synced": 178
     },
     "items": [
       {
