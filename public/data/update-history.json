@@ -2,7 +2,7 @@
   {
     "id": "update-2026-09-30-openghost-raven",
     "date": "2026-09-30",
-    "timestamp": "2026-09-30T07:46:46.565Z",
+    "timestamp": "2026-09-30T21:25:26.994Z",
     "type": "feature",
     "title": "Agent 与 DSH/Harness 扩容：收录 Raven (4.9k★) 与 OpenGhost 可视化桌面智能体",
     "summary": "全站开源项目总量升至 189 款：Agent 分类新增 OpenGhost 桌面级智能体，原生支持将分析结果与执行方案直接绘制为交互式图表与流程图；DSH/Harness 分类新增 4.9k★ 自进化 Harness Raven，以记忆为核心支持主动行为、上下文精细治理与跨域技能网络演化。",

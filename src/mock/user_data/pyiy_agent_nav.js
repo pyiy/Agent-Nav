@@ -1146,20 +1146,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "cradle",
-          "name": "Cradle",
-          "url": "https://cradle.wibus.ren",
-          "description": "统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。",
-          "icon": "https://github.com/wibus-wee.png?size=128",
-          "githubRepo": "wibus-wee/cradle-app",
-          "features": [
-            "统一运行和管理多模型 Agent、会话、技能与工具",
-            "整合工作区、终端、编辑器、Git worktree 与差异审查",
-            "提供看板、Agent 委派、定时自动化及插件市场",
-            "数据保留在本机，不依赖云端遥测"
-          ]
-        },
-        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1172,6 +1158,20 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
+          ]
+        },
+        {
+          "id": "cradle",
+          "name": "Cradle",
+          "url": "https://cradle.wibus.ren",
+          "description": "统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。",
+          "icon": "https://github.com/wibus-wee.png?size=128",
+          "githubRepo": "wibus-wee/cradle-app",
+          "features": [
+            "统一运行和管理多模型 Agent、会话、技能与工具",
+            "整合工作区、终端、编辑器、Git worktree 与差异审查",
+            "提供看板、Agent 委派、定时自动化及插件市场",
+            "数据保留在本机，不依赖云端遥测"
           ]
         },
         {
@@ -2133,19 +2133,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "novelforge",
-          "name": "NovelForge",
-          "url": "https://github.com/RhythmicWave/NovelForge",
-          "description": "采用卡片、结构化生成和上下文引用的长篇创作工作台。",
-          "icon": "https://github.com/RhythmicWave.png?size=128",
-          "githubRepo": "RhythmicWave/NovelForge",
-          "features": [
-            "用卡片拆分和组织长篇创作要素",
-            "通过 JSON Schema 约束结构化生成",
-            "精确引用已有内容以维持上下文一致"
-          ]
-        },
-        {
           "id": "ai-novel-writer",
           "name": "AI Novel Writer",
           "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
@@ -2156,6 +2143,19 @@ export const mockData = {
             "逐步构建角色、世界观与故事大纲",
             "根据结构生成和续写章节内容",
             "通过审稿环节检查一致性与质量"
+          ]
+        },
+        {
+          "id": "novelforge",
+          "name": "NovelForge",
+          "url": "https://github.com/RhythmicWave/NovelForge",
+          "description": "采用卡片、结构化生成和上下文引用的长篇创作工作台。",
+          "icon": "https://github.com/RhythmicWave.png?size=128",
+          "githubRepo": "RhythmicWave/NovelForge",
+          "features": [
+            "用卡片拆分和组织长篇创作要素",
+            "通过 JSON Schema 约束结构化生成",
+            "精确引用已有内容以维持上下文一致"
           ]
         },
         {
@@ -2225,19 +2225,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "vlaina",
-          "name": "Vlaina",
-          "url": "http://vlaina.com",
-          "description": "强调现代编辑体验与知识整理的开源笔记应用。",
-          "icon": "https://github.com/vladelaina.png?size=128",
-          "githubRepo": "vladelaina/vlaina",
-          "features": [
-            "通过现代编辑器记录和组织笔记",
-            "集中管理个人知识与创作素材",
-            "提供面向日常写作的清晰工作区"
-          ]
-        },
-        {
           "id": "narralume",
           "name": "Narralume",
           "url": "https://github.com/abligail/narralume",
@@ -2248,6 +2235,19 @@ export const mockData = {
             "管理世界观、角色与长篇故事设定",
             "保留正文版本并支持 AI 协作修订",
             "整合审稿、润色与作品交付流程"
+          ]
+        },
+        {
+          "id": "vlaina",
+          "name": "Vlaina",
+          "url": "http://vlaina.com",
+          "description": "强调现代编辑体验与知识整理的开源笔记应用。",
+          "icon": "https://github.com/vladelaina.png?size=128",
+          "githubRepo": "vladelaina/vlaina",
+          "features": [
+            "通过现代编辑器记录和组织笔记",
+            "集中管理个人知识与创作素材",
+            "提供面向日常写作的清晰工作区"
           ]
         },
         {
@@ -2625,54 +2625,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784791955305",
-          "name": "服务器探针",
-          "url": "https://tz.step.qzz.io/",
-          "description": "多节点服务器运行状态与性能监控探针",
-          "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io",
-          "features": [
-            "实时呈现 CPU、内存、磁盘与带宽负载曲线",
-            "多节点全球网络连通性与延迟探测",
-            "直观的 Web 状态大屏与告警提示"
-          ]
-        },
-        {
-          "id": "site-1785728802288",
-          "name": "模拟黑洞",
-          "url": "https://blackhole.pull.eu.org/",
-          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
-          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
-          "features": [
-            "基于广义相对论测地线的光线追踪物理渲染",
-            "实时计算吸积盘多普勒效应与爱因斯坦环",
-            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
-          ]
-        },
-        {
-          "id": "site-1784792103605",
-          "name": "深度研究",
-          "url": "https://research.away.nyc.mn/",
-          "description": "AI 深度研究分析与自动化检索工作区",
-          "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn",
-          "features": [
-            "多阶段自主搜索、信源交叉验证与综合研报输出",
-            "支持复杂多主题深度发散探索与长文本综述",
-            "全流程可视化追踪 Agent 思考链与检索证据"
-          ]
-        },
-        {
-          "id": "site-1784792128776",
-          "name": "在线画图",
-          "url": "https://draw.away.nyc.mn/",
-          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
-          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
-          "features": [
-            "手绘风格架构图、思维导图与流程拓扑自由绘制",
-            "支持端到端加密在线实时多端协同",
-            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
-          ]
-        },
-        {
           "id": "site-1784791896095",
           "name": "away's API",
           "url": "https://api.hiing.net/",
@@ -2706,6 +2658,54 @@ export const mockData = {
             "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
             "实时监控页面 PV/UV、来源引荐与地理分布",
             "轻量级服务端架构，极低系统资源占用"
+          ]
+        },
+        {
+          "id": "site-1784792128776",
+          "name": "在线画图",
+          "url": "https://draw.away.nyc.mn/",
+          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
+          "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
+          "features": [
+            "手绘风格架构图、思维导图与流程拓扑自由绘制",
+            "支持端到端加密在线实时多端协同",
+            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
+          ]
+        },
+        {
+          "id": "site-1784791955305",
+          "name": "服务器探针",
+          "url": "https://tz.step.qzz.io/",
+          "description": "多节点服务器运行状态与性能监控探针",
+          "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io",
+          "features": [
+            "实时呈现 CPU、内存、磁盘与带宽负载曲线",
+            "多节点全球网络连通性与延迟探测",
+            "直观的 Web 状态大屏与告警提示"
+          ]
+        },
+        {
+          "id": "site-1785728802288",
+          "name": "模拟黑洞",
+          "url": "https://blackhole.pull.eu.org/",
+          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
+          "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
+          "features": [
+            "基于广义相对论测地线的光线追踪物理渲染",
+            "实时计算吸积盘多普勒效应与爱因斯坦环",
+            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
+          ]
+        },
+        {
+          "id": "site-1784792103605",
+          "name": "深度研究",
+          "url": "https://research.away.nyc.mn/",
+          "description": "AI 深度研究分析与自动化检索工作区",
+          "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn",
+          "features": [
+            "多阶段自主搜索、信源交叉验证与综合研报输出",
+            "支持复杂多主题深度发散探索与长文本综述",
+            "全流程可视化追踪 Agent 思考链与检索证据"
           ]
         }
       ]
