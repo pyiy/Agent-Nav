@@ -578,20 +578,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "letta-code",
-          "name": "Letta Code",
-          "url": "https://www.letta.com/agent",
-          "description": "由 MemGPT 原班团队打造的具身状态化编码 Agent，以革命性的持续长期记忆（Memory Blocks & MemFS）为核心，支持随交互自我进化与跨端长效记忆留存。",
-          "icon": "https://github.com/letta-ai.png?size=128",
-          "githubRepo": "letta-ai/letta-code",
-          "features": [
-            "【核心长期记忆架构】源自 MemGPT 与 sleep-time compute 论文研究，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词",
-            "【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性“做梦”整理经验并自主沉淀为技能",
-            "【跨端记忆漫游与多端协同】同一 Agent 的记忆与状态可在 CLI、桌面端（Win/Mac/Linux）、Web (chat.letta.com) 以及 Slack/Telegram/Discord 间实时无缝漫游",
-            "【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -603,6 +589,20 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "letta-code",
+          "name": "Letta Code",
+          "url": "https://www.letta.com/agent",
+          "description": "由 MemGPT 原班团队打造的具身状态化编码 Agent，以革命性的持续长期记忆（Memory Blocks & MemFS）为核心，支持随交互自我进化与跨端长效记忆留存。",
+          "icon": "https://github.com/letta-ai.png?size=128",
+          "githubRepo": "letta-ai/letta-code",
+          "features": [
+            "【核心长期记忆架构】源自 MemGPT 与 sleep-time compute 论文研究，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词",
+            "【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性“做梦”整理经验并自主沉淀为技能",
+            "【跨端记忆漫游与多端协同】同一 Agent 的记忆与状态可在 CLI、桌面端（Win/Mac/Linux）、Web (chat.letta.com) 以及 Slack/Telegram/Discord 间实时无缝漫游",
+            "【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载"
           ]
         },
         {
@@ -619,19 +619,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openocta",
-          "name": "OpenOcta",
-          "url": "http://www.openocta.com",
-          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
-          "icon": "https://github.com/openocta.png?size=128",
-          "githubRepo": "openocta/openocta",
-          "features": [
-            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
-            "集成 SSH、终端与文件传输能力",
-            "提供 Windows 与 macOS 桌面应用"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -643,6 +630,19 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "openocta",
+          "name": "OpenOcta",
+          "url": "http://www.openocta.com",
+          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
+          "icon": "https://github.com/openocta.png?size=128",
+          "githubRepo": "openocta/openocta",
+          "features": [
+            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
+            "集成 SSH、终端与文件传输能力",
+            "提供 Windows 与 macOS 桌面应用"
           ]
         },
         {
@@ -699,6 +699,19 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
@@ -792,19 +805,6 @@ export const mockData = {
             "独立 Git Worktree 并行开发：为每个并发 Agent 任务提供物理隔离的工作区，彻底杜绝文件冲突",
             "双向原生 MCP 支持：支持内部 Agent 挂载外部 MCP 工具，同时开放 MCP 接口供外部系统控制 Synara",
             "本地优先桌面架构：覆盖 Windows、macOS 与 Linux，在本地完整掌控所有执行会话、终端与浏览器预览"
-          ]
-        },
-        {
-          "id": "monocode",
-          "name": "MonoCode",
-          "url": "https://usemono.dev",
-          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-          "icon": "https://github.com/hardbeat920.png?size=128",
-          "githubRepo": "hardbeat920/monocode",
-          "features": [
-            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
-            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
-            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
@@ -1078,20 +1078,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "mobius",
-          "name": "Mobius",
-          "url": "https://mobius.nutshellai.cn/",
-          "description": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
-          "icon": "https://github.com/mobius-system.png?size=128",
-          "githubRepo": "mobius-system/mobius",
-          "features": [
-            "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
-            "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
-            "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
-            "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
-          ]
-        },
-        {
           "id": "openghost",
           "name": "OpenGhost",
           "url": "https://github.com/ANDRETRIPOL/OpenGhost",
@@ -1103,6 +1089,20 @@ export const mockData = {
             "原生就地交互与图表编辑：生成的流程图与图表支持就地展开二次调整，自由拖拽节点排版并无缝导出",
             "开源跨平台桌面应用：全自主从零编写 Agent 引擎与渲染层，支持 Windows、macOS 与 Linux 跨平台运行",
             "本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器"
+          ]
+        },
+        {
+          "id": "mobius",
+          "name": "Mobius",
+          "url": "https://mobius.nutshellai.cn/",
+          "description": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
+          "icon": "https://github.com/mobius-system.png?size=128",
+          "githubRepo": "mobius-system/mobius",
+          "features": [
+            "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
+            "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
+            "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
+            "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
           ]
         },
         {
@@ -1120,19 +1120,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "workwit-ai-agent",
-          "name": "WorkWit",
-          "url": "https://github.com/crane-in-clear-sky/WorkWit-AI-Agent",
-          "description": "可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。",
-          "icon": "https://github.com/crane-in-clear-sky.png?size=128",
-          "githubRepo": "crane-in-clear-sky/WorkWit-AI-Agent",
-          "features": [
-            "提供合同审查、简历筛选等开箱即用的办公场景",
-            "集成 Skills、工具、MCP 连接器、定时自动化和长期记忆",
-            "支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署"
-          ]
-        },
-        {
           "id": "snow-app",
           "name": "Snow App",
           "url": "https://github.com/MayDay-wpf/snow-app",
@@ -1143,6 +1130,19 @@ export const mockData = {
             "集成流式 AI 对话、终端、SSH 与 Git 工具",
             "内置支持自动化的浏览器面板",
             "支持 MCP、技能系统与并行 Sub-Agent"
+          ]
+        },
+        {
+          "id": "workwit-ai-agent",
+          "name": "WorkWit",
+          "url": "https://github.com/crane-in-clear-sky/WorkWit-AI-Agent",
+          "description": "可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。",
+          "icon": "https://github.com/crane-in-clear-sky.png?size=128",
+          "githubRepo": "crane-in-clear-sky/WorkWit-AI-Agent",
+          "features": [
+            "提供合同审查、简历筛选等开箱即用的办公场景",
+            "集成 Skills、工具、MCP 连接器、定时自动化和长期记忆",
+            "支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署"
           ]
         },
         {
