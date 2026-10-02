@@ -21,6 +21,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "orca",
+          "name": "Orca",
+          "url": "https://onOrca.dev",
+          "description": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
+          "icon": "https://github.com/stablyai.png?size=128",
+          "githubRepo": "stablyai/orca",
+          "features": [
+            "并行运行与管理一组编码 Agent",
+            "支持自有订阅及多种 Agent CLI",
+            "覆盖桌面、移动设备与 VPS"
+          ]
+        },
+        {
           "id": "deer-flow",
           "name": "DeerFlow",
           "url": "https://github.com/bytedance/deer-flow",
@@ -32,19 +45,6 @@ export const mockData = {
             "双层智能体编排：多子智能体（Subagents）并行协作与消息网关路由",
             "深度研究与代码工程：集学术/行业深度探索、代码编写与多模态创作于一体",
             "安全隔离运行沙箱与持久化长期记忆系统"
-          ]
-        },
-        {
-          "id": "orca",
-          "name": "Orca",
-          "url": "https://onOrca.dev",
-          "description": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
-          "icon": "https://github.com/stablyai.png?size=128",
-          "githubRepo": "stablyai/orca",
-          "features": [
-            "并行运行与管理一组编码 Agent",
-            "支持自有订阅及多种 Agent CLI",
-            "覆盖桌面、移动设备与 VPS"
           ]
         },
         {
@@ -673,6 +673,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
           "id": "memoh",
           "name": "Memoh",
           "url": "https://memoh.ai",
@@ -699,19 +712,6 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
-          ]
-        },
-        {
-          "id": "monocode",
-          "name": "MonoCode",
-          "url": "https://usemono.dev",
-          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-          "icon": "https://github.com/hardbeat920.png?size=128",
-          "githubRepo": "hardbeat920/monocode",
-          "features": [
-            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
-            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
-            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
@@ -1065,19 +1065,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "gold-band",
-          "name": "Gold Band",
-          "url": "https://github.com/diodeme/Gold-Band",
-          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
-          "icon": "https://github.com/diodeme.png?size=128",
-          "githubRepo": "diodeme/Gold-Band",
-          "features": [
-            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
-            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
-            "支持可恢复会话、附件产物、权限管理与运行时观测"
-          ]
-        },
-        {
           "id": "openghost",
           "name": "OpenGhost",
           "url": "https://github.com/ANDRETRIPOL/OpenGhost",
@@ -1089,6 +1076,19 @@ export const mockData = {
             "原生就地交互与图表编辑：生成的流程图与图表支持就地展开二次调整，自由拖拽节点排版并无缝导出",
             "开源跨平台桌面应用：全自主从零编写 Agent 引擎与渲染层，支持 Windows、macOS 与 Linux 跨平台运行",
             "本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器"
+          ]
+        },
+        {
+          "id": "gold-band",
+          "name": "Gold Band",
+          "url": "https://github.com/diodeme/Gold-Band",
+          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
+          "icon": "https://github.com/diodeme.png?size=128",
+          "githubRepo": "diodeme/Gold-Band",
+          "features": [
+            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
+            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
+            "支持可恢复会话、附件产物、权限管理与运行时观测"
           ]
         },
         {
@@ -1896,19 +1896,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "ship-studio",
-          "name": "Ship Studio",
-          "url": "https://www.ship.studio",
-          "description": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
-          "icon": "https://github.com/ship-studio.png?size=128",
-          "githubRepo": "ship-studio/ship-studio",
-          "features": [
-            "在同一窗口使用 Claude Code、Codex 或 OpenCode",
-            "提供实时预览、响应式断点与可视化元素编辑",
-            "集成 GitHub、分支、PR、快照及一键部署"
-          ]
-        },
-        {
           "id": "prism-legal-os",
           "name": "Prism Legal OS",
           "url": "https://prism.futurixai.com/",
@@ -1920,6 +1907,19 @@ export const mockData = {
             "合同智能审查与红线对比：秒级提取合同关键条款、履约义务与合规风险，直观对比不同版本条款变动",
             "内置 Luna 法律专属 AI 助手：深度针对法律工作流调优，支持法律文书检索、条款解读与法条引用",
             "案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全"
+          ]
+        },
+        {
+          "id": "ship-studio",
+          "name": "Ship Studio",
+          "url": "https://www.ship.studio",
+          "description": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
+          "icon": "https://github.com/ship-studio.png?size=128",
+          "githubRepo": "ship-studio/ship-studio",
+          "features": [
+            "在同一窗口使用 Claude Code、Codex 或 OpenCode",
+            "提供实时预览、响应式断点与可视化元素编辑",
+            "集成 GitHub、分支、PR、快照及一键部署"
           ]
         },
         {
@@ -2225,19 +2225,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "narralume",
-          "name": "Narralume",
-          "url": "https://github.com/abligail/narralume",
-          "description": "覆盖设定、正文版本、审稿与交付的长篇小说 AI 写作工作室。",
-          "icon": "https://github.com/abligail.png?size=128",
-          "githubRepo": "abligail/narralume",
-          "features": [
-            "管理世界观、角色与长篇故事设定",
-            "保留正文版本并支持 AI 协作修订",
-            "整合审稿、润色与作品交付流程"
-          ]
-        },
-        {
           "id": "vlaina",
           "name": "Vlaina",
           "url": "http://vlaina.com",
@@ -2248,6 +2235,19 @@ export const mockData = {
             "通过现代编辑器记录和组织笔记",
             "集中管理个人知识与创作素材",
             "提供面向日常写作的清晰工作区"
+          ]
+        },
+        {
+          "id": "narralume",
+          "name": "Narralume",
+          "url": "https://github.com/abligail/narralume",
+          "description": "覆盖设定、正文版本、审稿与交付的长篇小说 AI 写作工作室。",
+          "icon": "https://github.com/abligail.png?size=128",
+          "githubRepo": "abligail/narralume",
+          "features": [
+            "管理世界观、角色与长篇故事设定",
+            "保留正文版本并支持 AI 协作修订",
+            "整合审稿、润色与作品交付流程"
           ]
         },
         {
