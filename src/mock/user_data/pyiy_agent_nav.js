@@ -565,19 +565,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "codeg",
-          "name": "CodeG",
-          "url": "https://docs.codeg.app",
-          "description": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
-          "icon": "https://github.com/xintaofei.png?size=128",
-          "githubRepo": "xintaofei/codeg",
-          "features": [
-            "聚合 Claude Code、Codex、Pi 等会话",
-            "支持多 Agent 协作与 Git worktree",
-            "提供桌面端、自托管服务与 Docker 部署"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -589,6 +576,19 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "codeg",
+          "name": "CodeG",
+          "url": "https://docs.codeg.app",
+          "description": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
+          "icon": "https://github.com/xintaofei.png?size=128",
+          "githubRepo": "xintaofei/codeg",
+          "features": [
+            "聚合 Claude Code、Codex、Pi 等会话",
+            "支持多 Agent 协作与 Git worktree",
+            "提供桌面端、自托管服务与 Docker 部署"
           ]
         },
         {
@@ -606,19 +606,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "echobird",
-          "name": "EchoBird",
-          "url": "https://Echobird.ai",
-          "description": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
-          "icon": "https://github.com/edison7009.png?size=128",
-          "githubRepo": "edison7009/EchoBird",
-          "features": [
-            "一键安装 Claude Code、Codex、OpenCode 等工具",
-            "集中切换模型与命令行 Agent",
-            "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -630,6 +617,19 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "echobird",
+          "name": "EchoBird",
+          "url": "https://Echobird.ai",
+          "description": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
+          "icon": "https://github.com/edison7009.png?size=128",
+          "githubRepo": "edison7009/EchoBird",
+          "features": [
+            "一键安装 Claude Code、Codex、OpenCode 等工具",
+            "集中切换模型与命令行 Agent",
+            "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
           ]
         },
         {
@@ -646,19 +646,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
-          ]
-        },
-        {
           "id": "zeron",
           "name": "Zeron",
           "url": "https://zeron.sh",
@@ -670,6 +657,19 @@ export const mockData = {
             "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
             "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
             "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
+          ]
+        },
+        {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -1023,19 +1023,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "leagent",
-          "name": "LeAgent",
-          "url": "https://vixues.com.cn",
-          "description": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。",
-          "icon": "https://github.com/vixues.png?size=128",
-          "githubRepo": "vixues/LeAgent",
-          "features": [
-            "自主规划任务并在执行中自我纠正",
-            "提供可视化 Agent 工作流与生成式 UI",
-            "内置百余种可离线使用的工具"
-          ]
-        },
-        {
           "id": "lorca",
           "name": "Lorca",
           "url": "https://lorca.app",
@@ -1051,17 +1038,16 @@ export const mockData = {
           ]
         },
         {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
+          "id": "leagent",
+          "name": "LeAgent",
+          "url": "https://vixues.com.cn",
+          "description": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。",
+          "icon": "https://github.com/vixues.png?size=128",
+          "githubRepo": "vixues/LeAgent",
           "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
+            "自主规划任务并在执行中自我纠正",
+            "提供可视化 Agent 工作流与生成式 UI",
+            "内置百余种可离线使用的工具"
           ]
         },
         {
@@ -1076,6 +1062,20 @@ export const mockData = {
             "原生就地交互与图表编辑：生成的流程图与图表支持就地展开二次调整，自由拖拽节点排版并无缝导出",
             "开源跨平台桌面应用：全自主从零编写 Agent 引擎与渲染层，支持 Windows、macOS 与 Linux 跨平台运行",
             "本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器"
+          ]
+        },
+        {
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
+          "features": [
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -1133,19 +1133,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "workwit-ai-agent",
-          "name": "WorkWit",
-          "url": "https://github.com/crane-in-clear-sky/WorkWit-AI-Agent",
-          "description": "可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。",
-          "icon": "https://github.com/crane-in-clear-sky.png?size=128",
-          "githubRepo": "crane-in-clear-sky/WorkWit-AI-Agent",
-          "features": [
-            "提供合同审查、简历筛选等开箱即用的办公场景",
-            "集成 Skills、工具、MCP 连接器、定时自动化和长期记忆",
-            "支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署"
-          ]
-        },
-        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1158,6 +1145,19 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
+          ]
+        },
+        {
+          "id": "workwit-ai-agent",
+          "name": "WorkWit",
+          "url": "https://github.com/crane-in-clear-sky/WorkWit-AI-Agent",
+          "description": "可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。",
+          "icon": "https://github.com/crane-in-clear-sky.png?size=128",
+          "githubRepo": "crane-in-clear-sky/WorkWit-AI-Agent",
+          "features": [
+            "提供合同审查、简历筛选等开箱即用的办公场景",
+            "集成 Skills、工具、MCP 连接器、定时自动化和长期记忆",
+            "支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署"
           ]
         },
         {
@@ -1883,19 +1883,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "xiaoye-ai",
-          "name": "Xiaoye AI",
-          "url": "https://github.com/capybara-zy/xiaoye-ai",
-          "description": "面向图像与视频生成的一站式多模态 AI 内容创作平台。",
-          "icon": "https://github.com/capybara-zy.png?size=128",
-          "githubRepo": "capybara-zy/xiaoye-ai",
-          "features": [
-            "集中使用多种图像与视频生成模型",
-            "管理提示词、素材与创作结果",
-            "覆盖从灵感到多模态内容交付的流程"
-          ]
-        },
-        {
           "id": "prism-legal-os",
           "name": "Prism Legal OS",
           "url": "https://prism.futurixai.com/",
@@ -1907,6 +1894,19 @@ export const mockData = {
             "合同智能审查与红线对比：秒级提取合同关键条款、履约义务与合规风险，直观对比不同版本条款变动",
             "内置 Luna 法律专属 AI 助手：深度针对法律工作流调优，支持法律文书检索、条款解读与法条引用",
             "案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全"
+          ]
+        },
+        {
+          "id": "xiaoye-ai",
+          "name": "Xiaoye AI",
+          "url": "https://github.com/capybara-zy/xiaoye-ai",
+          "description": "面向图像与视频生成的一站式多模态 AI 内容创作平台。",
+          "icon": "https://github.com/capybara-zy.png?size=128",
+          "githubRepo": "capybara-zy/xiaoye-ai",
+          "features": [
+            "集中使用多种图像与视频生成模型",
+            "管理提示词、素材与创作结果",
+            "覆盖从灵感到多模态内容交付的流程"
           ]
         },
         {
