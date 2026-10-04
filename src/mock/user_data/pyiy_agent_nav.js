@@ -559,12 +559,11 @@ export const mockData = {
           "id": "omnibot",
           "name": "OmniBot (小万)",
           "url": "https://omnibot.omnimind.com.cn",
-          "tag": "Bot",
           "description": "开源移动端与手机端全能 AI 智能体（小万），支持手机端操作终端、执行自动化技能并深度融入 Android 系统完成广泛任务。",
           "icon": "https://github.com/omnimind-ai.png?size=128",
           "githubRepo": "omnimind-ai/OmniBot",
           "features": [
-            "【Bot 机器人】全能移动端 AI 代理：专为手机移动端打造的终端交互与系统自动化个人智能体",
+            "全能移动端 AI 代理：专为手机移动端打造的终端交互与系统自动化个人智能体",
             "终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务",
             "跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作",
             "端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验"
