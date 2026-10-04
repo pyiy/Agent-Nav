@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-10-03T19:49:52.500Z",
-  "repositoryCount": 189,
-  "successfulCount": 189,
+  "repositoryCount": 201,
+  "successfulCount": 201,
   "failedRepositories": [],
   "repositories": {
     "14790897/paper-ai": {
@@ -10644,6 +10644,109 @@
         "web": []
       },
       "sourcePushedAt": "2026-10-03T07:23:41Z",
+      "contentSource": "github-readme"
+    },
+    "sourcebot-dev/sourcebot": {
+      "repository": "sourcebot-dev/sourcebot",
+      "htmlUrl": "https://github.com/sourcebot-dev/sourcebot",
+      "homepage": "https://sourcebot.dev",
+      "pushedAt": "2026-10-01T21:48:13Z",
+      "fetchedAt": "2026-10-04T08:05:21.653Z",
+      "stars": 3978,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "code-intelligence",
+        "code-search",
+        "fair-source",
+        "sourcebot"
+      ],
+      "shortDescription": "开源自托管的代码智能与搜索平台，专为开发者与 AI Agent 理解、检索海量代码库打造，提供极速代码搜索与上下文导航能力。",
+      "detailedDescription": "Sourcebot 是一款开源自托管的代码智能与搜索平台，帮助人类工程师与 AI Agent 深入理解与检索海量代码库。在核心能力方面，系统能够高效支持自托管代码智能搜索：支持在私有基础设施上运行，秒级索引多仓库代码，并针对 Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent 进行了深度打磨。无论是应对复杂的全栈工程检索，还是作为 AI Agent 的底层代码知识库，都能发挥出色的增效价值。",
+      "features": [
+        "【Bot 机器人】专为 AI Agent 与人类工程师设计的代码智能与上下文检索机器人",
+        "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
+        "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
+        "多仓库极速正则检索与结构化代码浏览体验"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "web"
+        ]
+      },
+      "sourcePushedAt": "2026-10-01T21:48:13Z",
+      "contentSource": "github-readme"
+    },
+    "openvetta/open-vetta": {
+      "repository": "openvetta/open-vetta",
+      "htmlUrl": "https://github.com/openvetta/open-vetta",
+      "homepage": "https://www.openvetta.com",
+      "pushedAt": "2026-10-04T05:08:55Z",
+      "fetchedAt": "2026-10-04T08:05:21.655Z",
+      "stars": 286,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-tools",
+        "ai-agent",
+        "byok",
+        "coding-agent",
+        "cross-platform",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "harness",
+        "knowledge-base",
+        "llmwiki",
+        "local-first",
+        "mcp",
+        "plugin-system",
+        "privacy-first",
+        "skills",
+        "typescript",
+        "vetta",
+        "workflow-automation"
+      ],
+      "shortDescription": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
+      "detailedDescription": "OpenVetta 是一款开源、本地优先的编程与自主智能体（Coding & Autonomous Agent）工作台。在核心能力方面，系统具备本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境，支持自由接入模型（BYOK）：支持主流商业模型与本地大模型，消除单一供应商依赖，并深度集成 MCP 协议、Agent Skills 技能系统、插件与自动化工作流。为开发者打造开箱即用的跨平台桌面协同体验。",
+      "features": [
+        "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
+        "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
+        "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
+        "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "desktop-app",
+          "electron"
+        ],
+        "macos": [
+          "desktop-app",
+          "electron"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "web"
+        ]
+      },
+      "sourcePushedAt": "2026-10-04T05:08:55Z",
       "contentSource": "github-readme"
     }
   }

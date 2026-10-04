@@ -499,6 +499,35 @@ export const mockData = {
           ]
         },
         {
+          "id": "sourcebot",
+          "name": "Sourcebot",
+          "url": "https://sourcebot.dev",
+          "tag": "Bot",
+          "description": "开源自托管的代码智能与搜索平台，专为开发者与 AI Agent 理解、检索海量代码库打造，提供极速代码搜索与上下文导航能力。",
+          "icon": "https://github.com/sourcebot-dev.png?size=128",
+          "githubRepo": "sourcebot-dev/sourcebot",
+          "features": [
+            "【Bot 机器人】专为 AI Agent 与人类工程师设计的代码智能与上下文检索机器人",
+            "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
+            "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
+            "多仓库极速正则检索与结构化代码浏览体验"
+          ]
+        },
+        {
+          "id": "open-vetta",
+          "name": "OpenVetta",
+          "url": "https://www.openvetta.com",
+          "description": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
+          "icon": "https://github.com/openvetta.png?size=128",
+          "githubRepo": "openvetta/open-vetta",
+          "features": [
+            "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
+            "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
+            "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
+            "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+          ]
+        },
+        {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",
