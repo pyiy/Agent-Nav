@@ -100,7 +100,7 @@
           </p>
           <div class="product-title-row">
             <h1 id="product-detail-title">{{ product.name }}</h1>
-            <span v-if="product.tag" class="product-tag-badge">{{ product.tag }}</span>
+            <span v-if="product.tag" class="product-tag-badge" :class="'tag-' + product.tag.toLowerCase()">{{ product.tag }}</span>
           </div>
           <p class="product-detail-summary">{{ displayDescription }}</p>
 
@@ -600,6 +600,12 @@ watch(
   background: rgba(99, 102, 241, 0.12);
   color: #6366f1;
   border: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+.product-tag-badge.tag-bot {
+  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
+  color: var(--tag-bot-text, #059669);
+  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
 }
 
 .product-detail-summary {

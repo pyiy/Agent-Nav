@@ -487,6 +487,7 @@ export const mockData = {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
+          "tag": "Bot",
           "description": "CopilotKit 开源的 AI 虚拟同事平台，为每个 Agent 分配独立沙箱环境（浏览器、文件与工具），具备全流程操作治理与可追溯审计。",
           "icon": "https://github.com/CopilotKit.png?size=128",
           "githubRepo": "CopilotKit/OpenBot",

@@ -38,7 +38,7 @@
                 <template v-else>{{ seg.text }}</template>
               </template>
             </h3>
-            <span v-if="site.tag" class="site-tag-badge">{{ site.tag }}</span>
+            <span v-if="site.tag" class="site-tag-badge" :class="'tag-' + site.tag.toLowerCase()">{{ site.tag }}</span>
           </div>
           <span v-if="category" class="site-category-badge">{{ category.name }}</span>
         </div>
@@ -336,6 +336,12 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   color: #6366f1;
   border: 1px solid rgba(99, 102, 241, 0.25);
   flex-shrink: 0;
+}
+
+.site-tag-badge.tag-bot {
+  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
+  color: var(--tag-bot-text, #059669);
+  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
 }
 
 .site-category-badge {

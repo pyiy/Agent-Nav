@@ -61,7 +61,7 @@
                   <div class="item-content">
                     <div class="item-title-row">
                       <span class="item-title">{{ item.name }}</span>
-                      <span v-if="item.tag" class="item-tag-badge">{{ item.tag }}</span>
+                      <span v-if="item.tag" class="item-tag-badge" :class="'tag-' + item.tag.toLowerCase()">{{ item.tag }}</span>
                       <span v-if="item.badge" class="item-badge" :class="`badge-${item.type}`">
                         {{ item.badge }}
                       </span>
@@ -572,6 +572,12 @@ defineExpose({
   font-weight: 600;
   line-height: 1.2;
   border: 1px solid rgba(99, 102, 241, 0.25);
+}
+
+.item-tag-badge.tag-bot {
+  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
+  color: var(--tag-bot-text, #059669);
+  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
 }
 
 .item-badge {

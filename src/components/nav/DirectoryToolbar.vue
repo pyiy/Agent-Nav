@@ -99,7 +99,10 @@
             :key="capability"
             type="button"
             class="cap-pill"
-            :class="{ 'is-active': activeCapability === capability }"
+            :class="{
+              'is-active': activeCapability === capability,
+              'cap-pill-bot': capability === 'Bot'
+            }"
             @click="$emit('update:activeCapability', capability)"
           >
             {{ capability }}
@@ -460,6 +463,12 @@ defineEmits([
   color: var(--color-accent);
   border-color: rgba(30, 102, 209, 0.3);
   font-weight: 600;
+}
+
+.cap-pill.cap-pill-bot.is-active {
+  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.15));
+  color: var(--tag-bot-text, #059669);
+  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.35));
 }
 
 /* 下拉与排序行 */

@@ -61,6 +61,9 @@
   --card-bg: #ffffff;
   --tag-bg: rgba(37, 99, 235, 0.08);
   --tag-text: #2563eb;
+  --tag-bot-bg: rgba(16, 185, 129, 0.12);
+  --tag-bot-text: #059669;
+  --tag-bot-border: rgba(16, 185, 129, 0.28);
   --stat-box-bg: #f8fafc;
   --chip-bg: #f1f5f9;
 }
@@ -100,6 +103,9 @@
   --card-bg: #111827;
   --tag-bg: rgba(56, 189, 248, 0.15);
   --tag-text: #38bdf8;
+  --tag-bot-bg: rgba(16, 185, 129, 0.18);
+  --tag-bot-text: #34d399;
+  --tag-bot-border: rgba(52, 211, 153, 0.32);
   --stat-box-bg: rgba(255, 255, 255, 0.02);
   --chip-bg: rgba(255, 255, 255, 0.05);
 }
@@ -212,6 +218,18 @@ body {
   background: rgba(140, 185, 254, 0.12);
   border-color: rgba(140, 185, 254, 0.3);
   color: var(--color-accent);
+}
+
+.tag-pill.bot {
+  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
+  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
+  color: var(--tag-bot-text, #059669);
+}
+
+.dark .tag-pill.bot {
+  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.18));
+  border-color: var(--tag-bot-border, rgba(52, 211, 153, 0.32));
+  color: var(--tag-bot-text, #34d399);
 }
 
 /* 数据与技术参数审计表 */

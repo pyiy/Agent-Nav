@@ -198,6 +198,7 @@ const capabilityFilters = [
   '写作/笔记',
   '数据/研究',
   '工作流自动化',
+  'Bot',
 ]
 
 const searchAliases = {
@@ -242,6 +243,7 @@ const getSiteCapabilities = (site) => {
   const catalogInfo = getSiteCatalogInfo(site) || {}
   const searchableText = [
     site.name,
+    site.tag,
     getSiteDescription(site),
     ...(site.features || []),
     ...(catalogInfo.features || []),
@@ -258,9 +260,14 @@ const getSiteCapabilities = (site) => {
     '写作/笔记': /writing|writer|novel|note|notebook|写作|小说|笔记/i,
     '数据/研究': /data analys|analytics|research|数据|分析|研究/i,
     '工作流自动化': /workflow|visual flow|automation|pipeline|工作流|自动化/i,
+    'Bot': /\bbot\b|机器人|虚拟同事|virtual coworker/i,
   }
 
-  return capabilityFilters.filter((capability) => patterns[capability]?.test(searchableText))
+  const matched = capabilityFilters.filter((capability) => patterns[capability]?.test(searchableText))
+  if (site.tag && site.tag.toLowerCase() === 'bot' && !matched.includes('Bot')) {
+    matched.push('Bot')
+  }
+  return matched
 }
 
 const getUpdateInfo = (site) => {
