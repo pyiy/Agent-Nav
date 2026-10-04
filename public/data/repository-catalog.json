@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-10-03T19:49:52.500Z",
-  "repositoryCount": 201,
-  "successfulCount": 201,
+  "repositoryCount": 202,
+  "successfulCount": 202,
   "failedRepositories": [],
   "repositories": {
     "14790897/paper-ai": {
@@ -10747,6 +10747,58 @@
         ]
       },
       "sourcePushedAt": "2026-10-04T05:08:55Z",
+      "contentSource": "github-readme"
+    },
+    "gloom-sh/gloomberb": {
+      "repository": "gloom-sh/gloomberb",
+      "htmlUrl": "https://github.com/gloom-sh/gloomberb",
+      "homepage": "https://gloom.sh",
+      "pushedAt": "2026-10-04T08:43:06Z",
+      "fetchedAt": "2026-10-04T08:48:14.626Z",
+      "stars": 2349,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "bloomberg-terminal",
+        "finance",
+        "market-data",
+        "open-source-finance",
+        "portfolio-tracker",
+        "stocks",
+        "terminal",
+        "tui"
+      ],
+      "shortDescription": "开源终端金融分析工作台（Bloomberg 终端开源替代品），在命令行中提供实时市场数据、股票图表、投资组合追踪与智能分析。",
+      "detailedDescription": "Gloomberb（gloom.sh）是一款面向投资人与量化研究者的开源终端金融分析工作台（Bloomberg 终端开源替代品）。系统完全运行在命令行 TUI 界面中，支持毫秒级实时股票、外汇与加密资产行情流，提供专业级 ASCII/Unicode 技术指标走势图表与多资产投资组合盈亏跟踪。基于 TypeScript 与高性能终端引擎构建，带来本地优先、极速无干扰的金融投研体验。",
+      "features": [
+        "终端原生金融终端（Bloomberg 替代方案）：在命令行 TUI 界面提供完整的专业级金融数据看板",
+        "实时行情与技术图表：支持股票、外汇、加密货币等多市场数据流与交互式 ASCII/Unicode 图表",
+        "投资组合跟踪与智能管理：多资产持仓损益实时计算，支持交易记录导入与仓位风险分析",
+        "极速轻量与本地优先：基于 TypeScript 与终端界面引擎构建，毫秒级响应无臃肿开销"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "terminal",
+          "tui"
+        ],
+        "macos": [
+          "terminal",
+          "tui"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "web"
+        ]
+      },
+      "sourcePushedAt": "2026-10-04T08:43:06Z",
       "contentSource": "github-readme"
     }
   }

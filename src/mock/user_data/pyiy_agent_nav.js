@@ -1571,6 +1571,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "gloomberb",
+          "name": "Gloomberb",
+          "url": "https://gloom.sh",
+          "description": "开源终端金融分析工作台（Bloomberg 终端开源替代品），在命令行中提供实时市场数据、股票图表、投资组合追踪与智能分析。",
+          "icon": "https://github.com/gloom-sh.png?size=128",
+          "githubRepo": "gloom-sh/gloomberb",
+          "features": [
+            "终端原生金融终端（Bloomberg 替代方案）：在命令行 TUI 界面提供完整的专业级金融数据看板",
+            "实时行情与技术图表：支持股票、外汇、加密货币等多市场数据流与交互式 ASCII/Unicode 图表",
+            "投资组合跟踪与智能管理：多资产持仓损益实时计算，支持交易记录导入与仓位风险分析",
+            "极速轻量与本地优先：基于 TypeScript 与终端界面引擎构建，毫秒级响应无臃肿开销"
+          ]
+        },
+        {
           "id": "gpt-academic",
           "name": "GPT 学术优化 (gpt_academic)",
           "url": "https://github.com/binary-husky/gpt_academic",
