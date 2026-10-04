@@ -626,6 +626,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmausbot",
+          "name": "OpenMausBot",
+          "url": "https://www.openmausbot.com/",
+          "tag": "Bot",
+          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+          "icon": "https://github.com/milind-soni.png?size=128",
+          "githubRepo": "milind-soni/OpenMausBot",
+          "features": [
+            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",

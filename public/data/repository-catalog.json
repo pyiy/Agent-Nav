@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-10-03T19:49:52.500Z",
-  "repositoryCount": 209,
-  "successfulCount": 209,
+  "repositoryCount": 210,
+  "successfulCount": 210,
   "failedRepositories": [],
   "repositories": {
     "14790897/paper-ai": {
@@ -11138,6 +11138,61 @@
         "web": []
       },
       "sourcePushedAt": "2026-09-04T21:23:47Z",
+      "contentSource": "github-readme"
+    },
+    "milind-soni/OpenMausBot": {
+      "repository": "milind-soni/OpenMausBot",
+      "htmlUrl": "https://github.com/milind-soni/OpenMausBot",
+      "homepage": "https://www.openmausbot.com/",
+      "pushedAt": "2026-10-04T09:30:03Z",
+      "fetchedAt": "2026-10-04T13:49:48.080Z",
+      "stars": 4022,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "docker",
+        "electron",
+        "expo",
+        "grok",
+        "grok-bot",
+        "grok-bot-alternative",
+        "self-hosted",
+        "typescript"
+      ],
+      "shortDescription": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+      "detailedDescription": "OpenMausBot（openmausbot.com）是一款备受瞩目的开源 Grok Bot 替代方案与自主 AI Agent 协作平台。应用以现代化多 Bot 聊天界面为载体，侧边栏中的每个 Bot 均为独立的真实 Agent（底层驱动 Claude Code 或 Codex），配备独立的个性设定、专属模型连接与隔离的虚拟机（VM）运行环境。支持在云端或本地沙箱中自主使用浏览器、终端与互联应用，帮助用户通过联系人对话与授权审批掌控强大的自动化 Agent 团队。",
+      "features": [
+        "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+        "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+        "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+        "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "electron"
+        ],
+        "macos": [
+          "electron"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "web"
+        ]
+      },
+      "sourcePushedAt": "2026-10-04T09:30:03Z",
       "contentSource": "github-readme"
     }
   }
