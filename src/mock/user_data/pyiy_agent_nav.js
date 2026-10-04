@@ -528,6 +528,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "diri",
+          "name": "Diri",
+          "url": "https://diri.sh",
+          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
+          "icon": "https://github.com/cristicretu.png?size=128",
+          "githubRepo": "cristicretu/diri",
+          "features": [
+            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
+            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
+            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
+            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
+          ]
+        },
+        {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",

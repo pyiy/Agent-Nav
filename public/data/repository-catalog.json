@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-10-03T19:49:52.500Z",
-  "repositoryCount": 202,
-  "successfulCount": 202,
+  "repositoryCount": 203,
+  "successfulCount": 203,
   "failedRepositories": [],
   "repositories": {
     "14790897/paper-ai": {
@@ -10799,6 +10799,52 @@
         ]
       },
       "sourcePushedAt": "2026-10-04T08:43:06Z",
+      "contentSource": "github-readme"
+    },
+    "cristicretu/diri": {
+      "repository": "cristicretu/diri",
+      "htmlUrl": "https://github.com/cristicretu/diri",
+      "homepage": "https://diri.sh",
+      "pushedAt": "2026-10-03T08:41:14Z",
+      "fetchedAt": "2026-10-04T09:10:16.838Z",
+      "stars": 419,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "gpui",
+        "rust"
+      ],
+      "shortDescription": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
+      "detailedDescription": "Diri（diri.sh）是一款基于 Rust 与 Zed 同款 GPUI 渲染引擎打造的高性能多编程智能体（Coding Agent）并行协作桌面平台。系统支持在沙箱隔离环境中并发运行多达 50 个 Agent，支持智能体自主派生（Spawn）子任务 Agent 分工攻克复杂任务，并提供统一的一站式代码审阅与差异变更控制台。完美兼容 Claude Code、Codex 等前沿编码智能体，极大释放高并发 AI 软件工程生产力。",
+      "features": [
+        "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
+        "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
+        "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
+        "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
+      ],
+      "platforms": [
+        "macos",
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "gpui",
+          "rust"
+        ],
+        "macos": [
+          "gpui",
+          "rust"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-10-03T08:41:14Z",
       "contentSource": "github-readme"
     }
   }
