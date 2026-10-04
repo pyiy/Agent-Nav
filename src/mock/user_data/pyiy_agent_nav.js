@@ -612,6 +612,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "opendroid",
+          "name": "OpenDroid",
+          "url": "https://yashab-cyber.github.io/opendroid/",
+          "description": "开源 Android 端自主 AI 智能体，基于端侧与云端多模态大模型及无障碍屏幕自动化，具备任务自规划、环境感知与跨应用自主执行能力。",
+          "icon": "https://github.com/yashab-cyber.png?size=128",
+          "githubRepo": "yashab-cyber/opendroid",
+          "features": [
+            "自主目标与多步规划：将复杂自然语言指令自动拆解为有序步骤与依赖流，动态感知执行结果与自适应重试",
+            "无障碍驱动的屏幕自动化：结合 Android 无障碍服务与视觉多模态，自主识别屏幕控件并完成点击、输入与流转",
+            "端侧与云端模型无缝适配：支持本地轻量端侧模型（ONNX/端侧 LLM）以及云端大模型，数据可选择本地驻留",
+            "习惯与自动化日常挖掘：自动识别用户的日常高频应用操作链路，支持一键转化为自动化 Routine 快捷指令"
+          ]
+        },
+        {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",
