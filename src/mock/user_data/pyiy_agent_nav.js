@@ -443,6 +443,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "munder-difflin",
+          "name": "Munder Difflin",
+          "url": "https://munderdiffl.in",
+          "description": "开源多智能体办公室编排工作台，支持在本地笔记本、隔离沙箱或任意环境中并发运行类 Claude Code / Codex 的 Coding Agent 团队，直接复用已有模型订阅。",
+          "icon": "https://github.com/HarnessMD.png?size=128",
+          "githubRepo": "HarnessMD/munder-difflin",
+          "features": [
+            "多 Agent 虚拟办公室编排：并发运行数十个类 Claude Code / Codex 的 Coding Agent 团队",
+            "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
+            "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
+            "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
+          ]
+        },
+        {
           "id": "superplane",
           "name": "Superplane",
           "url": "https://superplane.com",
@@ -499,148 +513,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "sourcebot",
-          "name": "Sourcebot",
-          "url": "https://sourcebot.dev",
-          "tag": "Bot",
-          "description": "开源自托管的代码智能与搜索平台，专为开发者与 AI Agent 理解、检索海量代码库打造，提供极速代码搜索与上下文导航能力。",
-          "icon": "https://github.com/sourcebot-dev.png?size=128",
-          "githubRepo": "sourcebot-dev/sourcebot",
-          "features": [
-            "【Bot 机器人】专为 AI Agent 与人类工程师设计的代码智能与上下文检索机器人",
-            "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
-            "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
-            "多仓库极速正则检索与结构化代码浏览体验"
-          ]
-        },
-        {
-          "id": "open-vetta",
-          "name": "OpenVetta",
-          "url": "https://www.openvetta.com",
-          "description": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
-          "icon": "https://github.com/openvetta.png?size=128",
-          "githubRepo": "openvetta/open-vetta",
-          "features": [
-            "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
-            "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
-            "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
-            "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
-          ]
-        },
-        {
-          "id": "diri",
-          "name": "Diri",
-          "url": "https://diri.sh",
-          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
-          "icon": "https://github.com/cristicretu.png?size=128",
-          "githubRepo": "cristicretu/diri",
-          "features": [
-            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
-            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
-            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
-            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
-          ]
-        },
-        {
-          "id": "munder-difflin",
-          "name": "Munder Difflin",
-          "url": "https://munderdiffl.in",
-          "description": "开源多智能体办公室编排工作台，支持在本地笔记本、隔离沙箱或任意环境中并发运行类 Claude Code / Codex 的 Coding Agent 团队，直接复用已有模型订阅。",
-          "icon": "https://github.com/HarnessMD.png?size=128",
-          "githubRepo": "HarnessMD/munder-difflin",
-          "features": [
-            "多 Agent 虚拟办公室编排：并发运行数十个类 Claude Code / Codex 的 Coding Agent 团队",
-            "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
-            "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
-            "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
-          ]
-        },
-        {
-          "id": "omnibot",
-          "name": "OmniBot (小万)",
-          "url": "https://omnibot.omnimind.com.cn",
-          "description": "开源移动端与手机端全能 AI 智能体（小万），支持手机端操作终端、执行自动化技能并深度融入 Android 系统完成广泛任务。",
-          "icon": "https://github.com/omnimind-ai.png?size=128",
-          "githubRepo": "omnimind-ai/OmniBot",
-          "features": [
-            "全能移动端 AI 代理：专为手机移动端打造的终端交互与系统自动化个人智能体",
-            "终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务",
-            "跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作",
-            "端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验"
-          ]
-        },
-        {
-          "id": "openminis",
-          "name": "OpenMinis",
-          "url": "https://openminis.app",
-          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
-          "icon": "https://github.com/OpenMinis.png?size=128",
-          "githubRepo": "OpenMinis/OpenMinis",
-          "features": [
-            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
-            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
-            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
-            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
-          ]
-        },
-        {
-          "id": "aether",
-          "name": "Aether (扶摇)",
-          "url": "https://aether.baimoqilin.com",
-          "description": "面向移动端与桌面的轻量原生 AI 智能体工作台（Aether 扶摇），支持 Android、iOS 与 macOS，把 Codex 级编码助手带到多端设备。",
-          "icon": "https://github.com/Zhou-Shilin.png?size=128",
-          "githubRepo": "Zhou-Shilin/Aether",
-          "features": [
-            "多端原生轻量客户端：原生适配 Android、iOS 与 macOS，打造随身携带的 Codex 级智能体体验",
-            "代码与终端协同能力：支持移动端快速审阅 Diff、执行轻量脚本与远程工作区漫游",
-            "多模型自由配置：支持快速配置主流大模型 API 与本地私有端点，密钥安全存储",
-            "现代响应式体验：针对触屏与键盘输入深度优化，提供沉浸式多会话管理与快捷指令"
-          ]
-        },
-        {
-          "id": "eta",
-          "name": "Eta",
-          "url": "https://github.com/Mangi-11/Eta",
-          "description": "开源 Android 系统级 AI Agent，突破应用沙盒限制，让大模型直接访问底层 API、屏幕感知、终端与本地数据，实现系统级自主任务流。",
-          "icon": "https://github.com/Mangi-11.png?size=128",
-          "githubRepo": "Mangi-11/Eta",
-          "features": [
-            "系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API",
-            "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
-            "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
-            "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
-          ]
-        },
-        {
-          "id": "opendroid",
-          "name": "OpenDroid",
-          "url": "https://yashab-cyber.github.io/opendroid/",
-          "description": "开源 Android 端自主 AI 智能体，基于端侧与云端多模态大模型及无障碍屏幕自动化，具备任务自规划、环境感知与跨应用自主执行能力。",
-          "icon": "https://github.com/yashab-cyber.png?size=128",
-          "githubRepo": "yashab-cyber/opendroid",
-          "features": [
-            "自主目标与多步规划：将复杂自然语言指令自动拆解为有序步骤与依赖流，动态感知执行结果与自适应重试",
-            "无障碍驱动的屏幕自动化：结合 Android 无障碍服务与视觉多模态，自主识别屏幕控件并完成点击、输入与流转",
-            "端侧与云端模型无缝适配：支持本地轻量端侧模型（ONNX/端侧 LLM）以及云端大模型，数据可选择本地驻留",
-            "习惯与自动化日常挖掘：自动识别用户的日常高频应用操作链路，支持一键转化为自动化 Routine 快捷指令"
-          ]
-        },
-        {
-          "id": "openmausbot",
-          "name": "OpenMausBot",
-          "url": "https://www.openmausbot.com/",
-          "tag": "Bot",
-          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
-          "icon": "https://github.com/milind-soni.png?size=128",
-          "githubRepo": "milind-soni/OpenMausBot",
-          "features": [
-            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
-            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
-            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
-            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
-          ]
-        },
-        {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",
@@ -666,6 +538,20 @@ export const mockData = {
             "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
             "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
             "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
+          ]
+        },
+        {
+          "id": "openminis",
+          "name": "OpenMinis",
+          "url": "https://openminis.app",
+          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
+          "icon": "https://github.com/OpenMinis.png?size=128",
+          "githubRepo": "OpenMinis/OpenMinis",
+          "features": [
+            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
+            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
+            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
+            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
           ]
         },
         {
@@ -696,6 +582,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmausbot",
+          "name": "OpenMausBot",
+          "url": "https://www.openmausbot.com/",
+          "tag": "Bot",
+          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+          "icon": "https://github.com/milind-soni.png?size=128",
+          "githubRepo": "milind-soni/OpenMausBot",
+          "features": [
+            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
           "id": "aipyapp",
           "name": "AiPy",
           "url": "https://aipy.app",
@@ -706,6 +607,21 @@ export const mockData = {
             "将任务拆解为计划、代码、执行与反馈闭环",
             "直接调用 Python API 与生态包完成复杂操作",
             "提供任务模式和 Python 模式两种使用方式"
+          ]
+        },
+        {
+          "id": "sourcebot",
+          "name": "Sourcebot",
+          "url": "https://sourcebot.dev",
+          "tag": "Bot",
+          "description": "开源自托管的代码智能与搜索平台，专为开发者与 AI Agent 理解、检索海量代码库打造，提供极速代码搜索与上下文导航能力。",
+          "icon": "https://github.com/sourcebot-dev.png?size=128",
+          "githubRepo": "sourcebot-dev/sourcebot",
+          "features": [
+            "【Bot 机器人】专为 AI Agent 与人类工程师设计的代码智能与上下文检索机器人",
+            "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
+            "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
+            "多仓库极速正则检索与结构化代码浏览体验"
           ]
         },
         {
@@ -885,6 +801,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "omnibot",
+          "name": "OmniBot (小万)",
+          "url": "https://omnibot.omnimind.com.cn",
+          "description": "开源移动端与手机端全能 AI 智能体（小万），支持手机端操作终端、执行自动化技能并深度融入 Android 系统完成广泛任务。",
+          "icon": "https://github.com/omnimind-ai.png?size=128",
+          "githubRepo": "omnimind-ai/OmniBot",
+          "features": [
+            "全能移动端 AI 代理：专为手机移动端打造的终端交互与系统自动化个人智能体",
+            "终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务",
+            "跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作",
+            "端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验"
+          ]
+        },
+        {
           "id": "llm-space",
           "name": "LLM Space",
           "url": "https://deer-flow.github.io/llm-space/",
@@ -912,19 +842,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "nezha",
-          "name": "Nezha",
-          "url": "https://nezha.hanshutx.com/",
-          "description": "面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。",
-          "icon": "https://github.com/hanshuaikang.png?size=128",
-          "githubRepo": "hanshuaikang/nezha",
-          "features": [
-            "跨项目运行多个 Claude Code 与 Codex Agent",
-            "集中管理并行编码会话",
-            "提供面向 Agent 工作流的代码编辑体验"
-          ]
-        },
-        {
           "id": "waku-agent",
           "name": "Waku Agent",
           "url": "https://github.com/ShenSeanChen/waku-agent",
@@ -935,6 +852,19 @@ export const mockData = {
             "内置可读、可扩展的 Agent Loop",
             "结合 SQLite 管理本地记忆与运行状态",
             "提供评估机制，便于持续验证 Agent 行为"
+          ]
+        },
+        {
+          "id": "nezha",
+          "name": "Nezha",
+          "url": "https://nezha.hanshutx.com/",
+          "description": "面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。",
+          "icon": "https://github.com/hanshuaikang.png?size=128",
+          "githubRepo": "hanshuaikang/nezha",
+          "features": [
+            "跨项目运行多个 Claude Code 与 Codex Agent",
+            "集中管理并行编码会话",
+            "提供面向 Agent 工作流的代码编辑体验"
           ]
         },
         {
@@ -952,17 +882,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "neovate-code",
-          "name": "Neovate Code",
-          "url": "https://neovateai.dev/",
-          "description": "专为软件研发打造的增强型编码智能体，支持交互式与无头 Headless 模式，自主生成代码、修复缺陷与编写单测。",
-          "icon": "https://github.com/neovateai.png?size=128",
-          "githubRepo": "neovateai/neovate-code",
+          "id": "eta",
+          "name": "Eta",
+          "url": "https://github.com/Mangi-11/Eta",
+          "description": "开源 Android 系统级 AI Agent，突破应用沙盒限制，让大模型直接访问底层 API、屏幕感知、终端与本地数据，实现系统级自主任务流。",
+          "icon": "https://github.com/Mangi-11.png?size=128",
+          "githubRepo": "Mangi-11/Eta",
           "features": [
-            "端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现",
-            "自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证",
-            "交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务",
-            "智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码"
+            "系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API",
+            "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
+            "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
+            "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
           ]
         },
         {
@@ -977,6 +907,20 @@ export const mockData = {
             "多项目与独立并发会话：在单一原生桌面界面中并行组织多任务与多 Agent 开发流",
             "会话实时干预与重定向：可在 Agent 执行过程中排队追问或动态调整执行策略",
             "Git 智能检查点回滚：结合会话上下文实现任务状态与代码变更的一键快速撤销"
+          ]
+        },
+        {
+          "id": "neovate-code",
+          "name": "Neovate Code",
+          "url": "https://neovateai.dev/",
+          "description": "专为软件研发打造的增强型编码智能体，支持交互式与无头 Headless 模式，自主生成代码、修复缺陷与编写单测。",
+          "icon": "https://github.com/neovateai.png?size=128",
+          "githubRepo": "neovateai/neovate-code",
+          "features": [
+            "端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现",
+            "自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证",
+            "交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务",
+            "智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码"
           ]
         },
         {
@@ -1019,6 +963,20 @@ export const mockData = {
             "独立后台守护进程：终端窗格与会话独立于 GUI 进程运行，应用重启、机器重启后会话依然完整持久化",
             "原生 Coding Agent 感知与编排：自动识别 Claude Code 等编码智能体，提供分屏状态感知、通知与 Git 上下文",
             "原生 Rust SSH 与脚本控制：内置原生 SSH、SFTP 与端口转发，支持通过 CLI 编程驱动窗格与自动化交互"
+          ]
+        },
+        {
+          "id": "opendroid",
+          "name": "OpenDroid",
+          "url": "https://yashab-cyber.github.io/opendroid/",
+          "description": "开源 Android 端自主 AI 智能体，基于端侧与云端多模态大模型及无障碍屏幕自动化，具备任务自规划、环境感知与跨应用自主执行能力。",
+          "icon": "https://github.com/yashab-cyber.png?size=128",
+          "githubRepo": "yashab-cyber/opendroid",
+          "features": [
+            "自主目标与多步规划：将复杂自然语言指令自动拆解为有序步骤与依赖流，动态感知执行结果与自适应重试",
+            "无障碍驱动的屏幕自动化：结合 Android 无障碍服务与视觉多模态，自主识别屏幕控件并完成点击、输入与流转",
+            "端侧与云端模型无缝适配：支持本地轻量端侧模型（ONNX/端侧 LLM）以及云端大模型，数据可选择本地驻留",
+            "习惯与自动化日常挖掘：自动识别用户的日常高频应用操作链路，支持一键转化为自动化 Routine 快捷指令"
           ]
         },
         {
@@ -1088,6 +1046,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "aether",
+          "name": "Aether (扶摇)",
+          "url": "https://aether.baimoqilin.com",
+          "description": "面向移动端与桌面的轻量原生 AI 智能体工作台（Aether 扶摇），支持 Android、iOS 与 macOS，把 Codex 级编码助手带到多端设备。",
+          "icon": "https://github.com/Zhou-Shilin.png?size=128",
+          "githubRepo": "Zhou-Shilin/Aether",
+          "features": [
+            "多端原生轻量客户端：原生适配 Android、iOS 与 macOS，打造随身携带的 Codex 级智能体体验",
+            "代码与终端协同能力：支持移动端快速审阅 Diff、执行轻量脚本与远程工作区漫游",
+            "多模型自由配置：支持快速配置主流大模型 API 与本地私有端点，密钥安全存储",
+            "现代响应式体验：针对触屏与键盘输入深度优化，提供沉浸式多会话管理与快捷指令"
+          ]
+        },
+        {
           "id": "openteams",
           "name": "OpenTeams",
           "url": "https://openteams-lab.com",
@@ -1114,6 +1086,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "diri",
+          "name": "Diri",
+          "url": "https://diri.sh",
+          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
+          "icon": "https://github.com/cristicretu.png?size=128",
+          "githubRepo": "cristicretu/diri",
+          "features": [
+            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
+            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
+            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
+            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
+          ]
+        },
+        {
           "id": "open-session",
           "name": "Open Session",
           "url": "https://opensession.com",
@@ -1137,6 +1123,20 @@ export const mockData = {
             "在项目文件中维护状态、决策、经验、队列与产物",
             "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
             "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
+          "id": "open-vetta",
+          "name": "OpenVetta",
+          "url": "https://www.openvetta.com",
+          "description": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
+          "icon": "https://github.com/openvetta.png?size=128",
+          "githubRepo": "openvetta/open-vetta",
+          "features": [
+            "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
+            "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
+            "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
+            "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
           ]
         },
         {
@@ -1685,20 +1685,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "gloomberb",
-          "name": "Gloomberb",
-          "url": "https://gloom.sh",
-          "description": "开源终端金融分析工作台（Bloomberg 终端开源替代品），在命令行中提供实时市场数据、股票图表、投资组合追踪与智能分析。",
-          "icon": "https://github.com/gloom-sh.png?size=128",
-          "githubRepo": "gloom-sh/gloomberb",
-          "features": [
-            "终端原生金融终端（Bloomberg 替代方案）：在命令行 TUI 界面提供完整的专业级金融数据看板",
-            "实时行情与技术图表：支持股票、外汇、加密货币等多市场数据流与交互式 ASCII/Unicode 图表",
-            "投资组合跟踪与智能管理：多资产持仓损益实时计算，支持交易记录导入与仓位风险分析",
-            "极速轻量与本地优先：基于 TypeScript 与终端界面引擎构建，毫秒级响应无臃肿开销"
-          ]
-        },
-        {
           "id": "gpt-academic",
           "name": "GPT 学术优化 (gpt_academic)",
           "url": "https://github.com/binary-husky/gpt_academic",
@@ -1864,6 +1850,20 @@ export const mockData = {
             "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
             "以终端和命令行为核心完成编码任务",
             "面向研究、性能和嵌入式集成优化"
+          ]
+        },
+        {
+          "id": "gloomberb",
+          "name": "Gloomberb",
+          "url": "https://gloom.sh",
+          "description": "开源终端金融分析工作台（Bloomberg 终端开源替代品），在命令行中提供实时市场数据、股票图表、投资组合追踪与智能分析。",
+          "icon": "https://github.com/gloom-sh.png?size=128",
+          "githubRepo": "gloom-sh/gloomberb",
+          "features": [
+            "终端原生金融终端（Bloomberg 替代方案）：在命令行 TUI 界面提供完整的专业级金融数据看板",
+            "实时行情与技术图表：支持股票、外汇、加密货币等多市场数据流与交互式 ASCII/Unicode 图表",
+            "投资组合跟踪与智能管理：多资产持仓损益实时计算，支持交易记录导入与仓位风险分析",
+            "极速轻量与本地优先：基于 TypeScript 与终端界面引擎构建，毫秒级响应无臃肿开销"
           ]
         },
         {
