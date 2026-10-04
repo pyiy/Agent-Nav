@@ -656,14 +656,15 @@ export const mockData = {
         {
           "id": "monkeycode",
           "name": "MonkeyCode",
-          "url": "https://monkeycode-ai.net/",
-          "description": "面向团队的开源企业级 AI 开发平台，覆盖环境、模型、任务与项目需求管理。",
+          "url": "https://monkeycode-ai.com/",
+          "description": "长亭科技开源的企业级 AI 编程开发平台，专为研发团队打造，集成云端开发沙箱、全生命周期需求任务管理、多模型接入与端到端协同验证。",
           "icon": "https://github.com/chaitin.png?size=128",
           "githubRepo": "chaitin/MonkeyCode",
           "features": [
-            "提供云端开发环境、构建测试与预览流程",
-            "接入 GLM、Kimi、MiniMax、Qwen、DeepSeek 等模型",
-            "支持 Web、iOS、Android 与企业内网私有化部署"
+            "面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑",
+            "真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览",
+            "广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由",
+            "私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端"
           ]
         },
         {
