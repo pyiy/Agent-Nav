@@ -542,6 +542,77 @@ export const mockData = {
           ]
         },
         {
+          "id": "munder-difflin",
+          "name": "Munder Difflin",
+          "url": "https://munderdiffl.in",
+          "description": "开源多智能体办公室编排工作台，支持在本地笔记本、隔离沙箱或任意环境中并发运行类 Claude Code / Codex 的 Coding Agent 团队，直接复用已有模型订阅。",
+          "icon": "https://github.com/HarnessMD.png?size=128",
+          "githubRepo": "HarnessMD/munder-difflin",
+          "features": [
+            "多 Agent 虚拟办公室编排：并发运行数十个类 Claude Code / Codex 的 Coding Agent 团队",
+            "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
+            "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
+            "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
+          ]
+        },
+        {
+          "id": "omnibot",
+          "name": "OmniBot (小万)",
+          "url": "https://omnibot.omnimind.com.cn",
+          "tag": "Bot",
+          "description": "开源移动端与手机端全能 AI 智能体（小万），支持手机端操作终端、执行自动化技能并深度融入 Android 系统完成广泛任务。",
+          "icon": "https://github.com/omnimind-ai.png?size=128",
+          "githubRepo": "omnimind-ai/OmniBot",
+          "features": [
+            "【Bot 机器人】全能移动端 AI 代理：专为手机移动端打造的终端交互与系统自动化个人智能体",
+            "终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务",
+            "跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作",
+            "端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验"
+          ]
+        },
+        {
+          "id": "openminis",
+          "name": "OpenMinis",
+          "url": "https://openminis.app",
+          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
+          "icon": "https://github.com/OpenMinis.png?size=128",
+          "githubRepo": "OpenMinis/OpenMinis",
+          "features": [
+            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
+            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
+            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
+            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
+          ]
+        },
+        {
+          "id": "aether",
+          "name": "Aether (扶摇)",
+          "url": "https://aether.baimoqilin.com",
+          "description": "面向移动端与桌面的轻量原生 AI 智能体工作台（Aether 扶摇），支持 Android、iOS 与 macOS，把 Codex 级编码助手带到多端设备。",
+          "icon": "https://github.com/Zhou-Shilin.png?size=128",
+          "githubRepo": "Zhou-Shilin/Aether",
+          "features": [
+            "多端原生轻量客户端：原生适配 Android、iOS 与 macOS，打造随身携带的 Codex 级智能体体验",
+            "代码与终端协同能力：支持移动端快速审阅 Diff、执行轻量脚本与远程工作区漫游",
+            "多模型自由配置：支持快速配置主流大模型 API 与本地私有端点，密钥安全存储",
+            "现代响应式体验：针对触屏与键盘输入深度优化，提供沉浸式多会话管理与快捷指令"
+          ]
+        },
+        {
+          "id": "eta",
+          "name": "Eta",
+          "url": "https://github.com/Mangi-11/Eta",
+          "description": "开源 Android 系统级 AI Agent，突破应用沙盒限制，让大模型直接访问底层 API、屏幕感知、终端与本地数据，实现系统级自主任务流。",
+          "icon": "https://github.com/Mangi-11.png?size=128",
+          "githubRepo": "Mangi-11/Eta",
+          "features": [
+            "系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API",
+            "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
+            "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
+            "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",
