@@ -610,6 +610,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmuse",
+          "name": "OpenMuse",
+          "url": "https://github.com/CopilotKit/OpenMuse",
+          "description": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。",
+          "icon": "https://github.com/CopilotKit.png?size=128",
+          "githubRepo": "CopilotKit/OpenMuse",
+          "features": [
+            "全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作",
+            "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
+            "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
+            "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
           "id": "sourcebot",
           "name": "Sourcebot",
           "url": "https://sourcebot.dev",
@@ -622,20 +636,6 @@ export const mockData = {
             "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
             "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
             "多仓库极速正则检索与结构化代码浏览体验"
-          ]
-        },
-        {
-          "id": "openmuse",
-          "name": "OpenMuse",
-          "url": "https://github.com/CopilotKit/OpenMuse",
-          "description": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。",
-          "icon": "https://github.com/CopilotKit.png?size=128",
-          "githubRepo": "CopilotKit/OpenMuse",
-          "features": [
-            "全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作",
-            "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
-            "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
-            "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
           ]
         },
         {
@@ -1140,19 +1140,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "monet",
-          "name": "Monet",
-          "url": "https://github.com/zenolab124/monet/releases",
-          "description": "面向 Claude Code 与 Codex 会话的多引擎桌面控制中心。",
-          "icon": "https://github.com/zenolab124.png?size=128",
-          "githubRepo": "zenolab124/monet",
-          "features": [
-            "浏览和搜索本地 Agent 会话",
-            "在一个桌面应用中驱动多种编码引擎",
-            "支持 macOS 与 Windows"
-          ]
-        },
-        {
           "id": "intent",
           "name": "Intent",
           "url": "https://intentapp.dev",
@@ -1164,6 +1151,19 @@ export const mockData = {
             "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
             "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
             "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
+          ]
+        },
+        {
+          "id": "monet",
+          "name": "Monet",
+          "url": "https://github.com/zenolab124/monet/releases",
+          "description": "面向 Claude Code 与 Codex 会话的多引擎桌面控制中心。",
+          "icon": "https://github.com/zenolab124.png?size=128",
+          "githubRepo": "zenolab124/monet",
+          "features": [
+            "浏览和搜索本地 Agent 会话",
+            "在一个桌面应用中驱动多种编码引擎",
+            "支持 macOS 与 Windows"
           ]
         },
         {
@@ -1475,19 +1475,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "fastclaw",
-          "name": "FastClaw",
-          "url": "https://fastclaw.ai",
-          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
-          "icon": "https://github.com/fastclaw-ai.png?size=128",
-          "githubRepo": "fastclaw-ai/fastclaw",
-          "features": [
-            "提供多 Agent 运行时与协同机制",
-            "支持快速构建自定义 Agent",
-            "以 Go 实现可部署的服务核心"
-          ]
-        },
-        {
           "id": "poco-claw",
           "name": "poco-claw",
           "url": "https://github.com/poco-ai/poco-claw",
@@ -1499,6 +1486,19 @@ export const mockData = {
             "安全隔离的 Docker 沙箱执行环境",
             "底层由 Claude Code 推理核心与多模型路由强力驱动",
             "原生内置即时通讯（IM）支持与团队协作权限控制"
+          ]
+        },
+        {
+          "id": "fastclaw",
+          "name": "FastClaw",
+          "url": "https://fastclaw.ai",
+          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
+          "icon": "https://github.com/fastclaw-ai.png?size=128",
+          "githubRepo": "fastclaw-ai/fastclaw",
+          "features": [
+            "提供多 Agent 运行时与协同机制",
+            "支持快速构建自定义 Agent",
+            "以 Go 实现可部署的服务核心"
           ]
         },
         {
