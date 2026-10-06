@@ -597,19 +597,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aipyapp",
-          "name": "AiPy",
-          "url": "https://aipy.app",
-          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
-          "icon": "https://github.com/knownsec.png?size=128",
-          "githubRepo": "knownsec/aipyapp",
-          "features": [
-            "将任务拆解为计划、代码、执行与反馈闭环",
-            "直接调用 Python API 与生态包完成复杂操作",
-            "提供任务模式和 Python 模式两种使用方式"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -621,6 +608,19 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "aipyapp",
+          "name": "AiPy",
+          "url": "https://aipy.app",
+          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
+          "icon": "https://github.com/knownsec.png?size=128",
+          "githubRepo": "knownsec/aipyapp",
+          "features": [
+            "将任务拆解为计划、代码、执行与反馈闭环",
+            "直接调用 Python API 与生态包完成复杂操作",
+            "提供任务模式和 Python 模式两种使用方式"
           ]
         },
         {
@@ -1126,20 +1126,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "open-vetta",
-          "name": "OpenVetta",
-          "url": "https://www.openvetta.com",
-          "description": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
-          "icon": "https://github.com/openvetta.png?size=128",
-          "githubRepo": "openvetta/open-vetta",
-          "features": [
-            "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
-            "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
-            "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
-            "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
-          ]
-        },
-        {
           "id": "intent",
           "name": "Intent",
           "url": "https://intentapp.dev",
@@ -1154,6 +1140,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "open-vetta",
+          "name": "OpenVetta",
+          "url": "https://www.openvetta.com",
+          "description": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
+          "icon": "https://github.com/openvetta.png?size=128",
+          "githubRepo": "openvetta/open-vetta",
+          "features": [
+            "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
+            "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
+            "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
+            "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+          ]
+        },
+        {
           "id": "monet",
           "name": "Monet",
           "url": "https://github.com/zenolab124/monet/releases",
@@ -1164,6 +1164,20 @@ export const mockData = {
             "浏览和搜索本地 Agent 会话",
             "在一个桌面应用中驱动多种编码引擎",
             "支持 macOS 与 Windows"
+          ]
+        },
+        {
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
+          "features": [
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -1182,19 +1196,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "leagent",
-          "name": "LeAgent",
-          "url": "https://vixues.com.cn",
-          "description": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。",
-          "icon": "https://github.com/vixues.png?size=128",
-          "githubRepo": "vixues/LeAgent",
-          "features": [
-            "自主规划任务并在执行中自我纠正",
-            "提供可视化 Agent 工作流与生成式 UI",
-            "内置百余种可离线使用的工具"
-          ]
-        },
-        {
           "id": "openghost",
           "name": "OpenGhost",
           "url": "https://github.com/ANDRETRIPOL/OpenGhost",
@@ -1209,17 +1210,16 @@ export const mockData = {
           ]
         },
         {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
+          "id": "leagent",
+          "name": "LeAgent",
+          "url": "https://vixues.com.cn",
+          "description": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。",
+          "icon": "https://github.com/vixues.png?size=128",
+          "githubRepo": "vixues/LeAgent",
           "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
+            "自主规划任务并在执行中自我纠正",
+            "提供可视化 Agent 工作流与生成式 UI",
+            "内置百余种可离线使用的工具"
           ]
         },
         {
@@ -1359,20 +1359,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "vermes",
-          "name": "Vermes",
-          "url": "https://github.com/donghzs/vermes",
-          "description": "开箱即用的中文自进化 AI Agent，融合 Skillhub 技能生态，具备经验自进化与 30+ 内置开箱即用技能。",
-          "icon": "https://github.com/donghzs.png?size=128",
-          "githubRepo": "donghzs/vermes",
-          "features": [
-            "自进化智能体：从运行经验中学习并自主创建与改进技能",
-            "30+ 内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展",
-            "深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama",
-            "全平台终端命令行与对话支持（macOS / Windows / Linux）"
-          ]
-        },
-        {
           "id": "threadlane",
           "name": "Threadlane",
           "url": "https://github.com/wheregmis/threadlane",
@@ -1384,6 +1370,20 @@ export const mockData = {
             "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
             "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
             "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
+          ]
+        },
+        {
+          "id": "vermes",
+          "name": "Vermes",
+          "url": "https://github.com/donghzs/vermes",
+          "description": "开箱即用的中文自进化 AI Agent，融合 Skillhub 技能生态，具备经验自进化与 30+ 内置开箱即用技能。",
+          "icon": "https://github.com/donghzs.png?size=128",
+          "githubRepo": "donghzs/vermes",
+          "features": [
+            "自进化智能体：从运行经验中学习并自主创建与改进技能",
+            "30+ 内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展",
+            "深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama",
+            "全平台终端命令行与对话支持（macOS / Windows / Linux）"
           ]
         },
         {
