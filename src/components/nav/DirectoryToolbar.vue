@@ -1,37 +1,17 @@
 <template>
   <div class="directory-toolbar-wrapper">
-    <!-- Hero 横幅区 -->
+    <!-- 精炼紧凑的标题与指标区 -->
     <section class="directory-hero" aria-labelledby="directory-title">
-      <div class="hero-content">
-        <p class="directory-eyebrow">
-          <span class="count-highlight">{{ filteredSiteCount }}</span> agents across
-          <span class="count-highlight">{{ visibleCategoryCount }}</span> categories
-        </p>
-        <h1 id="directory-title" class="hero-title">发现值得收藏的开源 AI Agent 与自动化神器</h1>
-        <p class="directory-intro">一站式精准检索全网开源自主智能体、多 Agent 协同框架与专业生产力工作台。</p>
-      </div>
-
-      <!-- 右侧精选专区快捷触发入口 -->
-      <div class="showcase-quick-triggers">
-        <router-link
-          to="/skills"
-          class="quick-showcase-btn skill-trigger-btn"
-          title="打开精选 Agent Skills 专区"
-        >
-          <span class="btn-icon">⚡</span>
-          <span class="btn-text">精选 Skills 专区</span>
-          <span class="badge-count skill-badge">{{ totalSkillsCount }}款</span>
-        </router-link>
-
-        <router-link
-          to="/mcp"
-          class="quick-showcase-btn mcp-trigger-btn"
-          title="打开精选 MCP Servers 协议中心"
-        >
-          <span class="btn-icon">🔌</span>
-          <span class="btn-text">精选 MCP 协议中心</span>
-          <span class="badge-count mcp-badge">{{ totalMcpCount }}款</span>
-        </router-link>
+      <div class="hero-header-row">
+        <h1 id="directory-title" class="hero-title">开源 AI Agent 智能体索引</h1>
+        <div class="directory-stats-badge" aria-label="索引数据汇总">
+          <span class="stats-dot"></span>
+          <span class="stats-text">
+            <strong>{{ filteredSiteCount }}</strong> 款已索引
+            <span class="stats-sep">·</span>
+            <strong>{{ visibleCategoryCount }}</strong> 大分类
+          </span>
+        </div>
       </div>
     </section>
 
@@ -160,17 +140,6 @@
 </template>
 
 <script setup>
-import { computed } from 'vue'
-import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
-
-const totalSkillsCount = computed(() => {
-  return skillCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)
-})
-
-const totalMcpCount = computed(() => {
-  return mcpCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)
-})
-
 defineProps({
   filteredSiteCount: {
     type: Number,
@@ -234,106 +203,52 @@ defineEmits([
 }
 
 .directory-hero {
-  padding: 24px 0 16px;
+  padding: 16px 0 14px;
+}
+
+.hero-header-row {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  align-items: flex-end;
   gap: 16px;
   flex-wrap: wrap;
 }
 
-.hero-content {
-  flex: 1;
-  min-width: 280px;
-}
-
-.directory-eyebrow {
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--color-accent);
-  margin: 0 0 6px;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.count-highlight {
-  font-weight: 700;
-}
-
 .hero-title {
-  font-size: 24px;
-  font-weight: 800;
+  font-size: 20px;
+  font-weight: 700;
   color: var(--color-heading);
-  margin: 0 0 8px;
-  letter-spacing: -0.5px;
-}
-
-.directory-intro {
-  font-size: 14px;
-  color: var(--color-text-meta);
   margin: 0;
-  line-height: 1.5;
+  letter-spacing: -0.4px;
 }
 
-/* 右侧展馆快捷入口 */
-.showcase-quick-triggers {
-  display: flex;
-  gap: 10px;
-}
-
-.quick-showcase-btn {
+.directory-stats-badge {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 8px 14px;
-  border-radius: 10px;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: var(--color-background-soft);
   border: 1px solid var(--color-border);
-  background: var(--color-background);
+  font-size: 12px;
+  color: var(--color-text-meta);
+}
+
+.directory-stats-badge .stats-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+.directory-stats-badge .stats-sep {
+  color: var(--color-border-hover);
+  margin: 0 2px;
+}
+
+.directory-stats-badge strong {
   color: var(--color-heading);
-  font-size: 13px;
   font-weight: 600;
-  cursor: pointer;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
-}
-
-.quick-showcase-btn:hover {
-  transform: translateY(-1px);
-}
-
-.quick-showcase-btn:active {
-  transform: scale(0.96);
-}
-
-.skill-trigger-btn:hover {
-  border-color: #8b5cf6;
-  background: rgba(139, 92, 246, 0.08);
-}
-
-.mcp-trigger-btn:hover {
-  border-color: #10b981;
-  background: rgba(16, 185, 129, 0.08);
-}
-
-.btn-icon {
-  font-size: 15px;
-}
-
-.badge-count {
-  font-size: 10.5px;
-  padding: 1px 6px;
-  border-radius: 6px;
-  font-weight: 700;
-}
-
-.skill-badge {
-  background: rgba(139, 92, 246, 0.15);
-  color: #8b5cf6;
-}
-
-.mcp-badge {
-  background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
 }
 
 /* 工具条主体 */
@@ -341,10 +256,11 @@ defineEmits([
   background: var(--color-background);
   border: 1px solid var(--color-border);
   border-radius: 12px;
-  padding: 16px;
+  padding: 14px 16px;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
 }
 
 .quick-filters-row {
@@ -362,20 +278,25 @@ defineEmits([
 }
 
 .filter-pill {
-  padding: 6px 12px;
-  border-radius: 20px;
+  padding: 5px 12px;
+  border-radius: 8px;
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
-  color: var(--color-text-body);
+  color: var(--color-text-meta);
   font-size: 12.5px;
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .filter-pill:hover {
-  border-color: var(--color-accent);
+  border-color: var(--color-border-hover);
   color: var(--color-heading);
+  background: var(--color-background-mute);
+}
+
+.filter-pill:active {
+  transform: scale(0.97);
 }
 
 .filter-pill.is-active {
@@ -383,6 +304,7 @@ defineEmits([
   border-color: var(--color-accent-fill);
   color: #ffffff;
   font-weight: 600;
+  box-shadow: 0 1px 4px rgba(30, 102, 209, 0.22);
 }
 
 .directory-view-toggle {
@@ -524,31 +446,18 @@ defineEmits([
 
 @media (max-width: 768px) {
   .directory-hero {
-    padding: 16px 0 12px;
-    gap: 12px;
+    padding: 12px 0 10px;
   }
 
-  .hero-title {
-    font-size: 19px;
-    line-height: 1.35;
-    margin: 0 0 6px;
-  }
-
-  .directory-intro {
-    font-size: 13px;
-  }
-
-  .showcase-quick-triggers {
-    width: 100%;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+  .hero-header-row {
+    flex-direction: column;
+    align-items: flex-start;
     gap: 8px;
   }
 
-  .quick-showcase-btn {
-    justify-content: center;
-    padding: 8px 10px;
-    font-size: 12px;
+  .hero-title {
+    font-size: 18px;
+    line-height: 1.3;
   }
 
   .directory-toolbar {

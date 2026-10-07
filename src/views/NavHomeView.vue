@@ -76,7 +76,12 @@
 
           <!-- 无匹配结果空状态 -->
           <div v-if="!filteredSiteCount" class="empty-state">
-            <div class="empty-icon">🔍</div>
+            <div class="empty-icon-wrap">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
             <h3>未找到匹配的 Agent 工具</h3>
             <p>尝试调整搜索关键词或清除部分筛选条件</p>
             <button class="clear-btn" @click="clearFilters">清除所有筛选条件</button>
@@ -97,8 +102,10 @@
               <span class="cat-counter">{{ category.sites.length }} 个 Agent</span>
             </div>
 
-            <!-- 卡片网格/列表 -->
-            <div
+            <!-- 卡片网格/列表 (带平滑 FLIP 布局重排过渡) -->
+            <TransitionGroup
+              tag="div"
+              name="agent-card-grid"
               class="sites-container"
               :class="{ 'is-list-layout': viewMode === 'list' }"
             >
@@ -118,7 +125,7 @@
                 @toggle-pin="togglePin"
                 @toggle-compare="toggleCompare"
               />
-            </div>
+            </TransitionGroup>
           </section>
         </div>
       </div>
@@ -611,9 +618,17 @@ onMounted(async () => {
   margin: 20px 0;
 }
 
-.empty-icon {
-  font-size: 42px;
-  margin-bottom: 12px;
+.empty-icon-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: var(--color-background-soft);
+  color: var(--color-text-subtle);
+  margin-bottom: 14px;
+  border: 1px solid var(--color-border);
 }
 
 .category-section {
@@ -660,6 +675,23 @@ onMounted(async () => {
 
 .sites-container.is-list-layout {
   grid-template-columns: 1fr;
+}
+
+/* FLIP 布局重排动效 */
+.agent-card-grid-move,
+.agent-card-grid-enter-active,
+.agent-card-grid-leave-active {
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.agent-card-grid-enter-from,
+.agent-card-grid-leave-to {
+  opacity: 0;
+  transform: scale(0.97) translateY(4px);
+}
+
+.agent-card-grid-leave-active {
+  position: absolute;
 }
 
 .icp-footer {

@@ -78,37 +78,20 @@
 
     <!-- 右侧工具栏 -->
     <div class="header-right">
-      <!-- 统一状态指示与更新记录入口区块 -->
+      <!-- 统一更新动态与同步状态区块 -->
       <div class="status-cluster">
-        <!-- 根据Star数进行排列 -->
-        <div class="star-sort-badge" title="当前各分类内项目已按 GitHub Star 数降序排列">
-          <span class="star-icon">★</span>
-          <span class="star-sort-text">根据Star数进行排列</span>
-        </div>
-
-        <!-- 同步状态指示 -->
-        <div
-          class="catalog-badge"
-          :class="{ 'is-pending': !catalogLastFetchedLabel }"
-          :title="`GitHub 数据拉取的最后更新时间：${catalogLastFetchedLabel}`"
-        >
-          <span class="status-dot"></span>
-          <span class="catalog-badge-label">拉取最后更新:</span>
-          <span class="catalog-date-text">{{ catalogLastFetchedLabel || '已同步' }}</span>
-        </div>
-
-        <!-- 更新记录独立页面入口 -->
         <router-link
           to="/updates"
           class="update-history-link"
-          title="查看每日从 GitHub 抓取变更记录与历史动态"
+          :title="catalogLastFetchedLabel ? `查看更新动态 (最后同步: ${catalogLastFetchedLabel})` : '查看更新动态'"
         >
+          <span class="status-dot" :class="{ 'is-pending': !catalogLastFetchedLabel }"></span>
           <svg class="history-clock-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <circle cx="12" cy="12" r="10"></circle>
             <polyline points="12 6 12 12 16 14"></polyline>
           </svg>
-          <span class="update-link-text">更新记录</span>
-          <span class="update-arrow">↗</span>
+          <span class="update-link-text">动态</span>
+          <span v-if="catalogLastFetchedLabel" class="catalog-date-pill">{{ catalogLastFetchedLabel }}</span>
         </router-link>
       </div>
 
@@ -118,7 +101,10 @@
         class="mobile-amp-btn"
         title="切换到 Google AMP 极速浏览模式"
       >
-        ⚡ AMP
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+        </svg>
+        <span>AMP</span>
       </a>
 
       <!-- 主题切换按钮 -->
@@ -380,13 +366,17 @@ defineExpose({ focusSearch })
   border: 1px solid var(--color-border);
   border-radius: 12px;
   padding: 4px 12px 4px 8px;
-  transition: all 0.2s ease;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+}
+
+.omni-search-container:hover {
+  border-color: var(--color-border-hover);
 }
 
 .omni-search-container.is-focused {
   border-color: var(--color-accent);
-  box-shadow: 0 0 0 3px rgba(30, 102, 209, 0.15);
+  box-shadow: 0 0 0 3px rgba(30, 102, 209, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
 .engine-dropdown {
@@ -535,90 +525,69 @@ defineExpose({ focusSearch })
   gap: 8px;
 }
 
-.star-sort-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
-  font-size: 11px;
-  font-weight: 600;
-  color: #d97706;
-  padding: 4px 10px;
-  border-radius: 20px;
-  background: rgba(245, 158, 11, 0.09);
-  border: 1px solid rgba(245, 158, 11, 0.28);
-  white-space: nowrap;
-  user-select: none;
-}
-
-.star-icon {
-  font-size: 11.5px;
-  color: #d97706;
-}
-
-.catalog-badge {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: 11.5px;
-  color: var(--color-text-meta);
-  padding: 4px 10px;
-  border-radius: 20px;
-  background: var(--color-background-mute);
-  border: 1px solid var(--color-border);
-  white-space: nowrap;
-}
-
-.catalog-badge-label {
-  color: var(--color-text-subtle);
-  font-size: 11px;
-}
-
-.catalog-date-text {
-  font-weight: 600;
-  color: var(--color-heading);
-}
-
-.status-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #52c41a;
-}
-
-.catalog-badge.is-pending .status-dot {
-  background: #faad14;
-}
-
 .update-history-link {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  font-size: 11.5px;
-  font-weight: 600;
-  color: var(--color-accent);
-  padding: 4px 10px;
-  border-radius: 20px;
-  background: var(--color-background-mute);
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--color-heading);
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: var(--color-background);
   border: 1px solid var(--color-border);
   text-decoration: none;
   white-space: nowrap;
-  transition: all 0.15s ease;
+  transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
 }
 
 .update-history-link:hover {
-  background: rgba(30, 102, 209, 0.08);
-  border-color: var(--color-accent);
+  background: var(--color-background-soft);
+  border-color: var(--color-border-hover);
   color: var(--color-accent);
   transform: translateY(-1px);
 }
 
-.history-clock-icon {
-  flex-shrink: 0;
+.update-history-link:active {
+  transform: scale(0.98);
 }
 
-.update-arrow {
-  font-size: 11px;
-  opacity: 0.8;
+.history-clock-icon {
+  flex-shrink: 0;
+  color: var(--color-text-meta);
+}
+
+.update-history-link:hover .history-clock-icon {
+  color: var(--color-accent);
+}
+
+.update-link-text {
+  font-size: 12px;
+}
+
+.catalog-date-pill {
+  font-size: 10.5px;
+  font-weight: 600;
+  color: var(--color-text-meta);
+  background: var(--color-background-soft);
+  padding: 1px 6px;
+  border-radius: 4px;
+  border: 1px solid var(--color-border);
+  letter-spacing: -0.2px;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+.status-dot.is-pending {
+  background: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
 }
 
 .theme-toggle-btn,
@@ -775,28 +744,12 @@ defineExpose({ focusSearch })
   display: none;
 }
 
-@media (max-width: 1280px) {
-  .star-sort-text {
-    display: none;
-  }
-  .star-sort-badge::after {
-    content: "Star排序";
-  }
-}
-
 @media (max-width: 1024px) {
   .mobile-brand {
     display: flex;
   }
   .mobile-menu-btn {
     display: flex;
-  }
-  .star-sort-badge {
-    display: none;
-  }
-  .catalog-badge {
-    display: inline-flex;
-    max-width: 9rem;
   }
 }
 
@@ -839,15 +792,17 @@ defineExpose({ focusSearch })
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    padding: 4px 8px;
+    gap: 4px;
+    padding: 5px 9px;
     border-radius: 8px;
     font-size: 11.5px;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--color-accent);
     background: rgba(30, 102, 209, 0.08);
     border: 1px solid rgba(30, 102, 209, 0.22);
     text-decoration: none;
     line-height: 1;
+    transition: all 0.15s ease;
   }
 
   .search-box-wrapper {

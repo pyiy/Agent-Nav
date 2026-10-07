@@ -66,6 +66,33 @@ export const skillCategories = [
 6. better-ui: scale(0.96) press feedback, concentric border radii, layered elevation shadows, motion restraint.`,
       },
       {
+        id: 'skill-oil-ui',
+        name: 'oil-ui',
+        type: 'skill',
+        categoryTag: 'UI/设计',
+        categoryTheme: 'ui',
+        icon: '🛢️',
+        description: '以明确设计北极星组织界面的高端设计与评审套件：探索独特设计方向、多风格同屏并排比较、视觉层级精修，以及基于真实画面的 10 分制评审手册。',
+        ecosystem: ['Antigravity', 'Codex', 'Claude Code', 'Cursor'],
+        triggers: ['oil-ui', 'ui design', 'style comparison', 'interface review', 'visual polish', 'design direction', 'review manual'],
+        installCommand: 'npx skills add oil-ui',
+        githubRepo: 'oiloil/oil-ui',
+        url: 'https://ui.oiloil.org/',
+        keyPrinciples: [
+          '【明确设计北极星】组织界面让构图、字体、色彩与交互呼应，克制是保留最有力量的选择，拒绝中庸',
+          '【从品类中推出风格】从页面品类、首屏主角与品牌资产推导视觉，严禁从模型默认模板长出来',
+          '【双重验收机制】视觉表现与任务完成度分别验收，方向未确定前先出多风格对比页由品味定夺',
+          '【反 AI 廉价感】杜绝米黄/紫蓝对角渐变、弹性生硬动效、卡片套卡片与浅灰色低对比度文字',
+          '【10分制独立评审】初版稳定后基于真实画面与视口进行 10 分制打分与剩余差距诊断',
+        ],
+        promptSnippet: `Design, improve, and review interfaces for websites, apps, and dashboards following oil-ui craft:
+1. Frame the design north star: Determine product category, hero element, and top benchmarks before styling.
+2. Distinct directions: Provide side-by-side style comparison pages rather than a generic single default.
+3. Eliminate AI tells: No cream backgrounds, no purple-to-blue gradients, no low-contrast gray text on tints, no nested cards.
+4. Micro-interactions: scale(0.985) press feedback, smooth motion restraint, and optical alignment.
+5. Independent review: Conduct a 10-point rigorous audit assessing visual hierarchy and evidence before ship.`,
+      },
+      {
         id: 'skill-design-system',
         name: 'design-system',
         type: 'skill',

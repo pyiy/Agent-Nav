@@ -52,7 +52,11 @@
 
         <!-- 匹配线索（若通过技术栈、Topic等搜索命中） -->
         <p v-if="searchMatchLabel" class="site-search-match">
-          <span class="match-icon">🎯</span>
+          <svg class="match-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <circle cx="12" cy="12" r="6"></circle>
+            <circle cx="12" cy="12" r="2"></circle>
+          </svg>
           <span>{{ searchMatchLabel }}</span>
         </p>
 
@@ -243,9 +247,13 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 }
 
 .site-card:hover {
-  transform: translateY(-3px);
+  transform: translateY(-2px);
   border-color: var(--color-border-hover);
-  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.07);
+  box-shadow: 0 10px 24px -4px rgba(0, 0, 0, 0.08), 0 0 0 1px var(--color-border-hover);
+}
+
+.site-card:active {
+  transform: scale(0.985);
 }
 
 .site-card.is-pinned {
@@ -258,7 +266,7 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 }
 
 .site-card-body {
-  padding: 16px 16px 12px;
+  padding: 16px 16px 10px;
   cursor: pointer;
   outline: none;
   display: flex;
@@ -389,14 +397,13 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   padding: 0 1px;
 }
 
-/* 底部操作区 */
+/* 底部操作区：去除生硬切割线，增强呼吸感与视觉一体化 */
 .site-card-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 10px 14px;
-  border-top: 1px solid var(--color-border);
-  background: var(--color-background-soft);
+  padding: 4px 14px 12px;
+  background: transparent;
   gap: 8px;
   font-size: 12px;
 }
@@ -407,13 +414,16 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   gap: 4px;
   color: var(--color-accent);
   text-decoration: none;
-  font-weight: 600;
+  font-weight: 500;
   font-size: 12px;
-  transition: opacity 0.15s ease;
+  padding: 3px 6px;
+  border-radius: 6px;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 .card-action-link:hover {
-  text-decoration: underline;
+  background: rgba(30, 102, 209, 0.08);
+  text-decoration: none;
 }
 
 .site-update-badge {
@@ -495,7 +505,7 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   }
 
   .site-card-footer {
-    padding: 8px 14px;
+    padding: 4px 14px 12px;
   }
 
   .pin-btn,
