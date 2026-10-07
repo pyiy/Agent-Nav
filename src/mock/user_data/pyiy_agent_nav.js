@@ -582,6 +582,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmuse",
+          "name": "OpenMuse",
+          "url": "https://github.com/CopilotKit/OpenMuse",
+          "description": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。",
+          "icon": "https://github.com/CopilotKit.png?size=128",
+          "githubRepo": "CopilotKit/OpenMuse",
+          "features": [
+            "全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作",
+            "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
+            "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
+            "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -594,20 +608,6 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
-          ]
-        },
-        {
-          "id": "openmuse",
-          "name": "OpenMuse",
-          "url": "https://github.com/CopilotKit/OpenMuse",
-          "description": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。",
-          "icon": "https://github.com/CopilotKit.png?size=128",
-          "githubRepo": "CopilotKit/OpenMuse",
-          "features": [
-            "全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作",
-            "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
-            "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
-            "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
           ]
         },
         {
@@ -828,6 +828,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "waku-agent",
+          "name": "Waku Agent",
+          "url": "https://github.com/ShenSeanChen/waku-agent",
+          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
+          "icon": "https://github.com/ShenSeanChen.png?size=128",
+          "githubRepo": "ShenSeanChen/waku-agent",
+          "features": [
+            "内置可读、可扩展的 Agent Loop",
+            "结合 SQLite 管理本地记忆与运行状态",
+            "提供评估机制，便于持续验证 Agent 行为"
+          ]
+        },
+        {
           "id": "skales",
           "name": "Skales",
           "url": "https://skales.app",
@@ -839,19 +852,6 @@ export const mockData = {
             "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
             "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
             "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
-          ]
-        },
-        {
-          "id": "waku-agent",
-          "name": "Waku Agent",
-          "url": "https://github.com/ShenSeanChen/waku-agent",
-          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
-          "icon": "https://github.com/ShenSeanChen.png?size=128",
-          "githubRepo": "ShenSeanChen/waku-agent",
-          "features": [
-            "内置可读、可扩展的 Agent Loop",
-            "结合 SQLite 管理本地记忆与运行状态",
-            "提供评估机制，便于持续验证 Agent 行为"
           ]
         },
         {
@@ -1475,6 +1475,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "fastclaw",
+          "name": "FastClaw",
+          "url": "https://fastclaw.ai",
+          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
+          "icon": "https://github.com/fastclaw-ai.png?size=128",
+          "githubRepo": "fastclaw-ai/fastclaw",
+          "features": [
+            "提供多 Agent 运行时与协同机制",
+            "支持快速构建自定义 Agent",
+            "以 Go 实现可部署的服务核心"
+          ]
+        },
+        {
           "id": "poco-claw",
           "name": "poco-claw",
           "url": "https://github.com/poco-ai/poco-claw",
@@ -1486,19 +1499,6 @@ export const mockData = {
             "安全隔离的 Docker 沙箱执行环境",
             "底层由 Claude Code 推理核心与多模型路由强力驱动",
             "原生内置即时通讯（IM）支持与团队协作权限控制"
-          ]
-        },
-        {
-          "id": "fastclaw",
-          "name": "FastClaw",
-          "url": "https://fastclaw.ai",
-          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
-          "icon": "https://github.com/fastclaw-ai.png?size=128",
-          "githubRepo": "fastclaw-ai/fastclaw",
-          "features": [
-            "提供多 Agent 运行时与协同机制",
-            "支持快速构建自定义 Agent",
-            "以 Go 实现可部署的服务核心"
           ]
         },
         {
@@ -2357,19 +2357,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "novel-tool",
-          "name": "Novel Tool",
-          "url": "https://github.com/sum2yang/novel-tool",
-          "description": "结合项目状态、资料沉淀与 AI 协作的小说创作工具台。",
-          "icon": "https://github.com/sum2yang.png?size=128",
-          "githubRepo": "sum2yang/novel-tool",
-          "features": [
-            "跟踪小说项目、章节和创作进度",
-            "沉淀角色、设定与参考资料",
-            "在统一上下文中与 AI 协作写作"
-          ]
-        },
-        {
           "id": "author",
           "name": "Author",
           "url": "https://github.com/YuanShiJiLoong/author",
@@ -2380,6 +2367,19 @@ export const mockData = {
             "组织角色、剧情与创作素材",
             "辅助小说和剧本的规划与成稿",
             "在长篇项目中管理章节和上下文"
+          ]
+        },
+        {
+          "id": "novel-tool",
+          "name": "Novel Tool",
+          "url": "https://github.com/sum2yang/novel-tool",
+          "description": "结合项目状态、资料沉淀与 AI 协作的小说创作工具台。",
+          "icon": "https://github.com/sum2yang.png?size=128",
+          "githubRepo": "sum2yang/novel-tool",
+          "features": [
+            "跟踪小说项目、章节和创作进度",
+            "沉淀角色、设定与参考资料",
+            "在统一上下文中与 AI 协作写作"
           ]
         },
         {
