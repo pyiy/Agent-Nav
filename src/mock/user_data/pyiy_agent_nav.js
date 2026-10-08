@@ -484,20 +484,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "loopx",
-          "name": "LoopX",
-          "url": "https://loopx-project.github.io/loopx/",
-          "description": "面向长周期任务与个人 Agent 团队的本地优先控制平面，具备持久状态内核，让智能体持续自主推进工作。",
-          "icon": "https://github.com/loopx-project.png?size=128",
-          "githubRepo": "loopx-project/loopx",
-          "features": [
-            "长周期任务持久编排：跨会话保存目标、决策与证据链，实现无损任务交接与可恢复续跑",
-            "本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对",
-            "广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime",
-            "团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）"
-          ]
-        },
-        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -510,6 +496,20 @@ export const mockData = {
             "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
             "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
             "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
+          ]
+        },
+        {
+          "id": "loopx",
+          "name": "LoopX",
+          "url": "https://loopx-project.github.io/loopx/",
+          "description": "面向长周期任务与个人 Agent 团队的本地优先控制平面，具备持久状态内核，让智能体持续自主推进工作。",
+          "icon": "https://github.com/loopx-project.png?size=128",
+          "githubRepo": "loopx-project/loopx",
+          "features": [
+            "长周期任务持久编排：跨会话保存目标、决策与证据链，实现无损任务交接与可恢复续跑",
+            "本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对",
+            "广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime",
+            "团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）"
           ]
         },
         {
@@ -1223,6 +1223,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "rovai-ai",
+          "name": "Rovai AI",
+          "url": "https://github.com/murray17/rovai-ai",
+          "description": "公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。",
+          "icon": "https://github.com/murray17.png?size=128",
+          "githubRepo": "murray17/rovai-ai",
+          "features": [
+            "公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行",
+            "长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契",
+            "营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图",
+            "跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包"
+          ]
+        },
+        {
           "id": "gold-band",
           "name": "Gold Band",
           "url": "https://github.com/diodeme/Gold-Band",
@@ -1247,20 +1261,6 @@ export const mockData = {
             "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
             "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
             "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
-          ]
-        },
-        {
-          "id": "rovai-ai",
-          "name": "Rovai AI",
-          "url": "https://github.com/murray17/rovai-ai",
-          "description": "公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。",
-          "icon": "https://github.com/murray17.png?size=128",
-          "githubRepo": "murray17/rovai-ai",
-          "features": [
-            "公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行",
-            "长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契",
-            "营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图",
-            "跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包"
           ]
         },
         {
@@ -1345,20 +1345,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "angel-engine",
-          "name": "Angel Engine",
-          "url": "https://github.com/AkaraChen/angel-engine",
-          "description": "协议无关的 Coding Agent 驱动引擎与工作台，以 Rust 核心和统一适配器贯通 Codex、ACP、Claude、Cursor 等多种智能体运行时。",
-          "icon": "https://github.com/AkaraChen.png?size=128",
-          "githubRepo": "AkaraChen/angel-engine",
-          "features": [
-            "协议中立抽象：统一适配 Codex、ACP、Claude Code、Cursor、Cline 等",
-            "纯 Rust 高性能状态机内核与共享传输层设计",
-            "跨语言生态：提供 Node.js N-API 原生绑定与 TypeScript SDK",
-            "内置 Electron 跨平台桌面客户端与运行时性能 Profiler"
-          ]
-        },
-        {
           "id": "threadlane",
           "name": "Threadlane",
           "url": "https://github.com/wheregmis/threadlane",
@@ -1370,6 +1356,20 @@ export const mockData = {
             "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
             "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
             "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
+          ]
+        },
+        {
+          "id": "angel-engine",
+          "name": "Angel Engine",
+          "url": "https://github.com/AkaraChen/angel-engine",
+          "description": "协议无关的 Coding Agent 驱动引擎与工作台，以 Rust 核心和统一适配器贯通 Codex、ACP、Claude、Cursor 等多种智能体运行时。",
+          "icon": "https://github.com/AkaraChen.png?size=128",
+          "githubRepo": "AkaraChen/angel-engine",
+          "features": [
+            "协议中立抽象：统一适配 Codex、ACP、Claude Code、Cursor、Cline 等",
+            "纯 Rust 高性能状态机内核与共享传输层设计",
+            "跨语言生态：提供 Node.js N-API 原生绑定与 TypeScript SDK",
+            "内置 Electron 跨平台桌面客户端与运行时性能 Profiler"
           ]
         },
         {
