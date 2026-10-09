@@ -73,15 +73,26 @@ const isoDate = (value) => {
 // 从构建产物里取出壳层，保留 Vite 注入的资源引用。
 const shellHtml = await readFile(resolve(distDirectory, 'index.html'), 'utf8')
 
-const buildHead = ({ title, description, canonicalPath, noindex = false, jsonLd, ampPath }) => {
+const buildHead = ({ title, description, canonicalPath, noindex = false, jsonLd, ampPath, image }) => {
   const canonical = canonicalPath ? siteUrl + canonicalPath : ''
   const ampUrl = ampPath ? siteUrl + ampPath : ''
+  const ogImage = image || `${siteUrl}/preview.png`
   const tags = [
     `<title>${escapeHtml(title)}</title>`,
     `<meta name="description" content="${escapeAttribute(description)}">`,
     `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="AI Agent 导航">`,
     `<meta property="og:title" content="${escapeAttribute(title)}">`,
     `<meta property="og:description" content="${escapeAttribute(description)}">`,
+    `<meta property="og:image" content="${escapeAttribute(ogImage)}">`,
+    `<meta property="og:image:width" content="1200">`,
+    `<meta property="og:image:height" content="630">`,
+    `<meta property="og:image:type" content="image/png">`,
+    `<meta name="twitter:card" content="summary_large_image">`,
+    `<meta name="twitter:title" content="${escapeAttribute(title)}">`,
+    `<meta name="twitter:description" content="${escapeAttribute(description)}">`,
+    `<meta name="twitter:image" content="${escapeAttribute(ogImage)}">`,
+    `<link rel="alternate" type="text/markdown" href="${siteUrl}/llms.txt" title="LLM Context">`,
   ]
 
   if (canonical) {
@@ -104,8 +115,11 @@ const buildHead = ({ title, description, canonicalPath, noindex = false, jsonLd,
 const renderPage = ({ head, body }) => shellHtml
   // 壳层自带的 description、canonical 与 amphtml 先移除，否则会与页面自己的重复。
   .replace(/\s*<meta name="description"[^>]*>/g, '')
+  .replace(/\s*<meta property="og:[^>]*>/g, '')
+  .replace(/\s*<meta name="twitter:[^>]*>/g, '')
   .replace(/\s*<link rel="canonical"[^>]*>/g, '')
   .replace(/\s*<link rel="amphtml"[^>]*>/g, '')
+  .replace(/\s*<link rel="alternate"[^>]*>/g, '')
   .replace(/<title>[\s\S]*?<\/title>/, head)
   .replace('<div id="app"></div>', `<div id="app">${body}</div>`)
 
@@ -558,9 +572,21 @@ const recordFor = (site) => {
 const productPath = (category, site) => `/product/${category.id}/${site.id}`
 const ampProductPath = (category, site) => `/amp/product/${category.id}/${site.id}`
 
-// 首页：H1 带核心词，并把分类与全部条目写成真实链接，避免孤立页。
+const categoryDescriptions = {
+  'featured-agents': '头部 Agent 分类收录了全球最具技术突破性的顶级开源自主软件开发与通用任务执行智能体。涵盖端到端软件工程闭环、多智能体通信网关与长周期任务 Harness，具备在隔离沙箱中自主理解业务需求、运行终端命令与修复代码缺陷的能力。适合追求高成熟度、开箱即用的技术团队与资深架构师作为首选生产力工具。',
+  'agents': '通用 Agent 分类汇聚了开源社区覆盖面最广的编程辅助、自主搜索与办公自动化全流程智能体平台。各个项目提供了标准化的 ReAct 推理循环、动态工具调用与短期反思纠错机制，广泛支持主流商业与本地私有化大模型。是二次开发自研智能体与企业内部业务赋能的基础中枢引擎。',
+  'pi-agents': 'Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器与边缘物联网芯片上的轻量化自主代理部署。针对低算力、受限内存与离线弱网环境进行了高度指令精简与模型量化，实现低延迟本地自主控制与传感器联动。为家庭自动化、边缘机器视觉与便携式自主机器人系统提供低功耗的智能大脑。',
+  'vertical-agents': '垂直类 Agent 精选针对金融量化交易、学术研究文献分析、医疗健康问答与法律条款审查等高门槛行业场景打造的专业智能体。系统内嵌领域行业专有知识库与深度核验工具链，通过多阶段链条推理与事实对照规避大模型幻觉风险。显著提升垂直行业专家的复杂信息提炼与日常决策分析效能。',
+  'writing-agents': '写作与笔记类 Agent 专区致力于构建下一代知识管理系统、个人第二大脑与长篇文档自动化协同起草引擎。智能体深度结合本地 Markdown 文件库、网页深度剪藏与高维向量检索，实现从碎片灵感捕捉到结构化万字长文的一键成型。帮助研究员、学者与创意创作者构筑无缝连接的沉浸式知识工作流。',
+  'dsh-agents': 'DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测、任务沙箱安全隔离与多子智能体路由调度的核心基建平台。为开发者提供具备确定性、可严谨复现的自动化评测场景与故障归因分析，是生产级智能体上线前不可或缺的安全防护网。有效隔离外部不可信代码运行风险并精准量化自主决策完成率。',
+  'design-agents': 'Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互原型、生成符合设计系统规范的界面组件与自适应样式的端到端智能体。深度融合现代前端布局规范、组件库标准与多模态视觉生成，极大缩短从产品构思到可运行前端代码之间的转化链路。助力独立开发者与设计师极速实现界面概念验证。',
+  'category-1784791842398': '自建工具与本地部署框架专区精选专为开发者自制专属 Agent 打造的开源轻量运行时、编排引擎与组件库。该分类着重解决数据不出域、内网私有部署与定制化 API 鉴权等刚性需求，提供轻量易控的开发范式。开发者无需依赖闭源云端托管服务，即可依托本地开源模型快速构建完全自主可控的企业级业务智能体。',
+}
+
+// 首页：H1 带核心词，每个分类提供 2~3 句信息密集导语与数据统计，并增设 FAQ 问答区块供 AI 引擎精确引用。
 const buildHomeBody = () => {
   const sections = categories.map((category) => {
+    const intro = categoryDescriptions[category.id] || categoryDescriptions[category.name] || `${category.name} 分类持续追踪高质量开源智能体与配套工具，为开发者与研究团队提供清晰的技术选型参考与落地指南。`
     const items = (category.sites || []).map((site) => {
       const record = recordFor(site)
       const description = record?.shortDescription || site.description || ''
@@ -568,18 +594,62 @@ const buildHomeBody = () => {
             <span>${escapeHtml(description)}</span></li>`
     }).join('\n          ')
 
-    return `<section>
+    return `<section class="category-section" id="cat-${category.id}">
         <h2>${escapeHtml(category.name)}</h2>
+        <p class="category-intro">${escapeHtml(intro)}</p>
+        <p class="category-meta">本分类精选收录 <strong>${category.sites?.length || 0}</strong> 款优质开源项目，支持多种操作系统与部署环境。</p>
         <ul>
           ${items}
         </ul>
       </section>`
   }).join('\n      ')
 
+  const faqBlock = `
+      <section class="faq-section" id="faq-section">
+        <h2>AI Agent 选型与技术常见问题 (FAQ)</h2>
+        <article class="faq-item">
+          <h3>什么是 AI Agent（人工智能智能体），它与普通大模型聊天机器人有何区别？</h3>
+          <p>AI Agent 具备明确的目标导向，拥有自主任务规划、环境感知、外部工具调用（Function Calling 与 MCP 协议）以及长期记忆反思能力。它能够通过自主行动与环境反馈闭环独立解决复杂工程问题，而不仅仅是被动生成单轮自然语言文本。</p>
+        </article>
+        <article class="faq-item">
+          <h3>如何为开发团队选择适合的代码编写与软件工程 AI Agent？</h3>
+          <p>若需要端到端自主接管工程 Issue 并编写修复代码，推荐配备完整容器隔离沙箱的 OpenHands；若追求桌面协同编程与多模型无缝切换，推荐 Cherry Studio 或面向现代前端的 t3code；对于跨智能体长流程协作任务，则建议采用 Harness 编排架构。</p>
+        </article>
+        <article class="faq-item">
+          <h3>在本地私有化环境中部署自建 AI Agent 有哪些核心要求与开源推荐？</h3>
+          <p>自建私有化 Agent 建议准备高吞吐本地推理服务（如 Ollama 或 vLLM）配合 Docker 隔离沙箱。选用“自建工具”专区收录的轻量级编排引擎，通过本地向量数据库连接私有知识，并采用标准 MCP 协议统一外部 API 权限审批，即可实现安全合规的数据不出域闭环。</p>
+        </article>
+        <article class="faq-item">
+          <h3>什么是 Model Context Protocol (MCP) 以及它如何赋能智能体生态？</h3>
+          <p>Model Context Protocol (MCP) 是开放通用的模型上下文与工具连接协议。它规范化了大模型与外部本地文件、数据库、网络服务之间的通讯接口，开发者仅需实现一次标准 MCP Server 即可在 Claude、Cursor、Cline 等支持该协议的客户端中即插即用。</p>
+        </article>
+      </section>`
+
+  const footerBlock = `
+      <footer class="site-prerender-footer">
+        <p>© 2026 AI Agent 导航 (<a href="${siteUrl}/">${siteUrl.replace(/^https?:\/\//, '')}</a>) · 持续跟进全球开源智能体生态</p>
+        <nav aria-label="页脚导航">
+          <a href="/about">关于本站与收录标准</a> | 
+          <a href="/privacy">隐私政策与免责声明</a> | 
+          <a href="/updates">更新动态</a> | 
+          <a href="/skills">Agent Skills 专区</a> | 
+          <a href="/mcp">MCP Servers 协议中心</a> | 
+          <a href="/llms.txt" target="_blank" rel="noopener">llms.txt</a> | 
+          <a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer">GitHub 仓库</a> | 
+          <a href="https://github.com/pyiy/Agent-Nav/issues" target="_blank" rel="noopener noreferrer">建议与反馈 (Contact)</a>
+        </nav>
+      </footer>`
+
   return `<div id="prerendered-home">
-      <h1>AI Agent 工具导航：${allSites.length} 款开源 Agent 与自建工具精选</h1>
-      <p>持续跟进开源 AI Agent 生态，涵盖 ${categories.length} 个分类、${allSites.length} 个条目，每个项目提供中文介绍、适用平台与 GitHub 最后更新时间。</p>
-      ${sections}
+      <header>
+        <h1>AI Agent 工具导航：${allSites.length} 款开源 Agent 与自建工具精选</h1>
+        <p>持续跟进全球开源 AI Agent 生态，涵盖 ${categories.length} 个分类、${allSites.length} 个条目，每个项目提供中文介绍、架构特性、适用平台与 GitHub 实时更新时间。</p>
+      </header>
+      <main>
+        ${sections}
+        ${faqBlock}
+      </main>
+      ${footerBlock}
     </div>`
 }
 
@@ -747,7 +817,7 @@ const buildProductAmpBody = ({ category, site, record, canonicalPath }) => {
   `
 }
 
-const siteTitle = mockData.title || 'away 导航'
+const siteTitle = mockData.title || 'AI Agent 导航'
 const sitemapEntries = []
 let thinCount = 0
 let ampPageCount = 0
@@ -758,12 +828,42 @@ const homeDescription = toMetaDescription(
   `持续整理 ${allSites.length} 款开源 AI Agent 与自建工具，分为头部 Agent、写作笔记、垂直领域等 ${categories.length} 个分类，每个项目附中文介绍、适用平台与 GitHub 最后更新时间。`
 )
 
+const organizationJsonLd = {
+  '@type': 'Organization',
+  '@id': `${siteUrl}/#organization`,
+  name: 'AI Agent 导航',
+  url: siteUrl + '/',
+  logo: {
+    '@type': 'ImageObject',
+    url: `${siteUrl}/logo.png`,
+    width: 512,
+    height: 512,
+  },
+  sameAs: [
+    'https://github.com/pyiy/Agent-Nav',
+    'https://github.com/pyiy',
+  ],
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'technical support',
+    url: 'https://github.com/pyiy/Agent-Nav/issues',
+  },
+}
+
 const homeJsonLd = {
   '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: siteTitle,
-  url: siteUrl + '/',
-  description: homeDescription,
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': `${siteUrl}/#website`,
+      name: siteTitle,
+      url: siteUrl + '/',
+      inLanguage: 'zh-CN',
+      description: homeDescription,
+      publisher: { '@id': `${siteUrl}/#organization` },
+    },
+    organizationJsonLd,
+  ],
 }
 
 // 写入 Canonical 首页 (带 amphtml 声明)
@@ -793,6 +893,8 @@ sitemapEntries.push({ loc: siteUrl + '/amp', lastmod: isoDate(catalog.generatedA
 sitemapEntries.push({ loc: siteUrl + '/skills', lastmod: isoDate(catalog.generatedAt), priority: '0.9' })
 sitemapEntries.push({ loc: siteUrl + '/mcp', lastmod: isoDate(catalog.generatedAt), priority: '0.9' })
 sitemapEntries.push({ loc: siteUrl + '/updates', lastmod: isoDate(catalog.generatedAt), priority: '0.8' })
+sitemapEntries.push({ loc: siteUrl + '/about', lastmod: isoDate(catalog.generatedAt), priority: '0.8' })
+sitemapEntries.push({ loc: siteUrl + '/privacy', lastmod: isoDate(catalog.generatedAt), priority: '0.7' })
 
 // 产品页生成 (Canonical + Google AMP)
 for (const { category, site } of allSites) {
@@ -905,7 +1007,7 @@ try {
   // Fallback to empty if update history cannot be read
 }
 
-// 独立专区页：Skills、MCP 与更新记录
+// 独立专区页：Skills、MCP 与更新记录、关于本站、隐私政策
 const showcaseRoutes = [
   {
     path: '/skills',
@@ -925,6 +1027,42 @@ const showcaseRoutes = [
     description: '查看 AI Agent 导航每日从 GitHub 自动同步的数据变更、新收录项目以及 Star 排名调整记录。',
     body: updatesPrerenderHtml,
     ampPath: '/amp/updates',
+  },
+  {
+    path: '/about',
+    title: `关于本站与收录标准 - ${siteTitle}`,
+    description: '了解 AI Agent 导航的建站宗旨、开源收录标准、GitHub 每日自动化同步机制与社区反馈方式。',
+    body: `<div id="prerendered-about">
+      <nav><a href="/">首页</a> / <span>关于本站</span></nav>
+      <h1>关于 AI Agent 导航</h1>
+      <p>AI Agent 导航（${siteUrl.replace(/^https?:\/\//, '')}）是一个专注于全球开源 AI 智能体、Agent Skills 规范以及 Model Context Protocol (MCP) 工具集的现代化精选导航大厅。</p>
+      <h2>建站宗旨与使命</h2>
+      <p>随着大语言模型与自主智能体技术的飞速演进，开源生态中涌现了大量前沿项目。本站致力于每日持续追踪 GitHub 上的高星开源智能体，为开发者、研究人员及企业团队提供透明、及时、客观的选型决策参考。</p>
+      <h2>项目收录原则</h2>
+      <ul>
+        <li>代码完全开源：项目需遵循主流开源许可协议（如 MIT、Apache-2.0、BSD、GPL 等），具备公开可访问的代码仓库。</li>
+        <li>工程架构完备：拥有清晰的架构设计、规范的文档与活跃的社区维护记录。</li>
+        <li>结构化中文导读：为每个工具提供准确的中文功能定位、平台标签与架构亮点。</li>
+      </ul>
+      <h2>开发者联络与社区反馈 (Contact)</h2>
+      <p>本平台代码遵循 MIT 协议开源。欢迎通过 GitHub 提交新工具推荐与缺陷反馈：</p>
+      <p><a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer">GitHub 仓库</a> | <a href="https://github.com/pyiy/Agent-Nav/issues" target="_blank" rel="noopener noreferrer">提交 Issue 反馈</a></p>
+    </div>`,
+  },
+  {
+    path: '/privacy',
+    title: `隐私政策与免责声明 - ${siteTitle}`,
+    description: 'AI Agent 导航的隐私保护原则、零 Cookie 追踪声明、开源数据免责声明与第三方外部链接说明。',
+    body: `<div id="prerendered-privacy">
+      <nav><a href="/">首页</a> / <span>隐私政策与免责声明</span></nav>
+      <h1>隐私政策与免责声明</h1>
+      <h2>隐私保护原则与零 Cookie 追踪</h2>
+      <p>AI Agent 导航高度重视您的隐私权利。本站为纯静态部署的开源 Web 应用，不使用任何跨站用户追踪 Cookie，不收集用户的个人身份信息（PII）。用户在站内的本地收藏等偏好设置均直接保存在您本地浏览器的 localStorage 中，数据完全留存在您的本地设备上。</p>
+      <h2>开源数据与免责声明</h2>
+      <p>本站所收录的项目介绍、Star 数量、开发语言与最后更新时间等数据来源于 GitHub 官方公共 API 与开源仓库公开信息。所有项目的版权归原作者所有。本站尽力确保信息的准确性与时效性，但不对第三方软件的可用性、安全性或服务持续性提供任何形式的明示或暗示担保。</p>
+      <h2>第三方外部链接</h2>
+      <p>本站包含跳转至各开源项目官网与 GitHub 仓库的外部链接。这些外部网站拥有独立的隐私政策与使用条款，请用户自行核查与遵守。</p>
+    </div>`,
   },
 ]
 
@@ -995,6 +1133,72 @@ const sitemapXml = [
 ].join('\n')
 
 await writeFile(resolve(distDirectory, 'sitemap.xml'), sitemapXml)
+
+// 生成全量模型可读文本 llms-full.txt
+const generateLlmsFullText = () => {
+  const lines = [
+    `# AI Agent 导航 - 全量开源项目与工具目录 (llms-full.txt)`,
+    ``,
+    `> 站点主页: ${siteUrl}/`,
+    `> 仓库地址: https://github.com/pyiy/Agent-Nav`,
+    `> 生成时间: ${new Date().toISOString()}`,
+    `> 收录规模: ${categories.length} 个分类，共 ${allSites.length} 款精选开源 Agent 与工具`,
+    ``,
+    `---`,
+    ``,
+  ]
+
+  for (const cat of categories) {
+    const intro = categoryDescriptions[cat.id] || categoryDescriptions[cat.name] || ''
+    lines.push(`## 分类：${cat.name} (${cat.sites?.length || 0} 款)`)
+    if (intro) {
+      lines.push(`${intro}`)
+    }
+    lines.push(``)
+
+    for (const site of cat.sites || []) {
+      const rec = recordFor(site)
+      const stars = rec?.stars ? ` (${rec.stars} Stars)` : ''
+      const lang = rec?.language ? ` [${rec.language}]` : ''
+      const desc = rec?.detailedDescription || rec?.shortDescription || site.description || ''
+      const url = site.url || (site.githubRepo ? `https://github.com/${site.githubRepo}` : '')
+      const repo = site.githubRepo ? `https://github.com/${site.githubRepo}` : ''
+
+      lines.push(`### ${site.name}${stars}${lang}`)
+      if (url) lines.push(`- 官网/主页: ${url}`)
+      if (repo && repo !== url) lines.push(`- GitHub: ${repo}`)
+      if (desc) lines.push(`- 简介: ${desc}`)
+
+      const feats = rec?.features?.length ? rec.features : (site.features || [])
+      if (feats.length) {
+        lines.push(`- 主要特性:`)
+        for (const f of feats) {
+          lines.push(`  * ${f}`)
+        }
+      }
+      lines.push(``)
+    }
+    lines.push(`---`)
+    lines.push(``)
+  }
+
+  return lines.join('\n')
+}
+
+const llmsFullContent = generateLlmsFullText()
+await writeFile(resolve(distDirectory, 'llms-full.txt'), llmsFullContent, 'utf8')
+await writeFile(resolve(rootDirectory, 'public/llms-full.txt'), llmsFullContent, 'utf8')
+
+// 确保 _headers 与 llms.txt 同步至 dist
+try {
+  const headersContent = await readFile(resolve(rootDirectory, 'public/_headers'), 'utf8')
+  await writeFile(resolve(distDirectory, '_headers'), headersContent, 'utf8')
+} catch {}
+
+try {
+  const llmsContent = await readFile(resolve(rootDirectory, 'public/llms.txt'), 'utf8')
+  await writeFile(resolve(distDirectory, 'llms.txt'), llmsContent, 'utf8')
+} catch {}
 
 // 自动化验证生成的 AMP 页面合规性 (Google AMP Validator 确定性检查)
 const validatorInstance = await amphtmlValidator.getInstance()

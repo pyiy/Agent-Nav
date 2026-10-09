@@ -1,0 +1,26 @@
+{
+  "apiCatalog": {
+    "version": "1.0.0",
+    "title": "AI Agent 导航开放数据与 API 索引",
+    "endpoints": [
+      {
+        "name": "repository-catalog",
+        "description": "全量开源 AI Agent 仓库索引与元数据",
+        "url": "https://agent.hiing.net/data/repository-catalog.json",
+        "format": "application/json"
+      },
+      {
+        "name": "update-history",
+        "description": "每日同步变更与 Star 排名变动历史",
+        "url": "https://agent.hiing.net/data/update-history.json",
+        "format": "application/json"
+      },
+      {
+        "name": "llms-txt",
+        "description": "面向大语言模型的站点内容提炼指南",
+        "url": "https://agent.hiing.net/llms.txt",
+        "format": "text/plain"
+      }
+    ]
+  }
+}

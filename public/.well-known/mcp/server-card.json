@@ -1,0 +1,19 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schema/server-card.json",
+  "name": "agent-nav-catalog",
+  "title": "AI Agent 导航",
+  "description": "开源 AI Agent、Agent Skills 与 MCP Servers 精选导航大厅",
+  "version": "2.0.0",
+  "homepage": "https://agent.hiing.net/",
+  "repository": "https://github.com/pyiy/Agent-Nav",
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": true
+  },
+  "endpoints": {
+    "catalog": "https://agent.hiing.net/data/repository-catalog.json",
+    "mcp": "https://agent.hiing.net/mcp",
+    "skills": "https://agent.hiing.net/skills"
+  }
+}

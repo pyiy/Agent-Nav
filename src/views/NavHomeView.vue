@@ -137,11 +137,23 @@
         @clear-compare="clearCompare"
       />
 
-      <!-- 备案信息底部 -->
-      <footer v-if="icpNumber" class="icp-footer">
-        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
-          {{ icpNumber }}
-        </a>
+      <!-- 备案信息与信任声明底部 -->
+      <footer class="icp-footer">
+        <div class="footer-links-row">
+          <router-link to="/about">关于本站</router-link>
+          <span class="sep">·</span>
+          <router-link to="/privacy">隐私政策</router-link>
+          <span class="sep">·</span>
+          <router-link to="/updates">更新动态</router-link>
+          <span class="sep">·</span>
+          <a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+          <span class="sep">·</span>
+          <a href="https://github.com/pyiy/Agent-Nav/issues" target="_blank" rel="noopener noreferrer">反馈建议</a>
+          <span v-if="icpNumber" class="sep">·</span>
+          <a v-if="icpNumber" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
+            {{ icpNumber }}
+          </a>
+        </div>
       </footer>
     </main>
   </div>
@@ -696,16 +708,33 @@ onMounted(async () => {
 
 .icp-footer {
   text-align: center;
-  padding: 12px;
-  font-size: 12px;
+  padding: 16px 12px;
+  font-size: 12.5px;
   color: var(--color-text-subtle);
   border-top: 1px solid var(--color-border);
   background: var(--color-background);
 }
 
+.footer-links-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-links-row .sep {
+  opacity: 0.35;
+}
+
 .icp-footer a {
   color: inherit;
   text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+.icp-footer a:hover {
+  color: var(--color-accent);
 }
 
 @keyframes spin {

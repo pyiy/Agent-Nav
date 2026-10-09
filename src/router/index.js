@@ -56,6 +56,22 @@ const router = createRouter({
       }
     },
     {
+      path: '/about',
+      name: 'about',
+      component: () => import('../views/LegalInfoView.vue'),
+      meta: {
+        title: '关于本站与收录标准 - AI Agent 导航'
+      }
+    },
+    {
+      path: '/privacy',
+      name: 'privacy',
+      component: () => import('../views/LegalInfoView.vue'),
+      meta: {
+        title: '隐私政策与免责声明 - AI Agent 导航'
+      }
+    },
+    {
       path: '/test',
       name: 'test',
       component: TestView,

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agentskills.io/schema/index.json",
+  "name": "agent-nav-skills",
+  "title": "Agent Skills 专区索引",
+  "description": "精选开源 Agent Skills、Prompt SOP 规范与智能体行动工作台",
+  "version": "2.0.0",
+  "homepage": "https://agent.hiing.net/skills",
+  "repository": "https://github.com/pyiy/Agent-Nav"
+}
