@@ -296,19 +296,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "jcode",
-          "name": "jcode",
-          "url": "https://jcode.sh",
-          "description": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。",
-          "icon": "https://github.com/1jehuang.png?size=128",
-          "githubRepo": "1jehuang/jcode",
-          "features": [
-            "以极低内存占用运行多会话 Agent 工作流",
-            "支持 Claude、OpenAI 等模型与 MCP 扩展",
-            "提供终端/TUI 使用方式，并覆盖 macOS、Linux、Windows"
-          ]
-        },
-        {
           "id": "paseo",
           "name": "Paseo",
           "url": "https://paseo.sh",
@@ -319,6 +306,19 @@ export const mockData = {
             "从桌面与手机管理编码任务",
             "并行编排 Claude Code、Codex 等 Agent",
             "支持跨设备持续跟进执行进度"
+          ]
+        },
+        {
+          "id": "jcode",
+          "name": "jcode",
+          "url": "https://jcode.sh",
+          "description": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。",
+          "icon": "https://github.com/1jehuang.png?size=128",
+          "githubRepo": "1jehuang/jcode",
+          "features": [
+            "以极低内存占用运行多会话 Agent 工作流",
+            "支持 Claude、OpenAI 等模型与 MCP 扩展",
+            "提供终端/TUI 使用方式，并覆盖 macOS、Linux、Windows"
           ]
         },
         {
@@ -569,19 +569,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "desktop-cc-gui",
-          "name": "MossX",
-          "url": "https://www.mossx.ai/download",
-          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
-          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
-          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
-          "features": [
-            "统一接入多种 AI 编程引擎",
-            "基于 Tauri 提供跨平台桌面体验",
-            "支持 DeepSeek Harness 等扩展生态"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -593,6 +580,19 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "desktop-cc-gui",
+          "name": "MossX",
+          "url": "https://www.mossx.ai/download",
+          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
+          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
+          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
+          "features": [
+            "统一接入多种 AI 编程引擎",
+            "基于 Tauri 提供跨平台桌面体验",
+            "支持 DeepSeek Harness 等扩展生态"
           ]
         },
         {
@@ -746,6 +746,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "pinvou-agent",
+          "name": "Pinvou Agent",
+          "url": "https://pinvou.com/",
+          "description": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
+          "icon": "https://github.com/Pinvou.png?size=128",
+          "githubRepo": "Pinvou/pinvou-agent",
+          "features": [
+            "围绕工具、文件与知识组织 Agent 工作",
+            "通过工作流生成可直接使用的交付成果",
+            "采用 Rust 与 Tauri 构建本地优先桌面体验"
+          ]
+        },
+        {
           "id": "memoh",
           "name": "Memoh",
           "url": "https://memoh.ai",
@@ -772,19 +785,6 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
-          ]
-        },
-        {
-          "id": "pinvou-agent",
-          "name": "Pinvou Agent",
-          "url": "https://pinvou.com/",
-          "description": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
-          "icon": "https://github.com/Pinvou.png?size=128",
-          "githubRepo": "Pinvou/pinvou-agent",
-          "features": [
-            "围绕工具、文件与知识组织 Agent 工作",
-            "通过工作流生成可直接使用的交付成果",
-            "采用 Rust 与 Tauri 构建本地优先桌面体验"
           ]
         },
         {
@@ -1167,20 +1167,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
-          "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
-          ]
-        },
-        {
           "id": "lorca",
           "name": "Lorca",
           "url": "https://lorca.app",
@@ -1193,6 +1179,20 @@ export const mockData = {
             "机器人任务接力与编排：群聊中 Bot 可相互委派任务，自主协同达成目标",
             "端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密",
             "原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持"
+          ]
+        },
+        {
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
+          "features": [
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -2014,6 +2014,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "nova-image-studio",
+          "name": "Nova Image Studio",
+          "url": "https://github.com/tianjiangqiji/nova-image-studio",
+          "description": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
+          "icon": "https://github.com/tianjiangqiji.png?size=128",
+          "githubRepo": "tianjiangqiji/nova-image-studio",
+          "features": [
+            "在无限画布中组织图像生成与编辑流程",
+            "通过 Agent 辅助完成复杂视觉创作",
+            "支持自托管与 PWA 跨设备访问"
+          ]
+        },
+        {
           "id": "flowix",
           "name": "Flowix",
           "url": "https://flowix-memo.com/",
@@ -2025,19 +2038,6 @@ export const mockData = {
             "通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文",
             "支持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文",
             "内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记"
-          ]
-        },
-        {
-          "id": "nova-image-studio",
-          "name": "Nova Image Studio",
-          "url": "https://github.com/tianjiangqiji/nova-image-studio",
-          "description": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
-          "icon": "https://github.com/tianjiangqiji.png?size=128",
-          "githubRepo": "tianjiangqiji/nova-image-studio",
-          "features": [
-            "在无限画布中组织图像生成与编辑流程",
-            "通过 Agent 辅助完成复杂视觉创作",
-            "支持自托管与 PWA 跨设备访问"
           ]
         },
         {
@@ -2081,19 +2081,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "creed",
-          "name": "Creed",
-          "url": "https://creed.md",
-          "description": "用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。",
-          "icon": "https://github.com/hpbrn.png?size=128",
-          "githubRepo": "hpbrn/creed",
-          "features": [
-            "以 Markdown 保存个人背景、目标和偏好",
-            "通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑",
-            "支持 GitHub 版本控制、BYOK 模型及导入导出"
-          ]
-        },
-        {
           "id": "reviva",
           "name": "Reviva",
           "url": "https://github.com/mingchen666/Reviva",
@@ -2104,6 +2091,19 @@ export const mockData = {
             "将资料问答、笔记与知识回顾集中管理",
             "通过 Wiki 组织可持续积累的个人知识",
             "以本地优先方式提供 Agent 辅助学习"
+          ]
+        },
+        {
+          "id": "creed",
+          "name": "Creed",
+          "url": "https://creed.md",
+          "description": "用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。",
+          "icon": "https://github.com/hpbrn.png?size=128",
+          "githubRepo": "hpbrn/creed",
+          "features": [
+            "以 Markdown 保存个人背景、目标和偏好",
+            "通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑",
+            "支持 GitHub 版本控制、BYOK 模型及导入导出"
           ]
         },
         {
