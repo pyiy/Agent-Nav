@@ -471,19 +471,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "kun",
-          "name": "Kun",
-          "url": "https://www.kun-agent.com",
-          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
-          "icon": "https://github.com/KunAgent.png?size=128",
-          "githubRepo": "KunAgent/Kun",
-          "features": [
-            "统一处理编码、写作、设计与研究任务",
-            "桌面 GUI 与 TUI 共用同一运行时",
-            "支持 MCP、多 Agent 和本地优先数据"
-          ]
-        },
-        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -496,6 +483,19 @@ export const mockData = {
             "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
             "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
             "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
+          ]
+        },
+        {
+          "id": "kun",
+          "name": "Kun",
+          "url": "https://www.kun-agent.com",
+          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
+          "icon": "https://github.com/KunAgent.png?size=128",
+          "githubRepo": "KunAgent/Kun",
+          "features": [
+            "统一处理编码、写作、设计与研究任务",
+            "桌面 GUI 与 TUI 共用同一运行时",
+            "支持 MCP、多 Agent 和本地优先数据"
           ]
         },
         {
@@ -583,19 +583,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "desktop-cc-gui",
-          "name": "MossX",
-          "url": "https://www.mossx.ai/download",
-          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
-          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
-          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
-          "features": [
-            "统一接入多种 AI 编程引擎",
-            "基于 Tauri 提供跨平台桌面体验",
-            "支持 DeepSeek Harness 等扩展生态"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -608,6 +595,19 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "desktop-cc-gui",
+          "name": "MossX",
+          "url": "https://www.mossx.ai/download",
+          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
+          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
+          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
+          "features": [
+            "统一接入多种 AI 编程引擎",
+            "基于 Tauri 提供跨平台桌面体验",
+            "支持 DeepSeek Harness 等扩展生态"
           ]
         },
         {
@@ -1140,6 +1140,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "lorca",
+          "name": "Lorca",
+          "url": "https://lorca.app",
+          "tag": "Bot",
+          "description": "类 Grok Bot 体验的端到端加密智能体平台，以原生桌面与移动端为入口，支持 1v1 对话与 Bot 群聊协同。",
+          "icon": "https://github.com/egoist.png?size=128",
+          "githubRepo": "egoist/lorca",
+          "features": [
+            "【Bot 机器人】支持创建多个独立 Bot 机器人，并进行 1v1 对话或群聊协作",
+            "机器人任务接力与编排：群聊中 Bot 可相互委派任务，自主协同达成目标",
+            "端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密",
+            "原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持"
+          ]
+        },
+        {
           "id": "open-vetta",
           "name": "OpenVetta",
           "url": "https://www.openvetta.com",
@@ -1164,21 +1179,6 @@ export const mockData = {
             "浏览和搜索本地 Agent 会话",
             "在一个桌面应用中驱动多种编码引擎",
             "支持 macOS 与 Windows"
-          ]
-        },
-        {
-          "id": "lorca",
-          "name": "Lorca",
-          "url": "https://lorca.app",
-          "tag": "Bot",
-          "description": "类 Grok Bot 体验的端到端加密智能体平台，以原生桌面与移动端为入口，支持 1v1 对话与 Bot 群聊协同。",
-          "icon": "https://github.com/egoist.png?size=128",
-          "githubRepo": "egoist/lorca",
-          "features": [
-            "【Bot 机器人】支持创建多个独立 Bot 机器人，并进行 1v1 对话或群聊协作",
-            "机器人任务接力与编排：群聊中 Bot 可相互委派任务，自主协同达成目标",
-            "端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密",
-            "原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持"
           ]
         },
         {
@@ -2014,19 +2014,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "nova-image-studio",
-          "name": "Nova Image Studio",
-          "url": "https://github.com/tianjiangqiji/nova-image-studio",
-          "description": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
-          "icon": "https://github.com/tianjiangqiji.png?size=128",
-          "githubRepo": "tianjiangqiji/nova-image-studio",
-          "features": [
-            "在无限画布中组织图像生成与编辑流程",
-            "通过 Agent 辅助完成复杂视觉创作",
-            "支持自托管与 PWA 跨设备访问"
-          ]
-        },
-        {
           "id": "flowix",
           "name": "Flowix",
           "url": "https://flowix-memo.com/",
@@ -2038,6 +2025,19 @@ export const mockData = {
             "通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文",
             "支持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文",
             "内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记"
+          ]
+        },
+        {
+          "id": "nova-image-studio",
+          "name": "Nova Image Studio",
+          "url": "https://github.com/tianjiangqiji/nova-image-studio",
+          "description": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
+          "icon": "https://github.com/tianjiangqiji.png?size=128",
+          "githubRepo": "tianjiangqiji/nova-image-studio",
+          "features": [
+            "在无限画布中组织图像生成与编辑流程",
+            "通过 Agent 辅助完成复杂视觉创作",
+            "支持自托管与 PWA 跨设备访问"
           ]
         },
         {
