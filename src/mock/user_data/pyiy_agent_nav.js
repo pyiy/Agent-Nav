@@ -828,19 +828,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "waku-agent",
-          "name": "Waku Agent",
-          "url": "https://github.com/ShenSeanChen/waku-agent",
-          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
-          "icon": "https://github.com/ShenSeanChen.png?size=128",
-          "githubRepo": "ShenSeanChen/waku-agent",
-          "features": [
-            "内置可读、可扩展的 Agent Loop",
-            "结合 SQLite 管理本地记忆与运行状态",
-            "提供评估机制，便于持续验证 Agent 行为"
-          ]
-        },
-        {
           "id": "skales",
           "name": "Skales",
           "url": "https://skales.app",
@@ -852,6 +839,19 @@ export const mockData = {
             "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
             "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
             "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
+          ]
+        },
+        {
+          "id": "waku-agent",
+          "name": "Waku Agent",
+          "url": "https://github.com/ShenSeanChen/waku-agent",
+          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
+          "icon": "https://github.com/ShenSeanChen.png?size=128",
+          "githubRepo": "ShenSeanChen/waku-agent",
+          "features": [
+            "内置可读、可扩展的 Agent Loop",
+            "结合 SQLite 管理本地记忆与运行状态",
+            "提供评估机制，便于持续验证 Agent 行为"
           ]
         },
         {
@@ -1919,6 +1919,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "agentero",
+          "name": "Agentero",
+          "url": "https://github.com/poco-ai/Agentero",
+          "description": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
+          "icon": "https://github.com/poco-ai.png?size=128",
+          "githubRepo": "poco-ai/Agentero",
+          "features": [
+            "以 Agent 友好的结构管理文献资料",
+            "辅助提取、检索和引用论文内容",
+            "连接研究资料与智能工作流"
+          ]
+        },
+        {
           "id": "wake",
           "name": "Wake",
           "url": "https://github.com/iAmCorey/Wake",
@@ -1931,19 +1944,6 @@ export const mockData = {
             "毫秒级全文检索（SQLite FTS5）：精准搜索中英文、函数名与代码切片（如 useEffect 等）",
             "终端会话一键无缝恢复（One-click Resume）：原目录秒级拉起对应 Coding Agent",
             "精细化代码与工具调用回放：支持 30+ 种语言 Tree-sitter 高亮与折叠工具调用追踪"
-          ]
-        },
-        {
-          "id": "agentero",
-          "name": "Agentero",
-          "url": "https://github.com/poco-ai/Agentero",
-          "description": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
-          "icon": "https://github.com/poco-ai.png?size=128",
-          "githubRepo": "poco-ai/Agentero",
-          "features": [
-            "以 Agent 友好的结构管理文献资料",
-            "辅助提取、检索和引用论文内容",
-            "连接研究资料与智能工作流"
           ]
         },
         {
