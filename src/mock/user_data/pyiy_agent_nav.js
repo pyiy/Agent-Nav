@@ -7,6 +7,19 @@ export const mockData = {
       "order": 0,
       "sites": [
         {
+          "id": "orca",
+          "name": "Orca",
+          "url": "https://onOrca.dev",
+          "description": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
+          "icon": "https://github.com/stablyai.png?size=128",
+          "githubRepo": "stablyai/orca",
+          "features": [
+            "并行运行与管理一组编码 Agent",
+            "支持自有订阅及多种 Agent CLI",
+            "覆盖桌面、移动设备与 VPS"
+          ]
+        },
+        {
           "id": "openhands",
           "name": "OpenHands",
           "url": "https://openhands.dev",
@@ -18,19 +31,6 @@ export const mockData = {
             "深度集成 GitHub 工作流：支持自动化解决 Issue、审查代码并创建高质量 Pull Request",
             "支持多模型与自托管：兼容各类商业前沿与本地大模型，提供完整 Docker 容器化运行保障",
             "交互式 Web 与 Headless 双模式：支持工程师在网页界面协同指导或无头自动化批量运行"
-          ]
-        },
-        {
-          "id": "orca",
-          "name": "Orca",
-          "url": "https://onOrca.dev",
-          "description": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
-          "icon": "https://github.com/stablyai.png?size=128",
-          "githubRepo": "stablyai/orca",
-          "features": [
-            "并行运行与管理一组编码 Agent",
-            "支持自有订阅及多种 Agent CLI",
-            "覆盖桌面、移动设备与 VPS"
           ]
         },
         {
@@ -555,20 +555,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "monkeycode",
-          "name": "MonkeyCode",
-          "url": "https://monkeycode-ai.com/",
-          "description": "长亭科技开源的企业级 AI 编程开发平台，专为研发团队打造，集成云端开发沙箱、全生命周期需求任务管理、多模型接入与端到端协同验证。",
-          "icon": "https://github.com/chaitin.png?size=128",
-          "githubRepo": "chaitin/MonkeyCode",
-          "features": [
-            "面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑",
-            "真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览",
-            "广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由",
-            "私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -580,6 +566,20 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "monkeycode",
+          "name": "MonkeyCode",
+          "url": "https://monkeycode-ai.com/",
+          "description": "长亭科技开源的企业级 AI 编程开发平台，专为研发团队打造，集成云端开发沙箱、全生命周期需求任务管理、多模型接入与端到端协同验证。",
+          "icon": "https://github.com/chaitin.png?size=128",
+          "githubRepo": "chaitin/MonkeyCode",
+          "features": [
+            "面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑",
+            "真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览",
+            "广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由",
+            "私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端"
           ]
         },
         {
@@ -759,6 +759,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openbitfun",
+          "name": "OpenBitFun (原 BitFun)",
+          "url": "https://openbitfun.com",
+          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
+          "icon": "https://github.com/GCWing.png?size=128",
+          "githubRepo": "GCWing/OpenBitFun",
+          "features": [
+            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
+            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
+            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
+            "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
           "id": "memoh",
           "name": "Memoh",
           "url": "https://memoh.ai",
@@ -774,20 +788,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openbitfun",
-          "name": "OpenBitFun (原 BitFun)",
-          "url": "https://openbitfun.com",
-          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
-          "icon": "https://github.com/GCWing.png?size=128",
-          "githubRepo": "GCWing/OpenBitFun",
-          "features": [
-            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
-            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
-            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
-            "从 Mini App 插件市场到核心源码全方位可定制"
-          ]
-        },
-        {
           "id": "liveagent",
           "name": "LiveAgent",
           "url": "https://github.com/Stack-Cairn/LiveAgent",
@@ -798,6 +798,20 @@ export const mockData = {
             "同时提供桌面客户端与 WebUI 访问",
             "兼容多种编码及通用 Agent",
             "支持 MCP、技能与界面扩展"
+          ]
+        },
+        {
+          "id": "skales",
+          "name": "Skales",
+          "url": "https://skales.app",
+          "description": "本地优先的跨平台桌面 AI Agent，无需 Docker 或终端配置即可自主执行多步骤目标任务。",
+          "icon": "https://github.com/skalesapp.png?size=128",
+          "githubRepo": "skalesapp/skales",
+          "features": [
+            "开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境",
+            "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
+            "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
+            "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
           ]
         },
         {
@@ -828,20 +842,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "skales",
-          "name": "Skales",
-          "url": "https://skales.app",
-          "description": "本地优先的跨平台桌面 AI Agent，无需 Docker 或终端配置即可自主执行多步骤目标任务。",
-          "icon": "https://github.com/skalesapp.png?size=128",
-          "githubRepo": "skalesapp/skales",
-          "features": [
-            "开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境",
-            "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
-            "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
-            "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
-          ]
-        },
-        {
           "id": "waku-agent",
           "name": "Waku Agent",
           "url": "https://github.com/ShenSeanChen/waku-agent",
@@ -868,20 +868,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "synara",
-          "name": "Synara",
-          "url": "https://trysynara.com",
-          "description": "本地优先的 AI 编码智能体图形化工作空间，支持跨模型任务交接、隔离 Worktree 并行与双向 MCP 协议。",
-          "icon": "https://github.com/Emanuele-web04.png?size=128",
-          "githubRepo": "Emanuele-web04/synara",
-          "features": [
-            "跨 Provider 无缝交接：在 Claude Code、Codex 等不同 AI 模型之间无缝移交编码任务并完整保留项目上下文",
-            "独立 Git Worktree 并行开发：为每个并发 Agent 任务提供物理隔离的工作区，彻底杜绝文件冲突",
-            "双向原生 MCP 支持：支持内部 Agent 挂载外部 MCP 工具，同时开放 MCP 接口供外部系统控制 Synara",
-            "本地优先桌面架构：覆盖 Windows、macOS 与 Linux，在本地完整掌控所有执行会话、终端与浏览器预览"
-          ]
-        },
-        {
           "id": "eta",
           "name": "Eta",
           "url": "https://github.com/Mangi-11/Eta",
@@ -893,6 +879,20 @@ export const mockData = {
             "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
             "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
             "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
+          "id": "synara",
+          "name": "Synara",
+          "url": "https://trysynara.com",
+          "description": "本地优先的 AI 编码智能体图形化工作空间，支持跨模型任务交接、隔离 Worktree 并行与双向 MCP 协议。",
+          "icon": "https://github.com/Emanuele-web04.png?size=128",
+          "githubRepo": "Emanuele-web04/synara",
+          "features": [
+            "跨 Provider 无缝交接：在 Claude Code、Codex 等不同 AI 模型之间无缝移交编码任务并完整保留项目上下文",
+            "独立 Git Worktree 并行开发：为每个并发 Agent 任务提供物理隔离的工作区，彻底杜绝文件冲突",
+            "双向原生 MCP 支持：支持内部 Agent 挂载外部 MCP 工具，同时开放 MCP 接口供外部系统控制 Synara",
+            "本地优先桌面架构：覆盖 Windows、macOS 与 Linux，在本地完整掌控所有执行会话、终端与浏览器预览"
           ]
         },
         {
@@ -1264,19 +1264,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "snow-app",
-          "name": "Snow App",
-          "url": "https://github.com/MayDay-wpf/snow-app",
-          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
-          "icon": "https://github.com/MayDay-wpf.png?size=128",
-          "githubRepo": "MayDay-wpf/snow-app",
-          "features": [
-            "集成流式 AI 对话、终端、SSH 与 Git 工具",
-            "内置支持自动化的浏览器面板",
-            "支持 MCP、技能系统与并行 Sub-Agent"
-          ]
-        },
-        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1289,6 +1276,19 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
+          ]
+        },
+        {
+          "id": "snow-app",
+          "name": "Snow App",
+          "url": "https://github.com/MayDay-wpf/snow-app",
+          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
+          "icon": "https://github.com/MayDay-wpf.png?size=128",
+          "githubRepo": "MayDay-wpf/snow-app",
+          "features": [
+            "集成流式 AI 对话、终端、SSH 与 Git 工具",
+            "内置支持自动化的浏览器面板",
+            "支持 MCP、技能系统与并行 Sub-Agent"
           ]
         },
         {
@@ -1825,6 +1825,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "fx",
+          "name": "fx",
+          "url": "https://fx.sh",
+          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
+          "icon": "https://github.com/vercel-labs.png?size=128",
+          "githubRepo": "vercel-labs/fx",
+          "features": [
+            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
+            "以终端和命令行为核心完成编码任务",
+            "面向研究、性能和嵌入式集成优化"
+          ]
+        },
+        {
           "id": "openbiliclaw",
           "name": "OpenBiliClaw",
           "url": "https://whiteguo233.github.io/OpenBiliClaw/",
@@ -1837,19 +1850,6 @@ export const mockData = {
             "可自进化与双向互动：结合点赞、稍后再看与聊天反馈动态调教推荐逻辑，并附带清晰推荐归因",
             "深度整合 DeepSeek Harness：原生提供 DSH 客户端插件与 22 个 Agent Bridge 工具，干活与探索两不误",
             "全平台开箱即用：提供 Chrome 浏览器扩展、macOS/Windows 桌面常驻托盘以及移动端 App"
-          ]
-        },
-        {
-          "id": "fx",
-          "name": "fx",
-          "url": "https://fx.sh",
-          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
-          "icon": "https://github.com/vercel-labs.png?size=128",
-          "githubRepo": "vercel-labs/fx",
-          "features": [
-            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
-            "以终端和命令行为核心完成编码任务",
-            "面向研究、性能和嵌入式集成优化"
           ]
         },
         {
@@ -1961,19 +1961,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "lingtai",
-          "name": "LingTai",
-          "url": "https://lingtai.ai",
-          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
-          "icon": "https://github.com/Lingtai-AI.png?size=128",
-          "githubRepo": "Lingtai-AI/lingtai",
-          "features": [
-            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
-            "围绕证据、工具和实验持续推进研究问题与工程任务",
-            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
-          ]
-        },
-        {
           "id": "termio",
           "name": "Termio",
           "url": "https://termio.sh",
@@ -1998,6 +1985,19 @@ export const mockData = {
             "丰富内置工具与子智能体系统：内置文件、网络、代码执行等多维度工具，并支持无限级递归派生 Sub-agents 协同",
             "持久化多会话管理与上下文隔离：支持状态快照、历史回溯、跨会话长期记忆与数据安全隔离",
             "双界面开箱即用：原生提供沉浸式终端 TUI 与现代响应式 Web UI，开发调试与日常使用两相宜"
+          ]
+        },
+        {
+          "id": "lingtai",
+          "name": "LingTai",
+          "url": "https://lingtai.ai",
+          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
+          "icon": "https://github.com/Lingtai-AI.png?size=128",
+          "githubRepo": "Lingtai-AI/lingtai",
+          "features": [
+            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
+            "围绕证据、工具和实验持续推进研究问题与工程任务",
+            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
           ]
         },
         {
