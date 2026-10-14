@@ -569,20 +569,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "monkeycode",
-          "name": "MonkeyCode",
-          "url": "https://monkeycode-ai.com/",
-          "description": "长亭科技开源的企业级 AI 编程开发平台，专为研发团队打造，集成云端开发沙箱、全生命周期需求任务管理、多模型接入与端到端协同验证。",
-          "icon": "https://github.com/chaitin.png?size=128",
-          "githubRepo": "chaitin/MonkeyCode",
-          "features": [
-            "面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑",
-            "真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览",
-            "广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由",
-            "私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -595,6 +581,20 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "monkeycode",
+          "name": "MonkeyCode",
+          "url": "https://monkeycode-ai.com/",
+          "description": "长亭科技开源的企业级 AI 编程开发平台，专为研发团队打造，集成云端开发沙箱、全生命周期需求任务管理、多模型接入与端到端协同验证。",
+          "icon": "https://github.com/chaitin.png?size=128",
+          "githubRepo": "chaitin/MonkeyCode",
+          "features": [
+            "面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑",
+            "真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览",
+            "广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由",
+            "私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端"
           ]
         },
         {
@@ -624,6 +624,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "rakazo",
+          "name": "Rakazo",
+          "url": "https://rakazo.com",
+          "description": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
+          "icon": "https://github.com/elie222.png?size=128",
+          "githubRepo": "elie222/rakazo",
+          "features": [
+            "为每个 AI Teammate 保留对话、记忆、例程与历史",
+            "支持浏览器、终端、文件与图形桌面操作",
+            "提供 Web、Electron 桌面与 Expo 移动端",
+            "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
           "id": "sourcebot",
           "name": "Sourcebot",
           "url": "https://sourcebot.dev",
@@ -649,20 +663,6 @@ export const mockData = {
             "聚合 Claude Code、Codex、Pi 等会话",
             "支持多 Agent 协作与 Git worktree",
             "提供桌面端、自托管服务与 Docker 部署"
-          ]
-        },
-        {
-          "id": "rakazo",
-          "name": "Rakazo",
-          "url": "https://rakazo.com",
-          "description": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
-          "icon": "https://github.com/elie222.png?size=128",
-          "githubRepo": "elie222/rakazo",
-          "features": [
-            "为每个 AI Teammate 保留对话、记忆、例程与历史",
-            "支持浏览器、终端、文件与图形桌面操作",
-            "提供 Web、Electron 桌面与 Expo 移动端",
-            "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
           ]
         },
         {
@@ -720,19 +720,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
-          ]
-        },
-        {
           "id": "monocode",
           "name": "MonoCode",
           "url": "https://usemono.dev",
@@ -743,6 +730,19 @@ export const mockData = {
             "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
             "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
             "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -1264,6 +1264,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "snow-app",
+          "name": "Snow App",
+          "url": "https://github.com/MayDay-wpf/snow-app",
+          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
+          "icon": "https://github.com/MayDay-wpf.png?size=128",
+          "githubRepo": "MayDay-wpf/snow-app",
+          "features": [
+            "集成流式 AI 对话、终端、SSH 与 Git 工具",
+            "内置支持自动化的浏览器面板",
+            "支持 MCP、技能系统与并行 Sub-Agent"
+          ]
+        },
+        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1276,19 +1289,6 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
-          ]
-        },
-        {
-          "id": "snow-app",
-          "name": "Snow App",
-          "url": "https://github.com/MayDay-wpf/snow-app",
-          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
-          "icon": "https://github.com/MayDay-wpf.png?size=128",
-          "githubRepo": "MayDay-wpf/snow-app",
-          "features": [
-            "集成流式 AI 对话、终端、SSH 与 Git 工具",
-            "内置支持自动化的浏览器面板",
-            "支持 MCP、技能系统与并行 Sub-Agent"
           ]
         },
         {
