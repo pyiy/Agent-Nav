@@ -486,19 +486,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "kun",
-          "name": "Kun",
-          "url": "https://www.kun-agent.com",
-          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
-          "icon": "https://github.com/KunAgent.png?size=128",
-          "githubRepo": "KunAgent/Kun",
-          "features": [
-            "统一处理编码、写作、设计与研究任务",
-            "桌面 GUI 与 TUI 共用同一运行时",
-            "支持 MCP、多 Agent 和本地优先数据"
-          ]
-        },
-        {
           "id": "loopx",
           "name": "LoopX",
           "url": "https://loopx-project.github.io/loopx/",
@@ -510,6 +497,19 @@ export const mockData = {
             "本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对",
             "广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime",
             "团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）"
+          ]
+        },
+        {
+          "id": "kun",
+          "name": "Kun",
+          "url": "https://www.kun-agent.com",
+          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
+          "icon": "https://github.com/KunAgent.png?size=128",
+          "githubRepo": "KunAgent/Kun",
+          "features": [
+            "统一处理编码、写作、设计与研究任务",
+            "桌面 GUI 与 TUI 共用同一运行时",
+            "支持 MCP、多 Agent 和本地优先数据"
           ]
         },
         {
@@ -611,19 +611,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aipyapp",
-          "name": "AiPy",
-          "url": "https://aipy.app",
-          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
-          "icon": "https://github.com/knownsec.png?size=128",
-          "githubRepo": "knownsec/aipyapp",
-          "features": [
-            "将任务拆解为计划、代码、执行与反馈闭环",
-            "直接调用 Python API 与生态包完成复杂操作",
-            "提供任务模式和 Python 模式两种使用方式"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -635,6 +622,19 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "aipyapp",
+          "name": "AiPy",
+          "url": "https://aipy.app",
+          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
+          "icon": "https://github.com/knownsec.png?size=128",
+          "githubRepo": "knownsec/aipyapp",
+          "features": [
+            "将任务拆解为计划、代码、执行与反馈闭环",
+            "直接调用 Python API 与生态包完成复杂操作",
+            "提供任务模式和 Python 模式两种使用方式"
           ]
         },
         {
@@ -693,19 +693,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openocta",
-          "name": "OpenOcta",
-          "url": "http://www.openocta.com",
-          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
-          "icon": "https://github.com/openocta.png?size=128",
-          "githubRepo": "openocta/openocta",
-          "features": [
-            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
-            "集成 SSH、终端与文件传输能力",
-            "提供 Windows 与 macOS 桌面应用"
-          ]
-        },
-        {
           "id": "zeron",
           "name": "Zeron",
           "url": "https://zeron.sh",
@@ -720,16 +707,16 @@ export const mockData = {
           ]
         },
         {
-          "id": "monocode",
-          "name": "MonoCode",
-          "url": "https://usemono.dev",
-          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-          "icon": "https://github.com/hardbeat920.png?size=128",
-          "githubRepo": "hardbeat920/monocode",
+          "id": "openocta",
+          "name": "OpenOcta",
+          "url": "http://www.openocta.com",
+          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
+          "icon": "https://github.com/openocta.png?size=128",
+          "githubRepo": "openocta/openocta",
           "features": [
-            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
-            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
-            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
+            "集成 SSH、终端与文件传输能力",
+            "提供 Windows 与 macOS 桌面应用"
           ]
         },
         {
@@ -743,6 +730,19 @@ export const mockData = {
             "无需复杂配置即可开始执行任务",
             "支持桌面与移动设备协同使用",
             "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
@@ -829,19 +829,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "llm-space",
-          "name": "LLM Space",
-          "url": "https://deer-flow.github.io/llm-space/",
-          "description": "用于构建、检查、回放和评估 Agent 的本地优先实验室。",
-          "icon": "https://github.com/deer-flow.png?size=128",
-          "githubRepo": "deer-flow/llm-space",
-          "features": [
-            "快速验证 Agent 构想与工作流",
-            "逐步检查 Harness 调用并回放失败",
-            "评估 Agent 表现并支持云端托管"
-          ]
-        },
-        {
           "id": "waku-agent",
           "name": "Waku Agent",
           "url": "https://github.com/ShenSeanChen/waku-agent",
@@ -852,6 +839,19 @@ export const mockData = {
             "内置可读、可扩展的 Agent Loop",
             "结合 SQLite 管理本地记忆与运行状态",
             "提供评估机制，便于持续验证 Agent 行为"
+          ]
+        },
+        {
+          "id": "llm-space",
+          "name": "LLM Space",
+          "url": "https://deer-flow.github.io/llm-space/",
+          "description": "用于构建、检查、回放和评估 Agent 的本地优先实验室。",
+          "icon": "https://github.com/deer-flow.png?size=128",
+          "githubRepo": "deer-flow/llm-space",
+          "features": [
+            "快速验证 Agent 构想与工作流",
+            "逐步检查 Harness 调用并回放失败",
+            "评估 Agent 表现并支持云端托管"
           ]
         },
         {
@@ -1155,6 +1155,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
+          "features": [
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
+          ]
+        },
+        {
           "id": "open-vetta",
           "name": "OpenVetta",
           "url": "https://www.openvetta.com",
@@ -1179,20 +1193,6 @@ export const mockData = {
             "浏览和搜索本地 Agent 会话",
             "在一个桌面应用中驱动多种编码引擎",
             "支持 macOS 与 Windows"
-          ]
-        },
-        {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
-          "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -1264,19 +1264,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "snow-app",
-          "name": "Snow App",
-          "url": "https://github.com/MayDay-wpf/snow-app",
-          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
-          "icon": "https://github.com/MayDay-wpf.png?size=128",
-          "githubRepo": "MayDay-wpf/snow-app",
-          "features": [
-            "集成流式 AI 对话、终端、SSH 与 Git 工具",
-            "内置支持自动化的浏览器面板",
-            "支持 MCP、技能系统与并行 Sub-Agent"
-          ]
-        },
-        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1289,6 +1276,19 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
+          ]
+        },
+        {
+          "id": "snow-app",
+          "name": "Snow App",
+          "url": "https://github.com/MayDay-wpf/snow-app",
+          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
+          "icon": "https://github.com/MayDay-wpf.png?size=128",
+          "githubRepo": "MayDay-wpf/snow-app",
+          "features": [
+            "集成流式 AI 对话、终端、SSH 与 Git 工具",
+            "内置支持自动化的浏览器面板",
+            "支持 MCP、技能系统与并行 Sub-Agent"
           ]
         },
         {
@@ -1825,19 +1825,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "fx",
-          "name": "fx",
-          "url": "https://fx.sh",
-          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
-          "icon": "https://github.com/vercel-labs.png?size=128",
-          "githubRepo": "vercel-labs/fx",
-          "features": [
-            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
-            "以终端和命令行为核心完成编码任务",
-            "面向研究、性能和嵌入式集成优化"
-          ]
-        },
-        {
           "id": "openbiliclaw",
           "name": "OpenBiliClaw",
           "url": "https://whiteguo233.github.io/OpenBiliClaw/",
@@ -1850,6 +1837,19 @@ export const mockData = {
             "可自进化与双向互动：结合点赞、稍后再看与聊天反馈动态调教推荐逻辑，并附带清晰推荐归因",
             "深度整合 DeepSeek Harness：原生提供 DSH 客户端插件与 22 个 Agent Bridge 工具，干活与探索两不误",
             "全平台开箱即用：提供 Chrome 浏览器扩展、macOS/Windows 桌面常驻托盘以及移动端 App"
+          ]
+        },
+        {
+          "id": "fx",
+          "name": "fx",
+          "url": "https://fx.sh",
+          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
+          "icon": "https://github.com/vercel-labs.png?size=128",
+          "githubRepo": "vercel-labs/fx",
+          "features": [
+            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
+            "以终端和命令行为核心完成编码任务",
+            "面向研究、性能和嵌入式集成优化"
           ]
         },
         {
