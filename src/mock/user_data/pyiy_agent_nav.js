@@ -527,20 +527,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "wigolo",
-          "name": "wigolo",
-          "url": "https://github.com/KnockOutEZ/wigolo",
-          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
-          "icon": "https://github.com/KnockOutEZ.png?size=128",
-          "githubRepo": "KnockOutEZ/wigolo",
-          "features": [
-            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
-            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
-            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
-            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
-          ]
-        },
-        {
           "id": "openminis",
           "name": "OpenMinis",
           "url": "https://openminis.app",
@@ -552,6 +538,20 @@ export const mockData = {
             "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
             "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
             "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
+          ]
+        },
+        {
+          "id": "wigolo",
+          "name": "wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo",
+          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
+          "icon": "https://github.com/KnockOutEZ.png?size=128",
+          "githubRepo": "KnockOutEZ/wigolo",
+          "features": [
+            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
+            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
+            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
+            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
           ]
         },
         {
@@ -746,19 +746,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "pinvou-agent",
-          "name": "Pinvou Agent",
-          "url": "https://pinvou.com/",
-          "description": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
-          "icon": "https://github.com/Pinvou.png?size=128",
-          "githubRepo": "Pinvou/pinvou-agent",
-          "features": [
-            "围绕工具、文件与知识组织 Agent 工作",
-            "通过工作流生成可直接使用的交付成果",
-            "采用 Rust 与 Tauri 构建本地优先桌面体验"
-          ]
-        },
-        {
           "id": "openbitfun",
           "name": "OpenBitFun (原 BitFun)",
           "url": "https://openbitfun.com",
@@ -770,6 +757,19 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
+          "id": "pinvou-agent",
+          "name": "Pinvou Agent",
+          "url": "https://pinvou.com/",
+          "description": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
+          "icon": "https://github.com/Pinvou.png?size=128",
+          "githubRepo": "Pinvou/pinvou-agent",
+          "features": [
+            "围绕工具、文件与知识组织 Agent 工作",
+            "通过工作流生成可直接使用的交付成果",
+            "采用 Rust 与 Tauri 构建本地优先桌面体验"
           ]
         },
         {
@@ -1046,6 +1046,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "orbital",
+          "name": "Orbital",
+          "url": "https://github.com/zqiren/Orbital",
+          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
+          "icon": "https://github.com/zqiren.png?size=128",
+          "githubRepo": "zqiren/Orbital",
+          "features": [
+            "在项目文件中维护状态、决策、经验、队列与产物",
+            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
+            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
           "id": "aether",
           "name": "Aether (扶摇)",
           "url": "https://aether.baimoqilin.com",
@@ -1113,16 +1126,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "orbital",
-          "name": "Orbital",
-          "url": "https://github.com/zqiren/Orbital",
-          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
-          "icon": "https://github.com/zqiren.png?size=128",
-          "githubRepo": "zqiren/Orbital",
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
           "features": [
-            "在项目文件中维护状态、决策、经验、队列与产物",
-            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
-            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -1152,20 +1166,6 @@ export const mockData = {
             "机器人任务接力与编排：群聊中 Bot 可相互委派任务，自主协同达成目标",
             "端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密",
             "原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持"
-          ]
-        },
-        {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
-          "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
