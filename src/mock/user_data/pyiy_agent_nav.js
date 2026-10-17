@@ -638,6 +638,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "codeg",
+          "name": "CodeG",
+          "url": "https://docs.codeg.app",
+          "description": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
+          "icon": "https://github.com/xintaofei.png?size=128",
+          "githubRepo": "xintaofei/codeg",
+          "features": [
+            "聚合 Claude Code、Codex、Pi 等会话",
+            "支持多 Agent 协作与 Git worktree",
+            "提供桌面端、自托管服务与 Docker 部署"
+          ]
+        },
+        {
           "id": "sourcebot",
           "name": "Sourcebot",
           "url": "https://sourcebot.dev",
@@ -650,19 +663,6 @@ export const mockData = {
             "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
             "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
             "多仓库极速正则检索与结构化代码浏览体验"
-          ]
-        },
-        {
-          "id": "codeg",
-          "name": "CodeG",
-          "url": "https://docs.codeg.app",
-          "description": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
-          "icon": "https://github.com/xintaofei.png?size=128",
-          "githubRepo": "xintaofei/codeg",
-          "features": [
-            "聚合 Claude Code、Codex、Pi 等会话",
-            "支持多 Agent 协作与 Git worktree",
-            "提供桌面端、自托管服务与 Docker 部署"
           ]
         },
         {
@@ -1032,6 +1032,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "orbital",
+          "name": "Orbital",
+          "url": "https://github.com/zqiren/Orbital",
+          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
+          "icon": "https://github.com/zqiren.png?size=128",
+          "githubRepo": "zqiren/Orbital",
+          "features": [
+            "在项目文件中维护状态、决策、经验、队列与产物",
+            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
+            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
           "id": "openswarm",
           "name": "OpenSwarm",
           "url": "https://openswarm.com",
@@ -1043,19 +1056,6 @@ export const mockData = {
             "本地优先控制中心：纯本地掌控智能体执行进度与代码生命周期，保护核心资产隐私",
             "代码修改与工件实时捕获：深度适配开发流程，实时呈现多智能体执行日志与文件产物",
             "任务流可视化追踪：清晰展示各 Agent 的协作链路与状态节点"
-          ]
-        },
-        {
-          "id": "orbital",
-          "name": "Orbital",
-          "url": "https://github.com/zqiren/Orbital",
-          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
-          "icon": "https://github.com/zqiren.png?size=128",
-          "githubRepo": "zqiren/Orbital",
-          "features": [
-            "在项目文件中维护状态、决策、经验、队列与产物",
-            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
-            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
           ]
         },
         {
@@ -1073,19 +1073,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openteams",
-          "name": "OpenTeams",
-          "url": "https://openteams-lab.com",
-          "description": "用一支 AI Agent 团队共同规划、构建并交付项目。",
-          "icon": "https://github.com/openteams-lab.png?size=128",
-          "githubRepo": "openteams-lab/openteams",
-          "features": [
-            "把复杂目标拆分给多个专业 Agent",
-            "覆盖规划、编码与交付流程",
-            "兼容 Claude Code、Codex 与 OpenCode"
-          ]
-        },
-        {
           "id": "thinkrail",
           "name": "ThinkRail",
           "url": "https://thinkrail.ai/",
@@ -1096,6 +1083,19 @@ export const mockData = {
             "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
             "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
             "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
+          "id": "openteams",
+          "name": "OpenTeams",
+          "url": "https://openteams-lab.com",
+          "description": "用一支 AI Agent 团队共同规划、构建并交付项目。",
+          "icon": "https://github.com/openteams-lab.png?size=128",
+          "githubRepo": "openteams-lab/openteams",
+          "features": [
+            "把复杂目标拆分给多个专业 Agent",
+            "覆盖规划、编码与交付流程",
+            "兼容 Claude Code、Codex 与 OpenCode"
           ]
         },
         {
@@ -1906,19 +1906,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "luvus",
-          "name": "Luvus",
-          "url": "https://luvus.dev",
-          "description": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
-          "icon": "https://github.com/RizRiyz.png?size=128",
-          "githubRepo": "RizRiyz/luvus",
-          "features": [
-            "检测多种编码 Agent 的运行、等待与完成状态",
-            "通过持久工作区管理终端、文件、Git 与 GitHub",
-            "使用 worktree、任务依赖与质量门禁编排 Agent"
-          ]
-        },
-        {
           "id": "agentero",
           "name": "Agentero",
           "url": "https://github.com/poco-ai/Agentero",
@@ -1929,6 +1916,19 @@ export const mockData = {
             "以 Agent 友好的结构管理文献资料",
             "辅助提取、检索和引用论文内容",
             "连接研究资料与智能工作流"
+          ]
+        },
+        {
+          "id": "luvus",
+          "name": "Luvus",
+          "url": "https://luvus.dev",
+          "description": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
+          "icon": "https://github.com/RizRiyz.png?size=128",
+          "githubRepo": "RizRiyz/luvus",
+          "features": [
+            "检测多种编码 Agent 的运行、等待与完成状态",
+            "通过持久工作区管理终端、文件、Git 与 GitHub",
+            "使用 worktree、任务依赖与质量门禁编排 Agent"
           ]
         },
         {
