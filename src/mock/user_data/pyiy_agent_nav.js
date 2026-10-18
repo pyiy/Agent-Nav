@@ -598,19 +598,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "desktop-cc-gui",
-          "name": "MossX",
-          "url": "https://www.mossx.ai/download",
-          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
-          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
-          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
-          "features": [
-            "统一接入多种 AI 编程引擎",
-            "基于 Tauri 提供跨平台桌面体验",
-            "支持 DeepSeek Harness 等扩展生态"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -622,6 +609,19 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "desktop-cc-gui",
+          "name": "MossX",
+          "url": "https://www.mossx.ai/download",
+          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
+          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
+          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
+          "features": [
+            "统一接入多种 AI 编程引擎",
+            "基于 Tauri 提供跨平台桌面体验",
+            "支持 DeepSeek Harness 等扩展生态"
           ]
         },
         {
@@ -855,19 +855,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "nezha",
-          "name": "Nezha",
-          "url": "https://nezha.hanshutx.com/",
-          "description": "面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。",
-          "icon": "https://github.com/hanshuaikang.png?size=128",
-          "githubRepo": "hanshuaikang/nezha",
-          "features": [
-            "跨项目运行多个 Claude Code 与 Codex Agent",
-            "集中管理并行编码会话",
-            "提供面向 Agent 工作流的代码编辑体验"
-          ]
-        },
-        {
           "id": "eta",
           "name": "Eta",
           "url": "https://github.com/Mangi-11/Eta",
@@ -879,6 +866,19 @@ export const mockData = {
             "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
             "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
             "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
+          "id": "nezha",
+          "name": "Nezha",
+          "url": "https://nezha.hanshutx.com/",
+          "description": "面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。",
+          "icon": "https://github.com/hanshuaikang.png?size=128",
+          "githubRepo": "hanshuaikang/nezha",
+          "features": [
+            "跨项目运行多个 Claude Code 与 Codex Agent",
+            "集中管理并行编码会话",
+            "提供面向 Agent 工作流的代码编辑体验"
           ]
         },
         {
@@ -1019,19 +1019,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aqbot",
-          "name": "AQBot",
-          "url": "https://app.aqbot.top",
-          "description": "融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。",
-          "icon": "https://github.com/AQBot-Desktop.png?size=128",
-          "githubRepo": "AQBot-Desktop/AQBot",
-          "features": [
-            "统一提供 AI 对话、Agent 与模型网关能力",
-            "采用 Rust 与 Tauri 构建轻量桌面体验",
-            "支持跨平台使用及 OpenClaw 生态"
-          ]
-        },
-        {
           "id": "orbital",
           "name": "Orbital",
           "url": "https://github.com/zqiren/Orbital",
@@ -1042,6 +1029,19 @@ export const mockData = {
             "在项目文件中维护状态、决策、经验、队列与产物",
             "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
             "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
+          "id": "aqbot",
+          "name": "AQBot",
+          "url": "https://app.aqbot.top",
+          "description": "融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。",
+          "icon": "https://github.com/AQBot-Desktop.png?size=128",
+          "githubRepo": "AQBot-Desktop/AQBot",
+          "features": [
+            "统一提供 AI 对话、Agent 与模型网关能力",
+            "采用 Rust 与 Tauri 构建轻量桌面体验",
+            "支持跨平台使用及 OpenClaw 生态"
           ]
         },
         {
@@ -1059,6 +1059,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
           "id": "aether",
           "name": "Aether (扶摇)",
           "url": "https://aether.baimoqilin.com",
@@ -1070,19 +1083,6 @@ export const mockData = {
             "代码与终端协同能力：支持移动端快速审阅 Diff、执行轻量脚本与远程工作区漫游",
             "多模型自由配置：支持快速配置主流大模型 API 与本地私有端点，密钥安全存储",
             "现代响应式体验：针对触屏与键盘输入深度优化，提供沉浸式多会话管理与快捷指令"
-          ]
-        },
-        {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
-          "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
@@ -1126,20 +1126,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
-          "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
-          ]
-        },
-        {
           "id": "intent",
           "name": "Intent",
           "url": "https://intentapp.dev",
@@ -1151,6 +1137,20 @@ export const mockData = {
             "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
             "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
             "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
+          ]
+        },
+        {
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
+          "features": [
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -1250,20 +1250,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "mobius",
-          "name": "Mobius",
-          "url": "https://mobius.nutshellai.cn/",
-          "description": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
-          "icon": "https://github.com/mobius-system.png?size=128",
-          "githubRepo": "mobius-system/mobius",
-          "features": [
-            "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
-            "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
-            "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
-            "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
-          ]
-        },
-        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1276,6 +1262,20 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
+          ]
+        },
+        {
+          "id": "mobius",
+          "name": "Mobius",
+          "url": "https://mobius.nutshellai.cn/",
+          "description": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
+          "icon": "https://github.com/mobius-system.png?size=128",
+          "githubRepo": "mobius-system/mobius",
+          "features": [
+            "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
+            "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
+            "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
+            "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
           ]
         },
         {
@@ -1893,19 +1893,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "vozeb-pro",
-          "name": "VOZEB PRO",
-          "url": "https://github.com/csyqlz/VOZEB-PRO",
-          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
-          "icon": "https://github.com/csyqlz.png?size=128",
-          "githubRepo": "csyqlz/VOZEB-PRO",
-          "features": [
-            "从创作简报建立结构化生产任务",
-            "维持批量内容中的角色与视觉一致性",
-            "集中复盘生成结果并持续迭代"
-          ]
-        },
-        {
           "id": "agentero",
           "name": "Agentero",
           "url": "https://github.com/poco-ai/Agentero",
@@ -1929,6 +1916,19 @@ export const mockData = {
             "检测多种编码 Agent 的运行、等待与完成状态",
             "通过持久工作区管理终端、文件、Git 与 GitHub",
             "使用 worktree、任务依赖与质量门禁编排 Agent"
+          ]
+        },
+        {
+          "id": "vozeb-pro",
+          "name": "VOZEB PRO",
+          "url": "https://github.com/csyqlz/VOZEB-PRO",
+          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
+          "icon": "https://github.com/csyqlz.png?size=128",
+          "githubRepo": "csyqlz/VOZEB-PRO",
+          "features": [
+            "从创作简报建立结构化生产任务",
+            "维持批量内容中的角色与视觉一致性",
+            "集中复盘生成结果并持续迭代"
           ]
         },
         {
@@ -2278,19 +2278,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "arboris-novel",
-          "name": "Arboris Novel",
-          "url": "https://github.com/t59688/arboris-novel",
-          "description": "陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。",
-          "icon": "https://github.com/t59688.png?size=128",
-          "githubRepo": "t59688/arboris-novel",
-          "features": [
-            "协助梳理故事构思与叙事结构",
-            "围绕已有设定生成和修订章节",
-            "管理长篇创作上下文与作品进度"
-          ]
-        },
-        {
           "id": "ai-novel-writer",
           "name": "AI Novel Writer",
           "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
@@ -2301,6 +2288,19 @@ export const mockData = {
             "逐步构建角色、世界观与故事大纲",
             "根据结构生成和续写章节内容",
             "通过审稿环节检查一致性与质量"
+          ]
+        },
+        {
+          "id": "arboris-novel",
+          "name": "Arboris Novel",
+          "url": "https://github.com/t59688/arboris-novel",
+          "description": "陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。",
+          "icon": "https://github.com/t59688.png?size=128",
+          "githubRepo": "t59688/arboris-novel",
+          "features": [
+            "协助梳理故事构思与叙事结构",
+            "围绕已有设定生成和修订章节",
+            "管理长篇创作上下文与作品进度"
           ]
         },
         {
