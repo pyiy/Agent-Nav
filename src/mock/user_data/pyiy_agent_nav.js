@@ -541,20 +541,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "wigolo",
-          "name": "wigolo",
-          "url": "https://github.com/KnockOutEZ/wigolo",
-          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
-          "icon": "https://github.com/KnockOutEZ.png?size=128",
-          "githubRepo": "KnockOutEZ/wigolo",
-          "features": [
-            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
-            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
-            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
-            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -566,6 +552,20 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "wigolo",
+          "name": "wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo",
+          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
+          "icon": "https://github.com/KnockOutEZ.png?size=128",
+          "githubRepo": "KnockOutEZ/wigolo",
+          "features": [
+            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
+            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
+            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
+            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
           ]
         },
         {
@@ -707,19 +707,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openocta",
-          "name": "OpenOcta",
-          "url": "http://www.openocta.com",
-          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
-          "icon": "https://github.com/openocta.png?size=128",
-          "githubRepo": "openocta/openocta",
-          "features": [
-            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
-            "集成 SSH、终端与文件传输能力",
-            "提供 Windows 与 macOS 桌面应用"
-          ]
-        },
-        {
           "id": "cindy",
           "name": "Cindy",
           "url": "https://cindy.app",
@@ -730,6 +717,19 @@ export const mockData = {
             "无需复杂配置即可开始执行任务",
             "支持桌面与移动设备协同使用",
             "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
+          "id": "openocta",
+          "name": "OpenOcta",
+          "url": "http://www.openocta.com",
+          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
+          "icon": "https://github.com/openocta.png?size=128",
+          "githubRepo": "openocta/openocta",
+          "features": [
+            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
+            "集成 SSH、终端与文件传输能力",
+            "提供 Windows 与 macOS 桌面应用"
           ]
         },
         {
@@ -815,6 +815,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "waku-agent",
+          "name": "Waku Agent",
+          "url": "https://github.com/ShenSeanChen/waku-agent",
+          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
+          "icon": "https://github.com/ShenSeanChen.png?size=128",
+          "githubRepo": "ShenSeanChen/waku-agent",
+          "features": [
+            "内置可读、可扩展的 Agent Loop",
+            "结合 SQLite 管理本地记忆与运行状态",
+            "提供评估机制，便于持续验证 Agent 行为"
+          ]
+        },
+        {
           "id": "omnibot",
           "name": "OmniBot (小万)",
           "url": "https://omnibot.omnimind.com.cn",
@@ -826,19 +839,6 @@ export const mockData = {
             "终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务",
             "跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作",
             "端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验"
-          ]
-        },
-        {
-          "id": "waku-agent",
-          "name": "Waku Agent",
-          "url": "https://github.com/ShenSeanChen/waku-agent",
-          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
-          "icon": "https://github.com/ShenSeanChen.png?size=128",
-          "githubRepo": "ShenSeanChen/waku-agent",
-          "features": [
-            "内置可读、可扩展的 Agent Loop",
-            "结合 SQLite 管理本地记忆与运行状态",
-            "提供评估机制，便于持续验证 Agent 行为"
           ]
         },
         {
@@ -1045,6 +1045,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
           "id": "openswarm",
           "name": "OpenSwarm",
           "url": "https://openswarm.com",
@@ -1056,19 +1069,6 @@ export const mockData = {
             "本地优先控制中心：纯本地掌控智能体执行进度与代码生命周期，保护核心资产隐私",
             "代码修改与工件实时捕获：深度适配开发流程，实时呈现多智能体执行日志与文件产物",
             "任务流可视化追踪：清晰展示各 Agent 的协作链路与状态节点"
-          ]
-        },
-        {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
-          "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
@@ -1556,19 +1556,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "chasen-pi-agent-desktop",
-          "name": "Pi Agent Desktop (Chasen)",
-          "url": "https://chasen-liao.github.io/pi-agent-desktop/",
-          "description": "以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。",
-          "icon": "https://github.com/Chasen-Liao.png?size=128",
-          "githubRepo": "Chasen-Liao/pi-agent-desktop",
-          "features": [
-            "提供 Plan、Ask 与 Full 三种 Agent 安全模式",
-            "集成长期记忆、会话分支及模型切换",
-            "通过界面管理 MCP、扩展、Skill 与工具权限"
-          ]
-        },
-        {
           "id": "pi-desktop",
           "name": "Pi Desktop",
           "url": "https://pi-desktop.com",
@@ -1579,6 +1566,19 @@ export const mockData = {
             "在同一窗口完成聊天、编辑与终端操作",
             "可视化审查 Agent 产生的代码差异",
             "支持 Linux、macOS 与 Windows"
+          ]
+        },
+        {
+          "id": "chasen-pi-agent-desktop",
+          "name": "Pi Agent Desktop (Chasen)",
+          "url": "https://chasen-liao.github.io/pi-agent-desktop/",
+          "description": "以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。",
+          "icon": "https://github.com/Chasen-Liao.png?size=128",
+          "githubRepo": "Chasen-Liao/pi-agent-desktop",
+          "features": [
+            "提供 Plan、Ask 与 Full 三种 Agent 安全模式",
+            "集成长期记忆、会话分支及模型切换",
+            "通过界面管理 MCP、扩展、Skill 与工具权限"
           ]
         },
         {
@@ -1906,19 +1906,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "luvus",
-          "name": "Luvus",
-          "url": "https://luvus.dev",
-          "description": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
-          "icon": "https://github.com/RizRiyz.png?size=128",
-          "githubRepo": "RizRiyz/luvus",
-          "features": [
-            "检测多种编码 Agent 的运行、等待与完成状态",
-            "通过持久工作区管理终端、文件、Git 与 GitHub",
-            "使用 worktree、任务依赖与质量门禁编排 Agent"
-          ]
-        },
-        {
           "id": "vozeb-pro",
           "name": "VOZEB PRO",
           "url": "https://github.com/csyqlz/VOZEB-PRO",
@@ -1929,6 +1916,19 @@ export const mockData = {
             "从创作简报建立结构化生产任务",
             "维持批量内容中的角色与视觉一致性",
             "集中复盘生成结果并持续迭代"
+          ]
+        },
+        {
+          "id": "luvus",
+          "name": "Luvus",
+          "url": "https://luvus.dev",
+          "description": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
+          "icon": "https://github.com/RizRiyz.png?size=128",
+          "githubRepo": "RizRiyz/luvus",
+          "features": [
+            "检测多种编码 Agent 的运行、等待与完成状态",
+            "通过持久工作区管理终端、文件、Git 与 GitHub",
+            "使用 worktree、任务依赖与质量门禁编排 Agent"
           ]
         },
         {
@@ -2435,19 +2435,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "do-write",
-          "name": "Do Write",
-          "url": "https://github.com/zhazhahehedian/do-write",
-          "description": "面向多种内容场景的开源 AI 写作平台。",
-          "icon": "https://github.com/zhazhahehedian.png?size=128",
-          "githubRepo": "zhazhahehedian/do-write",
-          "features": [
-            "通过 AI 辅助生成和改写文本",
-            "集中管理写作任务与内容成果",
-            "为不同写作场景提供可复用流程"
-          ]
-        },
-        {
           "id": "openficm",
           "name": "OpenFicM",
           "url": "https://github.com/tioners/OpenFicM",
@@ -2458,6 +2445,19 @@ export const mockData = {
             "在 Android 设备上进行移动写作",
             "继承 OpenFic 的 AI 小说创作流程",
             "随时管理作品、章节与创作上下文"
+          ]
+        },
+        {
+          "id": "do-write",
+          "name": "Do Write",
+          "url": "https://github.com/zhazhahehedian/do-write",
+          "description": "面向多种内容场景的开源 AI 写作平台。",
+          "icon": "https://github.com/zhazhahehedian.png?size=128",
+          "githubRepo": "zhazhahehedian/do-write",
+          "features": [
+            "通过 AI 辅助生成和改写文本",
+            "集中管理写作任务与内容成果",
+            "为不同写作场景提供可复用流程"
           ]
         }
       ]
