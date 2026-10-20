@@ -555,20 +555,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "wigolo",
-          "name": "wigolo",
-          "url": "https://github.com/KnockOutEZ/wigolo",
-          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
-          "icon": "https://github.com/KnockOutEZ.png?size=128",
-          "githubRepo": "KnockOutEZ/wigolo",
-          "features": [
-            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
-            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
-            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
-            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -584,17 +570,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "monkeycode",
-          "name": "MonkeyCode",
-          "url": "https://monkeycode-ai.com/",
-          "description": "长亭科技开源的企业级 AI 编程开发平台，专为研发团队打造，集成云端开发沙箱、全生命周期需求任务管理、多模型接入与端到端协同验证。",
-          "icon": "https://github.com/chaitin.png?size=128",
-          "githubRepo": "chaitin/MonkeyCode",
+          "id": "wigolo",
+          "name": "wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo",
+          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
+          "icon": "https://github.com/KnockOutEZ.png?size=128",
+          "githubRepo": "KnockOutEZ/wigolo",
           "features": [
-            "面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑",
-            "真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览",
-            "广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由",
-            "私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端"
+            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
+            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
+            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
+            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
           ]
         },
         {
@@ -612,6 +598,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "monkeycode",
+          "name": "MonkeyCode",
+          "url": "https://monkeycode-ai.com/",
+          "description": "长亭科技开源的企业级 AI 编程开发平台，专为研发团队打造，集成云端开发沙箱、全生命周期需求任务管理、多模型接入与端到端协同验证。",
+          "icon": "https://github.com/chaitin.png?size=128",
+          "githubRepo": "chaitin/MonkeyCode",
+          "features": [
+            "面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑",
+            "真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览",
+            "广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由",
+            "私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端"
+          ]
+        },
+        {
           "id": "desktop-cc-gui",
           "name": "MossX",
           "url": "https://www.mossx.ai/download",
@@ -625,19 +625,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aipyapp",
-          "name": "AiPy",
-          "url": "https://aipy.app",
-          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
-          "icon": "https://github.com/knownsec.png?size=128",
-          "githubRepo": "knownsec/aipyapp",
-          "features": [
-            "将任务拆解为计划、代码、执行与反馈闭环",
-            "直接调用 Python API 与生态包完成复杂操作",
-            "提供任务模式和 Python 模式两种使用方式"
-          ]
-        },
-        {
           "id": "codeg",
           "name": "CodeG",
           "url": "https://docs.codeg.app",
@@ -648,6 +635,19 @@ export const mockData = {
             "聚合 Claude Code、Codex、Pi 等会话",
             "支持多 Agent 协作与 Git worktree",
             "提供桌面端、自托管服务与 Docker 部署"
+          ]
+        },
+        {
+          "id": "aipyapp",
+          "name": "AiPy",
+          "url": "https://aipy.app",
+          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
+          "icon": "https://github.com/knownsec.png?size=128",
+          "githubRepo": "knownsec/aipyapp",
+          "features": [
+            "将任务拆解为计划、代码、执行与反馈闭环",
+            "直接调用 Python API 与生态包完成复杂操作",
+            "提供任务模式和 Python 模式两种使用方式"
           ]
         },
         {
@@ -815,6 +815,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "eta",
+          "name": "Eta",
+          "url": "https://github.com/Mangi-11/Eta",
+          "description": "开源 Android 系统级 AI Agent，突破应用沙盒限制，让大模型直接访问底层 API、屏幕感知、终端与本地数据，实现系统级自主任务流。",
+          "icon": "https://github.com/Mangi-11.png?size=128",
+          "githubRepo": "Mangi-11/Eta",
+          "features": [
+            "系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API",
+            "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
+            "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
+            "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
           "id": "waku-agent",
           "name": "Waku Agent",
           "url": "https://github.com/ShenSeanChen/waku-agent",
@@ -852,20 +866,6 @@ export const mockData = {
             "快速验证 Agent 构想与工作流",
             "逐步检查 Harness 调用并回放失败",
             "评估 Agent 表现并支持云端托管"
-          ]
-        },
-        {
-          "id": "eta",
-          "name": "Eta",
-          "url": "https://github.com/Mangi-11/Eta",
-          "description": "开源 Android 系统级 AI Agent，突破应用沙盒限制，让大模型直接访问底层 API、屏幕感知、终端与本地数据，实现系统级自主任务流。",
-          "icon": "https://github.com/Mangi-11.png?size=128",
-          "githubRepo": "Mangi-11/Eta",
-          "features": [
-            "系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API",
-            "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
-            "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
-            "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
           ]
         },
         {
@@ -1006,6 +1006,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
           "id": "wesight",
           "name": "WeSight",
           "url": "https://wesight.ai",
@@ -1042,19 +1055,6 @@ export const mockData = {
             "统一提供 AI 对话、Agent 与模型网关能力",
             "采用 Rust 与 Tauri 构建轻量桌面体验",
             "支持跨平台使用及 OpenClaw 生态"
-          ]
-        },
-        {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
-          "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
@@ -2645,19 +2645,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "dsh-studio",
-          "name": "DSH Studio",
-          "url": "https://github.com/euanguo/dsh-studio",
-          "description": "集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。",
-          "icon": "https://github.com/euanguo.png?size=128",
-          "githubRepo": "euanguo/dsh-studio",
-          "features": [
-            "整合项目文件树、终端和开发会话",
-            "提供 Git 差异审查与版本管理工具",
-            "支持 Desktop、Web 与插件市场扩展"
-          ]
-        },
-        {
           "id": "breeze-dsh-desktop",
           "name": "DSH Desktop (Breeze)",
           "url": "https://github.com/Breeze-mi/deepseek-harness-desktop",
@@ -2668,6 +2655,19 @@ export const mockData = {
             "系统托盘常驻并快速启动",
             "平滑打开 DeepSeek Harness Web UI",
             "无需手动配置即可开始使用"
+          ]
+        },
+        {
+          "id": "dsh-studio",
+          "name": "DSH Studio",
+          "url": "https://github.com/euanguo/dsh-studio",
+          "description": "集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。",
+          "icon": "https://github.com/euanguo.png?size=128",
+          "githubRepo": "euanguo/dsh-studio",
+          "features": [
+            "整合项目文件树、终端和开发会话",
+            "提供 Git 差异审查与版本管理工具",
+            "支持 Desktop、Web 与插件市场扩展"
           ]
         }
       ]
