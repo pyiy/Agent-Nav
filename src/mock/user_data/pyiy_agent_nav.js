@@ -527,20 +527,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openminis",
-          "name": "OpenMinis",
-          "url": "https://openminis.app",
-          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
-          "icon": "https://github.com/OpenMinis.png?size=128",
-          "githubRepo": "OpenMinis/OpenMinis",
-          "features": [
-            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
-            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
-            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
-            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
-          ]
-        },
-        {
           "id": "openmuse",
           "name": "OpenMuse",
           "url": "https://github.com/CopilotKit/OpenMuse",
@@ -552,6 +538,20 @@ export const mockData = {
             "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
             "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
             "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
+          ]
+        },
+        {
+          "id": "openminis",
+          "name": "OpenMinis",
+          "url": "https://openminis.app",
+          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
+          "icon": "https://github.com/OpenMinis.png?size=128",
+          "githubRepo": "OpenMinis/OpenMinis",
+          "features": [
+            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
+            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
+            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
+            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
           ]
         },
         {
@@ -1126,20 +1126,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "intent",
-          "name": "Intent",
-          "url": "https://intentapp.dev",
-          "description": "面向大规模编码智能体协同的桌面应用与控制中枢，统一管理工作区、任务、Git 与终端 Agent 协作。",
-          "icon": "https://github.com/intent-hq.png?size=128",
-          "githubRepo": "intent-hq/intent",
-          "features": [
-            "大规模编码智能体协同：统一管理多个工作区中的 Coding Agent，并发调度复杂软件开发工作流",
-            "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
-            "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
-            "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
-          ]
-        },
-        {
           "id": "runner",
           "name": "Runner",
           "url": "https://github.com/yicheng47/runner",
@@ -1151,6 +1137,20 @@ export const mockData = {
             "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
             "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
             "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
+          ]
+        },
+        {
+          "id": "intent",
+          "name": "Intent",
+          "url": "https://intentapp.dev",
+          "description": "面向大规模编码智能体协同的桌面应用与控制中枢，统一管理工作区、任务、Git 与终端 Agent 协作。",
+          "icon": "https://github.com/intent-hq.png?size=128",
+          "githubRepo": "intent-hq/intent",
+          "features": [
+            "大规模编码智能体协同：统一管理多个工作区中的 Coding Agent，并发调度复杂软件开发工作流",
+            "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
+            "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
+            "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
           ]
         },
         {
@@ -1825,6 +1825,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "fx",
+          "name": "fx",
+          "url": "https://fx.sh",
+          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
+          "icon": "https://github.com/vercel-labs.png?size=128",
+          "githubRepo": "vercel-labs/fx",
+          "features": [
+            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
+            "以终端和命令行为核心完成编码任务",
+            "面向研究、性能和嵌入式集成优化"
+          ]
+        },
+        {
           "id": "openbiliclaw",
           "name": "OpenBiliClaw",
           "url": "https://whiteguo233.github.io/OpenBiliClaw/",
@@ -1837,19 +1850,6 @@ export const mockData = {
             "可自进化与双向互动：结合点赞、稍后再看与聊天反馈动态调教推荐逻辑，并附带清晰推荐归因",
             "深度整合 DeepSeek Harness：原生提供 DSH 客户端插件与 22 个 Agent Bridge 工具，干活与探索两不误",
             "全平台开箱即用：提供 Chrome 浏览器扩展、macOS/Windows 桌面常驻托盘以及移动端 App"
-          ]
-        },
-        {
-          "id": "fx",
-          "name": "fx",
-          "url": "https://fx.sh",
-          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
-          "icon": "https://github.com/vercel-labs.png?size=128",
-          "githubRepo": "vercel-labs/fx",
-          "features": [
-            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
-            "以终端和命令行为核心完成编码任务",
-            "面向研究、性能和嵌入式集成优化"
           ]
         },
         {
@@ -1988,19 +1988,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "lingtai",
-          "name": "LingTai",
-          "url": "https://lingtai.ai",
-          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
-          "icon": "https://github.com/Lingtai-AI.png?size=128",
-          "githubRepo": "Lingtai-AI/lingtai",
-          "features": [
-            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
-            "围绕证据、工具和实验持续推进研究问题与工程任务",
-            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
-          ]
-        },
-        {
           "id": "invoice-downloader",
           "name": "Invoice-Downloader",
           "url": "https://github.com/EthanYoQ/Invoice-Downloader",
@@ -2011,6 +1998,19 @@ export const mockData = {
             "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
             "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
             "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
+          ]
+        },
+        {
+          "id": "lingtai",
+          "name": "LingTai",
+          "url": "https://lingtai.ai",
+          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
+          "icon": "https://github.com/Lingtai-AI.png?size=128",
+          "githubRepo": "Lingtai-AI/lingtai",
+          "features": [
+            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
+            "围绕证据、工具和实验持续推进研究问题与工程任务",
+            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
           ]
         },
         {
@@ -2068,19 +2068,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "ship-studio",
-          "name": "Ship Studio",
-          "url": "https://www.ship.studio",
-          "description": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
-          "icon": "https://github.com/ship-studio.png?size=128",
-          "githubRepo": "ship-studio/ship-studio",
-          "features": [
-            "在同一窗口使用 Claude Code、Codex 或 OpenCode",
-            "提供实时预览、响应式断点与可视化元素编辑",
-            "集成 GitHub、分支、PR、快照及一键部署"
-          ]
-        },
-        {
           "id": "reviva",
           "name": "Reviva",
           "url": "https://github.com/mingchen666/Reviva",
@@ -2091,6 +2078,19 @@ export const mockData = {
             "将资料问答、笔记与知识回顾集中管理",
             "通过 Wiki 组织可持续积累的个人知识",
             "以本地优先方式提供 Agent 辅助学习"
+          ]
+        },
+        {
+          "id": "ship-studio",
+          "name": "Ship Studio",
+          "url": "https://www.ship.studio",
+          "description": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
+          "icon": "https://github.com/ship-studio.png?size=128",
+          "githubRepo": "ship-studio/ship-studio",
+          "features": [
+            "在同一窗口使用 Claude Code、Codex 或 OpenCode",
+            "提供实时预览、响应式断点与可视化元素编辑",
+            "集成 GitHub、分支、PR、快照及一键部署"
           ]
         },
         {
