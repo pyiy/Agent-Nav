@@ -541,20 +541,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openminis",
-          "name": "OpenMinis",
-          "url": "https://openminis.app",
-          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
-          "icon": "https://github.com/OpenMinis.png?size=128",
-          "githubRepo": "OpenMinis/OpenMinis",
-          "features": [
-            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
-            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
-            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
-            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -567,6 +553,20 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "openminis",
+          "name": "OpenMinis",
+          "url": "https://openminis.app",
+          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
+          "icon": "https://github.com/OpenMinis.png?size=128",
+          "githubRepo": "OpenMinis/OpenMinis",
+          "features": [
+            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
+            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
+            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
+            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
           ]
         },
         {
@@ -720,19 +720,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openocta",
-          "name": "OpenOcta",
-          "url": "http://www.openocta.com",
-          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
-          "icon": "https://github.com/openocta.png?size=128",
-          "githubRepo": "openocta/openocta",
-          "features": [
-            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
-            "集成 SSH、终端与文件传输能力",
-            "提供 Windows 与 macOS 桌面应用"
-          ]
-        },
-        {
           "id": "monocode",
           "name": "MonoCode",
           "url": "https://usemono.dev",
@@ -743,6 +730,19 @@ export const mockData = {
             "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
             "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
             "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
+          "id": "openocta",
+          "name": "OpenOcta",
+          "url": "http://www.openocta.com",
+          "description": "面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。",
+          "icon": "https://github.com/openocta.png?size=128",
+          "githubRepo": "openocta/openocta",
+          "features": [
+            "通过 Agent 辅助 DevOps、DBOps 与 SRE 工作",
+            "集成 SSH、终端与文件传输能力",
+            "提供 Windows 与 macOS 桌面应用"
           ]
         },
         {
@@ -1019,19 +1019,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "wesight",
-          "name": "WeSight",
-          "url": "https://wesight.ai",
-          "description": "一键配置主流 Agent 并支持自定义模型路由的桌面工作区。",
-          "icon": "https://github.com/freestylefly.png?size=128",
-          "githubRepo": "freestylefly/wesight",
-          "features": [
-            "一键配置 Claude Code、Codex、OpenClaw 等 Agent",
-            "为不同任务自定义 LLM 模型路由",
-            "提供本地优先的桌面 Agent 工作区"
-          ]
-        },
-        {
           "id": "orbital",
           "name": "Orbital",
           "url": "https://github.com/zqiren/Orbital",
@@ -1042,6 +1029,19 @@ export const mockData = {
             "在项目文件中维护状态、决策、经验、队列与产物",
             "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
             "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
+          "id": "wesight",
+          "name": "WeSight",
+          "url": "https://wesight.ai",
+          "description": "一键配置主流 Agent 并支持自定义模型路由的桌面工作区。",
+          "icon": "https://github.com/freestylefly.png?size=128",
+          "githubRepo": "freestylefly/wesight",
+          "features": [
+            "一键配置 Claude Code、Codex、OpenClaw 等 Agent",
+            "为不同任务自定义 LLM 模型路由",
+            "提供本地优先的桌面 Agent 工作区"
           ]
         },
         {
