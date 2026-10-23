@@ -390,6 +390,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "openchamber",
+          "name": "OpenChamber",
+          "url": "https://openchamber.dev/",
+          "description": "基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。",
+          "icon": "https://github.com/openchamber.png?size=128",
+          "githubRepo": "openchamber/openchamber",
+          "features": [
+            "用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务",
+            "在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent",
+            "支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务"
+          ]
+        },
+        {
           "id": "bisheng",
           "name": "毕昇 BISHENG",
           "url": "http://www.bisheng.ai",
@@ -401,19 +414,6 @@ export const mockData = {
             "高可用 GenAI 流程与 Agent 编排：以低代码/可视化画布自由串联大模型、工具、条件分支与多智能体",
             "企业级高质量知识库 RAG：深度结合高精度 OCR、多格式文档切分与混合检索，破解企业非结构化数据落地难题",
             "模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署"
-          ]
-        },
-        {
-          "id": "openchamber",
-          "name": "OpenChamber",
-          "url": "https://openchamber.dev/",
-          "description": "基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。",
-          "icon": "https://github.com/openchamber.png?size=128",
-          "githubRepo": "openchamber/openchamber",
-          "features": [
-            "用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务",
-            "在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent",
-            "支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务"
           ]
         },
         {
@@ -527,20 +527,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openmuse",
-          "name": "OpenMuse",
-          "url": "https://github.com/CopilotKit/OpenMuse",
-          "description": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。",
-          "icon": "https://github.com/CopilotKit.png?size=128",
-          "githubRepo": "CopilotKit/OpenMuse",
-          "features": [
-            "全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作",
-            "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
-            "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
-            "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -553,6 +539,20 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "openmuse",
+          "name": "OpenMuse",
+          "url": "https://github.com/CopilotKit/OpenMuse",
+          "description": "基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。",
+          "icon": "https://github.com/CopilotKit.png?size=128",
+          "githubRepo": "CopilotKit/OpenMuse",
+          "features": [
+            "全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作",
+            "跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端",
+            "任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转",
+            "高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制"
           ]
         },
         {
@@ -570,20 +570,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "wigolo",
-          "name": "wigolo",
-          "url": "https://github.com/KnockOutEZ/wigolo",
-          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
-          "icon": "https://github.com/KnockOutEZ.png?size=128",
-          "githubRepo": "KnockOutEZ/wigolo",
-          "features": [
-            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
-            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
-            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
-            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -595,6 +581,20 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "wigolo",
+          "name": "wigolo",
+          "url": "https://github.com/KnockOutEZ/wigolo",
+          "description": "面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。",
+          "icon": "https://github.com/KnockOutEZ.png?size=128",
+          "githubRepo": "KnockOutEZ/wigolo",
+          "features": [
+            "本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/",
+            "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
+            "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
+            "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
           ]
         },
         {
@@ -680,6 +680,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
           "id": "echobird",
           "name": "EchoBird",
           "url": "https://Echobird.ai",
@@ -704,19 +717,6 @@ export const mockData = {
             "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
             "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
             "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
-          ]
-        },
-        {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -801,20 +801,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "skales",
-          "name": "Skales",
-          "url": "https://skales.app",
-          "description": "本地优先的跨平台桌面 AI Agent，无需 Docker 或终端配置即可自主执行多步骤目标任务。",
-          "icon": "https://github.com/skalesapp.png?size=128",
-          "githubRepo": "skalesapp/skales",
-          "features": [
-            "开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境",
-            "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
-            "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
-            "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
-          ]
-        },
-        {
           "id": "eta",
           "name": "Eta",
           "url": "https://github.com/Mangi-11/Eta",
@@ -826,6 +812,20 @@ export const mockData = {
             "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
             "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
             "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
+          "id": "skales",
+          "name": "Skales",
+          "url": "https://skales.app",
+          "description": "本地优先的跨平台桌面 AI Agent，无需 Docker 或终端配置即可自主执行多步骤目标任务。",
+          "icon": "https://github.com/skalesapp.png?size=128",
+          "githubRepo": "skalesapp/skales",
+          "features": [
+            "开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境",
+            "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
+            "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
+            "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
           ]
         },
         {
@@ -993,19 +993,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "ensoai",
-          "name": "EnsoAI",
-          "url": "https://enso.j3.do",
-          "description": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
-          "icon": "https://github.com/J3n5en.png?size=128",
-          "githubRepo": "J3n5en/EnsoAI",
-          "features": [
-            "并行运行多个智能体任务",
-            "用可视化流程组织工作步骤",
-            "集中查看任务进度与结果"
-          ]
-        },
-        {
           "id": "thinkrail",
           "name": "ThinkRail",
           "url": "https://thinkrail.ai/",
@@ -1016,6 +1003,19 @@ export const mockData = {
             "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
             "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
             "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
+          "id": "ensoai",
+          "name": "EnsoAI",
+          "url": "https://enso.j3.do",
+          "description": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
+          "icon": "https://github.com/J3n5en.png?size=128",
+          "githubRepo": "J3n5en/EnsoAI",
+          "features": [
+            "并行运行多个智能体任务",
+            "用可视化流程组织工作步骤",
+            "集中查看任务进度与结果"
           ]
         },
         {
@@ -2264,6 +2264,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "ai-novel-writer",
+          "name": "AI Novel Writer",
+          "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
+          "description": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。",
+          "icon": "https://github.com/EthanYoQ.png?size=128",
+          "githubRepo": "EthanYoQ/AI-Novel-Writer",
+          "features": [
+            "逐步构建角色、世界观与故事大纲",
+            "根据结构生成和续写章节内容",
+            "通过审稿环节检查一致性与质量"
+          ]
+        },
+        {
           "id": "paper-ai",
           "name": "Paper AI",
           "url": "https://paperai.sixiangjia.de",
@@ -2275,19 +2288,6 @@ export const mockData = {
             "严谨学术论文全生命周期创作：支持开题方向确立、文献综述撰写、论文大纲梳理与正文逻辑化生成",
             "强防幻觉与学术规范保障：严格限制生成内容必须有真实学术出处支撑，告别编造文献与虚假引用风险",
             "专业排版与标准格式导出：支持自动生成学术参考文献列表（BibTeX/APA 等），一键导出标准学术排版文档"
-          ]
-        },
-        {
-          "id": "ai-novel-writer",
-          "name": "AI Novel Writer",
-          "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
-          "description": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。",
-          "icon": "https://github.com/EthanYoQ.png?size=128",
-          "githubRepo": "EthanYoQ/AI-Novel-Writer",
-          "features": [
-            "逐步构建角色、世界观与故事大纲",
-            "根据结构生成和续写章节内容",
-            "通过审稿环节检查一致性与质量"
           ]
         },
         {
