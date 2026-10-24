@@ -527,6 +527,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "rakazo",
+          "name": "Rakazo",
+          "url": "https://rakazo.com",
+          "description": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
+          "icon": "https://github.com/elie222.png?size=128",
+          "githubRepo": "elie222/rakazo",
+          "features": [
+            "为每个 AI Teammate 保留对话、记忆、例程与历史",
+            "支持浏览器、终端、文件与图形桌面操作",
+            "提供 Web、Electron 桌面与 Expo 移动端",
+            "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -567,20 +581,6 @@ export const mockData = {
             "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
             "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
             "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
-          ]
-        },
-        {
-          "id": "rakazo",
-          "name": "Rakazo",
-          "url": "https://rakazo.com",
-          "description": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
-          "icon": "https://github.com/elie222.png?size=128",
-          "githubRepo": "elie222/rakazo",
-          "features": [
-            "为每个 AI Teammate 保留对话、记忆、例程与历史",
-            "支持浏览器、终端、文件与图形桌面操作",
-            "提供 Web、Electron 桌面与 Expo 移动端",
-            "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
           ]
         },
         {
@@ -666,6 +666,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
           "id": "letta-code",
           "name": "Letta Code",
           "url": "https://www.letta.com/agent",
@@ -677,19 +690,6 @@ export const mockData = {
             "【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性“做梦”整理经验并自主沉淀为技能",
             "【跨端记忆漫游与多端协同】同一 Agent 的记忆与状态可在 CLI、桌面端（Win/Mac/Linux）、Web (chat.letta.com) 以及 Slack/Telegram/Discord 间实时无缝漫游",
             "【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载"
-          ]
-        },
-        {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -706,6 +706,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
           "id": "zeron",
           "name": "Zeron",
           "url": "https://zeron.sh",
@@ -717,19 +730,6 @@ export const mockData = {
             "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
             "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
             "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
-          ]
-        },
-        {
-          "id": "monocode",
-          "name": "MonoCode",
-          "url": "https://usemono.dev",
-          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-          "icon": "https://github.com/hardbeat920.png?size=128",
-          "githubRepo": "hardbeat920/monocode",
-          "features": [
-            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
-            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
-            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
@@ -788,19 +788,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "liveagent",
-          "name": "LiveAgent",
-          "url": "https://github.com/Stack-Cairn/LiveAgent",
-          "description": "可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。",
-          "icon": "https://github.com/Stack-Cairn.png?size=128",
-          "githubRepo": "Stack-Cairn/LiveAgent",
-          "features": [
-            "同时提供桌面客户端与 WebUI 访问",
-            "兼容多种编码及通用 Agent",
-            "支持 MCP、技能与界面扩展"
-          ]
-        },
-        {
           "id": "eta",
           "name": "Eta",
           "url": "https://github.com/Mangi-11/Eta",
@@ -812,6 +799,19 @@ export const mockData = {
             "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
             "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
             "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
+          "id": "liveagent",
+          "name": "LiveAgent",
+          "url": "https://github.com/Stack-Cairn/LiveAgent",
+          "description": "可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。",
+          "icon": "https://github.com/Stack-Cairn.png?size=128",
+          "githubRepo": "Stack-Cairn/LiveAgent",
+          "features": [
+            "同时提供桌面客户端与 WebUI 访问",
+            "兼容多种编码及通用 Agent",
+            "支持 MCP、技能与界面扩展"
           ]
         },
         {
@@ -980,19 +980,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "agentspace",
-          "name": "AgentSpace",
-          "url": "https://hire-an-agent.online/",
-          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
-          "icon": "https://github.com/HKUDS.png?size=128",
-          "githubRepo": "HKUDS/AgentSpace",
-          "features": [
-            "在统一空间组织人与 Agent 团队",
-            "支持协作分工与共享任务上下文",
-            "面向多智能体项目提供工作台"
-          ]
-        },
-        {
           "id": "thinkrail",
           "name": "ThinkRail",
           "url": "https://thinkrail.ai/",
@@ -1003,6 +990,19 @@ export const mockData = {
             "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
             "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
             "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
+          "id": "agentspace",
+          "name": "AgentSpace",
+          "url": "https://hire-an-agent.online/",
+          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
+          "icon": "https://github.com/HKUDS.png?size=128",
+          "githubRepo": "HKUDS/AgentSpace",
+          "features": [
+            "在统一空间组织人与 Agent 团队",
+            "支持协作分工与共享任务上下文",
+            "面向多智能体项目提供工作台"
           ]
         },
         {
