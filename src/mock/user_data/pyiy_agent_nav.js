@@ -513,20 +513,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openagent",
-          "name": "OpenAgent",
-          "url": "https://www.openagentai.org/",
-          "description": "使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。",
-          "icon": "https://github.com/the-open-agent.png?size=128",
-          "githubRepo": "the-open-agent/openagent",
-          "features": [
-            "Go 后端编译为无运行时依赖的单文件二进制",
-            "结合 RAG 与知识库增强回答",
-            "支持电脑操作、浏览器操作和编码任务",
-            "提供 MCP 与多智能体扩展能力"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -538,6 +524,20 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "openagent",
+          "name": "OpenAgent",
+          "url": "https://www.openagentai.org/",
+          "description": "使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。",
+          "icon": "https://github.com/the-open-agent.png?size=128",
+          "githubRepo": "the-open-agent/openagent",
+          "features": [
+            "Go 后端编译为无运行时依赖的单文件二进制",
+            "结合 RAG 与知识库增强回答",
+            "支持电脑操作、浏览器操作和编码任务",
+            "提供 MCP 与多智能体扩展能力"
           ]
         },
         {
@@ -612,6 +612,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
           "id": "desktop-cc-gui",
           "name": "MossX",
           "url": "https://www.mossx.ai/download",
@@ -663,19 +676,6 @@ export const mockData = {
             "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
             "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
             "多仓库极速正则检索与结构化代码浏览体验"
-          ]
-        },
-        {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -966,6 +966,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
           "id": "opendroid",
           "name": "OpenDroid",
           "url": "https://yashab-cyber.github.io/opendroid/",
@@ -977,19 +990,6 @@ export const mockData = {
             "无障碍驱动的屏幕自动化：结合 Android 无障碍服务与视觉多模态，自主识别屏幕控件并完成点击、输入与流转",
             "端侧与云端模型无缝适配：支持本地轻量端侧模型（ONNX/端侧 LLM）以及云端大模型，数据可选择本地驻留",
             "习惯与自动化日常挖掘：自动识别用户的日常高频应用操作链路，支持一键转化为自动化 Routine 快捷指令"
-          ]
-        },
-        {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
-          "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
@@ -1332,19 +1332,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "strado",
-          "name": "Strado",
-          "url": "https://strado.io",
-          "description": "在独立 Git worktree 中并行运行编码 Agent，并用内置 IDE 与浏览器实时验证改动。",
-          "icon": "https://github.com/strado-io.png?size=128",
-          "githubRepo": "strado-io/strado",
-          "features": [
-            "并行运行 Claude Code、Codex 与 OpenCode，每个任务使用独立 worktree",
-            "为每个工作区提供持久会话、终端、内置 IDE 和隔离浏览器预览",
-            "支持逐块暂存或丢弃、提交图、推送拉取与合并请求创建"
-          ]
-        },
-        {
           "id": "threadlane",
           "name": "Threadlane",
           "url": "https://github.com/wheregmis/threadlane",
@@ -1356,6 +1343,19 @@ export const mockData = {
             "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
             "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
             "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
+          ]
+        },
+        {
+          "id": "strado",
+          "name": "Strado",
+          "url": "https://strado.io",
+          "description": "在独立 Git worktree 中并行运行编码 Agent，并用内置 IDE 与浏览器实时验证改动。",
+          "icon": "https://github.com/strado-io.png?size=128",
+          "githubRepo": "strado-io/strado",
+          "features": [
+            "并行运行 Claude Code、Codex 与 OpenCode，每个任务使用独立 worktree",
+            "为每个工作区提供持久会话、终端、内置 IDE 和隔离浏览器预览",
+            "支持逐块暂存或丢弃、提交图、推送拉取与合并请求创建"
           ]
         },
         {
@@ -1699,20 +1699,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "bettafish",
-          "name": "BettaFish (微舆)",
-          "url": "https://github.com/666ghj/BettaFish",
-          "description": "【突出舆情分析系统】微舆（BettaFish）：人人可用的多 Agent 舆情分析系统与热点趋势预测平台，从零构建不依赖第三方框架，打破信息茧房并辅助决策。",
-          "icon": "https://github.com/666ghj.png?size=128",
-          "githubRepo": "666ghj/BettaFish",
-          "features": [
-            "【核心：舆情分析系统】人人可用的多 Agent 协同舆情分析系统：全自动打破信息茧房，精准还原舆情全貌与发展脉络",
-            "多渠道全网数据实时聚合：覆盖主流社交媒体、资讯与社区论坛，自动化感知突发热点并进行情感倾向研判",
-            "趋势预测与推演模型：基于多维度分析推演舆情发酵走向，输出具有参考价值的研判报告与应对策略建议",
-            "零依赖轻量原生实现：从零自主实现 Agent 核心通信与任务调度，无需臃肿框架即可私有化低成本部署"
-          ]
-        },
-        {
           "id": "deeptutor",
           "name": "DeepTutor",
           "url": "https://deeptutor.info",
@@ -1724,6 +1710,20 @@ export const mockData = {
             "启发式交互教学与答疑：采用引导式提问（苏格拉底教学法）而非直接抛出答案，培养自主思考与解题能力",
             "多智能体协同教学生态：调度学科专家、教学策略、知识检索与进度评估等多角色 Agent 共同参与辅导",
             "深度检索与知识点掌握追踪：结合领域知识库 RAG 与长效记忆，精准绘制学习者知识图谱并查漏补缺"
+          ]
+        },
+        {
+          "id": "bettafish",
+          "name": "BettaFish (微舆)",
+          "url": "https://github.com/666ghj/BettaFish",
+          "description": "【突出舆情分析系统】微舆（BettaFish）：人人可用的多 Agent 舆情分析系统与热点趋势预测平台，从零构建不依赖第三方框架，打破信息茧房并辅助决策。",
+          "icon": "https://github.com/666ghj.png?size=128",
+          "githubRepo": "666ghj/BettaFish",
+          "features": [
+            "【核心：舆情分析系统】人人可用的多 Agent 协同舆情分析系统：全自动打破信息茧房，精准还原舆情全貌与发展脉络",
+            "多渠道全网数据实时聚合：覆盖主流社交媒体、资讯与社区论坛，自动化感知突发热点并进行情感倾向研判",
+            "趋势预测与推演模型：基于多维度分析推演舆情发酵走向，输出具有参考价值的研判报告与应对策略建议",
+            "零依赖轻量原生实现：从零自主实现 Agent 核心通信与任务调度，无需臃肿框架即可私有化低成本部署"
           ]
         },
         {
@@ -2250,6 +2250,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "ai-novel-writer",
+          "name": "AI Novel Writer",
+          "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
+          "description": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。",
+          "icon": "https://github.com/EthanYoQ.png?size=128",
+          "githubRepo": "EthanYoQ/AI-Novel-Writer",
+          "features": [
+            "逐步构建角色、世界观与故事大纲",
+            "根据结构生成和续写章节内容",
+            "通过审稿环节检查一致性与质量"
+          ]
+        },
+        {
           "id": "burner-x",
           "name": "Burner-X",
           "url": "https://www.paperburner.site/",
@@ -2261,19 +2274,6 @@ export const mockData = {
             "学术级高保真批量翻译：专业保留学术论文复杂的排版、数学公式、图表布局与专业术语，双语沉浸对照",
             "深度文献智能分析与要点提炼：AI 快速解构论文研究方法、创新点、实验结论与不足，一键生成结构化速读摘要",
             "BYOK 自带密钥与隐私保护：用户自主配置 API Key，文献数据直接在本地解析，不经第三方服务器持久化"
-          ]
-        },
-        {
-          "id": "ai-novel-writer",
-          "name": "AI Novel Writer",
-          "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
-          "description": "从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。",
-          "icon": "https://github.com/EthanYoQ.png?size=128",
-          "githubRepo": "EthanYoQ/AI-Novel-Writer",
-          "features": [
-            "逐步构建角色、世界观与故事大纲",
-            "根据结构生成和续写章节内容",
-            "通过审稿环节检查一致性与质量"
           ]
         },
         {
