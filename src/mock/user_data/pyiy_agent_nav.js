@@ -500,6 +500,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
           "id": "kun",
           "name": "Kun",
           "url": "https://www.kun-agent.com",
@@ -612,19 +625,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
-          ]
-        },
-        {
           "id": "desktop-cc-gui",
           "name": "MossX",
           "url": "https://www.mossx.ai/download",
@@ -733,6 +733,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openbitfun",
+          "name": "OpenBitFun (原 BitFun)",
+          "url": "https://openbitfun.com",
+          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
+          "icon": "https://github.com/GCWing.png?size=128",
+          "githubRepo": "GCWing/OpenBitFun",
+          "features": [
+            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
+            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
+            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
+            "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
           "id": "openocta",
           "name": "OpenOcta",
           "url": "http://www.openocta.com",
@@ -746,17 +760,16 @@ export const mockData = {
           ]
         },
         {
-          "id": "openbitfun",
-          "name": "OpenBitFun (原 BitFun)",
-          "url": "https://openbitfun.com",
-          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
-          "icon": "https://github.com/GCWing.png?size=128",
-          "githubRepo": "GCWing/OpenBitFun",
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
           "features": [
-            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
-            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
-            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
-            "从 Mini App 插件市场到核心源码全方位可定制"
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
@@ -938,20 +951,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openmoss",
-          "name": "OpenMOSS",
-          "url": "https://github.com/uluckyXH/OpenMOSS",
-          "description": "面向 OpenClaw 的自组织多智能体协作平台与 AI 公司操作系统，实现规划、执行、审查全链路零人工干预自主运转。",
-          "icon": "https://github.com/uluckyXH.png?size=128",
-          "githubRepo": "uluckyXH/OpenMOSS",
-          "features": [
-            "自组织多智能体团队：岗位分工、自主派发与多角色协同作业",
-            "研发全链路自闭环：覆盖任务拆解、编码实现、测试审查与日常巡检",
-            "现代化技术栈：基于 Python FastAPI 后端与响应式 Vue 3 前端工作台",
-            "内置健康巡检、异常自动恢复与多渠道即时消息通知"
-          ]
-        },
-        {
           "id": "tty7",
           "name": "tty7",
           "url": "https://tty7.io",
@@ -966,16 +965,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
+          "id": "openmoss",
+          "name": "OpenMOSS",
+          "url": "https://github.com/uluckyXH/OpenMOSS",
+          "description": "面向 OpenClaw 的自组织多智能体协作平台与 AI 公司操作系统，实现规划、执行、审查全链路零人工干预自主运转。",
+          "icon": "https://github.com/uluckyXH.png?size=128",
+          "githubRepo": "uluckyXH/OpenMOSS",
           "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+            "自组织多智能体团队：岗位分工、自主派发与多角色协同作业",
+            "研发全链路自闭环：覆盖任务拆解、编码实现、测试审查与日常巡检",
+            "现代化技术栈：基于 Python FastAPI 后端与响应式 Vue 3 前端工作台",
+            "内置健康巡检、异常自动恢复与多渠道即时消息通知"
           ]
         },
         {
@@ -1265,6 +1265,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "snow-app",
+          "name": "Snow App",
+          "url": "https://github.com/MayDay-wpf/snow-app",
+          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
+          "icon": "https://github.com/MayDay-wpf.png?size=128",
+          "githubRepo": "MayDay-wpf/snow-app",
+          "features": [
+            "集成流式 AI 对话、终端、SSH 与 Git 工具",
+            "内置支持自动化的浏览器面板",
+            "支持 MCP、技能系统与并行 Sub-Agent"
+          ]
+        },
+        {
           "id": "mobius",
           "name": "Mobius",
           "url": "https://mobius.nutshellai.cn/",
@@ -1276,19 +1289,6 @@ export const mockData = {
             "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
             "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
             "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
-          ]
-        },
-        {
-          "id": "snow-app",
-          "name": "Snow App",
-          "url": "https://github.com/MayDay-wpf/snow-app",
-          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
-          "icon": "https://github.com/MayDay-wpf.png?size=128",
-          "githubRepo": "MayDay-wpf/snow-app",
-          "features": [
-            "集成流式 AI 对话、终端、SSH 与 Git 工具",
-            "内置支持自动化的浏览器面板",
-            "支持 MCP、技能系统与并行 Sub-Agent"
           ]
         },
         {
@@ -1515,6 +1515,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "pi-agent-desktop",
+          "name": "Pi Agent Desktop",
+          "url": "https://pi.348580.xyz",
+          "description": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。",
+          "icon": "https://github.com/abcwyc.png?size=128",
+          "githubRepo": "abcwyc/pi-agent-desktop",
+          "features": [
+            "下载后即可开始使用，无需配置开发环境",
+            "提供接近 Claude Code 的桌面编码体验",
+            "支持跨平台安装与项目操作"
+          ]
+        },
+        {
           "id": "pideck",
           "name": "PiDeck",
           "url": "https://github.com/ayuayue/PiDeck",
@@ -1527,19 +1540,6 @@ export const mockData = {
             "多项目工作区、Git 状态可视化与内置终端集成",
             "图形化模型路由配置、插件扩展与参数管理",
             "基于 Electron + React 19 + TypeScript 构建的跨平台桌面应用"
-          ]
-        },
-        {
-          "id": "pi-agent-desktop",
-          "name": "Pi Agent Desktop",
-          "url": "https://pi.348580.xyz",
-          "description": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。",
-          "icon": "https://github.com/abcwyc.png?size=128",
-          "githubRepo": "abcwyc/pi-agent-desktop",
-          "features": [
-            "下载后即可开始使用，无需配置开发环境",
-            "提供接近 Claude Code 的桌面编码体验",
-            "支持跨平台安装与项目操作"
           ]
         },
         {
