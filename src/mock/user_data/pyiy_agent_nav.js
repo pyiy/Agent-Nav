@@ -499,6 +499,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmausbot",
+          "name": "OpenMausBot",
+          "url": "https://www.openmausbot.com/",
+          "tag": "Bot",
+          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+          "icon": "https://github.com/milind-soni.png?size=128",
+          "githubRepo": "milind-soni/OpenMausBot",
+          "features": [
+            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
           "id": "loopx",
           "name": "LoopX",
           "url": "https://loopx-project.github.io/loopx/",
@@ -537,21 +552,6 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
-          ]
-        },
-        {
-          "id": "openmausbot",
-          "name": "OpenMausBot",
-          "url": "https://www.openmausbot.com/",
-          "tag": "Bot",
-          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
-          "icon": "https://github.com/milind-soni.png?size=128",
-          "githubRepo": "milind-soni/OpenMausBot",
-          "features": [
-            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
-            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
-            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
-            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
           ]
         },
         {
@@ -608,6 +608,19 @@ export const mockData = {
             "全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环",
             "多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code",
             "高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK"
+          ]
+        },
+        {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
@@ -676,19 +689,6 @@ export const mockData = {
             "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
             "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
             "多仓库极速正则检索与结构化代码浏览体验"
-          ]
-        },
-        {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
-          "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
