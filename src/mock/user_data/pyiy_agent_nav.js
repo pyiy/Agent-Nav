@@ -457,33 +457,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
-          ]
-        },
-        {
-          "id": "superplane",
-          "name": "Superplane",
-          "url": "https://superplane.com",
-          "description": "【突出企业工程自动化控制中心】面向企业级一次性工程（One-shot Engineering）的自动化控制中心，连接 AI 智能体、工具链与 CI/CD 流水线，实现复杂工程任务的高可靠编排。",
-          "icon": "https://github.com/superplanehq.png?size=128",
-          "githubRepo": "superplanehq/superplane",
-          "features": [
-            "【核心：企业工程自动化控制中心】企业级一次性工程工厂：为软件研发、运维发布与基础设施构建自动化管控中枢",
-            "AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务",
-            "事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪",
-            "开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成"
-          ]
-        },
-        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -496,6 +469,19 @@ export const mockData = {
             "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
             "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
             "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
+          ]
+        },
+        {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -514,6 +500,33 @@ export const mockData = {
           ]
         },
         {
+          "id": "superplane",
+          "name": "Superplane",
+          "url": "https://superplane.com",
+          "description": "【突出企业工程自动化控制中心】面向企业级一次性工程（One-shot Engineering）的自动化控制中心，连接 AI 智能体、工具链与 CI/CD 流水线，实现复杂工程任务的高可靠编排。",
+          "icon": "https://github.com/superplanehq.png?size=128",
+          "githubRepo": "superplanehq/superplane",
+          "features": [
+            "【核心：企业工程自动化控制中心】企业级一次性工程工厂：为软件研发、运维发布与基础设施构建自动化管控中枢",
+            "AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务",
+            "事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪",
+            "开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成"
+          ]
+        },
+        {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+          ]
+        },
+        {
           "id": "loopx",
           "name": "LoopX",
           "url": "https://loopx-project.github.io/loopx/",
@@ -525,19 +538,6 @@ export const mockData = {
             "本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对",
             "广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime",
             "团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）"
-          ]
-        },
-        {
-          "id": "kun",
-          "name": "Kun",
-          "url": "https://www.kun-agent.com",
-          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
-          "icon": "https://github.com/KunAgent.png?size=128",
-          "githubRepo": "KunAgent/Kun",
-          "features": [
-            "统一处理编码、写作、设计与研究任务",
-            "桌面 GUI 与 TUI 共用同一运行时",
-            "支持 MCP、多 Agent 和本地优先数据"
           ]
         },
         {
@@ -555,16 +555,16 @@ export const mockData = {
           ]
         },
         {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
+          "id": "kun",
+          "name": "Kun",
+          "url": "https://www.kun-agent.com",
+          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
+          "icon": "https://github.com/KunAgent.png?size=128",
+          "githubRepo": "KunAgent/Kun",
           "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
+            "统一处理编码、写作、设计与研究任务",
+            "桌面 GUI 与 TUI 共用同一运行时",
+            "支持 MCP、多 Agent 和本地优先数据"
           ]
         },
         {
@@ -855,6 +855,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "llm-space",
+          "name": "LLM Space",
+          "url": "https://deer-flow.github.io/llm-space/",
+          "description": "用于构建、检查、回放和评估 Agent 的本地优先实验室。",
+          "icon": "https://github.com/deer-flow.png?size=128",
+          "githubRepo": "deer-flow/llm-space",
+          "features": [
+            "快速验证 Agent 构想与工作流",
+            "逐步检查 Harness 调用并回放失败",
+            "评估 Agent 表现并支持云端托管"
+          ]
+        },
+        {
           "id": "omnibot",
           "name": "OmniBot (小万)",
           "url": "https://omnibot.omnimind.com.cn",
@@ -866,19 +879,6 @@ export const mockData = {
             "终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务",
             "跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作",
             "端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验"
-          ]
-        },
-        {
-          "id": "llm-space",
-          "name": "LLM Space",
-          "url": "https://deer-flow.github.io/llm-space/",
-          "description": "用于构建、检查、回放和评估 Agent 的本地优先实验室。",
-          "icon": "https://github.com/deer-flow.png?size=128",
-          "githubRepo": "deer-flow/llm-space",
-          "features": [
-            "快速验证 Agent 构想与工作流",
-            "逐步检查 Harness 调用并回放失败",
-            "评估 Agent 表现并支持云端托管"
           ]
         },
         {
@@ -1906,19 +1906,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "vozeb-pro",
-          "name": "VOZEB PRO",
-          "url": "https://github.com/csyqlz/VOZEB-PRO",
-          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
-          "icon": "https://github.com/csyqlz.png?size=128",
-          "githubRepo": "csyqlz/VOZEB-PRO",
-          "features": [
-            "从创作简报建立结构化生产任务",
-            "维持批量内容中的角色与视觉一致性",
-            "集中复盘生成结果并持续迭代"
-          ]
-        },
-        {
           "id": "luvus",
           "name": "Luvus",
           "url": "https://luvus.dev",
@@ -1929,6 +1916,19 @@ export const mockData = {
             "检测多种编码 Agent 的运行、等待与完成状态",
             "通过持久工作区管理终端、文件、Git 与 GitHub",
             "使用 worktree、任务依赖与质量门禁编排 Agent"
+          ]
+        },
+        {
+          "id": "vozeb-pro",
+          "name": "VOZEB PRO",
+          "url": "https://github.com/csyqlz/VOZEB-PRO",
+          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
+          "icon": "https://github.com/csyqlz.png?size=128",
+          "githubRepo": "csyqlz/VOZEB-PRO",
+          "features": [
+            "从创作简报建立结构化生产任务",
+            "维持批量内容中的角色与视觉一致性",
+            "集中复盘生成结果并持续迭代"
           ]
         },
         {
@@ -2578,19 +2578,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "pilot-harness",
-          "name": "Pilot Harness",
-          "url": "https://github.com/op7418/pilot-harness",
-          "description": "受 CodePilot 启发的 DeepSeek Harness 桌面客户端与插件套件。",
-          "icon": "https://github.com/op7418.png?size=128",
-          "githubRepo": "op7418/pilot-harness",
-          "features": [
-            "以 Electron 封装 DeepSeek Harness 并管理本地运行时",
-            "提供供应商、模型、工作区与会话的可视化管理",
-            "通过插件扩展主题、文件侧栏、计划摘要与会话导出"
-          ]
-        },
-        {
           "id": "workdsh",
           "name": "WorkDSH",
           "url": "https://techflag.github.io/workdsh/",
@@ -2602,6 +2589,19 @@ export const mockData = {
             "本地优先与数据资产管理：在桌面端私密管理项目文件、知识资产、专家设定、Skills 与 Connectors",
             "WorkBuddy 交互体验：直观可视化调度多智能体角色与专家团队，沉浸式协同完成复杂任务",
             "完全开放与社区可扩展：支持按需加载第三方 DSH 插件并自由定制本地工作流与模型接入"
+          ]
+        },
+        {
+          "id": "pilot-harness",
+          "name": "Pilot Harness",
+          "url": "https://github.com/op7418/pilot-harness",
+          "description": "受 CodePilot 启发的 DeepSeek Harness 桌面客户端与插件套件。",
+          "icon": "https://github.com/op7418.png?size=128",
+          "githubRepo": "op7418/pilot-harness",
+          "features": [
+            "以 Electron 封装 DeepSeek Harness 并管理本地运行时",
+            "提供供应商、模型、工作区与会话的可视化管理",
+            "通过插件扩展主题、文件侧栏、计划摘要与会话导出"
           ]
         },
         {
