@@ -75,19 +75,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "agentscope",
-          "name": "AgentScope",
-          "url": "https://docs.agentscope.io/",
-          "description": "阿里巴巴开源的可观测多智能体开发框架，帮助构建、运行并理解可信 Agent。",
-          "icon": "https://github.com/agentscope-ai.png?size=128",
-          "githubRepo": "agentscope-ai/agentscope",
-          "features": [
-            "提供面向生产的 Agent、工具调用与多 Agent 抽象",
-            "支持多模态、MCP、ReAct 与可观测运行过程",
-            "提供 Python SDK、中文文档与可扩展的智能体组件"
-          ]
-        },
-        {
           "id": "t3code",
           "name": "t3code",
           "url": "https://t3.codes",
@@ -98,6 +85,19 @@ export const mockData = {
             "集中组织 AI 编程任务与开发会话",
             "面向现代 TypeScript 项目工作流",
             "提供开源代码与独立产品体验"
+          ]
+        },
+        {
+          "id": "agentscope",
+          "name": "AgentScope",
+          "url": "https://docs.agentscope.io/",
+          "description": "阿里巴巴开源的可观测多智能体开发框架，帮助构建、运行并理解可信 Agent。",
+          "icon": "https://github.com/agentscope-ai.png?size=128",
+          "githubRepo": "agentscope-ai/agentscope",
+          "features": [
+            "提供面向生产的 Agent、工具调用与多 Agent 抽象",
+            "支持多模态、MCP、ReAct 与可观测运行过程",
+            "提供 Python SDK、中文文档与可扩展的智能体组件"
           ]
         },
         {
@@ -322,6 +322,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "opencodex",
+          "name": "OpenCodex",
+          "url": "https://opencodex.me/",
+          "description": "为 Codex 与 Claude Code 接入多种模型的通用代理。",
+          "icon": "https://github.com/lidge-jun.png?size=128",
+          "githubRepo": "lidge-jun/opencodex",
+          "features": [
+            "兼容 Codex CLI、App 与 SDK",
+            "支持 Claude、Gemini、DeepSeek、Ollama 等模型",
+            "统一管理模型路由与供应商接口"
+          ]
+        },
+        {
           "id": "rowboat",
           "name": "Rowboat",
           "url": "https://www.rowboatlabs.com/",
@@ -334,19 +347,6 @@ export const mockData = {
             "在 Space 中输入 @rowboat 即可唤醒个人 Agent 带着个人上下文协同工作",
             "跨平台原生桌面应用：提供 macOS、Windows 与 Linux 客户端",
             "支持自带来模型密钥（BYOK），数据严格保留在个人设备中"
-          ]
-        },
-        {
-          "id": "opencodex",
-          "name": "OpenCodex",
-          "url": "https://opencodex.me/",
-          "description": "为 Codex 与 Claude Code 接入多种模型的通用代理。",
-          "icon": "https://github.com/lidge-jun.png?size=128",
-          "githubRepo": "lidge-jun/opencodex",
-          "features": [
-            "兼容 Codex CLI、App 与 SDK",
-            "支持 Claude、Gemini、DeepSeek、Ollama 等模型",
-            "统一管理模型路由与供应商接口"
           ]
         },
         {
@@ -430,6 +430,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmausbot",
+          "name": "OpenMausBot",
+          "url": "https://www.openmausbot.com/",
+          "tag": "Bot",
+          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+          "icon": "https://github.com/milind-soni.png?size=128",
+          "githubRepo": "milind-soni/OpenMausBot",
+          "features": [
+            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
           "id": "terax-ai",
           "name": "Terax",
           "url": "https://terax.app",
@@ -482,21 +497,6 @@ export const mockData = {
             "无需复杂配置即可开始执行任务",
             "支持桌面与移动设备协同使用",
             "兼容 Claude Code、Codex 等能力"
-          ]
-        },
-        {
-          "id": "openmausbot",
-          "name": "OpenMausBot",
-          "url": "https://www.openmausbot.com/",
-          "tag": "Bot",
-          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
-          "icon": "https://github.com/milind-soni.png?size=128",
-          "githubRepo": "milind-soni/OpenMausBot",
-          "features": [
-            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
-            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
-            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
-            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
           ]
         },
         {
@@ -732,20 +732,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "zeron",
-          "name": "Zeron",
-          "url": "https://zeron.sh",
-          "description": "基于 Rust 与 GPUI 构建的本地优先编码智能体控制中心，统一调度 Claude Code、Codex、Cursor 等主流 Agent，支持实时 Git 分支 Diff 追踪与多设备远程协同。",
-          "icon": "https://github.com/zeronsh.png?size=128",
-          "githubRepo": "zeronsh/zeron",
-          "features": [
-            "统一控制主流编码智能体：无缝调度 Claude Code、Codex、Cursor、Devin 等多种 Agent",
-            "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
-            "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
-            "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
-          ]
-        },
-        {
           "id": "openbitfun",
           "name": "OpenBitFun (原 BitFun)",
           "url": "https://openbitfun.com",
@@ -757,6 +743,20 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
+          "id": "zeron",
+          "name": "Zeron",
+          "url": "https://zeron.sh",
+          "description": "基于 Rust 与 GPUI 构建的本地优先编码智能体控制中心，统一调度 Claude Code、Codex、Cursor 等主流 Agent，支持实时 Git 分支 Diff 追踪与多设备远程协同。",
+          "icon": "https://github.com/zeronsh.png?size=128",
+          "githubRepo": "zeronsh/zeron",
+          "features": [
+            "统一控制主流编码智能体：无缝调度 Claude Code、Codex、Cursor、Devin 等多种 Agent",
+            "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
+            "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
+            "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
           ]
         },
         {
@@ -786,6 +786,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "eta",
+          "name": "Eta",
+          "url": "https://github.com/Mangi-11/Eta",
+          "description": "开源 Android 系统级 AI Agent，突破应用沙盒限制，让大模型直接访问底层 API、屏幕感知、终端与本地数据，实现系统级自主任务流。",
+          "icon": "https://github.com/Mangi-11.png?size=128",
+          "githubRepo": "Mangi-11/Eta",
+          "features": [
+            "系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API",
+            "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
+            "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
+            "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
           "id": "memoh",
           "name": "Memoh",
           "url": "https://memoh.ai",
@@ -798,20 +812,6 @@ export const mockData = {
             "支持托管自建 Coding Agent，包括 Claude Code、Codex 等多种运行时",
             "支持 Telegram、Discord、飞书、微信与 WebUI 等多渠道随时交互唤醒",
             "支持跨会话、跨平台的结构化长期记忆管理与自带来模型密钥（BYOK）"
-          ]
-        },
-        {
-          "id": "eta",
-          "name": "Eta",
-          "url": "https://github.com/Mangi-11/Eta",
-          "description": "开源 Android 系统级 AI Agent，突破应用沙盒限制，让大模型直接访问底层 API、屏幕感知、终端与本地数据，实现系统级自主任务流。",
-          "icon": "https://github.com/Mangi-11.png?size=128",
-          "githubRepo": "Mangi-11/Eta",
-          "features": [
-            "系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API",
-            "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
-            "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
-            "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
           ]
         },
         {
@@ -1947,6 +1947,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "termio",
+          "name": "Termio",
+          "url": "https://termio.sh",
+          "description": "让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。",
+          "icon": "https://github.com/termio-sh.png?size=128",
+          "githubRepo": "termio-sh/termio",
+          "features": [
+            "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
+            "集中显示 Agent 状态并管理项目、会话与 Git worktree",
+            "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
+          ]
+        },
+        {
           "id": "dataagent",
           "name": "DataAgent",
           "url": "https://datagallery-ai.github.io/dataagent/",
@@ -1958,19 +1971,6 @@ export const mockData = {
             "深度协同 DataFoundry：无缝打通数据源、领域知识库、分析工具与 Agent 运行时",
             "受控治理与全程可追溯：提供全链路审计日志与安全合规策略，保障生产环境可靠落地",
             "交互式数据洞察与报表：支持特征工程、多维分析探索与自动化结构化交付"
-          ]
-        },
-        {
-          "id": "termio",
-          "name": "Termio",
-          "url": "https://termio.sh",
-          "description": "让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。",
-          "icon": "https://github.com/termio-sh.png?size=128",
-          "githubRepo": "termio-sh/termio",
-          "features": [
-            "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
-            "集中显示 Agent 状态并管理项目、会话与 Git worktree",
-            "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
           ]
         },
         {
