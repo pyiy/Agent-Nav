@@ -62,19 +62,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "buzz",
-          "name": "Buzz",
-          "url": "https://github.com/block/buzz",
-          "description": "让多个智能体协作交流的蜂群式通信平台。",
-          "icon": "https://github.com/block.png?size=128",
-          "githubRepo": "block/buzz",
-          "features": [
-            "为智能体团队提供结构化通信能力",
-            "支持多参与者共享上下文与协同",
-            "采用 Rust 构建高性能核心"
-          ]
-        },
-        {
           "id": "t3code",
           "name": "t3code",
           "url": "https://t3.codes",
@@ -85,6 +72,19 @@ export const mockData = {
             "集中组织 AI 编程任务与开发会话",
             "面向现代 TypeScript 项目工作流",
             "提供开源代码与独立产品体验"
+          ]
+        },
+        {
+          "id": "buzz",
+          "name": "Buzz",
+          "url": "https://github.com/block/buzz",
+          "description": "让多个智能体协作交流的蜂群式通信平台。",
+          "icon": "https://github.com/block.png?size=128",
+          "githubRepo": "block/buzz",
+          "features": [
+            "为智能体团队提供结构化通信能力",
+            "支持多参与者共享上下文与协同",
+            "采用 Rust 构建高性能核心"
           ]
         },
         {
@@ -445,6 +445,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openbot",
+          "name": "OpenBot",
+          "url": "https://www.copilotkit.ai/openbot",
+          "tag": "Bot",
+          "description": "CopilotKit 开源的 AI 虚拟同事平台，为每个 Agent 分配独立沙箱环境（浏览器、文件与工具），具备全流程操作治理与可追溯审计。",
+          "icon": "https://github.com/CopilotKit.png?size=128",
+          "githubRepo": "CopilotKit/OpenBot",
+          "features": [
+            "专属虚拟电脑环境：为每个 AI 虚拟同事独立分配 Chromium 浏览器、隔离文件系统工作区与工具集",
+            "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
+            "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
+            "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
+          ]
+        },
+        {
           "id": "terax-ai",
           "name": "Terax",
           "url": "https://terax.app",
@@ -469,21 +484,6 @@ export const mockData = {
             "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
             "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
             "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
-          ]
-        },
-        {
-          "id": "openbot",
-          "name": "OpenBot",
-          "url": "https://www.copilotkit.ai/openbot",
-          "tag": "Bot",
-          "description": "CopilotKit 开源的 AI 虚拟同事平台，为每个 Agent 分配独立沙箱环境（浏览器、文件与工具），具备全流程操作治理与可追溯审计。",
-          "icon": "https://github.com/CopilotKit.png?size=128",
-          "githubRepo": "CopilotKit/OpenBot",
-          "features": [
-            "专属虚拟电脑环境：为每个 AI 虚拟同事独立分配 Chromium 浏览器、隔离文件系统工作区与工具集",
-            "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
-            "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
-            "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
           ]
         },
         {
@@ -527,20 +527,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "loopx",
-          "name": "LoopX",
-          "url": "https://loopx-project.github.io/loopx/",
-          "description": "面向长周期任务与个人 Agent 团队的本地优先控制平面，具备持久状态内核，让智能体持续自主推进工作。",
-          "icon": "https://github.com/loopx-project.png?size=128",
-          "githubRepo": "loopx-project/loopx",
-          "features": [
-            "长周期任务持久编排：跨会话保存目标、决策与证据链，实现无损任务交接与可恢复续跑",
-            "本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对",
-            "广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime",
-            "团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -552,6 +538,20 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "loopx",
+          "name": "LoopX",
+          "url": "https://loopx-project.github.io/loopx/",
+          "description": "面向长周期任务与个人 Agent 团队的本地优先控制平面，具备持久状态内核，让智能体持续自主推进工作。",
+          "icon": "https://github.com/loopx-project.png?size=128",
+          "githubRepo": "loopx-project/loopx",
+          "features": [
+            "长周期任务持久编排：跨会话保存目标、决策与证据链，实现无损任务交接与可恢复续跑",
+            "本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对",
+            "广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime",
+            "团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）"
           ]
         },
         {
@@ -2055,19 +2055,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "xiaoye-ai",
-          "name": "Xiaoye AI",
-          "url": "https://github.com/capybara-zy/xiaoye-ai",
-          "description": "面向图像与视频生成的一站式多模态 AI 内容创作平台。",
-          "icon": "https://github.com/capybara-zy.png?size=128",
-          "githubRepo": "capybara-zy/xiaoye-ai",
-          "features": [
-            "集中使用多种图像与视频生成模型",
-            "管理提示词、素材与创作结果",
-            "覆盖从灵感到多模态内容交付的流程"
-          ]
-        },
-        {
           "id": "reviva",
           "name": "Reviva",
           "url": "https://github.com/mingchen666/Reviva",
@@ -2078,6 +2065,19 @@ export const mockData = {
             "将资料问答、笔记与知识回顾集中管理",
             "通过 Wiki 组织可持续积累的个人知识",
             "以本地优先方式提供 Agent 辅助学习"
+          ]
+        },
+        {
+          "id": "xiaoye-ai",
+          "name": "Xiaoye AI",
+          "url": "https://github.com/capybara-zy/xiaoye-ai",
+          "description": "面向图像与视频生成的一站式多模态 AI 内容创作平台。",
+          "icon": "https://github.com/capybara-zy.png?size=128",
+          "githubRepo": "capybara-zy/xiaoye-ai",
+          "features": [
+            "集中使用多种图像与视频生成模型",
+            "管理提示词、素材与创作结果",
+            "覆盖从灵感到多模态内容交付的流程"
           ]
         },
         {
