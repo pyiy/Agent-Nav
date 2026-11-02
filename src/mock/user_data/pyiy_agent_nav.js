@@ -417,19 +417,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "omnigent",
-          "name": "Omnigent",
-          "url": "https://omnigent.ai",
-          "description": "面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。",
-          "icon": "https://github.com/omnigent-ai.png?size=128",
-          "githubRepo": "omnigent-ai/omnigent",
-          "features": [
-            "在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent",
-            "支持策略审批、权限治理、沙箱与云端执行环境",
-            "可从终端、浏览器、手机和桌面端实时协作"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -442,6 +429,19 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "omnigent",
+          "name": "Omnigent",
+          "url": "https://omnigent.ai",
+          "description": "面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。",
+          "icon": "https://github.com/omnigent-ai.png?size=128",
+          "githubRepo": "omnigent-ai/omnigent",
+          "features": [
+            "在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent",
+            "支持策略审批、权限治理、沙箱与云端执行环境",
+            "可从终端、浏览器、手机和桌面端实时协作"
           ]
         },
         {
@@ -1210,19 +1210,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "leagent",
-          "name": "LeAgent",
-          "url": "https://vixues.com.cn",
-          "description": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。",
-          "icon": "https://github.com/vixues.png?size=128",
-          "githubRepo": "vixues/LeAgent",
-          "features": [
-            "自主规划任务并在执行中自我纠正",
-            "提供可视化 Agent 工作流与生成式 UI",
-            "内置百余种可离线使用的工具"
-          ]
-        },
-        {
           "id": "rovai-ai",
           "name": "Rovai AI",
           "url": "https://github.com/murray17/rovai-ai",
@@ -1234,6 +1221,19 @@ export const mockData = {
             "长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契",
             "营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图",
             "跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包"
+          ]
+        },
+        {
+          "id": "leagent",
+          "name": "LeAgent",
+          "url": "https://vixues.com.cn",
+          "description": "具备规划、自我纠正和可视化工作流的自托管桌面 Agent。",
+          "icon": "https://github.com/vixues.png?size=128",
+          "githubRepo": "vixues/LeAgent",
+          "features": [
+            "自主规划任务并在执行中自我纠正",
+            "提供可视化 Agent 工作流与生成式 UI",
+            "内置百余种可离线使用的工具"
           ]
         },
         {
@@ -2304,19 +2304,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "novelforge",
-          "name": "NovelForge",
-          "url": "https://github.com/RhythmicWave/NovelForge",
-          "description": "采用卡片、结构化生成和上下文引用的长篇创作工作台。",
-          "icon": "https://github.com/RhythmicWave.png?size=128",
-          "githubRepo": "RhythmicWave/NovelForge",
-          "features": [
-            "用卡片拆分和组织长篇创作要素",
-            "通过 JSON Schema 约束结构化生成",
-            "精确引用已有内容以维持上下文一致"
-          ]
-        },
-        {
           "id": "openfic",
           "name": "OpenFic",
           "url": "https://github.com/syrizelink/OpenFic",
@@ -2327,6 +2314,19 @@ export const mockData = {
             "在统一工作区完成小说规划与正文创作",
             "使用 AI 辅助续写、改写和内容管理",
             "提供跨平台的原生创作体验"
+          ]
+        },
+        {
+          "id": "novelforge",
+          "name": "NovelForge",
+          "url": "https://github.com/RhythmicWave/NovelForge",
+          "description": "采用卡片、结构化生成和上下文引用的长篇创作工作台。",
+          "icon": "https://github.com/RhythmicWave.png?size=128",
+          "githubRepo": "RhythmicWave/NovelForge",
+          "features": [
+            "用卡片拆分和组织长篇创作要素",
+            "通过 JSON Schema 约束结构化生成",
+            "精确引用已有内容以维持上下文一致"
           ]
         },
         {
