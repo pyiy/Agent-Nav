@@ -2237,19 +2237,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "ainovel-cli",
-          "name": "AINovel CLI",
-          "url": "https://github.com/voocel/ainovel-cli",
-          "description": "使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。",
-          "icon": "https://github.com/voocel.png?size=128",
-          "githubRepo": "voocel/ainovel-cli",
-          "features": [
-            "由多个专业 Agent 协作生成小说",
-            "自动推进从规划到章节成稿的流程",
-            "以 Go 实现便于部署的命令行体验"
-          ]
-        },
-        {
           "id": "ai-novel-writer",
           "name": "AI Novel Writer",
           "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
@@ -2260,6 +2247,19 @@ export const mockData = {
             "逐步构建角色、世界观与故事大纲",
             "根据结构生成和续写章节内容",
             "通过审稿环节检查一致性与质量"
+          ]
+        },
+        {
+          "id": "ainovel-cli",
+          "name": "AINovel CLI",
+          "url": "https://github.com/voocel/ainovel-cli",
+          "description": "使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。",
+          "icon": "https://github.com/voocel.png?size=128",
+          "githubRepo": "voocel/ainovel-cli",
+          "features": [
+            "由多个专业 Agent 协作生成小说",
+            "自动推进从规划到章节成稿的流程",
+            "以 Go 实现便于部署的命令行体验"
           ]
         },
         {
