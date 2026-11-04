@@ -582,20 +582,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openagent",
-          "name": "OpenAgent",
-          "url": "https://www.openagentai.org/",
-          "description": "使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。",
-          "icon": "https://github.com/the-open-agent.png?size=128",
-          "githubRepo": "the-open-agent/openagent",
-          "features": [
-            "Go 后端编译为无运行时依赖的单文件二进制",
-            "结合 RAG 与知识库增强回答",
-            "支持电脑操作、浏览器操作和编码任务",
-            "提供 MCP 与多智能体扩展能力"
-          ]
-        },
-        {
           "id": "openminis",
           "name": "OpenMinis",
           "url": "https://openminis.app",
@@ -607,6 +593,20 @@ export const mockData = {
             "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
             "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
             "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
+          ]
+        },
+        {
+          "id": "openagent",
+          "name": "OpenAgent",
+          "url": "https://www.openagentai.org/",
+          "description": "使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。",
+          "icon": "https://github.com/the-open-agent.png?size=128",
+          "githubRepo": "the-open-agent/openagent",
+          "features": [
+            "Go 后端编译为无运行时依赖的单文件二进制",
+            "结合 RAG 与知识库增强回答",
+            "支持电脑操作、浏览器操作和编码任务",
+            "提供 MCP 与多智能体扩展能力"
           ]
         },
         {
@@ -1183,19 +1183,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "monet",
-          "name": "Monet",
-          "url": "https://github.com/zenolab124/monet/releases",
-          "description": "面向 Claude Code 与 Codex 会话的多引擎桌面控制中心。",
-          "icon": "https://github.com/zenolab124.png?size=128",
-          "githubRepo": "zenolab124/monet",
-          "features": [
-            "浏览和搜索本地 Agent 会话",
-            "在一个桌面应用中驱动多种编码引擎",
-            "支持 macOS 与 Windows"
-          ]
-        },
-        {
           "id": "openghost",
           "name": "OpenGhost",
           "url": "https://github.com/ANDRETRIPOL/OpenGhost",
@@ -1207,6 +1194,19 @@ export const mockData = {
             "原生就地交互与图表编辑：生成的流程图与图表支持就地展开二次调整，自由拖拽节点排版并无缝导出",
             "开源跨平台桌面应用：全自主从零编写 Agent 引擎与渲染层，支持 Windows、macOS 与 Linux 跨平台运行",
             "本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器"
+          ]
+        },
+        {
+          "id": "monet",
+          "name": "Monet",
+          "url": "https://github.com/zenolab124/monet/releases",
+          "description": "面向 Claude Code 与 Codex 会话的多引擎桌面控制中心。",
+          "icon": "https://github.com/zenolab124.png?size=128",
+          "githubRepo": "zenolab124/monet",
+          "features": [
+            "浏览和搜索本地 Agent 会话",
+            "在一个桌面应用中驱动多种编码引擎",
+            "支持 macOS 与 Windows"
           ]
         },
         {
@@ -1906,19 +1906,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "luvus",
-          "name": "Luvus",
-          "url": "https://luvus.dev",
-          "description": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
-          "icon": "https://github.com/RizRiyz.png?size=128",
-          "githubRepo": "RizRiyz/luvus",
-          "features": [
-            "检测多种编码 Agent 的运行、等待与完成状态",
-            "通过持久工作区管理终端、文件、Git 与 GitHub",
-            "使用 worktree、任务依赖与质量门禁编排 Agent"
-          ]
-        },
-        {
           "id": "vozeb-pro",
           "name": "VOZEB PRO",
           "url": "https://github.com/csyqlz/VOZEB-PRO",
@@ -1929,6 +1916,19 @@ export const mockData = {
             "从创作简报建立结构化生产任务",
             "维持批量内容中的角色与视觉一致性",
             "集中复盘生成结果并持续迭代"
+          ]
+        },
+        {
+          "id": "luvus",
+          "name": "Luvus",
+          "url": "https://luvus.dev",
+          "description": "用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。",
+          "icon": "https://github.com/RizRiyz.png?size=128",
+          "githubRepo": "RizRiyz/luvus",
+          "features": [
+            "检测多种编码 Agent 的运行、等待与完成状态",
+            "通过持久工作区管理终端、文件、Git 与 GitHub",
+            "使用 worktree、任务依赖与质量门禁编排 Agent"
           ]
         },
         {
