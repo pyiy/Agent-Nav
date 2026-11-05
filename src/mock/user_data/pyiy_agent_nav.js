@@ -390,6 +390,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmausbot",
+          "name": "OpenMausBot",
+          "url": "https://www.openmausbot.com/",
+          "tag": "Bot",
+          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+          "icon": "https://github.com/milind-soni.png?size=128",
+          "githubRepo": "milind-soni/OpenMausBot",
+          "features": [
+            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
           "id": "openchamber",
           "name": "OpenChamber",
           "url": "https://openchamber.dev/",
@@ -414,21 +429,6 @@ export const mockData = {
             "高可用 GenAI 流程与 Agent 编排：以低代码/可视化画布自由串联大模型、工具、条件分支与多智能体",
             "企业级高质量知识库 RAG：深度结合高精度 OCR、多格式文档切分与混合检索，破解企业非结构化数据落地难题",
             "模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署"
-          ]
-        },
-        {
-          "id": "openmausbot",
-          "name": "OpenMausBot",
-          "url": "https://www.openmausbot.com/",
-          "tag": "Bot",
-          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
-          "icon": "https://github.com/milind-soni.png?size=128",
-          "githubRepo": "milind-soni/OpenMausBot",
-          "features": [
-            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
-            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
-            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
-            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
           ]
         },
         {
@@ -855,19 +855,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "llm-space",
-          "name": "LLM Space",
-          "url": "https://deer-flow.github.io/llm-space/",
-          "description": "用于构建、检查、回放和评估 Agent 的本地优先实验室。",
-          "icon": "https://github.com/deer-flow.png?size=128",
-          "githubRepo": "deer-flow/llm-space",
-          "features": [
-            "快速验证 Agent 构想与工作流",
-            "逐步检查 Harness 调用并回放失败",
-            "评估 Agent 表现并支持云端托管"
-          ]
-        },
-        {
           "id": "omnibot",
           "name": "OmniBot (小万)",
           "url": "https://omnibot.omnimind.com.cn",
@@ -879,6 +866,19 @@ export const mockData = {
             "终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务",
             "跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作",
             "端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验"
+          ]
+        },
+        {
+          "id": "llm-space",
+          "name": "LLM Space",
+          "url": "https://deer-flow.github.io/llm-space/",
+          "description": "用于构建、检查、回放和评估 Agent 的本地优先实验室。",
+          "icon": "https://github.com/deer-flow.png?size=128",
+          "githubRepo": "deer-flow/llm-space",
+          "features": [
+            "快速验证 Agent 构想与工作流",
+            "逐步检查 Harness 调用并回放失败",
+            "评估 Agent 表现并支持云端托管"
           ]
         },
         {
@@ -1769,19 +1769,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "narratoai",
-          "name": "NarratoAI",
-          "url": "https://www.narratoai.cn",
-          "description": "基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。",
-          "icon": "https://github.com/linyqh.png?size=128",
-          "githubRepo": "linyqh/NarratoAI",
-          "features": [
-            "结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案",
-            "集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐",
-            "支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI"
-          ]
-        },
-        {
           "id": "presenton",
           "name": "Presenton",
           "url": "https://presenton.ai",
@@ -1792,6 +1779,19 @@ export const mockData = {
             "根据主题或资料自动生成完整演示文稿",
             "提供 API 以接入自动化内容生产流程",
             "支持自托管及多种模型配置"
+          ]
+        },
+        {
+          "id": "narratoai",
+          "name": "NarratoAI",
+          "url": "https://www.narratoai.cn",
+          "description": "基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。",
+          "icon": "https://github.com/linyqh.png?size=128",
+          "githubRepo": "linyqh/NarratoAI",
+          "features": [
+            "结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案",
+            "集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐",
+            "支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI"
           ]
         },
         {
@@ -1906,19 +1906,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "vozeb-pro",
-          "name": "VOZEB PRO",
-          "url": "https://github.com/csyqlz/VOZEB-PRO",
-          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
-          "icon": "https://github.com/csyqlz.png?size=128",
-          "githubRepo": "csyqlz/VOZEB-PRO",
-          "features": [
-            "从创作简报建立结构化生产任务",
-            "维持批量内容中的角色与视觉一致性",
-            "集中复盘生成结果并持续迭代"
-          ]
-        },
-        {
           "id": "luvus",
           "name": "Luvus",
           "url": "https://luvus.dev",
@@ -1929,6 +1916,19 @@ export const mockData = {
             "检测多种编码 Agent 的运行、等待与完成状态",
             "通过持久工作区管理终端、文件、Git 与 GitHub",
             "使用 worktree、任务依赖与质量门禁编排 Agent"
+          ]
+        },
+        {
+          "id": "vozeb-pro",
+          "name": "VOZEB PRO",
+          "url": "https://github.com/csyqlz/VOZEB-PRO",
+          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
+          "icon": "https://github.com/csyqlz.png?size=128",
+          "githubRepo": "csyqlz/VOZEB-PRO",
+          "features": [
+            "从创作简报建立结构化生产任务",
+            "维持批量内容中的角色与视觉一致性",
+            "集中复盘生成结果并持续迭代"
           ]
         },
         {
@@ -2041,20 +2041,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "prism-legal-os",
-          "name": "Prism Legal OS",
-          "url": "https://prism.futurixai.com/",
-          "description": "面向法律行业的开源 Legal AI 操作系统，专为法律合同智能起草审查、法务合规检索与诉讼案件管理打造。",
-          "icon": "https://github.com/FuturixAI-and-Quantum-Works.png?size=128",
-          "githubRepo": "FuturixAI-and-Quantum-Works/Prism-Legal-OS",
-          "features": [
-            "【法律行业专业定制】专注法律行业痛点，提供合同起草、协议对比、法务合规与诉讼全流程智能协同",
-            "合同智能审查与红线对比：秒级提取合同关键条款、履约义务与合规风险，直观对比不同版本条款变动",
-            "内置 Luna 法律专属 AI 助手：深度针对法律工作流调优，支持法律文书检索、条款解读与法条引用",
-            "案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全"
-          ]
-        },
-        {
           "id": "reviva",
           "name": "Reviva",
           "url": "https://github.com/mingchen666/Reviva",
@@ -2091,6 +2077,20 @@ export const mockData = {
             "在同一窗口使用 Claude Code、Codex 或 OpenCode",
             "提供实时预览、响应式断点与可视化元素编辑",
             "集成 GitHub、分支、PR、快照及一键部署"
+          ]
+        },
+        {
+          "id": "prism-legal-os",
+          "name": "Prism Legal OS",
+          "url": "https://prism.futurixai.com/",
+          "description": "面向法律行业的开源 Legal AI 操作系统，专为法律合同智能起草审查、法务合规检索与诉讼案件管理打造。",
+          "icon": "https://github.com/FuturixAI-and-Quantum-Works.png?size=128",
+          "githubRepo": "FuturixAI-and-Quantum-Works/Prism-Legal-OS",
+          "features": [
+            "【法律行业专业定制】专注法律行业痛点，提供合同起草、协议对比、法务合规与诉讼全流程智能协同",
+            "合同智能审查与红线对比：秒级提取合同关键条款、履约义务与合规风险，直观对比不同版本条款变动",
+            "内置 Luna 法律专属 AI 助手：深度针对法律工作流调优，支持法律文书检索、条款解读与法条引用",
+            "案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全"
           ]
         },
         {
