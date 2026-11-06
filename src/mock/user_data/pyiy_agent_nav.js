@@ -377,19 +377,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "generic-agent",
-          "name": "GenericAgent",
-          "url": "https://github.com/lsdefine/GenericAgent",
-          "description": "从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。",
-          "icon": "https://github.com/lsdefine.png?size=128",
-          "githubRepo": "lsdefine/GenericAgent",
-          "features": [
-            "以 9 个原子工具和精简 Agent Loop 驱动任务",
-            "可操作浏览器、终端、文件系统、键鼠与屏幕",
-            "通过 ADB 控制 Android 移动设备"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -402,6 +389,19 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "generic-agent",
+          "name": "GenericAgent",
+          "url": "https://github.com/lsdefine/GenericAgent",
+          "description": "从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。",
+          "icon": "https://github.com/lsdefine.png?size=128",
+          "githubRepo": "lsdefine/GenericAgent",
+          "features": [
+            "以 9 个原子工具和精简 Agent Loop 驱动任务",
+            "可操作浏览器、终端、文件系统、键鼠与屏幕",
+            "通过 ADB 控制 Android 移动设备"
           ]
         },
         {
@@ -473,6 +473,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
           "id": "munder-difflin",
           "name": "Munder Difflin",
           "url": "https://munderdiffl.in",
@@ -484,19 +497,6 @@ export const mockData = {
             "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
             "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
             "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
-          ]
-        },
-        {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -706,6 +706,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openbitfun",
+          "name": "OpenBitFun (原 BitFun)",
+          "url": "https://openbitfun.com",
+          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
+          "icon": "https://github.com/GCWing.png?size=128",
+          "githubRepo": "GCWing/OpenBitFun",
+          "features": [
+            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
+            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
+            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
+            "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
           "id": "monocode",
           "name": "MonoCode",
           "url": "https://usemono.dev",
@@ -729,20 +743,6 @@ export const mockData = {
             "一键安装 Claude Code、Codex、OpenCode 等工具",
             "集中切换模型与命令行 Agent",
             "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
-          ]
-        },
-        {
-          "id": "openbitfun",
-          "name": "OpenBitFun (原 BitFun)",
-          "url": "https://openbitfun.com",
-          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
-          "icon": "https://github.com/GCWing.png?size=128",
-          "githubRepo": "GCWing/OpenBitFun",
-          "features": [
-            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
-            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
-            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
-            "从 Mini App 插件市场到核心源码全方位可定制"
           ]
         },
         {
@@ -2080,6 +2080,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "creed",
+          "name": "Creed",
+          "url": "https://creed.md",
+          "description": "用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。",
+          "icon": "https://github.com/hpbrn.png?size=128",
+          "githubRepo": "hpbrn/creed",
+          "features": [
+            "以 Markdown 保存个人背景、目标和偏好",
+            "通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑",
+            "支持 GitHub 版本控制、BYOK 模型及导入导出"
+          ]
+        },
+        {
           "id": "prism-legal-os",
           "name": "Prism Legal OS",
           "url": "https://prism.futurixai.com/",
@@ -2091,19 +2104,6 @@ export const mockData = {
             "合同智能审查与红线对比：秒级提取合同关键条款、履约义务与合规风险，直观对比不同版本条款变动",
             "内置 Luna 法律专属 AI 助手：深度针对法律工作流调优，支持法律文书检索、条款解读与法条引用",
             "案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全"
-          ]
-        },
-        {
-          "id": "creed",
-          "name": "Creed",
-          "url": "https://creed.md",
-          "description": "用一份可携带的 Markdown 个人上下文文件，让不同 AI Agent 理解你的工作方式。",
-          "icon": "https://github.com/hpbrn.png?size=128",
-          "githubRepo": "hpbrn/creed",
-          "features": [
-            "以 Markdown 保存个人背景、目标和偏好",
-            "通过 MCP、HTTP 连接 Agent 并管理提案与直接编辑",
-            "支持 GitHub 版本控制、BYOK 模型及导入导出"
           ]
         },
         {
