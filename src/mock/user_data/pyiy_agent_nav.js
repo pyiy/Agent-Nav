@@ -350,6 +350,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmausbot",
+          "name": "OpenMausBot",
+          "url": "https://www.openmausbot.com/",
+          "tag": "Bot",
+          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+          "icon": "https://github.com/milind-soni.png?size=128",
+          "githubRepo": "milind-soni/OpenMausBot",
+          "features": [
+            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
           "id": "qm",
           "name": "QM",
           "url": "https://github.com/yc-software/qm",
@@ -374,21 +389,6 @@ export const mockData = {
             "生产级 Agent 运行底座与执行 Harness",
             "支持标准化的工具调度、子任务拆解与上下文控制",
             "内置评测与观测指标，确保 Agent 复杂任务高保真落地"
-          ]
-        },
-        {
-          "id": "openmausbot",
-          "name": "OpenMausBot",
-          "url": "https://www.openmausbot.com/",
-          "tag": "Bot",
-          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
-          "icon": "https://github.com/milind-soni.png?size=128",
-          "githubRepo": "milind-soni/OpenMausBot",
-          "features": [
-            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
-            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
-            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
-            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
           ]
         },
         {
@@ -460,19 +460,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "terax-ai",
-          "name": "Terax",
-          "url": "https://terax.app",
-          "description": "仅约 7MB、以终端为核心的 AI 原生开发工作区。",
-          "icon": "https://github.com/crynta.png?size=128",
-          "githubRepo": "crynta/terax-ai",
-          "features": [
-            "轻量安装包与快速启动体验",
-            "围绕终端组织 AI 开发任务",
-            "支持 Windows、macOS 与 Linux"
-          ]
-        },
-        {
           "id": "cindy",
           "name": "Cindy",
           "url": "https://cindy.app",
@@ -483,6 +470,19 @@ export const mockData = {
             "无需复杂配置即可开始执行任务",
             "支持桌面与移动设备协同使用",
             "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
+          "id": "terax-ai",
+          "name": "Terax",
+          "url": "https://terax.app",
+          "description": "仅约 7MB、以终端为核心的 AI 原生开发工作区。",
+          "icon": "https://github.com/crynta.png?size=128",
+          "githubRepo": "crynta/terax-ai",
+          "features": [
+            "轻量安装包与快速启动体验",
+            "围绕终端组织 AI 开发任务",
+            "支持 Windows、macOS 与 Linux"
           ]
         },
         {
@@ -692,20 +692,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "letta-code",
-          "name": "Letta Code",
-          "url": "https://www.letta.com/agent",
-          "description": "由 MemGPT 原班团队打造的具身状态化编码 Agent，以革命性的持续长期记忆（Memory Blocks & MemFS）为核心，支持随交互自我进化与跨端长效记忆留存。",
-          "icon": "https://github.com/letta-ai.png?size=128",
-          "githubRepo": "letta-ai/letta-code",
-          "features": [
-            "【核心长期记忆架构】源自 MemGPT 与 sleep-time compute 论文研究，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词",
-            "【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性“做梦”整理经验并自主沉淀为技能",
-            "【跨端记忆漫游与多端协同】同一 Agent 的记忆与状态可在 CLI、桌面端（Win/Mac/Linux）、Web (chat.letta.com) 以及 Slack/Telegram/Discord 间实时无缝漫游",
-            "【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载"
-          ]
-        },
-        {
           "id": "openbitfun",
           "name": "OpenBitFun (原 BitFun)",
           "url": "https://openbitfun.com",
@@ -717,6 +703,20 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
+          "id": "letta-code",
+          "name": "Letta Code",
+          "url": "https://www.letta.com/agent",
+          "description": "由 MemGPT 原班团队打造的具身状态化编码 Agent，以革命性的持续长期记忆（Memory Blocks & MemFS）为核心，支持随交互自我进化与跨端长效记忆留存。",
+          "icon": "https://github.com/letta-ai.png?size=128",
+          "githubRepo": "letta-ai/letta-code",
+          "features": [
+            "【核心长期记忆架构】源自 MemGPT 与 sleep-time compute 论文研究，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词",
+            "【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性“做梦”整理经验并自主沉淀为技能",
+            "【跨端记忆漫游与多端协同】同一 Agent 的记忆与状态可在 CLI、桌面端（Win/Mac/Linux）、Web (chat.letta.com) 以及 Slack/Telegram/Discord 间实时无缝漫游",
+            "【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载"
           ]
         },
         {
@@ -1099,20 +1099,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "diri",
-          "name": "Diri",
-          "url": "https://diri.sh",
-          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
-          "icon": "https://github.com/cristicretu.png?size=128",
-          "githubRepo": "cristicretu/diri",
-          "features": [
-            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
-            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
-            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
-            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
-          ]
-        },
-        {
           "id": "runner",
           "name": "Runner",
           "url": "https://github.com/yicheng47/runner",
@@ -1127,16 +1113,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "open-session",
-          "name": "Open Session",
-          "url": "https://opensession.com",
-          "description": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
-          "icon": "https://github.com/tellahq.png?size=128",
-          "githubRepo": "tellahq/opensession",
+          "id": "diri",
+          "name": "Diri",
+          "url": "https://diri.sh",
+          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
+          "icon": "https://github.com/cristicretu.png?size=128",
+          "githubRepo": "cristicretu/diri",
           "features": [
-            "通过 Web 界面在独立 Git worktree 中管理编码会话",
-            "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
-            "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
+            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
+            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
+            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
+            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
           ]
         },
         {
@@ -1151,6 +1138,19 @@ export const mockData = {
             "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
             "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
             "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
+          ]
+        },
+        {
+          "id": "open-session",
+          "name": "Open Session",
+          "url": "https://opensession.com",
+          "description": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
+          "icon": "https://github.com/tellahq.png?size=128",
+          "githubRepo": "tellahq/opensession",
+          "features": [
+            "通过 Web 界面在独立 Git worktree 中管理编码会话",
+            "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
+            "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
           ]
         },
         {
@@ -1250,6 +1250,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "snow-app",
+          "name": "Snow App",
+          "url": "https://github.com/MayDay-wpf/snow-app",
+          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
+          "icon": "https://github.com/MayDay-wpf.png?size=128",
+          "githubRepo": "MayDay-wpf/snow-app",
+          "features": [
+            "集成流式 AI 对话、终端、SSH 与 Git 工具",
+            "内置支持自动化的浏览器面板",
+            "支持 MCP、技能系统与并行 Sub-Agent"
+          ]
+        },
+        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",
@@ -1262,19 +1275,6 @@ export const mockData = {
             "多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本",
             "任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标",
             "现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境"
-          ]
-        },
-        {
-          "id": "snow-app",
-          "name": "Snow App",
-          "url": "https://github.com/MayDay-wpf/snow-app",
-          "description": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
-          "icon": "https://github.com/MayDay-wpf.png?size=128",
-          "githubRepo": "MayDay-wpf/snow-app",
-          "features": [
-            "集成流式 AI 对话、终端、SSH 与 Git 工具",
-            "内置支持自动化的浏览器面板",
-            "支持 MCP、技能系统与并行 Sub-Agent"
           ]
         },
         {
@@ -1880,19 +1880,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "lody",
-          "name": "Lody",
-          "url": "https://lody.ai",
-          "description": "半开源的团队编码 Agent 工作区，连接桌面、移动端、Web 与 CLI，共享并调度真实开发会话。",
-          "icon": "https://github.com/LodyAI.png?size=128",
-          "githubRepo": "LodyAI/Lody",
-          "features": [
-            "兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent",
-            "从桌面、手机、Web 或 CLI 调度连接的机器执行任务",
-            "共享完整对话、运行状态、文件和代码变更，并保留机器私有边界"
-          ]
-        },
-        {
           "id": "agentero",
           "name": "Agentero",
           "url": "https://github.com/poco-ai/Agentero",
@@ -1903,6 +1890,19 @@ export const mockData = {
             "以 Agent 友好的结构管理文献资料",
             "辅助提取、检索和引用论文内容",
             "连接研究资料与智能工作流"
+          ]
+        },
+        {
+          "id": "lody",
+          "name": "Lody",
+          "url": "https://lody.ai",
+          "description": "半开源的团队编码 Agent 工作区，连接桌面、移动端、Web 与 CLI，共享并调度真实开发会话。",
+          "icon": "https://github.com/LodyAI.png?size=128",
+          "githubRepo": "LodyAI/Lody",
+          "features": [
+            "兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent",
+            "从桌面、手机、Web 或 CLI 调度连接的机器执行任务",
+            "共享完整对话、运行状态、文件和代码变更，并保留机器私有边界"
           ]
         },
         {
