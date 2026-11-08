@@ -1019,19 +1019,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "orbital",
-          "name": "Orbital",
-          "url": "https://github.com/zqiren/Orbital",
-          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
-          "icon": "https://github.com/zqiren.png?size=128",
-          "githubRepo": "zqiren/Orbital",
-          "features": [
-            "在项目文件中维护状态、决策、经验、队列与产物",
-            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
-            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
-          ]
-        },
-        {
           "id": "wesight",
           "name": "WeSight",
           "url": "https://wesight.ai",
@@ -1042,6 +1029,19 @@ export const mockData = {
             "一键配置 Claude Code、Codex、OpenClaw 等 Agent",
             "为不同任务自定义 LLM 模型路由",
             "提供本地优先的桌面 Agent 工作区"
+          ]
+        },
+        {
+          "id": "orbital",
+          "name": "Orbital",
+          "url": "https://github.com/zqiren/Orbital",
+          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
+          "icon": "https://github.com/zqiren.png?size=128",
+          "githubRepo": "zqiren/Orbital",
+          "features": [
+            "在项目文件中维护状态、决策、经验、队列与产物",
+            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
+            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
           ]
         },
         {
