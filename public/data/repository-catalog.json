@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-10T00:40:56.727Z",
-  "repositoryCount": 200,
-  "successfulCount": 199,
+  "repositoryCount": 215,
+  "successfulCount": 214,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -11434,6 +11434,257 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-09T18:54:35Z",
+      "contentSource": "github-readme"
+    },
+    "lobehub/lobehub": {
+      "repository": "lobehub/lobehub",
+      "htmlUrl": "https://github.com/lobehub/lobehub",
+      "homepage": "https://lobehub.com",
+      "pushedAt": "2026-11-10T12:12:00.770Z",
+      "fetchedAt": "2026-11-10T12:12:00.770Z",
+      "stars": 84500,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-collaboration",
+        "agent-harness",
+        "loop-engineering",
+        "mcp",
+        "personal-assistant",
+        "proactive-agent",
+        "skills",
+        "super-agent",
+        "task-management"
+      ],
+      "shortDescription": "面向团队与个人的开源 Super-Agents 协同平台，将超级智能体无缝接入日常聊天工具，自主承接工作并持续自我进化。",
+      "detailedDescription": "LobeHub 是面向团队与个人的开源 Super-Agents 协同中枢与智能体平台。通过将具备自成长能力的超级智能体（Super-Agents）无缝整合进团队日常使用的通讯与协作工具，智能体能够主动识别工作流意图、自主拆解与执行研发及业务任务，并在每一次实际交付中复盘反思、持续进化。系统全面支持多模型统一网关与 MCP（Model Context Protocol）协议扩展，赋能团队实现高确定性的人机协同。",
+      "features": [
+        "Super-Agents 团队协同：将超级智能体无缝带入日常协作沟通流，自主接管复杂任务",
+        "闭环工程与持续演进：支持任务自主执行、环境探索与结果复盘，在使用中持续学习进化",
+        "多模型与 MCP 协议扩展：深度集成全球主流大模型服务与 Model Context Protocol 工具生态",
+        "开箱即用的主动型 Agent：提供主动式任务管理、多智能体协同与个人及团队生产力中枢"
+      ],
+      "platforms": [
+        "web",
+        "desktop",
+        "docker"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "desktop"
+        ],
+        "macos": [
+          "desktop"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "web"
+        ]
+      },
+      "sourcePushedAt": "2026-11-10T12:12:00.770Z",
+      "contentSource": "github-readme"
+    },
+    "vercel-labs/agent-desktop": {
+      "repository": "vercel-labs/agent-desktop",
+      "htmlUrl": "https://github.com/vercel-labs/agent-desktop",
+      "homepage": "https://github.com/vercel-labs/agent-desktop",
+      "pushedAt": "2026-11-10T12:12:00.770Z",
+      "fetchedAt": "2026-11-10T12:12:00.770Z",
+      "stars": 18600,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "accessibility",
+        "accessibility-api",
+        "ai-agents",
+        "automation",
+        "cli",
+        "computer-use",
+        "computer-use-agent",
+        "desktop-automation",
+        "macos",
+        "rust"
+      ],
+      "shortDescription": "Vercel Labs 开源的 AI Agent 计算机使用（Computer Use）CLI 与桌面自动化底座，基于系统原生无障碍树实现毫秒级精准控件识别与操作。",
+      "detailedDescription": "Agent Desktop 是由 Vercel Labs 推出的创新性开源 Computer Use CLI 与桌面环境自动化底座。不同于依赖截图视觉分析与像素坐标匹配的传统脆弱方案，Agent Desktop 深入操作系统底层的 Accessibility 无障碍树 API（macOS AX、Windows UI Automation 与 Linux AT-SPI），实时将桌面窗口的所有可交互控件转化为高精度、具备唯一持久引用（Refs）的结构化 JSON。AI Coding Agent 可借助其提供的极速 Rust CLI 或 C 绑定，实现毫秒级精准的语义化点击、文本键入与状态验证。",
+      "features": [
+        "原生无障碍树语义感知：摆脱截图像素匹配的脆弱性，基于系统 AX 与 UI Automation 提取结构化控件引用",
+        "毫秒级精准定位与交互：直接返回界面交互元素的持久引用（Refs），实现确定性点击与键盘输入",
+        "跨平台统一架构：全面支持 macOS、Windows 与 Linux 桌面，提供 Rust CLI 与 C 动态库集成",
+        "轻量极速与沙箱友好：极低资源开销与低延迟，专为 Coding Agent 与自主系统桌面试验打造"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "UI Automation"
+        ],
+        "macos": [
+          "AX API"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:12:00.770Z",
+      "contentSource": "github-readme"
+    },
+    "anomalyco/opencode": {
+      "repository": "anomalyco/opencode",
+      "htmlUrl": "https://github.com/anomalyco/opencode",
+      "homepage": "https://mirasim.com/anomalyco/opencode",
+      "pushedAt": "2026-11-10T12:12:00.770Z",
+      "fetchedAt": "2026-11-10T12:12:00.770Z",
+      "stars": 225000,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "coding-agent",
+        "tui",
+        "gui",
+        "llm",
+        "claude-code",
+        "developer-tools",
+        "typescript"
+      ],
+      "shortDescription": "新一代开源顶尖 AI 编程智能体，解耦模型接入循环（支持 200+ 大模型），提供终端 TUI、桌面 GUI 与 SDK，内置 Plan 与 Build 双智能体模式。",
+      "detailedDescription": "OpenCode 是全球极具影响力的顶级开源 AI 软件工程智能体。它突破性地将智能体决策交互循环与底层语言模型解耦，允许开发者在同一个会话中按需无缝切换 200+ 主流云端与本地开源模型。OpenCode 提供优雅的终端 TUI 界面、桌面 GUI 客户端以及可编程 TypeScript SDK，并标配经过实战检验的双智能体模式：Plan 模式专用于安全无破坏的只读代码库探索与架构推导，Build 模式则拥有完整系统权限自主编写代码、运行测试并迭代修复，全面释放开发者的生产力潜能。",
+      "features": [
+        "模型解耦与自由切换：解耦智能体决策循环与底层模型，支持在同个会话中自由调用 200+ 模型供应商",
+        "终端 TUI 与桌面 GUI 双形态：提供终端交互界面、桌面客户端与可编程 TypeScript SDK",
+        "Plan 与 Build 双智能体模式：Plan 模式只读安全审计与架构探索，Build 模式全权限代码实现",
+        "开箱即用极速安装：提供单行命令安装脚本，深度支持各类现代软件工程研发场景与端到端交付"
+      ],
+      "platforms": [
+        "macos",
+        "linux",
+        "windows",
+        "terminal"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "cli",
+          "gui"
+        ],
+        "macos": [
+          "cli",
+          "gui"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:12:00.770Z",
+      "contentSource": "github-readme"
+    },
+    "didi/helixharness": {
+      "repository": "didi/helixharness",
+      "htmlUrl": "https://github.com/didi/helixharness",
+      "homepage": "https://github.com/didi/helixharness",
+      "pushedAt": "2026-11-10T12:12:00.770Z",
+      "fetchedAt": "2026-11-10T12:12:00.770Z",
+      "stars": 420,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-harnesses",
+        "ai-coding",
+        "ai-coding-agent",
+        "coding-agent",
+        "evaluation",
+        "workflow"
+      ],
+      "shortDescription": "滴滴开源的 AI Coding 工程化基础平台与专属 Harness 底座，支持企业与团队融合业务知识与工程规范，持续构建演进专属智能体。",
+      "detailedDescription": "HelixHarness 源自滴滴金融科技团队在真实复杂工程场景中的长期 AI Coding 探索实践。平台不仅提供了完整的 AI 编码基础能力与自动化评估门禁，更开创性地支持企业和产研团队结合自身独特的领域业务知识、架构约束与研发流程，持续构建与演进团队专属的智能体 Harness。通过规范化的 Propose → Apply → Archive 工作流与丰富的宿主扩展插件，为 Codex、Claude Code 等前沿编码环境提供坚实的工业级工程支撑。",
+      "features": [
+        "完整 AI Coding 工程底座：提供端到端智能研发基础设施与标准化评估（Evaluation）流程",
+        "企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness",
+        "主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits",
+        "可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析"
+      ],
+      "platforms": [
+        "web",
+        "terminal",
+        "linux",
+        "macos",
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "node"
+        ],
+        "macos": [
+          "node"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "web"
+        ]
+      },
+      "sourcePushedAt": "2026-11-10T12:12:00.770Z",
+      "contentSource": "github-readme"
+    },
+    "egoist/mygo": {
+      "repository": "egoist/mygo",
+      "htmlUrl": "https://github.com/egoist/mygo",
+      "homepage": "https://github.com/egoist/mygo",
+      "pushedAt": "2026-11-10T12:12:00.770Z",
+      "fetchedAt": "2026-11-10T12:12:00.770Z",
+      "stars": 5800,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "desktop-apps",
+        "go",
+        "native-ui",
+        "webview",
+        "cross-platform",
+        "gpu-rendering"
+      ],
+      "shortDescription": "EGOIST 开源的纯 Go 语言跨平台桌面应用与智能客户端开发底座，支持原生 GPU 渲染 UI 或 Webview 前端混合界面，单文件极速构建。",
+      "detailedDescription": "MyGo 是知名开源开发者 EGOIST 打造的高性能跨平台桌面应用框架。采用 100% 纯 Go 实现（绝无 CGO 依赖），开发者可以轻松在任一系统上一键交叉编译出仅有数兆大小的极简独立二进制。MyGo 支持双重渲染引擎：既可以通过系统原生 Webview 加载任何现代 Web 前端，并通过强类型 IPC 客户端直接调用 Go 逻辑；也可以采用完全纯 Go 编写原生 UI，直接利用 Metal、Direct3D 11 或 OpenGL 在 GPU 上极速绘制，实现微秒级冷启动与超低内存消耗，非常适合构建轻巧强韧的垂直 Agent 桌面客户端。",
+      "features": [
+        "原生 GPU 极速渲染与 Web 混合：支持 Metal/Direct3D/OpenGL 原生绘制极低内存，或使用系统原生 Webview",
+        "纯 Go 语言无需 CGO：无跨平台交叉编译依赖，轻松编译出几兆字节的轻量独立可执行单文件",
+        "双向类型化 IPC 通信：通过自动生成的 TypeScript 客户端，前端与底层 Go 代码无缝强类型交互",
+        "完整桌面系统集成：开箱即用支持应用生命周期、系统托盘、多窗口、原生菜单、通知与自动更新"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Direct3D 11",
+          "WebView2"
+        ],
+        "macos": [
+          "Metal",
+          "WKWebView"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:12:00.770Z",
       "contentSource": "github-readme"
     }
   }

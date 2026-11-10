@@ -139,6 +139,48 @@ export const mockData = {
             "完整的 Vibe Coding 开发者套件：支持开发者基于该平台构建自己的“文本到应用”（Text-to-App）专属平台",
             "内置沙箱与一键全球发布：生成的代码直接在沙箱中热更新运行，并支持一键发布到全球边缘网络"
           ]
+        },
+        {
+          "id": "lobehub",
+          "name": "LobeHub",
+          "url": "https://lobehub.com",
+          "description": "面向团队与个人的开源 Super-Agents 协同平台，将超级智能体无缝接入日常聊天工具，自主承接工作并持续自我进化。",
+          "icon": "https://github.com/lobehub.png?size=128",
+          "githubRepo": "lobehub/lobehub",
+          "features": [
+          "Super-Agents 团队协同：将超级智能体无缝带入日常协作沟通流，自主接管复杂任务",
+          "闭环工程与持续演进：支持任务自主执行、环境探索与结果复盘，在使用中持续学习进化",
+          "多模型与 MCP 协议扩展：深度集成全球主流大模型服务与 Model Context Protocol 工具生态",
+          "开箱即用的主动型 Agent：提供主动式任务管理、多智能体协同与个人及团队生产力中枢"
+          ]
+        },
+        {
+          "id": "vercel-agent-desktop",
+          "name": "Agent Desktop",
+          "url": "https://github.com/vercel-labs/agent-desktop",
+          "description": "Vercel Labs 开源的 AI Agent 计算机使用（Computer Use）CLI 与桌面自动化底座，基于系统原生无障碍树实现毫秒级精准控件识别与操作。",
+          "icon": "https://github.com/vercel-labs.png?size=128",
+          "githubRepo": "vercel-labs/agent-desktop",
+          "features": [
+          "原生无障碍树语义感知：摆脱截图像素匹配的脆弱性，基于系统 AX 与 UI Automation 提取结构化控件引用",
+          "毫秒级精准定位与交互：直接返回界面交互元素的持久引用（Refs），实现确定性点击与键盘输入",
+          "跨平台统一架构：全面支持 macOS、Windows 与 Linux 桌面，提供 Rust CLI 与 C 动态库集成",
+          "轻量极速与沙箱友好：极低资源开销与低延迟，专为 Coding Agent 与自主系统桌面试验打造"
+          ]
+        },
+        {
+          "id": "opencode",
+          "name": "OpenCode",
+          "url": "https://mirasim.com/anomalyco/opencode",
+          "description": "新一代开源顶尖 AI 编程智能体，解耦模型接入循环（支持 200+ 大模型），提供终端 TUI、桌面 GUI 与 SDK，内置 Plan 与 Build 双智能体模式。",
+          "icon": "https://github.com/anomalyco.png?size=128",
+          "githubRepo": "anomalyco/opencode",
+          "features": [
+          "模型解耦与自由切换：解耦智能体决策循环与底层模型，支持在同个会话中自由调用 200+ 模型供应商",
+          "终端 TUI 与桌面 GUI 双形态：提供终端交互界面、桌面客户端与可编程 TypeScript SDK",
+          "Plan 与 Build 双智能体模式：Plan 模式只读安全审计与架构探索，Build 模式全权限代码实现",
+          "开箱即用极速安装：提供单行命令安装脚本，深度支持各类现代软件工程研发场景与端到端交付"
+          ]
         }
       ]
     },
@@ -1398,6 +1440,20 @@ export const mockData = {
             "支持多 Agent 协作与本地模型运行",
             "在本地加密保存凭据与对话数据"
           ]
+        },
+        {
+          "id": "helixharness",
+          "name": "HelixHarness",
+          "url": "https://github.com/didi/helixharness",
+          "description": "滴滴开源的 AI Coding 工程化基础平台与专属 Harness 底座，支持企业与团队融合业务知识与工程规范，持续构建演进专属智能体。",
+          "icon": "https://github.com/didi.png?size=128",
+          "githubRepo": "didi/helixharness",
+          "features": [
+          "完整 AI Coding 工程底座：提供端到端智能研发基础设施与标准化评估（Evaluation）流程",
+          "企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness",
+          "主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits",
+          "可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析"
+          ]
         }
       ]
     },
@@ -2158,6 +2214,20 @@ export const mockData = {
             "全流程工程质量门禁：规范 Draft -> Review -> Decompose -> Implement 流程",
             "智能诊断与错误恢复：内置 /analyze-error 自动分析、修复与安全回滚",
             "多编程助手统一适配：兼容 Gemini CLI、Claude Code、Codex CLI 与 Copilot"
+          ]
+        },
+        {
+          "id": "mygo",
+          "name": "MyGo",
+          "url": "https://github.com/egoist/mygo",
+          "description": "EGOIST 开源的纯 Go 语言跨平台桌面应用与智能客户端开发底座，支持原生 GPU 渲染 UI 或 Webview 前端混合界面，单文件极速构建。",
+          "icon": "https://github.com/egoist.png?size=128",
+          "githubRepo": "egoist/mygo",
+          "features": [
+          "原生 GPU 极速渲染与 Web 混合：支持 Metal/Direct3D/OpenGL 原生绘制极低内存，或使用系统原生 Webview",
+          "纯 Go 语言无需 CGO：无跨平台交叉编译依赖，轻松编译出几兆字节的轻量独立可执行单文件",
+          "双向类型化 IPC 通信：通过自动生成的 TypeScript 客户端，前端与底层 Go 代码无缝强类型交互",
+          "完整桌面系统集成：开箱即用支持应用生命周期、系统托盘、多窗口、原生菜单、通知与自动更新"
           ]
         }
       ]
