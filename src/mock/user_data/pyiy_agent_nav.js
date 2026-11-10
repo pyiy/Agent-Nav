@@ -48,6 +48,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "t3code",
+          "name": "t3code",
+          "url": "https://t3.codes",
+          "description": "面向现代开发流程的开源 AI 编程工作台。",
+          "icon": "https://github.com/pingdotgg.png?size=128",
+          "githubRepo": "pingdotgg/t3code",
+          "features": [
+            "集中组织 AI 编程任务与开发会话",
+            "面向现代 TypeScript 项目工作流",
+            "提供开源代码与独立产品体验"
+          ]
+        },
+        {
           "id": "cherry-studio",
           "name": "Cherry Studio",
           "url": "https://cherryai.com",
@@ -59,19 +72,6 @@ export const mockData = {
             "自主智能体与多助手生态：内置 300+ 开箱即用的专业智能体助手，覆盖开发、翻译、写作与数据分析",
             "支持 Agent Skills 与 MCP 扩展：无缝接入 MCP 工具协议与自定义技能库，扩展本地工具调用能力",
             "精美跨平台桌面体验：提供 macOS、Windows 与 Linux 原生级客户端，支持数据完全本地存储与端到端隐私保护"
-          ]
-        },
-        {
-          "id": "t3code",
-          "name": "t3code",
-          "url": "https://t3.codes",
-          "description": "面向现代开发流程的开源 AI 编程工作台。",
-          "icon": "https://github.com/pingdotgg.png?size=128",
-          "githubRepo": "pingdotgg/t3code",
-          "features": [
-            "集中组织 AI 编程任务与开发会话",
-            "面向现代 TypeScript 项目工作流",
-            "提供开源代码与独立产品体验"
           ]
         },
         {
@@ -322,6 +322,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "openmausbot",
+          "name": "OpenMausBot",
+          "url": "https://www.openmausbot.com/",
+          "tag": "Bot",
+          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
+          "icon": "https://github.com/milind-soni.png?size=128",
+          "githubRepo": "milind-soni/OpenMausBot",
+          "features": [
+            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
+            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
+            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
+            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
           "id": "opencodex",
           "name": "OpenCodex",
           "url": "https://opencodex.me/",
@@ -347,21 +362,6 @@ export const mockData = {
             "在 Space 中输入 @rowboat 即可唤醒个人 Agent 带着个人上下文协同工作",
             "跨平台原生桌面应用：提供 macOS、Windows 与 Linux 客户端",
             "支持自带来模型密钥（BYOK），数据严格保留在个人设备中"
-          ]
-        },
-        {
-          "id": "openmausbot",
-          "name": "OpenMausBot",
-          "url": "https://www.openmausbot.com/",
-          "tag": "Bot",
-          "description": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
-          "icon": "https://github.com/milind-soni.png?size=128",
-          "githubRepo": "milind-soni/OpenMausBot",
-          "features": [
-            "【Bot 机器人】开源 Grok Bot 替代方案：在极简聊天界面中聚合管理专属于你的全功能 AI Bot 团队",
-            "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
-            "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
-            "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
           ]
         },
         {
@@ -706,6 +706,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
           "id": "letta-code",
           "name": "Letta Code",
           "url": "https://www.letta.com/agent",
@@ -717,19 +730,6 @@ export const mockData = {
             "【MemFS Git级记忆追踪与梦境整理】所有长期记忆通过 Git 分布式同步（MemFS），支持 /sleeptime 周期性“做梦”整理经验并自主沉淀为技能",
             "【跨端记忆漫游与多端协同】同一 Agent 的记忆与状态可在 CLI、桌面端（Win/Mac/Linux）、Web (chat.letta.com) 以及 Slack/Telegram/Discord 间实时无缝漫游",
             "【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载"
-          ]
-        },
-        {
-          "id": "monocode",
-          "name": "MonoCode",
-          "url": "https://usemono.dev",
-          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-          "icon": "https://github.com/hardbeat920.png?size=128",
-          "githubRepo": "hardbeat920/monocode",
-          "features": [
-            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
-            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
-            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
