@@ -181,6 +181,20 @@ export const mockData = {
             "Plan 与 Build 双智能体模式：Plan 模式只读安全审计与架构探索，Build 模式全权限代码实现",
             "开箱即用极速安装：提供单行命令安装脚本，深度支持各类现代软件工程研发场景与端到端交付"
           ]
+        },
+        {
+          "id": "mygo",
+          "name": "MyGo",
+          "url": "https://github.com/egoist/mygo",
+          "description": "EGOIST 开源的纯 Go 语言跨平台桌面应用与智能客户端开发底座，支持原生 GPU 渲染 UI 或 Webview 前端混合界面，单文件极速构建。",
+          "icon": "https://github.com/egoist.png?size=128",
+          "githubRepo": "egoist/mygo",
+          "features": [
+            "原生 GPU 极速渲染与 Web 混合：支持 Metal/Direct3D/OpenGL 原生绘制极低内存，或使用系统原生 Webview",
+            "纯 Go 语言无需 CGO：无跨平台交叉编译依赖，轻松编译出几兆字节的轻量独立可执行单文件",
+            "双向类型化 IPC 通信：通过自动生成的 TypeScript 客户端，前端与底层 Go 代码无缝强类型交互",
+            "完整桌面系统集成：开箱即用支持应用生命周期、系统托盘、多窗口、原生菜单、通知与自动更新"
+          ]
         }
       ]
     },
@@ -1580,6 +1594,64 @@ export const mockData = {
             "代码、文档与网页全场景覆盖：端到端处理多类型工程文件并可在手机端无缝接续任务",
             "原生 MCP 工具协议扩展：支持 Model Context Protocol 插件，安全扩展外部工具"
           ]
+        },
+        {
+          "id": "baggy",
+          "name": "Baggy",
+          "url": "https://zucchinievader.github.io/baggy/",
+          "description": "桌面端多 Bot 协同群聊助手，支持一对一对话或将多个具有独立人设、模型、记忆与工作目录的 Bot 放入群聊中协作接力。",
+          "icon": "https://github.com/zucchiniEvader.png?size=128",
+          "githubRepo": "zucchiniEvader/baggy",
+          "tag": "Bot",
+          "features": [
+            "桌面多 Bot 群聊协同：在群聊中同时容纳多个不同职责的 Bot，轮流协作推进复杂目标",
+            "独立记忆与工作目录：每个 Bot 拥有独立的人设描述、模型偏好、长期记忆与专属工作文件夹",
+            "队长 Chef 自主调度：内置协调者 Chef 智能分解任务，经用户确认后动态分配或新建队友",
+            "跨平台原生桌面端：覆盖 macOS、Windows 与 Linux，本地优先运行与安全控制"
+          ]
+        },
+        {
+          "id": "mux",
+          "name": "Mux",
+          "url": "https://github.com/nomyfan/mux",
+          "description": "基于 MyGo 打造的 herdr-core (hc) 原生跨平台 GUI 客户端，为 Coding Agent 终端运行时提供优雅的可视化多会话控制。",
+          "icon": "https://github.com/nomyfan.png?size=128",
+          "githubRepo": "nomyfan/mux",
+          "features": [
+            "herdr-core 官方原生 GUI：为强大的编码智能体终端运行时提供直观的原生桌面交互",
+            "基于 MyGo 跨平台技术：纯 Go 语言跨平台客户端，极速启动与低内存占用",
+            "明暗双色主题自适应：精心打磨的高质感现代开发者界面设计，支持无缝暗色模式",
+            "集中监控与会话管理：一站式掌握多个并发 Coding Agent 的执行进度与输出"
+          ]
+        },
+        {
+          "id": "ducter",
+          "name": "Ducter (Mac Only)",
+          "url": "https://ducter.ai",
+          "description": "专为 Mac 设计的自托管个人 AI 伙伴：只需对它交代一次，它便将复杂任务拆解并调度 Claude Code、Codex、Pi 或 DSH 执行，并在完成后携带证明向你汇报。",
+          "icon": "https://github.com/wey-gu.png?size=128",
+          "githubRepo": "wey-gu/ducter",
+          "features": [
+            "macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储",
+            "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
+            "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
+            "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+          ]
+        },
+        {
+          "id": "openbee",
+          "name": "OpenBee",
+          "url": "https://www.theopenbee.com/",
+          "description": "将日常使用的 Claude Code、Codex 或 Pi CLI 转化为全天候值守的 AI 工作团队，支持通过飞书、微信、钉钉、Telegram 等 IM Bot 机器人或桌面随时派遣任务。",
+          "icon": "https://github.com/theopenbee.png?size=128",
+          "githubRepo": "theopenbee/openbee",
+          "tag": "Bot",
+          "features": [
+            "全天候 AI 协作团队：通过协调者 Bee 将 Claude Code、Codex 或 Pi 转化为随时待命的后台团队",
+            "9+ 主流 IM 渠道 Bot 接入：无缝打通飞书、微信、企业微信、钉钉、Telegram 等即时聊天工具",
+            "聊天即任务交接：在 IM 群聊或私聊中发送需求，结果直接回传当前会话，桌面与 Web 端同步开辟独立卡片",
+            "自托管与跨平台运行：支持 Linux、macOS 与 Windows，提供 npm CLI 与开源服务端"
+          ]
         }
       ]
     },
@@ -2355,20 +2427,6 @@ export const mockData = {
             "智能诊断与错误恢复：内置 /analyze-error 自动分析、修复与安全回滚",
             "多编程助手统一适配：兼容 Gemini CLI、Claude Code、Codex CLI 与 Copilot"
           ]
-        },
-        {
-          "id": "mygo",
-          "name": "MyGo",
-          "url": "https://github.com/egoist/mygo",
-          "description": "EGOIST 开源的纯 Go 语言跨平台桌面应用与智能客户端开发底座，支持原生 GPU 渲染 UI 或 Webview 前端混合界面，单文件极速构建。",
-          "icon": "https://github.com/egoist.png?size=128",
-          "githubRepo": "egoist/mygo",
-          "features": [
-            "原生 GPU 极速渲染与 Web 混合：支持 Metal/Direct3D/OpenGL 原生绘制极低内存，或使用系统原生 Webview",
-            "纯 Go 语言无需 CGO：无跨平台交叉编译依赖，轻松编译出几兆字节的轻量独立可执行单文件",
-            "双向类型化 IPC 通信：通过自动生成的 TypeScript 客户端，前端与底层 Go 代码无缝强类型交互",
-            "完整桌面系统集成：开箱即用支持应用生命周期、系统托盘、多窗口、原生菜单、通知与自动更新"
-          ]
         }
       ]
     },
@@ -2921,6 +2979,20 @@ export const mockData = {
             "企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness",
             "主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits",
             "可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析"
+          ]
+        },
+        {
+          "id": "mygo-dsh",
+          "name": "MyGo DSH",
+          "url": "https://github.com/dhx007/mygo-dsh",
+          "description": "用 MyGo 原生自绘 UI 复刻初代 DeepSeek Harness：支持会话按工作区组织、四种模式、时间线工具展开与 Trajectory 轨迹复盘，纯 Go 自绘无 Webview。",
+          "icon": "https://github.com/dhx007.png?size=128",
+          "githubRepo": "dhx007/mygo-dsh",
+          "features": [
+            "纯 Go 原生自绘 UI：基于 MyGo 原生 GPU 渲染，无 Webview、无 HTML、无 CGO 依赖",
+            "初代 DSH 体验复刻：还原经典按工作区分组的会话管理、双栏与状态栏设计",
+            "工具调用时间线透视：工具调用每一步在时间线上清晰展开折叠，流式 Markdown 渲染",
+            "Trajectory 轨迹回放复盘：内置执行轨迹可视化与复盘面板，便于调试排查复杂决策流程"
           ]
         },
         {

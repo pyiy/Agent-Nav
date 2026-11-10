@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-10T00:40:56.727Z",
-  "repositoryCount": 230,
-  "successfulCount": 229,
+  "repositoryCount": 235,
+  "successfulCount": 234,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -12465,6 +12465,268 @@
         "android": [],
         "ios": [],
         "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "dhx007/mygo-dsh": {
+      "repository": "dhx007/mygo-dsh",
+      "htmlUrl": "https://github.com/dhx007/mygo-dsh",
+      "homepage": "",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T15:33:29.648Z",
+      "stars": 0,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "mygo",
+        "native-ui",
+        "gpu-rendering",
+        "trajectory"
+      ],
+      "shortDescription": "用 MyGo 原生自绘 UI 复刻初代 DeepSeek Harness：支持会话按工作区组织、四种模式、时间线工具展开与 Trajectory 轨迹复盘，纯 Go 自绘无 Webview。",
+      "detailedDescription": "MyGo DSH 是使用 MyGo 原生自绘 UI 工具包深度复刻初代 DeepSeek Harness 的桌面客户端。系统采用纯 Go GPU 渲染架构，抛弃重度 Webview 与 HTML/CGO 依赖，忠实还原按工作区分组的会话管理、双栏时间线、工具调用折叠与 Trajectory 轨迹复盘，为 DSH 开发者提供轻量纯粹的桌面交互体验。",
+      "features": [
+        "纯 Go 原生自绘 UI：基于 MyGo 原生 GPU 渲染，无 Webview、无 HTML、无 CGO 依赖",
+        "初代 DSH 体验复刻：还原经典按工作区分组的会话管理、双栏与状态栏设计",
+        "工具调用时间线透视：工具调用每一步在时间线上清晰展开折叠，流式 Markdown 渲染",
+        "Trajectory 轨迹回放复盘：内置执行轨迹可视化与复盘面板，便于调试排查复杂决策流程"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: MyGo native UI across platforms"
+        ],
+        "macos": [
+          "README: MyGo native UI across platforms"
+        ],
+        "linux": [
+          "README: MyGo native UI across platforms"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "zucchiniEvader/baggy": {
+      "repository": "zucchiniEvader/baggy",
+      "htmlUrl": "https://github.com/zucchiniEvader/baggy",
+      "homepage": "https://zucchinievader.github.io/baggy/",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T15:33:29.649Z",
+      "stars": 0,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "bot",
+        "bots",
+        "multi-bot",
+        "group-chat",
+        "desktop-assistant",
+        "ai-agent",
+        "collaboration"
+      ],
+      "shortDescription": "桌面端多 Bot 协同群聊助手，支持一对一对话或将多个具有独立人设、模型、记忆与工作目录的 Bot 放入群聊中协作接力。",
+      "detailedDescription": "Baggy 是一款专为桌面端设计的多 Bot 协同助手。支持一对一直接对话，或将多个 Bot 编入群聊中协同解决复合目标。每个 Bot 具备独立的角色定义、模型偏好、知识记忆与专属本地工作空间，由领队 Chef 负责智能任务拆解与队友委派，为个人提供强大的桌面智能体团队。",
+      "features": [
+        "桌面多 Bot 群聊协同：在群聊中同时容纳多个不同职责的 Bot，轮流协作推进复杂目标",
+        "独立记忆与工作目录：每个 Bot 拥有独立的人设描述、模型偏好、长期记忆与专属工作文件夹",
+        "队长 Chef 自主调度：内置协调者 Chef 智能分解任务，经用户确认后动态分配或新建队友",
+        "跨平台原生桌面端：覆盖 macOS、Windows 与 Linux，本地优先运行与安全控制"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: Desktop assistant for Windows"
+        ],
+        "macos": [
+          "README: Desktop assistant for macOS"
+        ],
+        "linux": [
+          "README: Desktop assistant for Linux"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "nomyfan/mux": {
+      "repository": "nomyfan/mux",
+      "htmlUrl": "https://github.com/nomyfan/mux",
+      "homepage": "",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T15:33:29.649Z",
+      "stars": 0,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "herdr",
+        "herdr-client",
+        "mygo",
+        "gui-client",
+        "coding-agents"
+      ],
+      "shortDescription": "基于 MyGo 打造的 herdr-core (hc) 原生跨平台 GUI 客户端，为 Coding Agent 终端运行时提供优雅的可视化多会话控制。",
+      "detailedDescription": "Mux 是面向 herdr-core（hc 编码智能体终端运行时）打造的原生跨平台桌面 GUI 客户端。借助 MyGo 纯 Go 桌面底座实现毫秒级启动与极低资源消耗，提供明暗双色现代交互界面，支持集中管理和可视化查看多个并发编码 Agent 的状态、输入输出与执行流程。",
+      "features": [
+        "herdr-core 官方原生 GUI：为强大的编码智能体终端运行时提供直观的原生桌面交互",
+        "基于 MyGo 跨平台技术：纯 Go 语言跨平台客户端，极速启动与低内存占用",
+        "明暗双色主题自适应：精心打磨的高质感现代开发者界面设计，支持无缝暗色模式",
+        "集中监控与会话管理：一站式掌握多个并发 Coding Agent 的执行进度与输出"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: Native GUI client on Windows"
+        ],
+        "macos": [
+          "README: Native GUI client on macOS"
+        ],
+        "linux": [
+          "README: Native GUI client on Linux"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "wey-gu/ducter": {
+      "repository": "wey-gu/ducter",
+      "htmlUrl": "https://github.com/wey-gu/ducter",
+      "homepage": "https://ducter.ai",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T15:33:29.649Z",
+      "stars": 16,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-partner",
+        "bun",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "golang",
+        "ios",
+        "local-first",
+        "macos",
+        "mcp",
+        "native-app",
+        "personal-ai",
+        "self-hosted",
+        "typescript"
+      ],
+      "shortDescription": "专为 Mac 设计的自托管个人 AI 伙伴：只需对它交代一次，它便将复杂任务拆解并调度 Claude Code、Codex、Pi 或 DSH 执行，并在完成后携带证明向你汇报。",
+      "detailedDescription": "Ducter 是一款 macOS 平台专属的自托管个人 AI 协作伙伴。开发者只需向其发起自然语言任务，Ducter 便会在后台智能拆解并调度 Claude Code、Codex、Pi 或 DeepSeek Harness 展开执行，全程私密静默推进，在任务真正交付或需要关键确认时主动汇报，支持已有的订阅账号与 MCP 扩展体系。",
+      "features": [
+        "macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储",
+        "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
+        "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
+        "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "README: Native personal AI on your own Mac"
+        ],
+        "linux": [],
+        "android": [],
+        "ios": [
+          "README: iOS companion app"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "theopenbee/openbee": {
+      "repository": "theopenbee/openbee",
+      "htmlUrl": "https://github.com/theopenbee/openbee",
+      "homepage": "https://www.theopenbee.com/",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T15:33:29.649Z",
+      "stars": 39,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "bot",
+        "agent",
+        "ai",
+        "claude-code",
+        "codex",
+        "dingtalk",
+        "feishu",
+        "lark",
+        "pi",
+        "self-hosted",
+        "telegram",
+        "wechat",
+        "wecom",
+        "im-bot"
+      ],
+      "shortDescription": "将日常使用的 Claude Code、Codex 或 Pi CLI 转化为全天候值守的 AI 工作团队，支持通过飞书、微信、钉钉、Telegram 等 IM Bot 机器人或桌面随时派遣任务。",
+      "detailedDescription": "OpenBee 能够将开发者终端里的 Claude Code、Codex 或 Pi 智能体 CLI 封装转化为全天候待命的可靠 AI 团队。用户可通过飞书、微信、企业微信、钉钉或 Telegram 等主流即时通讯工具随时给协调者 Bee 派遣任务，智能分派至对应的工作者并在对话流中原路返回执行成果，提供桌面客户端与 Web 完整看板支持。",
+      "features": [
+        "全天候 AI 协作团队：通过协调者 Bee 将 Claude Code、Codex 或 Pi 转化为随时待命的后台团队",
+        "9+ 主流 IM 渠道 Bot 接入：无缝打通飞书、微信、企业微信、钉钉、Telegram 等即时聊天工具",
+        "聊天即任务交接：在 IM 群聊或私聊中发送需求，结果直接回传当前会话，桌面与 Web 端同步开辟独立卡片",
+        "自托管与跨平台运行：支持 Linux、macOS 与 Windows，提供 npm CLI 与开源服务端"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: Platform Windows | macOS | Linux"
+        ],
+        "macos": [
+          "README: Platform Windows | macOS | Linux"
+        ],
+        "linux": [
+          "README: Platform Windows | macOS | Linux"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README: Browser companion"
+        ]
       },
       "sourcePushedAt": "2026-11-10T12:00:00Z",
       "contentSource": "github-readme"
