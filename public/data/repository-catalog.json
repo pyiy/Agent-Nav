@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-10T00:40:56.727Z",
-  "repositoryCount": 216,
-  "successfulCount": 215,
+  "repositoryCount": 221,
+  "successfulCount": 220,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -11752,6 +11752,276 @@
         ]
       },
       "sourcePushedAt": "2026-11-10T11:04:00Z",
+      "contentSource": "github-readme"
+    },
+    "alfredxw/denova": {
+      "repository": "alfredxw/denova",
+      "htmlUrl": "https://github.com/alfredxw/denova",
+      "homepage": "https://denova-ai.com/",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T13:58:52.945Z",
+      "stars": 1002,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "agent",
+        "ai-agents",
+        "ai-tools",
+        "ide",
+        "novel"
+      ],
+      "shortDescription": "面向小说写作与 AI 角色扮演的一体化 AI 创作工作台，内置 AI Agents、Skills 扩展、SubAgent 协作编排与版本管理。",
+      "detailedDescription": "Denova 是一个面向小说写作与 AI 角色扮演游戏的一体化 AI 创作平台，专为长篇叙事、世界观设定与角色推演打造。平台内置自主 AI Agents、SubAgent 协作编排系统、角色记忆与一致性追踪，并提供项目版本管理与图像生成支持，为叙事创作者提供专业严谨的工程化创作环境。",
+      "features": [
+        "小说写作与角色扮演一体化：专为长篇叙事、世界观设定、情节推演与角色沉浸式扮演打造",
+        "多 Agent 协同与 SubAgent 编排：主副智能体并行协作，自主细化大纲、润色段落与推演冲突",
+        "角色设定与记忆上下文管理：持久化角色属性、人设语气与记忆链条，保证长篇创作一致性",
+        "本地优先与版本控制：内置项目版本管理、分支实验与图像生成支持，全面保障创意资产安全"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: 跨平台客户端与 Web 支持"
+        ],
+        "macos": [
+          "README: 跨平台客户端与 Web 支持"
+        ],
+        "linux": [
+          "README: 跨平台部署支持"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README: Web 端即时创作平台"
+        ]
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "enowdev/enowx": {
+      "repository": "enowdev/enowx",
+      "htmlUrl": "https://github.com/enowdev/enowx",
+      "homepage": "https://enowx.ai",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T13:58:52.946Z",
+      "stars": 41,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "desktop-app",
+        "developer-tools",
+        "golang",
+        "linux",
+        "macos",
+        "opencode",
+        "self-hosted",
+        "terminal",
+        "windows"
+      ],
+      "shortDescription": "跨 Mac、Windows 与自建服务器的原生桌面端 Coding Agent 控制中心，支持并行运行与调度 Claude Code、Codex、OpenCode 等编码智能体。",
+      "detailedDescription": "enowX 是一款专为并行运行与控制主流 Coding Agent 打造的原生桌面端工作台。它支持在本地 Mac/Windows/Linux 或自建服务器上集中管理 Claude Code、Codex、OpenCode 等智能体，配备顶层 GOD of Agents 调度编排系统，坚持本地优先与零遥测隐私设计，为开发者提供高可控的多 Agent 编码体验。",
+      "features": [
+        "原生桌面多 Agent 控制台：集中管理运行在本地或远程服务器上的 Claude Code、Codex 与 OpenCode",
+        "GOD of Agents 顶层编排：在多个并发编码智能体之上提供全局任务分解、委派与协同调度",
+        "本地优先与零遥测隐私：所有凭据与执行会话本地加密存储，仅在需要时按需连接团队云端",
+        "跨平台跨架构支持：支持 macOS、Windows、Linux，提供轻量 Go 静态执行文件与自托管能力"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: Native desktop app for Windows"
+        ],
+        "macos": [
+          "README: Native desktop app for macOS"
+        ],
+        "linux": [
+          "README: Linux support and self-hosted server"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "kkkk2323/droi": {
+      "repository": "kkkk2323/droi",
+      "htmlUrl": "https://github.com/kkkk2323/droi",
+      "homepage": "https://github.com/kkkk2323/droi/releases/latest",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T13:58:52.946Z",
+      "stars": 14,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "ai-coding-assistant",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "droid",
+        "expo",
+        "factory-ai",
+        "factory-droid",
+        "go",
+        "ios",
+        "macos",
+        "mygo",
+        "windows"
+      ],
+      "shortDescription": "为 Factory Droid 打造的跨平台原生客户端（Mac、Windows 与 iPhone），基于 Go (MyGo) 与 Expo 构建，在一个窗口与手机端协同管理 Droid 会话。",
+      "detailedDescription": "Droi 是专为 Factory Droid 编码智能体打造的现代跨平台客户端，覆盖 Mac、Windows 与 iOS 手机端。基于高性能纯 Go 桌面底座 MyGo 与移动端 Expo 构建，将零散的终端 Droid 会话整合至单一原生窗口与移动设备中，支持多项目工作区无缝漫游与即时会话接力。",
+      "features": [
+        "Factory Droid 原生客户端：统一窗口管理 Factory Droid 编码会话，告别散乱终端",
+        "桌面与 iPhone 跨端协同：基于 Go (MyGo) 桌面底座与 Expo iOS 应用，随时在手机与电脑间同步 Droid 任务",
+        "多工作区与快速切换：支持在多个工程项目、会话分支与任务目标间无缝穿梭",
+        "轻量极速与原生体验：借助 MyGo 纯 Go 桌面技术栈，实现毫秒级启动与极低资源开销"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: Native Windows app built with MyGo"
+        ],
+        "macos": [
+          "README: Native Mac app built with MyGo"
+        ],
+        "ios": [
+          "README: Native iPhone app built with Expo"
+        ],
+        "android": [],
+        "linux": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "OrdalieTech/orb": {
+      "repository": "OrdalieTech/orb",
+      "htmlUrl": "https://github.com/OrdalieTech/orb",
+      "homepage": "https://github.com/OrdalieTech/orb",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T13:58:52.946Z",
+      "stars": 9,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "ai-coding",
+        "coding-agent",
+        "go",
+        "golang",
+        "pi",
+        "pi-agent",
+        "sqlite"
+      ],
+      "shortDescription": "由 Ordalie 开源的轻量纯 Go 语言 Pi 编码智能体实现，以 SDK 优先设计并提供静态单二进制 CLI，与 Mario Zechner 的官方 Pi 协议严格互通。",
+      "detailedDescription": "Orb 是由 Ordalie 打造的超轻量纯 Go 语言智能体平台，既可作为 SDK 优先的 Go 模块嵌入，也提供独立的静态 CLI 单二进制文件。它作为官方 Pi 编码智能体（pi.dev）的忠实重写版本，在线缆协议、扩展行为与数据格式上严格遵循上游规范，内置 SQLite 本地持久化与 JSONL 导入导出，兼具极致的启动速度与广泛的平台适应性。",
+      "features": [
+        "纯 Go 语言精简重写：摆脱庞大运行时依赖，编译为超轻量无外部依赖的静态单二进制文件",
+        "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
+        "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
+        "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: Single static CLI binary for Windows"
+        ],
+        "macos": [
+          "README: Single static CLI binary for macOS"
+        ],
+        "linux": [
+          "README: Single static CLI binary for Linux"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
+      "contentSource": "github-readme"
+    },
+    "anomalyco/rune": {
+      "repository": "anomalyco/rune",
+      "htmlUrl": "https://github.com/anomalyco/rune",
+      "homepage": "https://github.com/anomalyco/rune",
+      "pushedAt": "2026-11-10T12:00:00Z",
+      "fetchedAt": "2026-11-10T13:58:52.946Z",
+      "stars": 6050,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "design-system",
+        "gpu-rendering",
+        "gui-framework",
+        "rust",
+        "ui-framework",
+        "ai-agent",
+        "headless"
+      ],
+      "shortDescription": "Anomaly 开源的 GPU 硬件加速原生 Rust UI 框架，具备自研渲染器、排版与物理弹簧动效，专为 AI Agent 无头运行与界面生成驱动设计。",
+      "detailedDescription": "Rune 是由 Anomaly 团队打造的高性能原生 GPU 渲染 Rust UI 框架，支持 macOS、Windows、Linux 及 Web 平台。框架内置自研高效渲染器、文本排版与弹性动画引擎，特别针对 AI Agent 进行深度优化：每个应用均支持完全 Headless 无头运行，智能体能够直接渲染至 PNG 图像、转储结构化元素树并以脚本化输入精准操控，是新一代自主 UI 设计与生成应用的重要基础设施。",
+      "features": [
+        "原生 GPU 硬件加速渲染：面向 macOS、Windows、Linux 与 Web，拥有自研极速渲染器、文本引擎与弹簧动效",
+        "AI Agent 原生交互驱动：每个应用均可 Headless 无头运行，Agent 可渲染出 PNG、转储元素树并脚本化驱动操作",
+        "声明式组件系统：提供丰富的开箱即用现代 UI 组件库（rune-kit），支持精细设计系统与极高帧率",
+        "界面生成与端到端自动化：为 Coding Agent 生成、预览与自动化测试复杂跨平台桌面界面提供确定性运行底座"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "linux",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README: GPU-rendered Rust UI for Windows"
+        ],
+        "macos": [
+          "README: GPU-rendered Rust UI for macOS"
+        ],
+        "linux": [
+          "README: GPU-rendered Rust UI for Linux"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README: GPU-rendered Rust UI for Web"
+        ]
+      },
+      "sourcePushedAt": "2026-11-10T12:00:00Z",
       "contentSource": "github-readme"
     }
   }

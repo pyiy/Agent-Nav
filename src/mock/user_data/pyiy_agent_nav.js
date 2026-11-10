@@ -1440,6 +1440,34 @@ export const mockData = {
             "支持多 Agent 协作与本地模型运行",
             "在本地加密保存凭据与对话数据"
           ]
+        },
+        {
+          "id": "enowx",
+          "name": "enowX",
+          "url": "https://enowx.ai",
+          "description": "跨 Mac、Windows 与自建服务器的原生桌面端 Coding Agent 控制中心，支持并行运行与调度 Claude Code、Codex、OpenCode 等编码智能体。",
+          "icon": "https://github.com/enowdev.png?size=128",
+          "githubRepo": "enowdev/enowx",
+          "features": [
+            "原生桌面多 Agent 控制台：集中管理运行在本地或远程服务器上的 Claude Code、Codex 与 OpenCode",
+            "GOD of Agents 顶层编排：在多个并发编码智能体之上提供全局任务分解、委派与协同调度",
+            "本地优先与零遥测隐私：所有凭据与执行会话本地加密存储，仅在需要时按需连接团队云端",
+            "跨平台跨架构支持：支持 macOS、Windows、Linux，提供轻量 Go 静态执行文件与自托管能力"
+          ]
+        },
+        {
+          "id": "droi",
+          "name": "Droi",
+          "url": "https://github.com/kkkk2323/droi",
+          "description": "为 Factory Droid 打造的跨平台原生客户端（Mac、Windows 与 iPhone），基于 Go (MyGo) 与 Expo 构建，在一个窗口与手机端协同管理 Droid 会话。",
+          "icon": "https://github.com/kkkk2323.png?size=128",
+          "githubRepo": "kkkk2323/droi",
+          "features": [
+            "Factory Droid 原生客户端：统一窗口管理 Factory Droid 编码会话，告别散乱终端",
+            "桌面与 iPhone 跨端协同：基于 Go (MyGo) 桌面底座与 Expo iOS 应用，随时在手机与电脑间同步 Droid 任务",
+            "多工作区与快速切换：支持在多个工程项目、会话分支与任务目标间无缝穿梭",
+            "轻量极速与原生体验：借助 MyGo 纯 Go 桌面技术栈，实现毫秒级启动与极低资源开销"
+          ]
         }
       ]
     },
@@ -1703,6 +1731,20 @@ export const mockData = {
             "内置 Git 工作流支持",
             "为 Pi Agent 提供低干扰桌面体验",
             "官方 GitHub 仓库已归档为只读状态"
+          ]
+        },
+        {
+          "id": "orb",
+          "name": "Orb",
+          "url": "https://github.com/OrdalieTech/orb",
+          "description": "由 Ordalie 开源的轻量纯 Go 语言 Pi 编码智能体实现，以 SDK 优先设计并提供静态单二进制 CLI，与 Mario Zechner 的官方 Pi 协议严格互通。",
+          "icon": "https://github.com/OrdalieTech.png?size=128",
+          "githubRepo": "OrdalieTech/orb",
+          "features": [
+            "纯 Go 语言精简重写：摆脱庞大运行时依赖，编译为超轻量无外部依赖的静态单二进制文件",
+            "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
+            "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
+            "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
           ]
         }
       ]
@@ -2515,6 +2557,20 @@ export const mockData = {
             "集中管理写作任务与内容成果",
             "为不同写作场景提供可复用流程"
           ]
+        },
+        {
+          "id": "denova",
+          "name": "Denova",
+          "url": "https://denova-ai.com/",
+          "description": "面向小说写作与 AI 角色扮演的一体化 AI 创作工作台，内置 AI Agents、Skills 扩展、SubAgent 协作编排与版本管理。",
+          "icon": "https://github.com/alfredxw.png?size=128",
+          "githubRepo": "alfredxw/denova",
+          "features": [
+            "小说写作与角色扮演一体化：专为长篇叙事、世界观设定、情节推演与角色沉浸式扮演打造",
+            "多 Agent 协同与 SubAgent 编排：主副智能体并行协作，自主细化大纲、润色段落与推演冲突",
+            "角色设定与记忆上下文管理：持久化角色属性、人设语气与记忆链条，保证长篇创作一致性",
+            "本地优先与版本控制：内置项目版本管理、分支实验与图像生成支持，全面保障创意资产安全"
+          ]
         }
       ]
     },
@@ -2845,6 +2901,20 @@ export const mockData = {
             "Web + Electron 双形态支持：提供浏览器网页版与 Windows/macOS 桌面应用双端，开箱即用",
             "BYOK 模式与多模型接入：用户自带 API Key，自由配置国内外主流大模型作为设计生成引擎",
             "实时沙箱预览与成果导出：设计产物支持即时高保真交互预览并可导出为标准代码及静态资源"
+          ]
+        },
+        {
+          "id": "rune",
+          "name": "Rune",
+          "url": "https://github.com/anomalyco/rune",
+          "description": "Anomaly 开源的 GPU 硬件加速原生 Rust UI 框架，具备自研渲染器、排版与物理弹簧动效，专为 AI Agent 无头运行与界面生成驱动设计。",
+          "icon": "https://github.com/anomalyco.png?size=128",
+          "githubRepo": "anomalyco/rune",
+          "features": [
+            "原生 GPU 硬件加速渲染：面向 macOS、Windows、Linux 与 Web，拥有自研极速渲染器、文本引擎与弹簧动效",
+            "AI Agent 原生交互驱动：每个应用均可 Headless 无头运行，Agent 可渲染出 PNG、转储元素树并脚本化驱动操作",
+            "声明式组件系统：提供丰富的开箱即用现代 UI 组件库（rune-kit），支持精细设计系统与极高帧率",
+            "界面生成与端到端自动化：为 Coding Agent 生成、预览与自动化测试复杂跨平台桌面界面提供确定性运行底座"
           ]
         }
       ]
