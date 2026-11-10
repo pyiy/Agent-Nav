@@ -148,10 +148,10 @@ export const mockData = {
           "icon": "https://github.com/lobehub.png?size=128",
           "githubRepo": "lobehub/lobehub",
           "features": [
-          "Super-Agents 团队协同：将超级智能体无缝带入日常协作沟通流，自主接管复杂任务",
-          "闭环工程与持续演进：支持任务自主执行、环境探索与结果复盘，在使用中持续学习进化",
-          "多模型与 MCP 协议扩展：深度集成全球主流大模型服务与 Model Context Protocol 工具生态",
-          "开箱即用的主动型 Agent：提供主动式任务管理、多智能体协同与个人及团队生产力中枢"
+            "Super-Agents 团队协同：将超级智能体无缝带入日常协作沟通流，自主接管复杂任务",
+            "闭环工程与持续演进：支持任务自主执行、环境探索与结果复盘，在使用中持续学习进化",
+            "多模型与 MCP 协议扩展：深度集成全球主流大模型服务与 Model Context Protocol 工具生态",
+            "开箱即用的主动型 Agent：提供主动式任务管理、多智能体协同与个人及团队生产力中枢"
           ]
         },
         {
@@ -162,10 +162,10 @@ export const mockData = {
           "icon": "https://github.com/vercel-labs.png?size=128",
           "githubRepo": "vercel-labs/agent-desktop",
           "features": [
-          "原生无障碍树语义感知：摆脱截图像素匹配的脆弱性，基于系统 AX 与 UI Automation 提取结构化控件引用",
-          "毫秒级精准定位与交互：直接返回界面交互元素的持久引用（Refs），实现确定性点击与键盘输入",
-          "跨平台统一架构：全面支持 macOS、Windows 与 Linux 桌面，提供 Rust CLI 与 C 动态库集成",
-          "轻量极速与沙箱友好：极低资源开销与低延迟，专为 Coding Agent 与自主系统桌面试验打造"
+            "原生无障碍树语义感知：摆脱截图像素匹配的脆弱性，基于系统 AX 与 UI Automation 提取结构化控件引用",
+            "毫秒级精准定位与交互：直接返回界面交互元素的持久引用（Refs），实现确定性点击与键盘输入",
+            "跨平台统一架构：全面支持 macOS、Windows 与 Linux 桌面，提供 Rust CLI 与 C 动态库集成",
+            "轻量极速与沙箱友好：极低资源开销与低延迟，专为 Coding Agent 与自主系统桌面试验打造"
           ]
         },
         {
@@ -176,10 +176,10 @@ export const mockData = {
           "icon": "https://github.com/anomalyco.png?size=128",
           "githubRepo": "anomalyco/opencode",
           "features": [
-          "模型解耦与自由切换：解耦智能体决策循环与底层模型，支持在同个会话中自由调用 200+ 模型供应商",
-          "终端 TUI 与桌面 GUI 双形态：提供终端交互界面、桌面客户端与可编程 TypeScript SDK",
-          "Plan 与 Build 双智能体模式：Plan 模式只读安全审计与架构探索，Build 模式全权限代码实现",
-          "开箱即用极速安装：提供单行命令安装脚本，深度支持各类现代软件工程研发场景与端到端交付"
+            "模型解耦与自由切换：解耦智能体决策循环与底层模型，支持在同个会话中自由调用 200+ 模型供应商",
+            "终端 TUI 与桌面 GUI 双形态：提供终端交互界面、桌面客户端与可编程 TypeScript SDK",
+            "Plan 与 Build 双智能体模式：Plan 模式只读安全审计与架构探索，Build 模式全权限代码实现",
+            "开箱即用极速安装：提供单行命令安装脚本，深度支持各类现代软件工程研发场景与端到端交付"
           ]
         }
       ]
@@ -1440,20 +1440,6 @@ export const mockData = {
             "支持多 Agent 协作与本地模型运行",
             "在本地加密保存凭据与对话数据"
           ]
-        },
-        {
-          "id": "helixharness",
-          "name": "HelixHarness",
-          "url": "https://github.com/didi/helixharness",
-          "description": "滴滴开源的 AI Coding 工程化基础平台与专属 Harness 底座，支持企业与团队融合业务知识与工程规范，持续构建演进专属智能体。",
-          "icon": "https://github.com/didi.png?size=128",
-          "githubRepo": "didi/helixharness",
-          "features": [
-          "完整 AI Coding 工程底座：提供端到端智能研发基础设施与标准化评估（Evaluation）流程",
-          "企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness",
-          "主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits",
-          "可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析"
-          ]
         }
       ]
     },
@@ -2224,10 +2210,10 @@ export const mockData = {
           "icon": "https://github.com/egoist.png?size=128",
           "githubRepo": "egoist/mygo",
           "features": [
-          "原生 GPU 极速渲染与 Web 混合：支持 Metal/Direct3D/OpenGL 原生绘制极低内存，或使用系统原生 Webview",
-          "纯 Go 语言无需 CGO：无跨平台交叉编译依赖，轻松编译出几兆字节的轻量独立可执行单文件",
-          "双向类型化 IPC 通信：通过自动生成的 TypeScript 客户端，前端与底层 Go 代码无缝强类型交互",
-          "完整桌面系统集成：开箱即用支持应用生命周期、系统托盘、多窗口、原生菜单、通知与自动更新"
+            "原生 GPU 极速渲染与 Web 混合：支持 Metal/Direct3D/OpenGL 原生绘制极低内存，或使用系统原生 Webview",
+            "纯 Go 语言无需 CGO：无跨平台交叉编译依赖，轻松编译出几兆字节的轻量独立可执行单文件",
+            "双向类型化 IPC 通信：通过自动生成的 TypeScript 客户端，前端与底层 Go 代码无缝强类型交互",
+            "完整桌面系统集成：开箱即用支持应用生命周期、系统托盘、多窗口、原生菜单、通知与自动更新"
           ]
         }
       ]
@@ -2678,14 +2664,14 @@ export const mockData = {
           "id": "dockyard-dsh",
           "name": "Dockyard DSH",
           "url": "https://github.com/AITabby/dockyard-dsh",
-          "description": "为 DeepSeek Harness 提供统一账号池、模型目录与原生 Provider 接入的插件。",
+          "description": "为 DeepSeek Harness 提供统一账号池与原生 Provider 接入的桌面插件，支持 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy、Hermes 等多渠道账号与模型管理。",
           "icon": "https://github.com/AITabby.png?size=128",
           "githubRepo": "AITabby/dockyard-dsh",
           "features": [
-            "统一接入 Codex、Grok、Claude、Cursor 与 Antigravity 官方会话",
-            "支持手动、粘性会话、轮询和故障转移账号策略",
-            "读取实时模型目录、推理档位、套餐与额度状态",
-            "通过 macOS Keychain 安全保存凭据并提供独立 DMG"
+            "统一接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy 与 Hermes 官方会话与免费模型",
+            "支持手动、粘性会话、轮询与故障转移等多种账号轮转调度策略",
+            "实时读取模型目录、推理档位、套餐余量与额度状态",
+            "支持 macOS Keychain 与 Windows 原生凭据隔离存储，提供开箱即用打包客户端"
           ]
         },
         {
@@ -2728,16 +2714,31 @@ export const mockData = {
           ]
         },
         {
+          "id": "helixharness",
+          "name": "HelixHarness",
+          "url": "https://github.com/didi/helixharness",
+          "description": "滴滴开源的 AI Coding 工程化基础平台与专属 Harness 底座，支持企业与团队融合业务知识与工程规范，持续构建演进专属智能体。",
+          "icon": "https://github.com/didi.png?size=128",
+          "githubRepo": "didi/helixharness",
+          "features": [
+            "完整 AI Coding 工程底座：提供端到端智能研发基础设施与标准化评估（Evaluation）流程",
+            "企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness",
+            "主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits",
+            "可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析"
+          ]
+        },
+        {
           "id": "dsh-studio",
-          "name": "DSH Studio",
+          "name": "DSH Studio (已归档)",
           "url": "https://github.com/euanguo/dsh-studio",
-          "description": "集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。",
+          "description": "集项目树、Git 审查、终端与插件市场于一体的 DSH 本地开发工作台（上游项目已进入归档只读状态）。",
           "icon": "https://github.com/euanguo.png?size=128",
           "githubRepo": "euanguo/dsh-studio",
           "features": [
             "整合项目文件树、终端和开发会话",
             "提供 Git 差异审查与版本管理工具",
-            "支持 Desktop、Web 与插件市场扩展"
+            "支持 Desktop、Web 与插件市场扩展",
+            "注意：上游 GitHub 仓库已设为只读归档（Archived）状态"
           ]
         }
       ]
@@ -2942,4 +2943,4 @@ export const mockData = {
   "title": "AI Agent 导航",
   "search": "bing",
   "icp": ""
-}
+};

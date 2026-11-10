@@ -482,14 +482,13 @@
         "publishedAt": "2026-08-17T13:23:29Z",
         "htmlUrl": "https://github.com/AITabby/dockyard-dsh/releases/tag/v0.1.1"
       },
-      "shortDescription": "为 DeepSeek Harness 提供统一账号池、模型目录与原生 Provider 接入的插件。",
-      "detailedDescription": "Dockyard DSH 是专为 DeepSeek Harness 设计的生态集成插件，提供了统一的账号池管理、模型目录与原生 Provider 接入能力。它支持在同一配置下统一接入 Codex、Grok、Claude、Cursor 等多平台官方会话，并提供轮询、粘性会话与故障转移等灵活调度策略。通过实时读取模型目录、推理档位与额度状态，为高频调用与多账户运维提供了稳定可靠的底层支撑。",
+      "shortDescription": "为 DeepSeek Harness 提供统一账号池与原生 Provider 接入的桌面插件，支持 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy、Hermes 等多渠道账号与模型管理。",
+      "detailedDescription": "Dockyard DSH 是专为 DeepSeek Harness 设计的原生账号池与 Provider 接入插件，全面支持接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy、Hermes 及 OpenRouter Free。提供手动、粘性会话、轮询与故障转移等策略，并结合本地安全凭据存储，为高频调用与多账户运维提供了可靠的底层支撑。",
       "features": [
-        "统一接入 Codex、Grok、Claude、Cursor 与 Antigravity 官方会话",
-        "支持手动、粘性会话、轮询和故障转移账号策略",
-        "读取实时模型目录、推理档位、套餐与额度状态",
-        "通过 macOS Keychain 安全保存凭据并提供独立 DMG",
-        "支持终端与命令行工作流"
+        "统一接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy 与 Hermes 官方会话与免费模型",
+        "支持手动、粘性会话、轮询与故障转移等多种账号轮转调度策略",
+        "实时读取模型目录、推理档位、套餐余量与额度状态",
+        "支持 macOS Keychain 与 Windows 原生凭据隔离存储，提供开箱即用打包客户端"
       ],
       "platforms": [
         "macos"
@@ -3226,7 +3225,7 @@
         "publishedAt": "2026-08-30T11:52:20Z",
         "htmlUrl": "https://github.com/euanguo/dsh-studio/releases/tag/v0.1.4"
       },
-      "shortDescription": "集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。",
+      "shortDescription": "集项目树、Git 审查、终端与插件市场于一体的 DSH 本地开发工作台（上游项目已进入归档只读状态）。",
       "detailedDescription": "DSH Studio 是一套集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。 在核心功能上，系统支持供 Git 差异审查与版本管理工具。 在运行环境与生态集成方面，整合项目文件树、终端和开发会话，同时支持 Desktop、Web 与插件市场扩展，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。",
       "features": [
         "整合项目文件树、终端和开发会话",

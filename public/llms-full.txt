@@ -2,7 +2,7 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-10T12:13:45.929Z
+> 生成时间: 2026-11-10T12:39:26.484Z
 > 收录规模: 8 个分类，共 213 款精选开源 Agent 与工具
 
 ---
@@ -149,7 +149,7 @@
 
 ---
 
-## 分类：Agent (93 款)
+## 分类：Agent (92 款)
 通用 Agent 分类汇聚了开源社区覆盖面最广的编程辅助、自主搜索与办公自动化全流程智能体平台。各个项目提供了标准化的 ReAct 推理循环、动态工具调用与短期反思纠错机制，广泛支持主流商业与本地私有化大模型。是二次开发自研智能体与企业内部业务赋能的基础中枢引擎。
 
 ### Agency Agents (167511 Stars) [Shell]
@@ -1144,15 +1144,6 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### HelixHarness (420 Stars) [TypeScript]
-- 官网/主页: https://github.com/didi/helixharness
-- 简介: HelixHarness 源自滴滴金融科技团队在真实复杂工程场景中的长期 AI Coding 探索实践。平台不仅提供了完整的 AI 编码基础能力与自动化评估门禁，更开创性地支持企业和产研团队结合自身独特的领域业务知识、架构约束与研发流程，持续构建与演进团队专属的智能体 Harness。通过规范化的 Propose → Apply → Archive 工作流与丰富的宿主扩展插件，为 Codex、Claude Code 等前沿编码环境提供坚实的工业级工程支撑。
-- 主要特性:
-  * 完整 AI Coding 工程底座：提供端到端智能研发基础设施与标准化评估（Evaluation）流程
-  * 企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness
-  * 主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits
-  * 可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析
-
 ---
 
 ## 分类：Pi类Agent (19 款)
@@ -1985,7 +1976,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 
 ---
 
-## 分类：DSH/Harness (15 款)
+## 分类：DSH/Harness (16 款)
 DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测、任务沙箱安全隔离与多子智能体路由调度的核心基建平台。为开发者提供具备确定性、可严谨复现的自动化评测场景与故障归因分析，是生产级智能体上线前不可或缺的安全防护网。有效隔离外部不可信代码运行风险并精准量化自主决策完成率。
 
 ### DeepSeek Reasonix (36147 Stars) [Go]
@@ -2096,13 +2087,12 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
 
 ### Dockyard DSH (77 Stars) [JavaScript]
 - 官网/主页: https://github.com/AITabby/dockyard-dsh
-- 简介: Dockyard DSH 是专为 DeepSeek Harness 设计的生态集成插件，提供了统一的账号池管理、模型目录与原生 Provider 接入能力。它支持在同一配置下统一接入 Codex、Grok、Claude、Cursor 等多平台官方会话，并提供轮询、粘性会话与故障转移等灵活调度策略。通过实时读取模型目录、推理档位与额度状态，为高频调用与多账户运维提供了稳定可靠的底层支撑。
+- 简介: Dockyard DSH 是专为 DeepSeek Harness 设计的原生账号池与 Provider 接入插件，全面支持接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy、Hermes 及 OpenRouter Free。提供手动、粘性会话、轮询与故障转移等策略，并结合本地安全凭据存储，为高频调用与多账户运维提供了可靠的底层支撑。
 - 主要特性:
-  * 统一接入 Codex、Grok、Claude、Cursor 与 Antigravity 官方会话
-  * 支持手动、粘性会话、轮询和故障转移账号策略
-  * 读取实时模型目录、推理档位、套餐与额度状态
-  * 通过 macOS Keychain 安全保存凭据并提供独立 DMG
-  * 支持终端与命令行工作流
+  * 统一接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy 与 Hermes 官方会话与免费模型
+  * 支持手动、粘性会话、轮询与故障转移等多种账号轮转调度策略
+  * 实时读取模型目录、推理档位、套餐余量与额度状态
+  * 支持 macOS Keychain 与 Windows 原生凭据隔离存储，提供开箱即用打包客户端
 
 ### DeepSeek Harness Desktop (36 Stars) [JavaScript]
 - 官网/主页: https://github.com/hongfeiyucode/deepseek-harness-desktop
@@ -2134,7 +2124,16 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 提供桌面应用体验
   * 提供可从浏览器访问的 Web 界面
 
-### DSH Studio (12 Stars) [TypeScript]
+### HelixHarness (420 Stars) [TypeScript]
+- 官网/主页: https://github.com/didi/helixharness
+- 简介: HelixHarness 源自滴滴金融科技团队在真实复杂工程场景中的长期 AI Coding 探索实践。平台不仅提供了完整的 AI 编码基础能力与自动化评估门禁，更开创性地支持企业和产研团队结合自身独特的领域业务知识、架构约束与研发流程，持续构建与演进团队专属的智能体 Harness。通过规范化的 Propose → Apply → Archive 工作流与丰富的宿主扩展插件，为 Codex、Claude Code 等前沿编码环境提供坚实的工业级工程支撑。
+- 主要特性:
+  * 完整 AI Coding 工程底座：提供端到端智能研发基础设施与标准化评估（Evaluation）流程
+  * 企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness
+  * 主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits
+  * 可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析
+
+### DSH Studio (已归档) (12 Stars) [TypeScript]
 - 官网/主页: https://github.com/euanguo/dsh-studio
 - 简介: DSH Studio 是一套集项目树、Git 审查、终端与插件市场于一体的 DSH 开发工作台。 在核心功能上，系统支持供 Git 差异审查与版本管理工具。 在运行环境与生态集成方面，整合项目文件树、终端和开发会话，同时支持 Desktop、Web 与插件市场扩展，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。
 - 主要特性:
