@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-10T00:40:56.727Z",
-  "repositoryCount": 215,
-  "successfulCount": 214,
+  "repositoryCount": 216,
+  "successfulCount": 215,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -870,7 +870,7 @@
       "homepage": "https://dshdesktop.cn",
       "pushedAt": "2026-11-06T16:29:38Z",
       "fetchedAt": "2026-11-10T00:40:56.727Z",
-      "stars": 35517,
+      "stars": 35607,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -891,14 +891,13 @@
         "publishedAt": "2026-11-04T20:24:03Z",
         "htmlUrl": "https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.22-next"
       },
-      "shortDescription": "为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端，万物皆插件。",
-      "detailedDescription": "DSH Desktop (Anywhere Labs) 是一套为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端，万物皆插件。 在运行环境与生态集成方面，现代化的 DeepSeek Harness 桌面端，自动管理本地 Web UI 与 Host 运行时，同时万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "shortDescription": "为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端（DSH Next），万物皆插件，开箱即用。",
+      "detailedDescription": "DSH Next (Anywhere Labs，原 DSH Desktop) 是一套为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端。在核心架构上，桌面端自动管理本地 Web UI 与 Host 运行时，践行万物皆「插件」设计哲学。支持 Windows、macOS 与 Linux（deb、AppImage）多端开箱即用，提供窗口托盘、终端协同与多工作区集成。",
       "features": [
-        "现代化的 DeepSeek Harness 桌面端，自动管理本地 Web UI 与 Host 运行时",
-        "万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态",
+        "新一代 DSH Next 原生桌面端：自动管理本地 Web UI 与 Host 运行时，无需预装环境",
+        "万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态与插件扩展",
         "提供桌面窗口、系统托盘、嵌入式终端与多工作区统一管理",
-        "支持 Windows 与 macOS 跨平台开箱即用",
-        "提供桌面应用体验"
+        "支持 Windows、macOS 与 Linux 跨平台开箱即用（提供 deb、AppImage 等格式）"
       ],
       "platforms": [
         "windows",
@@ -11684,6 +11683,75 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-10T12:12:00.770Z",
+      "contentSource": "github-readme"
+    },
+    "anywhere-labs/Agents-Anywhere": {
+      "repository": "anywhere-labs/Agents-Anywhere",
+      "htmlUrl": "https://github.com/anywhere-labs/Agents-Anywhere",
+      "homepage": "https://www.agents-anywhere.com",
+      "pushedAt": "2026-11-10T11:04:00Z",
+      "fetchedAt": "2026-11-10T13:10:59.894Z",
+      "stars": 3251,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "acp",
+        "agentclientprotocol",
+        "agents",
+        "claudecode",
+        "codex",
+        "codex-app",
+        "dsh",
+        "dsh-plugin",
+        "dsh-plugins",
+        "llm",
+        "opencode",
+        "remote",
+        "remote-control"
+      ],
+      "latestRelease": {
+        "tagName": "v2.1.0",
+        "name": "Agents Anywhere v2.1.0",
+        "publishedAt": "2026-10-27T00:17:35Z",
+        "htmlUrl": "https://github.com/anywhere-labs/Agents-Anywhere/releases/tag/v2.1.0"
+      },
+      "shortDescription": "跨设备开源 AI Agent 工作台，连接 Codex、Claude Code 与 DeepSeek Harness，支持在桌面、手机（iOS/Android）与 Web 端随时随地管理 Agent 会话、文件与终端。",
+      "detailedDescription": "Agents Anywhere 是跨设备的开源 Agent 工作台，支持在桌面、移动端和 Web 端无缝管理连接的 AI Agent。它支持连接运行 Codex、Claude Code 或 DeepSeek Harness 的本地工作设备，提供跨设备会话同步、用户权限实时审批、工作区文件浏览与远程终端操控。支持官方 Cloud 以及通过 Docker 完整私有自托管，利用分布式 MeshCall 架构实现低延迟安全通信。",
+      "features": [
+        "跨设备多端协同接力：在 Mac/Windows/Linux 上运行 Agent，用手机（iOS/Android）或 Web 随时随地查看与操控",
+        "多 Agent 广泛兼容：深度接入 Codex、Claude Code 与 DeepSeek Harness，支持会话漫游与工作区管理",
+        "实时交互与权限审批：实时查看执行上下文、一键回复用户确认与权限请求（Permission Prompts），调度文件与终端",
+        "开源自托管支持：提供 Connector CLI、官方 Web 云端与完整 Docker 自托管部署方案，采用安全 MeshCall 通信"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "ios",
+        "android",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows x64 安装包 · 2.0.3 / 2.1.0",
+          "Release：Agents Anywhere Setup exe"
+        ],
+        "macos": [
+          "README：macOS Universal DMG",
+          "Release：Agents Anywhere DMG"
+        ],
+        "ios": [
+          "README：iOS / iPadOS 在 App Store 下载 · 加入 TestFlight"
+        ],
+        "android": [
+          "README：Android APK 安装包"
+        ],
+        "web": [
+          "README：直接使用 Web：打开 web.agents-anywhere.com"
+        ]
+      },
+      "sourcePushedAt": "2026-11-10T11:04:00Z",
       "contentSource": "github-readme"
     }
   }

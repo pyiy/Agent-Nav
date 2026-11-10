@@ -2,8 +2,8 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-10T12:39:26.484Z
-> 收录规模: 8 个分类，共 213 款精选开源 Agent 与工具
+> 生成时间: 2026-11-10T13:11:35.405Z
+> 收录规模: 8 个分类，共 214 款精选开源 Agent 与工具
 
 ---
 
@@ -1976,7 +1976,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 
 ---
 
-## 分类：DSH/Harness (16 款)
+## 分类：DSH/Harness (17 款)
 DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测、任务沙箱安全隔离与多子智能体路由调度的核心基建平台。为开发者提供具备确定性、可严谨复现的自动化评测场景与故障归因分析，是生产级智能体上线前不可或缺的安全防护网。有效隔离外部不可信代码运行风险并精准量化自主决策完成率。
 
 ### DeepSeek Reasonix (36147 Stars) [Go]
@@ -1990,16 +1990,25 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### DSH Desktop (Anywhere Labs) (35517 Stars) [TypeScript]
+### DSH Next (Anywhere Labs) (35607 Stars) [TypeScript]
 - 官网/主页: https://dshdesktop.cn
 - GitHub: https://github.com/anywhere-labs/dsh-desktop
-- 简介: DSH Desktop (Anywhere Labs) 是一套为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端，万物皆插件。 在运行环境与生态集成方面，现代化的 DeepSeek Harness 桌面端，自动管理本地 Web UI 与 Host 运行时，同时万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 简介: DSH Next (Anywhere Labs，原 DSH Desktop) 是一套为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端。在核心架构上，桌面端自动管理本地 Web UI 与 Host 运行时，践行万物皆「插件」设计哲学。支持 Windows、macOS 与 Linux（deb、AppImage）多端开箱即用，提供窗口托盘、终端协同与多工作区集成。
 - 主要特性:
-  * 现代化的 DeepSeek Harness 桌面端，自动管理本地 Web UI 与 Host 运行时
-  * 万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态
+  * 新一代 DSH Next 原生桌面端：自动管理本地 Web UI 与 Host 运行时，无需预装环境
+  * 万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态与插件扩展
   * 提供桌面窗口、系统托盘、嵌入式终端与多工作区统一管理
-  * 支持 Windows 与 macOS 跨平台开箱即用
-  * 提供桌面应用体验
+  * 支持 Windows、macOS 与 Linux 跨平台开箱即用（提供 deb、AppImage 等格式）
+
+### Agents Anywhere (3251 Stars) [TypeScript]
+- 官网/主页: https://www.agents-anywhere.com
+- GitHub: https://github.com/anywhere-labs/Agents-Anywhere
+- 简介: Agents Anywhere 是跨设备的开源 Agent 工作台，支持在桌面、移动端和 Web 端无缝管理连接的 AI Agent。它支持连接运行 Codex、Claude Code 或 DeepSeek Harness 的本地工作设备，提供跨设备会话同步、用户权限实时审批、工作区文件浏览与远程终端操控。支持官方 Cloud 以及通过 Docker 完整私有自托管，利用分布式 MeshCall 架构实现低延迟安全通信。
+- 主要特性:
+  * 跨设备多端协同接力：在 Mac/Windows/Linux 上运行 Agent，用手机（iOS/Android）或 Web 随时随地查看与操控
+  * 多 Agent 广泛兼容：深度接入 Codex、Claude Code 与 DeepSeek Harness，支持会话漫游与工作区管理
+  * 实时交互与权限审批：实时查看执行上下文、一键回复用户确认与权限请求（Permission Prompts），调度文件与终端
+  * 开源自托管支持：提供 Connector CLI、官方 Web 云端与完整 Docker 自托管部署方案，采用安全 MeshCall 通信
 
 ### DSH Desktop (DataElement) (17668 Stars) [JavaScript]
 - 官网/主页: https://dshdesktop.com

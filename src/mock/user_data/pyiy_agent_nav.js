@@ -2539,16 +2539,30 @@ export const mockData = {
         },
         {
           "id": "anywhere-dsh-desktop",
-          "name": "DSH Desktop (Anywhere Labs)",
+          "name": "DSH Next (Anywhere Labs)",
           "url": "https://dshdesktop.cn",
-          "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端，万物皆插件。",
+          "description": "为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端（DSH Next），万物皆插件，开箱即用。",
           "icon": "https://github.com/anywhere-labs.png?size=128",
           "githubRepo": "anywhere-labs/dsh-desktop",
           "features": [
-            "现代化的 DeepSeek Harness 桌面端，自动管理本地 Web UI 与 Host 运行时",
-            "万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态",
+            "新一代 DSH Next 原生桌面端：自动管理本地 Web UI 与 Host 运行时，无需预装环境",
+            "万物皆「插件」设计哲学：桌面本身即为插件，深度集成 DSH 生态与插件扩展",
             "提供桌面窗口、系统托盘、嵌入式终端与多工作区统一管理",
-            "支持 Windows 与 macOS 跨平台开箱即用"
+            "支持 Windows、macOS 与 Linux 跨平台开箱即用（提供 deb、AppImage 等格式）"
+          ]
+        },
+        {
+          "id": "agents-anywhere",
+          "name": "Agents Anywhere",
+          "url": "https://www.agents-anywhere.com",
+          "description": "跨设备开源 AI Agent 工作台，连接 Codex、Claude Code 与 DeepSeek Harness，支持在桌面、手机（iOS/Android）与 Web 端随时随地管理 Agent 会话、文件与终端。",
+          "icon": "https://github.com/anywhere-labs.png?size=128",
+          "githubRepo": "anywhere-labs/Agents-Anywhere",
+          "features": [
+            "跨设备多端协同接力：在 Mac/Windows/Linux 上运行 Agent，用手机（iOS/Android）或 Web 随时随地查看与操控",
+            "多 Agent 广泛兼容：深度接入 Codex、Claude Code 与 DeepSeek Harness，支持会话漫游与工作区管理",
+            "实时交互与权限审批：实时查看执行上下文、一键回复用户确认与权限请求（Permission Prompts），调度文件与终端",
+            "开源自托管支持：提供 Connector CLI、官方 Web 云端与完整 Docker 自托管部署方案，采用安全 MeshCall 通信"
           ]
         },
         {
