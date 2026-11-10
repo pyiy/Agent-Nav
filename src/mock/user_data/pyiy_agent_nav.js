@@ -1468,6 +1468,118 @@ export const mockData = {
             "多工作区与快速切换：支持在多个工程项目、会话分支与任务目标间无缝穿梭",
             "轻量极速与原生体验：借助 MyGo 纯 Go 桌面技术栈，实现毫秒级启动与极低资源开销"
           ]
+        },
+        {
+          "id": "posse",
+          "name": "Posse (Mac Only)",
+          "url": "https://github.com/syanbo/posse",
+          "description": "专为 AI 编码 Agent 打造的 macOS 原生终端管理器，支持 Claude Code、Codex、Cursor CLI 与 Grok Build 并排运行、状态集中掌控、手机远程管理与 Mac 桌面远控。",
+          "icon": "https://github.com/syanbo.png?size=128",
+          "githubRepo": "syanbo/posse",
+          "features": [
+            "macOS 原生编码 Agent 终端管理：专为 Mac 设计，集成高性能 libghostty 终端内核",
+            "多 Agent 并排协作：在一处同时运行与观察 Claude Code、Codex、Cursor CLI 与 Grok Build",
+            "手机跨端漫游管理：离开电脑也能通过手机查看 Agent 执行状态并实时交互",
+            "远程桌面与权限控制：支持在移动端直接查看 Mac 桌面并进行远程控制与权限确认"
+          ]
+        },
+        {
+          "id": "minicode",
+          "name": "MiniCode",
+          "url": "https://github.com/oysterhyd/minicode",
+          "description": "面向本地代码仓库的原生 AI 编程工作台，提供统一的 Agent 运行核心，支持 Windows Desktop、CLI 与 TUI 三种工作方式。",
+          "icon": "https://github.com/oysterhyd.png?size=128",
+          "githubRepo": "oysterhyd/minicode",
+          "features": [
+            "原生 AI 编程工作台：基于 Rust 构建，极致轻量快速，面向本地代码工程深度优化",
+            "一个核心三种交互方式：无缝支持 Windows 原生桌面、终端 CLI 与沉浸式 TUI",
+            "共享 Agent Harness 底座：统一管理模型配置、上下文推理与工具调用",
+            "极低资源占用与本地隐私：完全本地化运行与管理，不产生多余遥测数据"
+          ]
+        },
+        {
+          "id": "hergo",
+          "name": "Hergo",
+          "url": "https://maidang1.github.io/hergo/",
+          "description": "基于 MyGo 底座的原生 Herdr 桌面客户端，将工作区、Git Worktrees、AI 编码智能体与多窗格终端集中在同一窗口中。",
+          "icon": "https://github.com/Maidang1.png?size=128",
+          "githubRepo": "Maidang1/hergo",
+          "features": [
+            "原生跨平台桌面客户端：基于 MyGo（Go + 原生 Webview）打造，支持 macOS、Windows 与 Linux",
+            "深度整合 Git Worktrees：每个分支和编码 Agent 拥有完全独立的工作树与执行环境",
+            "多窗格终端与 Agent 协同：在一个窗口中并排调度多个 Coding Agent 与开发终端",
+            "毫秒级极速启动：无重度运行时负担，开箱即用集成工作区状态看板"
+          ]
+        },
+        {
+          "id": "hyla",
+          "name": "Hyla",
+          "url": "https://hyla.rpcx.io",
+          "description": "知名 Go 专家 smallnest 开源的跨平台原生 Coding Agent 终端（雨蛙 Hyla），支持在 macOS、Windows 和 Linux 上按项目分组管理 Claude Code、Codex、Pi、OpenCode 等会话。",
+          "icon": "https://github.com/smallnest.png?size=128",
+          "githubRepo": "smallnest/hyla",
+          "features": [
+            "专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅",
+            "项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器",
+            "跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态",
+            "跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置"
+          ]
+        },
+        {
+          "id": "herdrup-desktop",
+          "name": "Herdrup Desktop",
+          "url": "https://github.com/jerryfane/herdrup-desktop",
+          "description": "基于 MyGo 构建的 Herdr 桌面状态看板客户端，将 herdrup iOS 应用的 Agent 监控与请求审批面板无缝带入 macOS、Linux 与 Windows 桌面。",
+          "icon": "https://github.com/jerryfane.png?size=128",
+          "githubRepo": "jerryfane/herdrup-desktop",
+          "features": [
+            "桌面端 Agent 状态监控看板：在电脑屏幕上实时掌控所有连接的 AI 编码 Agent 进度",
+            "专注请求审批流：支持“仅看我的请求”过滤模式，快速审批智能体的高危权限申请",
+            "系统托盘与桌面通知：Agent 完成任务时通过系统通知和胶囊指示器即时提醒",
+            "基于 MyGo 跨平台底座：极低内存消耗，跨 macOS、Windows 和 Linux 一致体验"
+          ]
+        },
+        {
+          "id": "atlas",
+          "name": "Atlas",
+          "url": "https://github.com/gvenusleo/Atlas",
+          "description": "基于 Go 语言与 MyGo 构建的通用桌面 AI Agent，具备全权限文件与命令执行能力，专注于极简快速的本地自动化任务。",
+          "icon": "https://github.com/gvenusleo.png?size=128",
+          "githubRepo": "gvenusleo/Atlas",
+          "features": [
+            "纯 Go 语言桌面智能体：基于 Go 和 MyGo 架构编写，单文件静态编译，轻量无冗余",
+            "全权限本地执行能力：直接赋予文件系统读写与终端命令操作能力，无需繁琐确认交互",
+            "极简自研运行时：围绕本地特定自动化任务设计，专为高效执行打造",
+            "跨平台支持：原生兼容桌面操作系统"
+          ]
+        },
+        {
+          "id": "knack",
+          "name": "Knack",
+          "url": "https://github.com/Maidang1/knack",
+          "description": "跨平台 AI Agent 技能管理器桌面应用：在一个视图里统一管理、共享和修复 Claude、Codex、Cursor 等工具分散的本地 Skills。",
+          "icon": "https://github.com/Maidang1.png?size=128",
+          "githubRepo": "Maidang1/knack",
+          "features": [
+            "统一 Agent 技能管理中心：集中查看 Claude、Codex、Cursor、Hermes 等工具的本地 Skills",
+            "技能健康与断链检测：自动扫描各智能体配置中的断链、废弃依赖与同名冲突",
+            "跨 Agent 技能共享与迁移：一键将某个工具优秀的 Skill 复制共享给其他 Agent 使用",
+            "跨平台原生桌面端：覆盖 Windows、macOS 与 Linux，水豚萌趣图标设计，开箱即用"
+          ]
+        },
+        {
+          "id": "lumi",
+          "name": "Lumi",
+          "url": "https://letlumi.com",
+          "description": "基于 C#/.NET 与 Avalonia 构建的开源跨平台桌面 Agent，直接利用已有的 GitHub Copilot、ChatGPT、API 密钥或本地模型执行代码与文件任务，支持手机端协同。",
+          "icon": "https://github.com/adirh3.png?size=128",
+          "githubRepo": "adirh3/Lumi",
+          "features": [
+            "原生 C# 与 Avalonia 跨平台桌面端：支持 Windows、macOS、Linux，兼有 Android 与移动 Web 伴侣",
+            "复用已有 AI 订阅：深度接入 GitHub Copilot SDK、ChatGPT 订阅、商业 API 或本地 Ollama 模型",
+            "代码、文档与网页全场景覆盖：端到端处理多类型工程文件并可在手机端无缝接续任务",
+            "原生 MCP 工具协议扩展：支持 Model Context Protocol 插件，安全扩展外部工具"
+          ]
         }
       ]
     },
@@ -2570,6 +2682,20 @@ export const mockData = {
             "多 Agent 协同与 SubAgent 编排：主副智能体并行协作，自主细化大纲、润色段落与推演冲突",
             "角色设定与记忆上下文管理：持久化角色属性、人设语气与记忆链条，保证长篇创作一致性",
             "本地优先与版本控制：内置项目版本管理、分支实验与图像生成支持，全面保障创意资产安全"
+          ]
+        },
+        {
+          "id": "planet-windows",
+          "name": "Planet Windows",
+          "url": "https://github.com/Stdq123/planet-windows",
+          "description": "去中心化内容写作与订阅客户端 Planet 的 Windows 原生移植版本，基于 Go (MyGo) 构建，支持在 Windows 桌面撰写博客并一键发布至 IPFS 去中心化网络。",
+          "icon": "https://github.com/Stdq123.png?size=128",
+          "githubRepo": "Stdq123/planet-windows",
+          "features": [
+            "去中心化博客写作平台：支持在 Windows 桌面撰写 Markdown 博客，一键去中心化发布至 IPFS",
+            "内置 Web Feeds 订阅器：一站式聚合订阅去中心化网络上的独立站点与博客更新",
+            "基于 MyGo 原生 Windows 移植：纯 Go 语言跨平台桌面底座，摆脱 macOS 独占限制",
+            "本地拥有完全自主数据：无中心化服务器审查与封禁风险，创作数据 100% 掌握在本地"
           ]
         }
       ]

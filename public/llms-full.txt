@@ -2,8 +2,8 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-10T13:59:13.560Z
-> 收录规模: 8 个分类，共 219 款精选开源 Agent 与工具
+> 生成时间: 2026-11-10T15:07:35.386Z
+> 收录规模: 8 个分类，共 228 款精选开源 Agent 与工具
 
 ---
 
@@ -149,7 +149,7 @@
 
 ---
 
-## 分类：Agent (94 款)
+## 分类：Agent (102 款)
 通用 Agent 分类汇聚了开源社区覆盖面最广的编程辅助、自主搜索与办公自动化全流程智能体平台。各个项目提供了标准化的 ReAct 推理循环、动态工具调用与短期反思纠错机制，广泛支持主流商业与本地私有化大模型。是二次开发自研智能体与企业内部业务赋能的基础中枢引擎。
 
 ### Agency Agents (167511 Stars) [Shell]
@@ -1163,6 +1163,81 @@
   * 多工作区与快速切换：支持在多个工程项目、会话分支与任务目标间无缝穿梭
   * 轻量极速与原生体验：借助 MyGo 纯 Go 桌面技术栈，实现毫秒级启动与极低资源开销
 
+### Posse (Mac Only) (3 Stars) [Go]
+- 官网/主页: https://github.com/syanbo/posse
+- 简介: Posse 是一款专为 AI 编码 Agent 打造的 macOS 原生终端管理系统。基于高性能 libghostty 终端内核设计，支持在单个窗口内并排管理 Claude Code、Codex、Cursor CLI 与 Grok Build 等多个智能体。提供状态统一看板、移动端远程接力与 Mac 桌面远控审批功能，是 Mac 平台多智能体并发编码的高效利器。
+- 主要特性:
+  * macOS 原生编码 Agent 终端管理：专为 Mac 设计，集成高性能 libghostty 终端内核
+  * 多 Agent 并排协作：在一处同时运行与观察 Claude Code、Codex、Cursor CLI 与 Grok Build
+  * 手机跨端漫游管理：离开电脑也能通过手机查看 Agent 执行状态并实时交互
+  * 远程桌面与权限控制：支持在移动端直接查看 Mac 桌面并进行远程控制与权限确认
+
+### MiniCode (3 Stars) [Rust]
+- 官网/主页: https://github.com/oysterhyd/minicode
+- 简介: MiniCode 是一款基于 Rust 构建的原生 AI 编程工作台，专为本地代码仓库的深度开发与自主修改打造。系统采用“一个核心、三种交互”的架构设计，支持 Windows 原生桌面、终端 CLI 与沉浸式 TUI 任意切换，共享高效的 Agent Harness 底座，兼顾轻量与敏捷。
+- 主要特性:
+  * 原生 AI 编程工作台：基于 Rust 构建，极致轻量快速，面向本地代码工程深度优化
+  * 一个核心三种交互方式：无缝支持 Windows 原生桌面、终端 CLI 与沉浸式 TUI
+  * 共享 Agent Harness 底座：统一管理模型配置、上下文推理与工具调用
+  * 极低资源占用与本地隐私：完全本地化运行与管理，不产生多余遥测数据
+
+### Hergo (2 Stars) [Go]
+- 官网/主页: https://maidang1.github.io/hergo/
+- GitHub: https://github.com/Maidang1/hergo
+- 简介: Hergo 是由 Maidang 打造的原生 Herdr 跨平台桌面客户端，基于高性能纯 Go 桌面技术 MyGo 构建。它支持将多项目工作区、Git Worktrees 隔离分支、AI 编码智能体与多窗格终端集中在单个窗口内进行高效调度，为复杂工程提供清晰透明的研发协作体验。
+- 主要特性:
+  * 原生跨平台桌面客户端：基于 MyGo（Go + 原生 Webview）打造，支持 macOS、Windows 与 Linux
+  * 深度整合 Git Worktrees：每个分支和编码 Agent 拥有完全独立的工作树与执行环境
+  * 多窗格终端与 Agent 协同：在一个窗口中并排调度多个 Coding Agent 与开发终端
+  * 毫秒级极速启动：无重度运行时负担，开箱即用集成工作区状态看板
+
+### Hyla (2 Stars) [Go]
+- 官网/主页: https://hyla.rpcx.io
+- GitHub: https://github.com/smallnest/hyla
+- 简介: Hyla（雨蛙）是一款专为 AI 编码 Agent 设计的跨平台原生终端系统。基于 Go 与 MyGo/Ghostty 架构设计，支持在 macOS、Windows 和 Linux 上按项目工程集中对会话进行分组，实时呈现每个 Agent 会话的等待与执行状态，让多智能体并发编码井然有序。
+- 主要特性:
+  * 专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅
+  * 项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器
+  * 跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态
+  * 跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置
+
+### Herdrup Desktop (4 Stars) [Go]
+- 官网/主页: https://github.com/jerryfane/herdrup-desktop
+- 简介: Herdrup Desktop 是基于 MyGo（Go + 系统原生 Webview）构建的 Herdr 桌面状态看板。它将原先移动端 herdrup iOS 应用的 Agent 监控与请求审批面板无缝带入电脑桌面，支持全局胶囊提醒、系统托盘通知与“仅看我的请求”极速审批流，帮助开发者从容掌舵多个后台智能体。
+- 主要特性:
+  * 桌面端 Agent 状态监控看板：在电脑屏幕上实时掌控所有连接的 AI 编码 Agent 进度
+  * 专注请求审批流：支持“仅看我的请求”过滤模式，快速审批智能体的高危权限申请
+  * 系统托盘与桌面通知：Agent 完成任务时通过系统通知和胶囊指示器即时提醒
+  * 基于 MyGo 跨平台底座：极低内存消耗，跨 macOS、Windows 和 Linux 一致体验
+
+### Atlas [Go]
+- 官网/主页: https://github.com/gvenusleo/Atlas
+- 简介: Atlas 是由 gvenusleo 开发的纯 Go 语言桌面 AI Agent，基于 MyGo 跨平台架构编写。智能体拥有完整的文件系统与终端命令执行权限，舍弃冗余的确认弹窗，专注于为高级工程师提供无阻碍、高效极速的本地自动化任务执行。
+- 主要特性:
+  * 纯 Go 语言桌面智能体：基于 Go 和 MyGo 架构编写，单文件静态编译，轻量无冗余
+  * 全权限本地执行能力：直接赋予文件系统读写与终端命令操作能力，无需繁琐确认交互
+  * 极简自研运行时：围绕本地特定自动化任务设计，专为高效执行打造
+  * 跨平台支持：原生兼容桌面操作系统
+
+### Knack (5 Stars) [Go]
+- 官网/主页: https://github.com/Maidang1/knack
+- 简介: Knack 是一款专为 AI 开发者打造的跨平台本地 Skills 技能管理器。它把分散在 Claude、Codex、Cursor、Hermes 等不同智能体工具中的本地技能统一收拢于同一个视图中，支持来源追踪、断链修复、同名副本比对与一键跨 Agent 共享迁移，让技能生态资产井然有序。
+- 主要特性:
+  * 统一 Agent 技能管理中心：集中查看 Claude、Codex、Cursor、Hermes 等工具的本地 Skills
+  * 技能健康与断链检测：自动扫描各智能体配置中的断链、废弃依赖与同名冲突
+  * 跨 Agent 技能共享与迁移：一键将某个工具优秀的 Skill 复制共享给其他 Agent 使用
+  * 跨平台原生桌面端：覆盖 Windows、macOS 与 Linux，水豚萌趣图标设计，开箱即用
+
+### Lumi (28 Stars) [C#]
+- 官网/主页: https://letlumi.com
+- GitHub: https://github.com/adirh3/Lumi
+- 简介: Lumi 是一款由 C#/.NET 与 Avalonia 驱动的开源跨平台桌面 Agent。它能够直接复用开发者已有的 AI 订阅（如 GitHub Copilot、ChatGPT、商业 API 或本地 Ollama 模型），提供代码编写、文档处理与网页探索全流程能力，并支持移动端 companion 随时接续任务，原生集成 Model Context Protocol (MCP) 扩展生态。
+- 主要特性:
+  * 原生 C# 与 Avalonia 跨平台桌面端：支持 Windows、macOS、Linux，兼有 Android 与移动 Web 伴侣
+  * 复用已有 AI 订阅：深度接入 GitHub Copilot SDK、ChatGPT 订阅、商业 API 或本地 Ollama 模型
+  * 代码、文档与网页全场景覆盖：端到端处理多类型工程文件并可在手机端无缝接续任务
+  * 原生 MCP 工具协议扩展：支持 Model Context Protocol 插件，安全扩展外部工具
+
 ---
 
 ## 分类：Pi类Agent (20 款)
@@ -1776,7 +1851,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 
 ---
 
-## 分类：写作/笔记类Agent (23 款)
+## 分类：写作/笔记类Agent (24 款)
 写作与笔记类 Agent 专区致力于构建下一代知识管理系统、个人第二大脑与长篇文档自动化协同起草引擎。智能体深度结合本地 Markdown 文件库、网页深度剪藏与高维向量检索，实现从碎片灵感捕捉到结构化万字长文的一键成型。帮助研究员、学者与创意创作者构筑无缝连接的沉浸式知识工作流。
 
 ### Open Notebook (41797 Stars) [TypeScript]
@@ -2011,6 +2086,15 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 多 Agent 协同与 SubAgent 编排：主副智能体并行协作，自主细化大纲、润色段落与推演冲突
   * 角色设定与记忆上下文管理：持久化角色属性、人设语气与记忆链条，保证长篇创作一致性
   * 本地优先与版本控制：内置项目版本管理、分支实验与图像生成支持，全面保障创意资产安全
+
+### Planet Windows [Go]
+- 官网/主页: https://github.com/Stdq123/planet-windows
+- 简介: Planet Windows 是基于 MyGo（Go + 原生 Webview）开发的去中心化写作客户端，成功将原先仅限 macOS 的 Planet 应用带到了 Windows 平台。创作者可以在 Windows 桌面以 Markdown 格式随心写作，并一键去中心化发布至 IPFS 网络，内置 Web Feeds 订阅阅读器，确保个人创作数据的完全独立与主权。
+- 主要特性:
+  * 去中心化博客写作平台：支持在 Windows 桌面撰写 Markdown 博客，一键去中心化发布至 IPFS
+  * 内置 Web Feeds 订阅器：一站式聚合订阅去中心化网络上的独立站点与博客更新
+  * 基于 MyGo 原生 Windows 移植：纯 Go 语言跨平台桌面底座，摆脱 macOS 独占限制
+  * 本地拥有完全自主数据：无中心化服务器审查与封禁风险，创作数据 100% 掌握在本地
 
 ---
 
