@@ -1075,19 +1075,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "wesight",
-          "name": "WeSight",
-          "url": "https://wesight.ai",
-          "description": "一键配置主流 Agent 并支持自定义模型路由的桌面工作区。",
-          "icon": "https://github.com/freestylefly.png?size=128",
-          "githubRepo": "freestylefly/wesight",
-          "features": [
-            "一键配置 Claude Code、Codex、OpenClaw 等 Agent",
-            "为不同任务自定义 LLM 模型路由",
-            "提供本地优先的桌面 Agent 工作区"
-          ]
-        },
-        {
           "id": "orbital",
           "name": "Orbital",
           "url": "https://github.com/zqiren/Orbital",
@@ -1098,6 +1085,19 @@ export const mockData = {
             "在项目文件中维护状态、决策、经验、队列与产物",
             "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
             "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
+          "id": "wesight",
+          "name": "WeSight",
+          "url": "https://wesight.ai",
+          "description": "一键配置主流 Agent 并支持自定义模型路由的桌面工作区。",
+          "icon": "https://github.com/freestylefly.png?size=128",
+          "githubRepo": "freestylefly/wesight",
+          "features": [
+            "一键配置 Claude Code、Codex、OpenClaw 等 Agent",
+            "为不同任务自定义 LLM 模型路由",
+            "提供本地优先的桌面 Agent 工作区"
           ]
         },
         {
@@ -1797,19 +1797,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "pi-app",
-          "name": "Pi App",
-          "url": "https://github.com/justhil/pi-app",
-          "description": "为 pi-agent 打造的简洁桌面图形界面。",
-          "icon": "https://github.com/justhil.png?size=128",
-          "githubRepo": "justhil/pi-app",
-          "features": [
-            "用图形界面操作 pi-agent",
-            "集中管理对话与 Agent 会话",
-            "提供桌面化的任务执行体验"
-          ]
-        },
-        {
           "id": "pi-desktop",
           "name": "Pi Desktop",
           "url": "https://pi-desktop.com",
@@ -1820,6 +1807,19 @@ export const mockData = {
             "在同一窗口完成聊天、编辑与终端操作",
             "可视化审查 Agent 产生的代码差异",
             "支持 Linux、macOS 与 Windows"
+          ]
+        },
+        {
+          "id": "pi-app",
+          "name": "Pi App",
+          "url": "https://github.com/justhil/pi-app",
+          "description": "为 pi-agent 打造的简洁桌面图形界面。",
+          "icon": "https://github.com/justhil.png?size=128",
+          "githubRepo": "justhil/pi-app",
+          "features": [
+            "用图形界面操作 pi-agent",
+            "集中管理对话与 Agent 会话",
+            "提供桌面化的任务执行体验"
           ]
         },
         {
@@ -2242,6 +2242,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "invoice-downloader",
+          "name": "Invoice-Downloader",
+          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
+          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
+          "icon": "https://github.com/EthanYoQ.png?size=128",
+          "githubRepo": "EthanYoQ/Invoice-Downloader",
+          "features": [
+            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
+            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
+            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
+          ]
+        },
+        {
           "id": "kohakuterrarium",
           "name": "KohakuTerrarium",
           "url": "https://terrarium.kohaku-lab.org/",
@@ -2253,19 +2266,6 @@ export const mockData = {
             "丰富内置工具与子智能体系统：内置文件、网络、代码执行等多维度工具，并支持无限级递归派生 Sub-agents 协同",
             "持久化多会话管理与上下文隔离：支持状态快照、历史回溯、跨会话长期记忆与数据安全隔离",
             "双界面开箱即用：原生提供沉浸式终端 TUI 与现代响应式 Web UI，开发调试与日常使用两相宜"
-          ]
-        },
-        {
-          "id": "invoice-downloader",
-          "name": "Invoice-Downloader",
-          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
-          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
-          "icon": "https://github.com/EthanYoQ.png?size=128",
-          "githubRepo": "EthanYoQ/Invoice-Downloader",
-          "features": [
-            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
-            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
-            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
           ]
         },
         {
