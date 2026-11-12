@@ -129,19 +129,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "prime-agent",
-          "name": "Prime Agent",
-          "url": "https://primeintellect.ai/",
-          "description": "面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。",
-          "icon": "https://github.com/PrimeIntellect-ai.png?size=128",
-          "githubRepo": "PrimeIntellect-ai/prime-agent",
-          "features": [
-            "以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流",
-            "内置子 Agent、并行任务与后台会话，支持长时间运行",
-            "通过可回滚的 Harness 状态持续沉淀记忆、技能与工作方式"
-          ]
-        },
-        {
           "id": "vercel-agent-desktop",
           "name": "Agent Desktop",
           "url": "https://github.com/vercel-labs/agent-desktop",
@@ -153,6 +140,19 @@ export const mockData = {
             "毫秒级精准定位与交互：直接返回界面交互元素的持久引用（Refs），实现确定性点击与键盘输入",
             "跨平台统一架构：全面支持 macOS、Windows 与 Linux 桌面，提供 Rust CLI 与 C 动态库集成",
             "轻量极速与沙箱友好：极低资源开销与低延迟，专为 Coding Agent 与自主系统桌面试验打造"
+          ]
+        },
+        {
+          "id": "prime-agent",
+          "name": "Prime Agent",
+          "url": "https://primeintellect.ai/",
+          "description": "面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。",
+          "icon": "https://github.com/PrimeIntellect-ai.png?size=128",
+          "githubRepo": "PrimeIntellect-ai/prime-agent",
+          "features": [
+            "以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流",
+            "内置子 Agent、并行任务与后台会话，支持长时间运行",
+            "通过可回滚的 Harness 状态持续沉淀记忆、技能与工作方式"
           ]
         },
         {
@@ -488,19 +488,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "omnigent",
-          "name": "Omnigent",
-          "url": "https://omnigent.ai",
-          "description": "面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。",
-          "icon": "https://github.com/omnigent-ai.png?size=128",
-          "githubRepo": "omnigent-ai/omnigent",
-          "features": [
-            "在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent",
-            "支持策略审批、权限治理、沙箱与云端执行环境",
-            "可从终端、浏览器、手机和桌面端实时协作"
-          ]
-        },
-        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -513,6 +500,19 @@ export const mockData = {
             "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
             "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
             "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
+          ]
+        },
+        {
+          "id": "omnigent",
+          "name": "Omnigent",
+          "url": "https://omnigent.ai",
+          "description": "面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。",
+          "icon": "https://github.com/omnigent-ai.png?size=128",
+          "githubRepo": "omnigent-ai/omnigent",
+          "features": [
+            "在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent",
+            "支持策略审批、权限治理、沙箱与云端执行环境",
+            "可从终端、浏览器、手机和桌面端实时协作"
           ]
         },
         {
@@ -1445,6 +1445,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "ducter",
+          "name": "Ducter (Mac Only)",
+          "url": "https://ducter.ai",
+          "description": "专为 Mac 设计的自托管个人 AI 伙伴：只需对它交代一次，它便将复杂任务拆解并调度 Claude Code、Codex、Pi 或 DSH 执行，并在完成后携带证明向你汇报。",
+          "icon": "https://github.com/wey-gu.png?size=128",
+          "githubRepo": "wey-gu/ducter",
+          "features": [
+            "macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储",
+            "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
+            "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
+            "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+          ]
+        },
+        {
           "id": "strado",
           "name": "Strado",
           "url": "https://strado.io",
@@ -1469,20 +1483,6 @@ export const mockData = {
             "纯 Rust 高性能状态机内核与共享传输层设计",
             "跨语言生态：提供 Node.js N-API 原生绑定与 TypeScript SDK",
             "内置 Electron 跨平台桌面客户端与运行时性能 Profiler"
-          ]
-        },
-        {
-          "id": "ducter",
-          "name": "Ducter (Mac Only)",
-          "url": "https://ducter.ai",
-          "description": "专为 Mac 设计的自托管个人 AI 伙伴：只需对它交代一次，它便将复杂任务拆解并调度 Claude Code、Codex、Pi 或 DSH 执行，并在完成后携带证明向你汇报。",
-          "icon": "https://github.com/wey-gu.png?size=128",
-          "githubRepo": "wey-gu/ducter",
-          "features": [
-            "macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储",
-            "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
-            "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
-            "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
           ]
         },
         {
@@ -2242,19 +2242,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "invoice-downloader",
-          "name": "Invoice-Downloader",
-          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
-          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
-          "icon": "https://github.com/EthanYoQ.png?size=128",
-          "githubRepo": "EthanYoQ/Invoice-Downloader",
-          "features": [
-            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
-            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
-            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
-          ]
-        },
-        {
           "id": "kohakuterrarium",
           "name": "KohakuTerrarium",
           "url": "https://terrarium.kohaku-lab.org/",
@@ -2266,6 +2253,19 @@ export const mockData = {
             "丰富内置工具与子智能体系统：内置文件、网络、代码执行等多维度工具，并支持无限级递归派生 Sub-agents 协同",
             "持久化多会话管理与上下文隔离：支持状态快照、历史回溯、跨会话长期记忆与数据安全隔离",
             "双界面开箱即用：原生提供沉浸式终端 TUI 与现代响应式 Web UI，开发调试与日常使用两相宜"
+          ]
+        },
+        {
+          "id": "invoice-downloader",
+          "name": "Invoice-Downloader",
+          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
+          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
+          "icon": "https://github.com/EthanYoQ.png?size=128",
+          "githubRepo": "EthanYoQ/Invoice-Downloader",
+          "features": [
+            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
+            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
+            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
           ]
         },
         {
@@ -2765,19 +2765,6 @@ export const mockData = {
       "order": 5,
       "sites": [
         {
-          "id": "deepseek-reasonix",
-          "name": "DeepSeek Reasonix",
-          "url": "http://reasonix.io/",
-          "description": "围绕前缀缓存稳定性设计、可长期运行的终端编码 Agent。",
-          "icon": "https://github.com/esengine.png?size=128",
-          "githubRepo": "esengine/DeepSeek-Reasonix",
-          "features": [
-            "为 DeepSeek 模型原生优化 Agent 循环",
-            "通过稳定前缀缓存降低长任务成本",
-            "提供终端 TUI、工具调用与插件扩展"
-          ]
-        },
-        {
           "id": "anywhere-dsh-desktop",
           "name": "DSH Next (Anywhere Labs)",
           "url": "https://dshdesktop.cn",
@@ -2993,6 +2980,19 @@ export const mockData = {
             "初代 DSH 体验复刻：还原经典按工作区分组的会话管理、双栏与状态栏设计",
             "工具调用时间线透视：工具调用每一步在时间线上清晰展开折叠，流式 Markdown 渲染",
             "Trajectory 轨迹回放复盘：内置执行轨迹可视化与复盘面板，便于调试排查复杂决策流程"
+          ]
+        },
+        {
+          "id": "deepseek-reasonix",
+          "name": "DeepSeek Reasonix",
+          "url": "http://reasonix.io/",
+          "description": "围绕前缀缓存稳定性设计、可长期运行的终端编码 Agent。",
+          "icon": "https://github.com/esengine.png?size=128",
+          "githubRepo": "esengine/DeepSeek-Reasonix",
+          "features": [
+            "为 DeepSeek 模型原生优化 Agent 循环",
+            "通过稳定前缀缓存降低长任务成本",
+            "提供终端 TUI、工具调用与插件扩展"
           ]
         },
         {
