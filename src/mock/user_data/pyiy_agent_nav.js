@@ -48,20 +48,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "deer-flow",
-          "name": "DeerFlow",
-          "url": "https://github.com/bytedance/deer-flow",
-          "description": "字节跳动开源的长流程 SuperAgent Harness，融合沙箱、长期记忆与多子智能体编排，自主处理复杂深度任务。",
-          "icon": "https://github.com/bytedance.png?size=128",
-          "githubRepo": "bytedance/deer-flow",
-          "features": [
-            "长流程自主任务调度：支持从数分钟到数小时的复杂端到端执行",
-            "双层智能体编排：多子智能体（Subagents）并行协作与消息网关路由",
-            "深度研究与代码工程：集学术/行业深度探索、代码编写与多模态创作于一体",
-            "安全隔离运行沙箱与持久化长期记忆系统"
-          ]
-        },
-        {
           "id": "lobehub",
           "name": "LobeHub",
           "url": "https://lobehub.com",
@@ -73,6 +59,20 @@ export const mockData = {
             "闭环工程与持续演进：支持任务自主执行、环境探索与结果复盘，在使用中持续学习进化",
             "多模型与 MCP 协议扩展：深度集成全球主流大模型服务与 Model Context Protocol 工具生态",
             "开箱即用的主动型 Agent：提供主动式任务管理、多智能体协同与个人及团队生产力中枢"
+          ]
+        },
+        {
+          "id": "deer-flow",
+          "name": "DeerFlow",
+          "url": "https://github.com/bytedance/deer-flow",
+          "description": "字节跳动开源的长流程 SuperAgent Harness，融合沙箱、长期记忆与多子智能体编排，自主处理复杂深度任务。",
+          "icon": "https://github.com/bytedance.png?size=128",
+          "githubRepo": "bytedance/deer-flow",
+          "features": [
+            "长流程自主任务调度：支持从数分钟到数小时的复杂端到端执行",
+            "双层智能体编排：多子智能体（Subagents）并行协作与消息网关路由",
+            "深度研究与代码工程：集学术/行业深度探索、代码编写与多模态创作于一体",
+            "安全隔离运行沙箱与持久化长期记忆系统"
           ]
         },
         {
@@ -365,19 +365,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "jcode",
-          "name": "jcode",
-          "url": "https://jcode.sh",
-          "description": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。",
-          "icon": "https://github.com/1jehuang.png?size=128",
-          "githubRepo": "1jehuang/jcode",
-          "features": [
-            "以极低内存占用运行多会话 Agent 工作流",
-            "支持 Claude、OpenAI 等模型与 MCP 扩展",
-            "提供终端/TUI 使用方式，并覆盖 macOS、Linux、Windows"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -390,6 +377,19 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "jcode",
+          "name": "jcode",
+          "url": "https://jcode.sh",
+          "description": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。",
+          "icon": "https://github.com/1jehuang.png?size=128",
+          "githubRepo": "1jehuang/jcode",
+          "features": [
+            "以极低内存占用运行多会话 Agent 工作流",
+            "支持 Claude、OpenAI 等模型与 MCP 扩展",
+            "提供终端/TUI 使用方式，并覆盖 macOS、Linux、Windows"
           ]
         },
         {
@@ -516,6 +516,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
+          ]
+        },
+        {
           "id": "superplane",
           "name": "Superplane",
           "url": "https://superplane.com",
@@ -527,19 +540,6 @@ export const mockData = {
             "AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务",
             "事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪",
             "开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成"
-          ]
-        },
-        {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -570,19 +570,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "thinkrail",
-          "name": "ThinkRail",
-          "url": "https://thinkrail.ai/",
-          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
-          "icon": "https://github.com/JetBrains.png?size=128",
-          "githubRepo": "JetBrains/thinkrail",
-          "features": [
-            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
-            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
-            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -594,6 +581,19 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "thinkrail",
+          "name": "ThinkRail",
+          "url": "https://thinkrail.ai/",
+          "description": "JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。",
+          "icon": "https://github.com/JetBrains.png?size=128",
+          "githubRepo": "JetBrains/thinkrail",
+          "features": [
+            "为每个 Git worktree 提供独立分支、目录和 Agent 上下文",
+            "集成 Monaco 编辑器、Git Changes、终端和规格图查看器",
+            "支持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面"
           ]
         },
         {
@@ -789,19 +789,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "echobird",
-          "name": "EchoBird",
-          "url": "https://Echobird.ai",
-          "description": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
-          "icon": "https://github.com/edison7009.png?size=128",
-          "githubRepo": "edison7009/EchoBird",
-          "features": [
-            "一键安装 Claude Code、Codex、OpenCode 等工具",
-            "集中切换模型与命令行 Agent",
-            "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
-          ]
-        },
-        {
           "id": "zeron",
           "name": "Zeron",
           "url": "https://zeron.sh",
@@ -813,6 +800,19 @@ export const mockData = {
             "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
             "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
             "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
+          ]
+        },
+        {
+          "id": "echobird",
+          "name": "EchoBird",
+          "url": "https://Echobird.ai",
+          "description": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
+          "icon": "https://github.com/edison7009.png?size=128",
+          "githubRepo": "edison7009/EchoBird",
+          "features": [
+            "一键安装 Claude Code、Codex、OpenCode 等工具",
+            "集中切换模型与命令行 Agent",
+            "覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态"
           ]
         },
         {
@@ -1431,20 +1431,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "threadlane",
-          "name": "Threadlane",
-          "url": "https://github.com/wheregmis/threadlane",
-          "description": "基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、会话持久化、智能体执行与沙箱 WASI 扩展。",
-          "icon": "https://github.com/wheregmis.png?size=128",
-          "githubRepo": "wheregmis/threadlane",
-          "features": [
-            "原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境",
-            "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
-            "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
-            "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
-          ]
-        },
-        {
           "id": "ducter",
           "name": "Ducter (Mac Only)",
           "url": "https://ducter.ai",
@@ -1456,6 +1442,20 @@ export const mockData = {
             "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
             "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
             "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+          ]
+        },
+        {
+          "id": "threadlane",
+          "name": "Threadlane",
+          "url": "https://github.com/wheregmis/threadlane",
+          "description": "基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、会话持久化、智能体执行与沙箱 WASI 扩展。",
+          "icon": "https://github.com/wheregmis.png?size=128",
+          "githubRepo": "wheregmis/threadlane",
+          "features": [
+            "原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境",
+            "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
+            "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
+            "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
           ]
         },
         {
@@ -1527,6 +1527,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "hyla",
+          "name": "Hyla",
+          "url": "https://hyla.rpcx.io",
+          "description": "知名 Go 专家 smallnest 开源的跨平台原生 Coding Agent 终端（雨蛙 Hyla），支持在 macOS、Windows 和 Linux 上按项目分组管理 Claude Code、Codex、Pi、OpenCode 等会话。",
+          "icon": "https://github.com/smallnest.png?size=128",
+          "githubRepo": "smallnest/hyla",
+          "features": [
+            "专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅",
+            "项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器",
+            "跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态",
+            "跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置"
+          ]
+        },
+        {
           "id": "knack",
           "name": "Knack",
           "url": "https://github.com/Maidang1/knack",
@@ -1594,20 +1608,6 @@ export const mockData = {
             "深度整合 Git Worktrees：每个分支和编码 Agent 拥有完全独立的工作树与执行环境",
             "多窗格终端与 Agent 协同：在一个窗口中并排调度多个 Coding Agent 与开发终端",
             "毫秒级极速启动：无重度运行时负担，开箱即用集成工作区状态看板"
-          ]
-        },
-        {
-          "id": "hyla",
-          "name": "Hyla",
-          "url": "https://hyla.rpcx.io",
-          "description": "知名 Go 专家 smallnest 开源的跨平台原生 Coding Agent 终端（雨蛙 Hyla），支持在 macOS、Windows 和 Linux 上按项目分组管理 Claude Code、Codex、Pi、OpenCode 等会话。",
-          "icon": "https://github.com/smallnest.png?size=128",
-          "githubRepo": "smallnest/hyla",
-          "features": [
-            "专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅",
-            "项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器",
-            "跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态",
-            "跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置"
           ]
         },
         {
@@ -2269,19 +2269,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "lingtai",
-          "name": "LingTai",
-          "url": "https://lingtai.ai",
-          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
-          "icon": "https://github.com/Lingtai-AI.png?size=128",
-          "githubRepo": "Lingtai-AI/lingtai",
-          "features": [
-            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
-            "围绕证据、工具和实验持续推进研究问题与工程任务",
-            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
-          ]
-        },
-        {
           "id": "flowix",
           "name": "Flowix",
           "url": "https://flowix-memo.com/",
@@ -2293,6 +2280,19 @@ export const mockData = {
             "通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文",
             "支持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文",
             "内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记"
+          ]
+        },
+        {
+          "id": "lingtai",
+          "name": "LingTai",
+          "url": "https://lingtai.ai",
+          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
+          "icon": "https://github.com/Lingtai-AI.png?size=128",
+          "githubRepo": "Lingtai-AI/lingtai",
+          "features": [
+            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
+            "围绕证据、工具和实验持续推进研究问题与工程任务",
+            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
           ]
         },
         {
