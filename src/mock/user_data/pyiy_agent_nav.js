@@ -474,20 +474,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "bisheng",
-          "name": "毕昇 BISHENG",
-          "url": "http://www.bisheng.ai",
-          "description": "【主攻企业场景】面向企业级下一代 AI 应用的开源大模型开发运维平台（LLM DevOps），主攻企业级 RAG、复杂业务流程编排与企业 Agent。",
-          "icon": "https://github.com/dataelement.png?size=128",
-          "githubRepo": "dataelement/bisheng",
-          "features": [
-            "【主攻企业场景】专为企业复杂业务打造：提供企业级权限控制、组织管理、多租户隔离与审计可观测性",
-            "高可用 GenAI 流程与 Agent 编排：以低代码/可视化画布自由串联大模型、工具、条件分支与多智能体",
-            "企业级高质量知识库 RAG：深度结合高精度 OCR、多格式文档切分与混合检索，破解企业非结构化数据落地难题",
-            "模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署"
-          ]
-        },
-        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -500,6 +486,20 @@ export const mockData = {
             "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
             "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
             "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
+          ]
+        },
+        {
+          "id": "bisheng",
+          "name": "毕昇 BISHENG",
+          "url": "http://www.bisheng.ai",
+          "description": "【主攻企业场景】面向企业级下一代 AI 应用的开源大模型开发运维平台（LLM DevOps），主攻企业级 RAG、复杂业务流程编排与企业 Agent。",
+          "icon": "https://github.com/dataelement.png?size=128",
+          "githubRepo": "dataelement/bisheng",
+          "features": [
+            "【主攻企业场景】专为企业复杂业务打造：提供企业级权限控制、组织管理、多租户隔离与审计可观测性",
+            "高可用 GenAI 流程与 Agent 编排：以低代码/可视化画布自由串联大模型、工具、条件分支与多智能体",
+            "企业级高质量知识库 RAG：深度结合高精度 OCR、多格式文档切分与混合检索，破解企业非结构化数据落地难题",
+            "模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署"
           ]
         },
         {
@@ -720,19 +720,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aipyapp",
-          "name": "AiPy",
-          "url": "https://aipy.app",
-          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
-          "icon": "https://github.com/knownsec.png?size=128",
-          "githubRepo": "knownsec/aipyapp",
-          "features": [
-            "将任务拆解为计划、代码、执行与反馈闭环",
-            "直接调用 Python API 与生态包完成复杂操作",
-            "提供任务模式和 Python 模式两种使用方式"
-          ]
-        },
-        {
           "id": "sourcebot",
           "name": "Sourcebot",
           "url": "https://sourcebot.dev",
@@ -745,6 +732,19 @@ export const mockData = {
             "自托管私有化运行：在本地或私有基础设施快速部署，秒级索引多仓库代码",
             "Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent",
             "多仓库极速正则检索与结构化代码浏览体验"
+          ]
+        },
+        {
+          "id": "aipyapp",
+          "name": "AiPy",
+          "url": "https://aipy.app",
+          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
+          "icon": "https://github.com/knownsec.png?size=128",
+          "githubRepo": "knownsec/aipyapp",
+          "features": [
+            "将任务拆解为计划、代码、执行与反馈闭环",
+            "直接调用 Python API 与生态包完成复杂操作",
+            "提供任务模式和 Python 模式两种使用方式"
           ]
         },
         {
@@ -1417,20 +1417,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "lumi",
-          "name": "Lumi",
-          "url": "https://letlumi.com",
-          "description": "基于 C#/.NET 与 Avalonia 构建的开源跨平台桌面 Agent，直接利用已有的 GitHub Copilot、ChatGPT、API 密钥或本地模型执行代码与文件任务，支持手机端协同。",
-          "icon": "https://github.com/adirh3.png?size=128",
-          "githubRepo": "adirh3/Lumi",
-          "features": [
-            "原生 C# 与 Avalonia 跨平台桌面端：支持 Windows、macOS、Linux，兼有 Android 与移动 Web 伴侣",
-            "复用已有 AI 订阅：深度接入 GitHub Copilot SDK、ChatGPT 订阅、商业 API 或本地 Ollama 模型",
-            "代码、文档与网页全场景覆盖：端到端处理多类型工程文件并可在手机端无缝接续任务",
-            "原生 MCP 工具协议扩展：支持 Model Context Protocol 插件，安全扩展外部工具"
-          ]
-        },
-        {
           "id": "ducter",
           "name": "Ducter (Mac Only)",
           "url": "https://ducter.ai",
@@ -1442,6 +1428,20 @@ export const mockData = {
             "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
             "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
             "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+          ]
+        },
+        {
+          "id": "lumi",
+          "name": "Lumi",
+          "url": "https://letlumi.com",
+          "description": "基于 C#/.NET 与 Avalonia 构建的开源跨平台桌面 Agent，直接利用已有的 GitHub Copilot、ChatGPT、API 密钥或本地模型执行代码与文件任务，支持手机端协同。",
+          "icon": "https://github.com/adirh3.png?size=128",
+          "githubRepo": "adirh3/Lumi",
+          "features": [
+            "原生 C# 与 Avalonia 跨平台桌面端：支持 Windows、macOS、Linux，兼有 Android 与移动 Web 伴侣",
+            "复用已有 AI 订阅：深度接入 GitHub Copilot SDK、ChatGPT 订阅、商业 API 或本地 Ollama 模型",
+            "代码、文档与网页全场景覆盖：端到端处理多类型工程文件并可在手机端无缝接续任务",
+            "原生 MCP 工具协议扩展：支持 Model Context Protocol 插件，安全扩展外部工具"
           ]
         },
         {
@@ -1514,19 +1514,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "monolith",
-          "name": "Monolith",
-          "url": "https://github.com/amine123max/Monolith",
-          "description": "本地优先、BYOK 且支持多 Agent 协作的桌面 AI 客户端。",
-          "icon": "https://github.com/amine123max.png?size=128",
-          "githubRepo": "amine123max/Monolith",
-          "features": [
-            "兼容 OpenAI 与 Anthropic 协议的多模型接入",
-            "支持多 Agent 协作与本地模型运行",
-            "在本地加密保存凭据与对话数据"
-          ]
-        },
-        {
           "id": "hyla",
           "name": "Hyla",
           "url": "https://hyla.rpcx.io",
@@ -1538,6 +1525,19 @@ export const mockData = {
             "项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器",
             "跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态",
             "跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置"
+          ]
+        },
+        {
+          "id": "monolith",
+          "name": "Monolith",
+          "url": "https://github.com/amine123max/Monolith",
+          "description": "本地优先、BYOK 且支持多 Agent 协作的桌面 AI 客户端。",
+          "icon": "https://github.com/amine123max.png?size=128",
+          "githubRepo": "amine123max/Monolith",
+          "features": [
+            "兼容 OpenAI 与 Anthropic 协议的多模型接入",
+            "支持多 Agent 协作与本地模型运行",
+            "在本地加密保存凭据与对话数据"
           ]
         },
         {
