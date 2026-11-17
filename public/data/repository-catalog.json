@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-17T00:47:52.108Z",
+  "generatedAt": "2026-11-17T23:50:50.867Z",
   "repositoryCount": 225,
   "successfulCount": 223,
   "failedRepositories": [
@@ -18,8 +18,8 @@
       "htmlUrl": "https://github.com/14790897/paper-ai",
       "homepage": "https://paperai.sixiangjia.de",
       "pushedAt": "2026-11-05T02:17:57Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1760,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1761,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -58,7 +58,7 @@
       "htmlUrl": "https://github.com/15673312611/AI_NovelCraft-",
       "homepage": "",
       "pushedAt": "2026-04-20T00:31:10Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 88,
       "repositoryStatus": "active",
       "archived": false,
@@ -94,9 +94,9 @@
       "repository": "1jehuang/jcode",
       "htmlUrl": "https://github.com/1jehuang/jcode",
       "homepage": "https://jcode.sh",
-      "pushedAt": "2026-11-17T00:44:23Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 21824,
+      "pushedAt": "2026-11-17T12:45:06Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 21858,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -116,10 +116,10 @@
         "tui"
       ],
       "latestRelease": {
-        "tagName": "v0.99.1",
-        "name": "v0.99.1",
-        "publishedAt": "2026-10-22T14:56:09Z",
-        "htmlUrl": "https://github.com/1jehuang/jcode/releases/tag/v0.99.1"
+        "tagName": "v1.0.0",
+        "name": "v1.0.0",
+        "publishedAt": "2026-11-17T04:01:22Z",
+        "htmlUrl": "https://github.com/1jehuang/jcode/releases/tag/v1.0.0"
       },
       "shortDescription": "用 Rust 构建的高性能低内存 Agent Harness，面向多会话编码工作流优化。",
       "detailedDescription": "jcode 是一款基于 Rust 开发的高性能、低资源消耗 Agent Harness，专为多会话编码工作流量身打造。它能够在极低内存占用下稳定承载高频 Agent 任务，全面支持 Claude、OpenAI 等主流模型以及灵活的模型自定义路由。在扩展性与交互体验上，jcode 深度集成了 MCP 协议与模型插件能力，并提供覆盖 macOS、Linux 和 Windows 的终端 TUI 交互界面，为追求极致性能与轻量体验的工程师带来了沉浸式命令行开发助手。",
@@ -147,7 +147,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:44:23Z",
+      "sourcePushedAt": "2026-11-17T12:45:06Z",
       "contentSource": "github-readme"
     },
     "666ghj/BettaFish": {
@@ -155,8 +155,8 @@
       "htmlUrl": "https://github.com/666ghj/BettaFish",
       "homepage": "https://deepwiki.com/666ghj/BettaFish",
       "pushedAt": "2026-10-16T03:33:52Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 42730,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 42731,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -203,9 +203,9 @@
       "repository": "aaif-goose/goose",
       "htmlUrl": "https://github.com/aaif-goose/goose",
       "homepage": "https://goose-docs.ai/",
-      "pushedAt": "2026-11-17T00:46:11Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 56691,
+      "pushedAt": "2026-11-17T23:16:48Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 56726,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -217,10 +217,10 @@
         "mcp"
       ],
       "latestRelease": {
-        "tagName": "v1.59.2",
-        "name": "v1.59.2",
-        "publishedAt": "2026-11-16T05:26:30Z",
-        "htmlUrl": "https://github.com/aaif-goose/goose/releases/tag/v1.59.2"
+        "tagName": "v1.60.0",
+        "name": "v1.60.0",
+        "publishedAt": "2026-11-17T23:08:54Z",
+        "htmlUrl": "https://github.com/aaif-goose/goose/releases/tag/v1.60.0"
       },
       "shortDescription": "可使用任意 LLM 安装、执行、编辑和测试项目的扩展型 Agent。",
       "detailedDescription": "Goose 是一款高度可扩展的开源自主编码 Agent，能够自由接入任意主流大语言模型。与单纯提供代码建议的辅助工具不同，Goose 拥有自主安装依赖、编辑代码文件与直接执行测试的完整闭环能力。在生态扩展上，它深度兼容 MCP 协议，并兼顾桌面客户端与终端命令行交互模式，让开发者能够以极低摩擦将 AI 融入日常开发与调试流程中。",
@@ -248,7 +248,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:46:11Z",
+      "sourcePushedAt": "2026-11-17T23:16:48Z",
       "contentSource": "github-readme"
     },
     "abcwyc/pi-agent-desktop": {
@@ -256,8 +256,8 @@
       "htmlUrl": "https://github.com/abcwyc/pi-agent-desktop",
       "homepage": "https://pi.348580.xyz",
       "pushedAt": "2026-11-15T17:43:12Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 926,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 932,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -308,7 +308,7 @@
       "htmlUrl": "https://github.com/abligail/narralume",
       "homepage": "https://app.narralume.me",
       "pushedAt": "2026-10-22T17:23:12Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 128,
       "repositoryStatus": "active",
       "archived": false,
@@ -365,8 +365,8 @@
       "htmlUrl": "https://github.com/Abnerla/AI_paper",
       "homepage": "",
       "pushedAt": "2026-09-24T15:12:01Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 778,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 780,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -411,8 +411,8 @@
       "repository": "adirh3/Lumi",
       "htmlUrl": "https://github.com/adirh3/Lumi",
       "homepage": "https://letlumi.com",
-      "pushedAt": "2026-11-16T19:47:28Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T17:16:11Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 29,
       "repositoryStatus": "active",
       "archived": false,
@@ -482,16 +482,16 @@
           "README：from the paired Android app or mobile web client."
         ]
       },
-      "sourcePushedAt": "2026-11-16T19:47:28Z",
+      "sourcePushedAt": "2026-11-17T17:16:11Z",
       "contentSource": "github-readme"
     },
     "agentscope-ai/agentscope": {
       "repository": "agentscope-ai/agentscope",
       "htmlUrl": "https://github.com/agentscope-ai/agentscope",
       "homepage": "https://docs.agentscope.io/",
-      "pushedAt": "2026-11-16T12:07:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 36097,
+      "pushedAt": "2026-11-17T10:12:42Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 36175,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -533,7 +533,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T12:07:37Z",
+      "sourcePushedAt": "2026-11-17T10:12:42Z",
       "contentSource": "github-readme"
     },
     "AITabby/dockyard-dsh": {
@@ -541,8 +541,8 @@
       "htmlUrl": "https://github.com/AITabby/dockyard-dsh",
       "homepage": "",
       "pushedAt": "2026-11-16T18:13:12Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 80,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 81,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -643,7 +643,7 @@
       "htmlUrl": "https://github.com/AkaraChen/angel-engine",
       "homepage": "https://angel-engine.vercel.app/",
       "pushedAt": "2026-09-09T00:58:26Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 19,
       "repositoryStatus": "active",
       "archived": false,
@@ -686,8 +686,8 @@
       "htmlUrl": "https://github.com/alfredxw/denova",
       "homepage": "https://denova-ai.com/",
       "pushedAt": "2026-11-15T14:23:14Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1024,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1031,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -738,9 +738,9 @@
       "repository": "alphaXiv/OpenResearch",
       "htmlUrl": "https://github.com/alphaXiv/OpenResearch",
       "homepage": "https://openresearch.sh/",
-      "pushedAt": "2026-11-17T00:43:24Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 8175,
+      "pushedAt": "2026-11-17T23:41:15Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 8193,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -778,7 +778,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:43:24Z",
+      "sourcePushedAt": "2026-11-17T23:41:15Z",
       "contentSource": "github-readme"
     },
     "am-will/gooey-pi": {
@@ -786,7 +786,7 @@
       "htmlUrl": "https://github.com/am-will/gooey-pi",
       "homepage": "https://github.com/am-will/gooey-pi",
       "pushedAt": "2026-10-25T05:02:03Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 978,
       "repositoryStatus": "active",
       "archived": false,
@@ -843,7 +843,7 @@
       "htmlUrl": "https://github.com/amine123max/Monolith",
       "homepage": "",
       "pushedAt": "2026-08-13T13:44:51Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 8,
       "repositoryStatus": "active",
       "archived": false,
@@ -896,8 +896,8 @@
       "repository": "ANDRETRIPOL/OpenGhost",
       "htmlUrl": "https://github.com/ANDRETRIPOL/OpenGhost",
       "homepage": "https://andretripol.github.io/OpenGhost/",
-      "pushedAt": "2026-11-13T22:57:03Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T23:08:26Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 297,
       "repositoryStatus": "active",
       "archived": false,
@@ -948,7 +948,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-13T22:57:03Z",
+      "sourcePushedAt": "2026-11-17T23:08:26Z",
       "contentSource": "github-readme"
     },
     "Anionex/banana-slides": {
@@ -956,8 +956,8 @@
       "htmlUrl": "https://github.com/Anionex/banana-slides",
       "homepage": "https://bananaslides.online",
       "pushedAt": "2026-11-16T05:51:02Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 16021,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 16025,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1004,19 +1004,19 @@
       "repository": "anomalyco/opencode",
       "htmlUrl": "https://github.com/anomalyco/opencode",
       "homepage": "https://opencode.ai",
-      "pushedAt": "2026-11-17T00:44:31Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 227323,
+      "pushedAt": "2026-11-17T23:47:11Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 227591,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
       "language": "TypeScript",
       "topics": [],
       "latestRelease": {
-        "tagName": "v1.19.5",
-        "name": "v1.19.5",
-        "publishedAt": "2026-10-28T06:17:49Z",
-        "htmlUrl": "https://github.com/anomalyco/opencode/releases/tag/v1.19.5"
+        "tagName": "v1.19.6",
+        "name": "v1.19.6",
+        "publishedAt": "2026-11-17T07:21:32Z",
+        "htmlUrl": "https://github.com/anomalyco/opencode/releases/tag/v1.19.6"
       },
       "shortDescription": "新一代开源顶尖 AI 编程智能体，解耦模型接入循环（支持 200+ 大模型），提供终端 TUI、桌面 GUI 与 SDK，内置 Plan 与 Build 双智能体模式。",
       "detailedDescription": "OpenCode 是全球极具影响力的顶级开源 AI 软件工程智能体。它突破性地将智能体决策交互循环与底层语言模型解耦，允许开发者在同一个会话中按需无缝切换 200+ 主流云端与本地开源模型。OpenCode 提供优雅的终端 TUI 界面、桌面 GUI 客户端以及可编程 TypeScript SDK，并标配经过实战检验的双智能体模式：Plan 模式专用于安全无破坏的只读代码库探索与架构推导，Build 模式则拥有完整系统权限自主编写代码、运行测试并迭代修复，全面释放开发者的生产力潜能。",
@@ -1044,16 +1044,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:44:31Z",
+      "sourcePushedAt": "2026-11-17T23:47:11Z",
       "contentSource": "github-readme"
     },
     "anomalyco/rune": {
       "repository": "anomalyco/rune",
       "htmlUrl": "https://github.com/anomalyco/rune",
       "homepage": "",
-      "pushedAt": "2026-11-17T00:42:46Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 7335,
+      "pushedAt": "2026-11-17T23:33:32Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 7427,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1080,20 +1080,20 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:42:46Z",
+      "sourcePushedAt": "2026-11-17T23:33:32Z",
       "contentSource": "github-readme"
     },
     "anywhere-labs/Agents-Anywhere": {
       "repository": "anywhere-labs/Agents-Anywhere",
       "htmlUrl": "https://github.com/anywhere-labs/Agents-Anywhere",
       "homepage": "https://agents-anywhere.com",
-      "pushedAt": "2026-11-16T13:08:28Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3479,
+      "pushedAt": "2026-11-17T14:47:21Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3524,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
-      "language": "TypeScript",
+      "language": "Python",
       "topics": [
         "acp",
         "agentclientprotocol",
@@ -1149,16 +1149,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T13:08:28Z",
+      "sourcePushedAt": "2026-11-17T14:47:21Z",
       "contentSource": "github-readme"
     },
     "anywhere-labs/dsh-desktop": {
       "repository": "anywhere-labs/dsh-desktop",
       "htmlUrl": "https://github.com/anywhere-labs/dsh-desktop",
       "homepage": "https://dshdesktop.cn",
-      "pushedAt": "2026-11-16T10:15:02Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 36169,
+      "pushedAt": "2026-11-17T11:37:42Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 36268,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1211,16 +1211,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T10:15:02Z",
+      "sourcePushedAt": "2026-11-17T11:37:42Z",
       "contentSource": "github-readme"
     },
     "apache/maka": {
       "repository": "apache/maka",
       "htmlUrl": "https://github.com/apache/maka",
       "homepage": "",
-      "pushedAt": "2026-11-17T00:16:38Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 5978,
+      "pushedAt": "2026-11-17T21:09:33Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 5980,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1271,16 +1271,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:16:38Z",
+      "sourcePushedAt": "2026-11-17T21:09:33Z",
       "contentSource": "github-readme"
     },
     "ApodexAI/FrontierAgent": {
       "repository": "ApodexAI/FrontierAgent",
       "htmlUrl": "https://github.com/ApodexAI/FrontierAgent",
       "homepage": "https://www.apodex.ai",
-      "pushedAt": "2026-11-17T00:38:38Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 5440,
+      "pushedAt": "2026-11-17T22:18:29Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 5441,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1317,7 +1317,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:38:38Z",
+      "sourcePushedAt": "2026-11-17T22:18:29Z",
       "contentSource": "github-readme"
     },
     "AQBot-Desktop/AQBot": {
@@ -1325,8 +1325,8 @@
       "htmlUrl": "https://github.com/AQBot-Desktop/AQBot",
       "homepage": "https://app.aqbot.top",
       "pushedAt": "2026-10-31T14:59:35Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 925,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 927,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1433,9 +1433,9 @@
       "repository": "ayuayue/PiDeck",
       "htmlUrl": "https://github.com/ayuayue/PiDeck",
       "homepage": "https://pideck.caoayu.top",
-      "pushedAt": "2026-11-16T21:42:57Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1225,
+      "pushedAt": "2026-11-17T20:32:03Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1229,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1492,7 +1492,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T21:42:57Z",
+      "sourcePushedAt": "2026-11-17T20:32:03Z",
       "contentSource": "github-readme"
     },
     "bestagentkits/design-studio-ai": {
@@ -1500,7 +1500,7 @@
       "htmlUrl": "https://github.com/bestagentkits/design-studio-ai",
       "homepage": "https://studio.agentkit.best",
       "pushedAt": "2026-10-12T15:07:57Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 232,
       "repositoryStatus": "active",
       "archived": false,
@@ -1538,8 +1538,8 @@
       "htmlUrl": "https://github.com/binary-husky/gpt_academic",
       "homepage": "https://github.com/binary-husky/gpt_academic/wiki/online",
       "pushedAt": "2026-01-25T12:33:10Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 71672,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 71679,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1585,9 +1585,9 @@
       "repository": "block/buzz",
       "htmlUrl": "https://github.com/block/buzz",
       "homepage": "",
-      "pushedAt": "2026-11-17T00:46:18Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 37526,
+      "pushedAt": "2026-11-17T23:42:28Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 37556,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1633,7 +1633,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:46:18Z",
+      "sourcePushedAt": "2026-11-17T23:42:28Z",
       "contentSource": "github-readme"
     },
     "Breeze-mi/deepseek-harness-desktop": {
@@ -1641,7 +1641,7 @@
       "htmlUrl": "https://github.com/Breeze-mi/deepseek-harness-desktop",
       "homepage": "",
       "pushedAt": "2026-08-24T17:50:04Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 3,
       "repositoryStatus": "active",
       "archived": false,
@@ -1683,9 +1683,9 @@
       "repository": "bytedance/deer-flow",
       "htmlUrl": "https://github.com/bytedance/deer-flow",
       "homepage": "https://deerflow.tech",
-      "pushedAt": "2026-11-16T23:46:01Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 85407,
+      "pushedAt": "2026-11-17T14:02:31Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 85450,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1733,7 +1733,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T23:46:01Z",
+      "sourcePushedAt": "2026-11-17T14:02:31Z",
       "contentSource": "github-readme"
     },
     "caicaicai/AgentPod": {
@@ -1741,7 +1741,7 @@
       "htmlUrl": "https://github.com/caicaicai/AgentPod",
       "homepage": "",
       "pushedAt": "2026-08-24T16:40:49Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 27,
       "repositoryStatus": "active",
       "archived": false,
@@ -1778,7 +1778,7 @@
       "htmlUrl": "https://github.com/capybara-zy/xiaoye-ai",
       "homepage": "https://xiaoye.io",
       "pushedAt": "2026-06-17T10:23:07Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 308,
       "repositoryStatus": "active",
       "archived": false,
@@ -1808,9 +1808,9 @@
       "repository": "chaitin/MonkeyCode",
       "htmlUrl": "https://github.com/chaitin/MonkeyCode",
       "homepage": "https://work.baizhi.cloud/",
-      "pushedAt": "2026-11-16T15:02:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 5217,
+      "pushedAt": "2026-11-17T15:32:27Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 5258,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1866,7 +1866,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T15:02:45Z",
+      "sourcePushedAt": "2026-11-17T15:32:27Z",
       "contentSource": "github-readme"
     },
     "Chasen-Liao/pi-agent-desktop": {
@@ -1874,8 +1874,8 @@
       "htmlUrl": "https://github.com/Chasen-Liao/pi-agent-desktop",
       "homepage": "https://chasen-liao.github.io/pi-agent-desktop/",
       "pushedAt": "2026-11-09T14:16:08Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 339,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 341,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1924,9 +1924,9 @@
       "repository": "CherryHQ/cherry-studio",
       "htmlUrl": "https://github.com/CherryHQ/cherry-studio",
       "homepage": "https://cherryai.com",
-      "pushedAt": "2026-11-17T00:16:25Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 53568,
+      "pushedAt": "2026-11-17T23:42:34Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 53601,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -1986,7 +1986,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:16:25Z",
+      "sourcePushedAt": "2026-11-17T23:42:34Z",
       "contentSource": "github-readme"
     },
     "cloudflare/vibesdk": {
@@ -1994,8 +1994,8 @@
       "htmlUrl": "https://github.com/cloudflare/vibesdk",
       "homepage": "https://build.cloudflare.dev",
       "pushedAt": "2026-10-22T01:20:01Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 5477,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 5476,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2038,9 +2038,9 @@
       "repository": "CopilotKit/OpenBot",
       "htmlUrl": "https://github.com/CopilotKit/OpenBot",
       "homepage": "https://open.bot",
-      "pushedAt": "2026-11-17T00:46:01Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 12600,
+      "pushedAt": "2026-11-17T23:45:10Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 12734,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2055,10 +2055,10 @@
         "mcp"
       ],
       "latestRelease": {
-        "tagName": "v1.0.3",
-        "name": "v1.0.3",
-        "publishedAt": "2026-11-14T04:05:50Z",
-        "htmlUrl": "https://github.com/CopilotKit/OpenBot/releases/tag/v1.0.3"
+        "tagName": "v1.1.0",
+        "name": "v1.1.0",
+        "publishedAt": "2026-11-17T09:57:15Z",
+        "htmlUrl": "https://github.com/CopilotKit/OpenBot/releases/tag/v1.1.0"
       },
       "shortDescription": "CopilotKit 开源的 AI 虚拟同事平台，为每个 Agent 分配独立沙箱环境（浏览器、文件与工具），具备全流程操作治理与可追溯审计。",
       "detailedDescription": "OpenBot 是由 CopilotKit 开源的 AI 虚拟同事平台，旨在将智能体真正作为团队成员融入实际工作流。它为每个 AI 虚拟同事分配了完全隔离的虚拟电脑环境，内置独立的 Chromium 浏览器、文件系统工作区与专用工具链。平台深度内置操作治理机制，在执行关键动作前开展策略评估，事后留存完整的可追溯审计记录；同时广泛兼容 AG-UI 与 LangGraph 协议，配合开箱即用的 Web 协同控制台，让企业与开发者能够安全、可控地调度专属数字员工。",
@@ -2094,16 +2094,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:46:01Z",
+      "sourcePushedAt": "2026-11-17T23:45:10Z",
       "contentSource": "github-readme"
     },
     "CopilotKit/OpenMuse": {
       "repository": "CopilotKit/openfuse",
       "htmlUrl": "https://github.com/CopilotKit/openfuse",
       "homepage": "",
-      "pushedAt": "2026-11-16T17:03:32Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 6498,
+      "pushedAt": "2026-11-17T22:00:23Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 6513,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2140,7 +2140,7 @@
           "README：4. Configure a Google OAuth web client with Gmail and Calendar APIs enabled. Set GOOGLE CLIENT ID and GOOGLE CLIENT SECRET ; register ${PUBLIC API URL}/api/google/callback as its r"
         ]
       },
-      "sourcePushedAt": "2026-11-16T17:03:32Z",
+      "sourcePushedAt": "2026-11-17T22:00:23Z",
       "contentSource": "github-readme"
     },
     "crane-in-clear-sky/WorkWit-AI-Agent": {
@@ -2148,7 +2148,7 @@
       "htmlUrl": "https://github.com/crane-in-clear-sky/WorkWit-AI-Agent",
       "homepage": "",
       "pushedAt": "2026-08-27T01:20:15Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 108,
       "repositoryStatus": "active",
       "archived": false,
@@ -2190,9 +2190,9 @@
       "repository": "cristicretu/diri",
       "htmlUrl": "https://github.com/cristicretu/diri",
       "homepage": "https://diri.sh",
-      "pushedAt": "2026-11-16T01:58:00Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 497,
+      "pushedAt": "2026-11-17T19:05:28Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 498,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2235,7 +2235,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T01:58:00Z",
+      "sourcePushedAt": "2026-11-17T19:05:28Z",
       "contentSource": "github-readme"
     },
     "crynta/terax-ai": {
@@ -2243,8 +2243,8 @@
       "htmlUrl": "https://github.com/crynta/terax-ai",
       "homepage": "https://terax.app",
       "pushedAt": "2026-11-16T03:13:48Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 9470,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 9474,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2303,8 +2303,8 @@
       "htmlUrl": "https://github.com/csyqlz/VOZEB-PRO",
       "homepage": "",
       "pushedAt": "2026-10-28T05:01:30Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 999,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1000,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2341,7 +2341,7 @@
       "htmlUrl": "https://github.com/ct-jyjntc/pi-web",
       "homepage": "https://ct-jyjntc.github.io/pi-web/",
       "pushedAt": "2026-08-18T22:42:54Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 40,
       "repositoryStatus": "archived",
       "archived": true,
@@ -2388,7 +2388,7 @@
       "htmlUrl": "https://github.com/dandandujie/vibedesign",
       "homepage": "",
       "pushedAt": "2026-08-24T07:09:17Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 72,
       "repositoryStatus": "active",
       "archived": false,
@@ -2434,9 +2434,9 @@
       "repository": "dataelement/bisheng",
       "htmlUrl": "https://github.com/dataelement/bisheng",
       "homepage": "http://www.bisheng.ai",
-      "pushedAt": "2026-11-16T14:21:57Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 12332,
+      "pushedAt": "2026-11-17T17:11:49Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 12347,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2463,10 +2463,10 @@
         "workflow"
       ],
       "latestRelease": {
-        "tagName": "v3.0.1",
-        "name": "v3.0.1",
-        "publishedAt": "2026-11-10T18:44:29Z",
-        "htmlUrl": "https://github.com/dataelement/bisheng/releases/tag/v3.0.1"
+        "tagName": "v3.0.2",
+        "name": "v3.0.2",
+        "publishedAt": "2026-11-17T09:31:30Z",
+        "htmlUrl": "https://github.com/dataelement/bisheng/releases/tag/v3.0.2"
       },
       "shortDescription": "【主攻企业场景】面向企业级下一代 AI 应用的开源大模型开发运维平台（LLM DevOps），主攻企业级 RAG、复杂业务流程编排与企业 Agent。",
       "detailedDescription": "毕昇 BISHENG 是一套【主攻企业场景】面向企业级下一代 AI 应用的开源大模型开发运维平台（LLM DevOps），主攻企业级 RAG、复杂业务流程编排与企业 Agent。 在核心能力方面，系统能够高效支持专为企业复杂业务打造：提供企业级权限控制、组织管理、多租户隔离与审计可观测性与高可用 GenAI 流程与 Agent 编排：以低代码/可视化画布自由串联大模型、工具、条件分支与多智能体，并针对企业级高质量知识库 RAG：深度结合高精度 OCR、多格式文档切分与混合检索，破解企业非结构化数据落地难题进行了深度打磨。 在运行环境与生态集成方面，模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -2485,7 +2485,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T14:21:57Z",
+      "sourcePushedAt": "2026-11-17T17:11:49Z",
       "contentSource": "github-readme"
     },
     "dataelement/dsh-desktop": {
@@ -2493,8 +2493,8 @@
       "htmlUrl": "https://github.com/dataelement/dsh-desktop",
       "homepage": "https://dshdesktop.com",
       "pushedAt": "2026-11-16T13:40:07Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 19362,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 19592,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2551,9 +2551,9 @@
       "repository": "datagallery-ai/dataagent",
       "htmlUrl": "https://github.com/datagallery-ai/dataagent",
       "homepage": "https://datagallery-ai.github.io/dataagent/",
-      "pushedAt": "2026-11-16T13:40:07Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 741,
+      "pushedAt": "2026-11-17T12:05:06Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 742,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2601,7 +2601,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T13:40:07Z",
+      "sourcePushedAt": "2026-11-17T12:05:06Z",
       "contentSource": "github-readme"
     },
     "datagallery-lab/datafoundry": {
@@ -2609,7 +2609,7 @@
       "htmlUrl": "https://github.com/datagallery-lab/datafoundry",
       "homepage": "https://datagallery-ai.github.io/datafoundry/",
       "pushedAt": "2026-08-17T07:29:20Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 85,
       "repositoryStatus": "active",
       "archived": false,
@@ -2651,8 +2651,8 @@
       "htmlUrl": "https://github.com/deer-flow/llm-space",
       "homepage": "https://deer-flow.github.io/llm-space/",
       "pushedAt": "2026-11-09T08:51:52Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2135,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2136,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2703,7 +2703,7 @@
       "htmlUrl": "https://github.com/dhx007/mygo-dsh",
       "homepage": "",
       "pushedAt": "2026-10-30T01:09:20Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 0,
       "repositoryStatus": "active",
       "archived": false,
@@ -2735,9 +2735,9 @@
       "repository": "didi/helixharness",
       "htmlUrl": "https://github.com/didi/helixharness",
       "homepage": "",
-      "pushedAt": "2026-11-14T17:50:46Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 438,
+      "pushedAt": "2026-11-17T03:03:00Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 442,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2781,16 +2781,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-14T17:50:46Z",
+      "sourcePushedAt": "2026-11-17T03:03:00Z",
       "contentSource": "github-readme"
     },
     "different-ai/openwork": {
       "repository": "different-ai/openwork",
       "htmlUrl": "https://github.com/different-ai/openwork",
       "homepage": "https://openworklabs.com",
-      "pushedAt": "2026-11-17T00:33:30Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 24547,
+      "pushedAt": "2026-11-17T23:39:15Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 24552,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2828,15 +2828,15 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:33:30Z",
+      "sourcePushedAt": "2026-11-17T23:39:15Z",
       "contentSource": "github-readme"
     },
     "diodeme/Gold-Band": {
       "repository": "diodeme/Gold-Band",
       "htmlUrl": "https://github.com/diodeme/Gold-Band",
       "homepage": "",
-      "pushedAt": "2026-11-08T15:50:55Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T12:37:11Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 165,
       "repositoryStatus": "active",
       "archived": false,
@@ -2883,7 +2883,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-08T15:50:55Z",
+      "sourcePushedAt": "2026-11-17T12:37:11Z",
       "contentSource": "github-readme"
     },
     "donghzs/vermes": {
@@ -2891,7 +2891,7 @@
       "htmlUrl": "https://github.com/donghzs/vermes",
       "homepage": "https://vbit.top",
       "pushedAt": "2026-10-07T00:29:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 17,
       "repositoryStatus": "active",
       "archived": false,
@@ -2944,9 +2944,9 @@
       "repository": "edison7009/EchoBird",
       "htmlUrl": "https://github.com/edison7009/EchoBird",
       "homepage": "https://EchoBird.ai",
-      "pushedAt": "2026-11-16T18:37:20Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3563,
+      "pushedAt": "2026-11-17T22:27:00Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3568,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -2970,10 +2970,10 @@
         "zcode"
       ],
       "latestRelease": {
-        "tagName": "v6.3.4",
-        "name": "EchoBird v6.3.4",
-        "publishedAt": "2026-11-14T23:43:03Z",
-        "htmlUrl": "https://github.com/edison7009/EchoBird/releases/tag/v6.3.4"
+        "tagName": "v6.3.6",
+        "name": "EchoBird v6.3.6",
+        "publishedAt": "2026-11-17T16:33:32Z",
+        "htmlUrl": "https://github.com/edison7009/EchoBird/releases/tag/v6.3.6"
       },
       "shortDescription": "一键安装并切换主流 AI 编码 CLI 与桌面 Agent。",
       "detailedDescription": "EchoBird 是一套一键安装并切换主流 AI 编码 CLI 与桌面 Agent。 在具体应用场景中，不仅支持一键安装 Claude Code、Codex、OpenCode 等工具，还可协同完成覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态。 在运行环境与生态集成方面，集中切换模型与命令行 Agent，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -3004,16 +3004,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T18:37:20Z",
+      "sourcePushedAt": "2026-11-17T22:27:00Z",
       "contentSource": "github-readme"
     },
     "egoist/lorca": {
       "repository": "egoist/lorca",
       "htmlUrl": "https://github.com/egoist/lorca",
       "homepage": "https://lorca.app",
-      "pushedAt": "2026-11-16T05:33:17Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 376,
+      "pushedAt": "2026-11-17T07:11:04Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 377,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3059,26 +3059,26 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T05:33:17Z",
+      "sourcePushedAt": "2026-11-17T07:11:04Z",
       "contentSource": "github-readme"
     },
     "egoist/mygo": {
       "repository": "egoist/mygo",
       "htmlUrl": "https://github.com/egoist/mygo",
       "homepage": "https://mygo.run",
-      "pushedAt": "2026-11-16T21:41:23Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 6402,
+      "pushedAt": "2026-11-17T22:46:15Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 6482,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
       "language": "Go",
       "topics": [],
       "latestRelease": {
-        "tagName": "v0.9.2",
-        "name": "MyGo 0.9.2",
-        "publishedAt": "2026-11-16T12:56:26Z",
-        "htmlUrl": "https://github.com/egoist/mygo/releases/tag/v0.9.2"
+        "tagName": "v0.10.0",
+        "name": "MyGo 0.10.0",
+        "publishedAt": "2026-11-17T18:16:03Z",
+        "htmlUrl": "https://github.com/egoist/mygo/releases/tag/v0.10.0"
       },
       "shortDescription": "EGOIST 开源的纯 Go 语言跨平台桌面应用与智能客户端开发底座，支持原生 GPU 渲染 UI 或 Webview 前端混合界面，单文件极速构建。",
       "detailedDescription": "MyGo 是知名开源开发者 EGOIST 打造的高性能跨平台桌面应用框架。采用 100% 纯 Go 实现（绝无 CGO 依赖），开发者可以轻松在任一系统上一键交叉编译出仅有数兆大小的极简独立二进制。MyGo 支持双重渲染引擎：既可以通过系统原生 Webview 加载任何现代 Web 前端，并通过强类型 IPC 客户端直接调用 Go 逻辑；也可以采用完全纯 Go 编写原生 UI，直接利用 Metal、Direct3D 11 或 OpenGL 在 GPU 上极速绘制，实现微秒级冷启动与超低内存消耗，非常适合构建轻巧强韧的垂直 Agent 桌面客户端。",
@@ -3090,7 +3090,9 @@
         "提供桌面应用体验"
       ],
       "platforms": [
-        "windows"
+        "windows",
+        "android",
+        "ios"
       ],
       "platformEvidence": {
         "windows": [
@@ -3098,11 +3100,17 @@
           "README：- Ready to ship : app bundles and disk images, Windows installers, Debian"
         ],
         "macos": [],
-        "android": [],
-        "ios": [],
+        "android": [
+          "README：- Phones too : the same app on iOS and Android, pages in their web",
+          "README：an emulator or a device, and builds for the App Store and Google Play."
+        ],
+        "ios": [
+          "README：- Phones too : the same app on iOS and Android, pages in their web",
+          "README：an emulator or a device, and builds for the App Store and Google Play."
+        ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T21:41:23Z",
+      "sourcePushedAt": "2026-11-17T22:46:15Z",
       "contentSource": "github-readme"
     },
     "egoist/waku": {
@@ -3110,8 +3118,8 @@
       "htmlUrl": "https://github.com/egoist/waku",
       "homepage": "https://waku.sh",
       "pushedAt": "2026-10-02T12:15:24Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1613,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1614,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3168,9 +3176,9 @@
       "repository": "EKKOLearnAI/ekko-studio",
       "htmlUrl": "https://github.com/EKKOLearnAI/ekko-studio",
       "homepage": "https://ekkostudio.xyz",
-      "pushedAt": "2026-11-16T22:33:33Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 11783,
+      "pushedAt": "2026-11-17T23:27:51Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 11788,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3197,10 +3205,10 @@
         "workflow-automation"
       ],
       "latestRelease": {
-        "tagName": "v0.8.25",
-        "name": "Ekko Studio v0.8.25",
-        "publishedAt": "2026-11-16T12:13:24Z",
-        "htmlUrl": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.25"
+        "tagName": "v0.8.28",
+        "name": "Ekko Studio v0.8.28",
+        "publishedAt": "2026-11-17T23:27:52Z",
+        "htmlUrl": "https://github.com/EKKOLearnAI/ekko-studio/releases/tag/v0.8.28"
       },
       "shortDescription": "本地优先的多 Agent 桌面应用与 Web 控制台，支持 Hermes、Claude Code、Codex、Pi、DSH 等主流智能体与可视化工作流。",
       "detailedDescription": "Ekko Studio (原 Hermes Studio) 专注于本地优先的多 Agent 桌面应用与 Web 控制台，支持 Hermes、Claude Code、Codex、Pi、DSH 等主流智能体与可视化工作流。 在核心功能上，系统支持统一调度 Hermes、Ekko、Claude Code、Codex、Pi 与 DSH 等运行时。 在运行环境与生态集成方面，统一运行对话、多 Agent 群组协作、可视化工作流与编码任务，同时提供本地优先会话、工具调用链路追踪与生成文件实时预览，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -3231,16 +3239,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T22:33:33Z",
+      "sourcePushedAt": "2026-11-17T23:27:51Z",
       "contentSource": "github-readme"
     },
     "elie222/rakazo": {
       "repository": "elie222/rakazo",
       "htmlUrl": "https://github.com/elie222/rakazo",
       "homepage": "https://rakazo.com",
-      "pushedAt": "2026-11-17T00:46:08Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 8840,
+      "pushedAt": "2026-11-17T23:49:45Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 9025,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3300,7 +3308,7 @@
           "README：提供 Web 应用访问"
         ]
       },
-      "sourcePushedAt": "2026-11-17T00:46:08Z",
+      "sourcePushedAt": "2026-11-17T23:49:45Z",
       "contentSource": "github-readme"
     },
     "emanuele-web04/synara": {
@@ -3358,19 +3366,19 @@
       "repository": "Emanuele-web04/synara",
       "htmlUrl": "https://github.com/Emanuele-web04/synara",
       "homepage": "https://trysynara.com",
-      "pushedAt": "2026-11-17T00:30:05Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2242,
+      "pushedAt": "2026-11-17T23:46:43Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2255,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
       "language": "TypeScript",
       "topics": [],
       "latestRelease": {
-        "tagName": "v1.6.1",
-        "name": "Synara v1.6.1",
-        "publishedAt": "2026-11-16T23:53:03Z",
-        "htmlUrl": "https://github.com/Emanuele-web04/synara/releases/tag/v1.6.1"
+        "tagName": "v1.6.2",
+        "name": "Synara v1.6.2",
+        "publishedAt": "2026-11-17T23:15:49Z",
+        "htmlUrl": "https://github.com/Emanuele-web04/synara/releases/tag/v1.6.2"
       },
       "shortDescription": "本地优先的 AI 编码智能体图形化工作空间，支持跨模型任务交接、隔离 Worktree 并行与双向 MCP 协议。",
       "detailedDescription": "Synara 是一款以本地优先为核心原则打造的现代化 AI 编码智能体桌面工作空间。它为开发者屏蔽了管理多个智能体 CLI 的底层复杂性，在直观的图形化界面中统一组织项目开发流、终端交互与浏览器实时预览。平台独创了跨 Provider 的任务移交机制，允许开发者在 Claude Code、Codex 等不同模型与工具之间平滑流转任务，同时无缝延续项目整体上下文。为了应对多 Agent 并行推进的高并发场景，Synara 深度集成了 Git 隔离 Worktree 管理，有效防止不同智能体对代码文件的意外覆盖。此外，Synara 原生支持双向 MCP 协议，既可让内置 Agent 调用丰富的外接工具链，又能作为 MCP 服务端对外开放，为开发者带来了安全、可控且优雅的端到端 Agent 编程环境。",
@@ -3392,13 +3400,13 @@
         ],
         "macos": [
           "README：Current native release targets are Windows x64, macOS Intel, macOS Apple Silicon, and Linux x64.",
-          "Release：Synara-1.6.1-arm64.dmg"
+          "Release：Synara-1.6.2-arm64.dmg"
         ],
         "android": [],
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:30:05Z",
+      "sourcePushedAt": "2026-11-17T23:46:43Z",
       "contentSource": "github-readme"
     },
     "enowdev/enowx": {
@@ -3406,8 +3414,8 @@
       "htmlUrl": "https://github.com/enowdev/enowx",
       "homepage": "https://enowx.ai",
       "pushedAt": "2026-11-12T06:38:38Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 41,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 42,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3473,8 +3481,8 @@
       "htmlUrl": "https://github.com/esengine/DeepSeek-Reasonix",
       "homepage": "http://reasonix.io/",
       "pushedAt": "2026-11-12T08:30:31Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 36111,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 36106,
       "repositoryStatus": "archived",
       "archived": true,
       "disabled": false,
@@ -3541,9 +3549,9 @@
       "repository": "EthanYoQ/Pagekin",
       "htmlUrl": "https://github.com/EthanYoQ/Pagekin",
       "homepage": "https://www.orz.md/ai-novel-writer/",
-      "pushedAt": "2026-11-16T16:10:55Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2670,
+      "pushedAt": "2026-11-17T23:42:15Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2681,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3602,7 +3610,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T16:10:55Z",
+      "sourcePushedAt": "2026-11-17T23:42:15Z",
       "contentSource": "github-readme"
     },
     "EthanYoQ/Invoice-Downloader": {
@@ -3610,8 +3618,8 @@
       "htmlUrl": "https://github.com/EthanYoQ/Invoice-Downloader",
       "homepage": "https://github.com/EthanYoQ/Invoice-Downloader/releases/latest",
       "pushedAt": "2026-11-07T17:14:13Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 547,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 549,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3676,7 +3684,7 @@
       "htmlUrl": "https://github.com/euanguo/dsh-studio",
       "homepage": "https://euanguo.github.io/dsh-studio/",
       "pushedAt": "2026-08-30T14:17:15Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 12,
       "repositoryStatus": "archived",
       "archived": true,
@@ -3740,9 +3748,9 @@
       "repository": "EverMind-AI/Raven",
       "htmlUrl": "https://github.com/EverMind-AI/Raven",
       "homepage": "https://raven.evermind.ai",
-      "pushedAt": "2026-11-16T17:26:04Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 6226,
+      "pushedAt": "2026-11-17T17:06:53Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 6239,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3770,10 +3778,10 @@
         "super-agent"
       ],
       "latestRelease": {
-        "tagName": "v0.2.7",
-        "name": "Raven 0.2.7 (2026-11-03)",
-        "publishedAt": "2026-11-03T16:25:01Z",
-        "htmlUrl": "https://github.com/EverMind-AI/Raven/releases/tag/v0.2.7"
+        "tagName": "v0.2.8",
+        "name": "Raven 0.2.8 (2026-11-17)",
+        "publishedAt": "2026-11-17T14:06:54Z",
+        "htmlUrl": "https://github.com/EverMind-AI/Raven/releases/tag/v0.2.8"
       },
       "shortDescription": "以记忆为核心、可自我改进的 Agent Harness，支持主动行为、上下文控制与技能演化，构建面向全域协作的自进化多智能体生态。",
       "detailedDescription": "Raven 专注于以记忆为核心、可自我改进的 Agent Harness，支持主动行为、上下文控制与技能演化，构建面向全域协作的自进化多智能体生态。 在核心能力方面，系统能够高效支持以记忆为核心与自我演化（RSI）：面向递归自我改进设计，沉淀长效记忆与成功经验，驱动智能体持续自我升级与上下文精准控制与主动行为：具备主动环境感知、动态 DAG 任务编排与长短期上下文精细化治理能力，并针对技能进化与工具自主扩容：支持在真实任务中探索、提炼并沉淀新技能，实现跨域技能网络自我进化进行了深度打磨。 在运行环境与生态集成方面，多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -3801,7 +3809,7 @@
           "README：Then open in your browser. Prerequisites are"
         ]
       },
-      "sourcePushedAt": "2026-11-16T17:26:04Z",
+      "sourcePushedAt": "2026-11-17T17:06:53Z",
       "contentSource": "github-readme"
     },
     "FaqFirebase/pi-desktop": {
@@ -3809,8 +3817,8 @@
       "htmlUrl": "https://github.com/FaqFirebase/pi-desktop",
       "homepage": "https://pi-desktop.com",
       "pushedAt": "2026-11-15T23:25:43Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 412,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 416,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3871,9 +3879,9 @@
       "repository": "fastclaw-ai/fastclaw",
       "htmlUrl": "https://github.com/fastclaw-ai/fastclaw",
       "homepage": "https://fastclaw.ai",
-      "pushedAt": "2026-11-16T05:32:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1409,
+      "pushedAt": "2026-11-17T13:41:08Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1410,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -3913,7 +3921,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T05:32:34Z",
+      "sourcePushedAt": "2026-11-17T13:41:08Z",
       "contentSource": "github-readme"
     },
     "Feather-2/Burner-X": {
@@ -3921,7 +3929,7 @@
       "htmlUrl": "https://github.com/Feather-2/Burner-X",
       "homepage": "https://www.paperburner.site/",
       "pushedAt": "2026-09-25T16:27:01Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 1802,
       "repositoryStatus": "active",
       "archived": false,
@@ -3996,9 +4004,9 @@
       "repository": "felinics/Memoh",
       "htmlUrl": "https://github.com/felinics/Memoh",
       "homepage": "https://memoh.ai",
-      "pushedAt": "2026-11-17T00:16:16Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2816,
+      "pushedAt": "2026-11-17T16:17:54Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2819,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4033,7 +4041,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:16:16Z",
+      "sourcePushedAt": "2026-11-17T16:17:54Z",
       "contentSource": "github-readme"
     },
     "finchtoys/finch-releases": {
@@ -4041,7 +4049,7 @@
       "htmlUrl": "https://github.com/finchtoys/finch-releases",
       "homepage": "https://www.finchwork.app",
       "pushedAt": "2026-11-16T23:02:28Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 84,
       "repositoryStatus": "active",
       "archived": false,
@@ -4053,10 +4061,10 @@
         "app"
       ],
       "latestRelease": {
-        "tagName": "v1.8.0",
-        "name": "v1.8.0",
-        "publishedAt": "2026-11-03T07:55:11Z",
-        "htmlUrl": "https://github.com/finchtoys/finch-releases/releases/tag/v1.8.0"
+        "tagName": "v1.8.1",
+        "name": "v1.8.1",
+        "publishedAt": "2026-11-16T15:13:53Z",
+        "htmlUrl": "https://github.com/finchtoys/finch-releases/releases/tag/v1.8.1"
       },
       "shortDescription": "基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。",
       "detailedDescription": "Finch Agent 是一款基于 Pi 构建、支持本地文件与多模型接入的轻量桌面 AI Agent。 在具体应用场景中，不仅支持读取授权的本地文件并跨会话记忆上下文，还可协同完成持 13+ 云模型提供商及本地模型。 在运行环境与生态集成方面，支持 macOS 与 Windows 桌面应用，同时通过 mini tools、Skills 与 MCP 扩展能力，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
@@ -4074,11 +4082,11 @@
       "platformEvidence": {
         "windows": [
           "README：Platforms macOS (Apple Silicon and Intel), Windows 10, Windows 11, Linux (x86 64 — deb, rpm, AppImage)",
-          "Release：Finch-1.8.0-setup-ia32.exe"
+          "Release：Finch-1.8.1-setup-ia32.exe"
         ],
         "macos": [
           "README：Platforms macOS (Apple Silicon and Intel), Windows 10, Windows 11, Linux (x86 64 — deb, rpm, AppImage)",
-          "Release：Finch-1.8.0-arm64.dmg"
+          "Release：Finch-1.8.1-arm64.dmg"
         ],
         "android": [],
         "ios": [],
@@ -4092,8 +4100,8 @@
       "htmlUrl": "https://github.com/freestylefly/wesight",
       "homepage": "https://wesight.ai",
       "pushedAt": "2026-11-08T09:25:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 975,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 976,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4160,7 +4168,7 @@
       "htmlUrl": "https://github.com/FuturixAI-and-Quantum-Works/Prism-Legal-OS",
       "homepage": "https://prism.futurixai.com/",
       "pushedAt": "2026-10-03T13:26:06Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 236,
       "repositoryStatus": "active",
       "archived": false,
@@ -4198,9 +4206,9 @@
       "repository": "openBitFun/OpenBitFun",
       "htmlUrl": "https://github.com/openBitFun/OpenBitFun",
       "homepage": "openbitfun.com",
-      "pushedAt": "2026-11-16T17:53:13Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 4036,
+      "pushedAt": "2026-11-17T17:50:03Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 4057,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4252,16 +4260,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T17:53:13Z",
+      "sourcePushedAt": "2026-11-17T17:50:03Z",
       "contentSource": "github-readme"
     },
     "getpaseo/paseo": {
       "repository": "getpaseo/paseo",
       "htmlUrl": "https://github.com/getpaseo/paseo",
       "homepage": "https://paseo.sh",
-      "pushedAt": "2026-11-17T00:36:16Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 24189,
+      "pushedAt": "2026-11-17T23:37:13Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 24266,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4284,10 +4292,10 @@
         "windows"
       ],
       "latestRelease": {
-        "tagName": "v0.16.0",
-        "name": "Paseo v0.16.0",
-        "publishedAt": "2026-11-16T06:58:16Z",
-        "htmlUrl": "https://github.com/getpaseo/paseo/releases/tag/v0.16.0"
+        "tagName": "v0.16.1",
+        "name": "Paseo v0.16.1",
+        "publishedAt": "2026-11-17T06:46:15Z",
+        "htmlUrl": "https://github.com/getpaseo/paseo/releases/tag/v0.16.1"
       },
       "shortDescription": "在桌面端和移动端统一编排多个编码 Agent。",
       "detailedDescription": "Paseo 是一套在桌面端和移动端统一编排多个编码 Agent。 在具体应用场景中，不仅支持从桌面与手机管理编码任务，还可协同完成并行编排 Claude Code、Codex 等 Agent。 在运行环境与生态集成方面，支持跨设备持续跟进执行进度，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -4308,11 +4316,11 @@
       "platformEvidence": {
         "windows": [
           "GitHub Topics：windows",
-          "Release：Paseo-Setup-0.16.0-arm64.exe"
+          "Release：Paseo-Setup-0.16.1-arm64.exe"
         ],
         "macos": [
-          "Release：Paseo-0.16.0-arm64.dmg",
-          "Release：Paseo-0.16.0-arm64.dmg.blockmap"
+          "Release：Paseo-0.16.1-arm64.dmg",
+          "Release：Paseo-0.16.1-arm64.dmg.blockmap"
         ],
         "android": [
           "GitHub Topics：android",
@@ -4326,16 +4334,16 @@
           "README：Paseo runs a local server called the daemon that manages your coding agents. Clients like the desktop app, mobile app, web app, and CLI connect to it."
         ]
       },
-      "sourcePushedAt": "2026-11-17T00:36:16Z",
+      "sourcePushedAt": "2026-11-17T23:37:13Z",
       "contentSource": "github-readme"
     },
     "gloom-sh/gloomberb": {
       "repository": "gloom-sh/gloomberb",
       "htmlUrl": "https://github.com/gloom-sh/gloomberb",
       "homepage": "https://gloom.sh",
-      "pushedAt": "2026-11-17T00:29:07Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2763,
+      "pushedAt": "2026-11-17T23:13:05Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2770,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4351,10 +4359,10 @@
         "tui"
       ],
       "latestRelease": {
-        "tagName": "v0.20.17",
-        "name": "Award amounts on screen, realized earnings moves, and faster Treasury errors",
-        "publishedAt": "2026-11-16T05:57:00Z",
-        "htmlUrl": "https://github.com/gloom-sh/gloomberb/releases/tag/v0.20.17"
+        "tagName": "v0.20.18",
+        "name": "Saved command changes, multi-currency cash, and Hong Kong-first search",
+        "publishedAt": "2026-11-17T19:38:32Z",
+        "htmlUrl": "https://github.com/gloom-sh/gloomberb/releases/tag/v0.20.18"
       },
       "shortDescription": "开源终端金融分析工作台（Bloomberg 终端开源替代品），在命令行中提供实时市场数据、股票图表、投资组合追踪与智能分析。",
       "detailedDescription": "Gloomberb（gloom.sh）是一款面向投资人与量化研究者的开源终端金融分析工作台（Bloomberg 终端开源替代品）。系统完全运行在命令行 TUI 界面中，支持毫秒级实时股票、外汇与加密资产行情流，提供专业级 ASCII/Unicode 技术指标走势图表与多资产投资组合盈亏跟踪。基于 TypeScript 与高性能终端引擎构建，带来本地优先、极速无干扰的金融投研体验。",
@@ -4382,15 +4390,15 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:29:07Z",
+      "sourcePushedAt": "2026-11-17T23:13:05Z",
       "contentSource": "github-readme"
     },
     "gvenusleo/Atlas": {
       "repository": "gvenusleo/Atlas",
       "htmlUrl": "https://github.com/gvenusleo/Atlas",
       "homepage": "",
-      "pushedAt": "2026-11-12T16:29:08Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T15:37:51Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 0,
       "repositoryStatus": "active",
       "archived": false,
@@ -4433,7 +4441,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-12T16:29:08Z",
+      "sourcePushedAt": "2026-11-17T15:37:51Z",
       "contentSource": "github-readme"
     },
     "hanshuaikang/nezha": {
@@ -4441,8 +4449,8 @@
       "htmlUrl": "https://github.com/hanshuaikang/nezha",
       "homepage": "https://nezha.hanshutx.com/",
       "pushedAt": "2026-09-17T15:32:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1903,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1901,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4496,8 +4504,8 @@
       "htmlUrl": "https://github.com/hardbeat920/monocode",
       "homepage": "https://usemono.dev",
       "pushedAt": "2026-11-12T08:35:54Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 4000,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 4044,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4542,9 +4550,9 @@
       "repository": "HarnessMD/munder-difflin",
       "htmlUrl": "https://github.com/HarnessMD/munder-difflin",
       "homepage": "https://munderdiffl.in",
-      "pushedAt": "2026-11-16T18:02:54Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 9587,
+      "pushedAt": "2026-11-17T21:19:48Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 9607,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4603,7 +4611,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T18:02:54Z",
+      "sourcePushedAt": "2026-11-17T21:19:48Z",
       "contentSource": "github-readme"
     },
     "HKUDS/AgentSpace": {
@@ -4611,8 +4619,8 @@
       "htmlUrl": "https://github.com/HKUDS/AgentSpace",
       "homepage": "https://hire-an-agent.online/",
       "pushedAt": "2026-07-24T03:40:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1033,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1034,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4648,8 +4656,8 @@
       "htmlUrl": "https://github.com/HKUDS/DeepTutor",
       "homepage": "http://arxiv.org/abs/2604.26962",
       "pushedAt": "2026-11-15T20:11:05Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 59786,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 60059,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4705,7 +4713,7 @@
       "htmlUrl": "https://github.com/hongfeiyucode/deepseek-harness-desktop",
       "homepage": "",
       "pushedAt": "2026-11-06T11:17:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 37,
       "repositoryStatus": "active",
       "archived": false,
@@ -4843,8 +4851,8 @@
       "htmlUrl": "https://github.com/iAmCorey/Wake",
       "homepage": "https://wake.cool",
       "pushedAt": "2026-10-25T13:48:18Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1571,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1573,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4889,9 +4897,9 @@
       "repository": "intent-hq/intent",
       "htmlUrl": "https://github.com/intent-hq/intent",
       "homepage": "https://intentapp.dev",
-      "pushedAt": "2026-11-17T00:47:12Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 443,
+      "pushedAt": "2026-11-17T23:48:37Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 445,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -4937,7 +4945,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:47:12Z",
+      "sourcePushedAt": "2026-11-17T23:48:37Z",
       "contentSource": "github-readme"
     },
     "iOfficeAI/AionUi": {
@@ -4945,8 +4953,8 @@
       "htmlUrl": "https://github.com/iOfficeAI/AionUi",
       "homepage": "https://www.aionui.com",
       "pushedAt": "2026-11-05T05:31:20Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 34325,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 34348,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5011,7 +5019,7 @@
       "htmlUrl": "https://github.com/J3n5en/EnsoAI",
       "homepage": "https://enso.j3.do",
       "pushedAt": "2026-09-08T04:35:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 997,
       "repositoryStatus": "active",
       "archived": false,
@@ -5058,7 +5066,7 @@
       "htmlUrl": "https://github.com/jayamitkatariya/personacli",
       "homepage": "https://jayamitkatariya.github.io/personacli/",
       "pushedAt": "2026-09-09T22:55:28Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 27,
       "repositoryStatus": "active",
       "archived": false,
@@ -5125,7 +5133,7 @@
       "htmlUrl": "https://github.com/jerryfane/herdrup-desktop",
       "homepage": "",
       "pushedAt": "2026-11-16T17:16:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 5,
       "repositoryStatus": "active",
       "archived": false,
@@ -5175,9 +5183,9 @@
       "repository": "JetBrains/thinkrail",
       "htmlUrl": "https://github.com/JetBrains/thinkrail",
       "homepage": "https://thinkrail.ai/",
-      "pushedAt": "2026-11-16T23:51:36Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 8308,
+      "pushedAt": "2026-11-17T17:29:13Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 8329,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5232,16 +5240,16 @@
           "README：CLI 可在浏览器中打开与桌面版相同的 Pi Worktree IDE"
         ]
       },
-      "sourcePushedAt": "2026-11-16T23:51:36Z",
+      "sourcePushedAt": "2026-11-17T17:29:13Z",
       "contentSource": "github-readme"
     },
     "justhil/pi-app": {
       "repository": "justhil/pi-app",
       "htmlUrl": "https://github.com/justhil/pi-app",
       "homepage": "",
-      "pushedAt": "2026-11-16T07:24:28Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 406,
+      "pushedAt": "2026-11-17T15:56:52Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 409,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5304,7 +5312,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T07:24:28Z",
+      "sourcePushedAt": "2026-11-17T15:56:52Z",
       "contentSource": "github-readme"
     },
     "khoj-ai/khoj": {
@@ -5312,8 +5320,8 @@
       "htmlUrl": "https://github.com/khoj-ai/khoj",
       "homepage": "https://khoj.dev",
       "pushedAt": "2026-08-02T01:55:40Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 38150,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 38161,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5370,8 +5378,8 @@
       "repository": "kkkk2323/droi",
       "htmlUrl": "https://github.com/kkkk2323/droi",
       "homepage": "https://github.com/kkkk2323/droi/releases/latest",
-      "pushedAt": "2026-11-16T11:47:59Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T04:44:06Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 14,
       "repositoryStatus": "active",
       "archived": false,
@@ -5394,10 +5402,10 @@
         "windows"
       ],
       "latestRelease": {
-        "tagName": "v1.96.0",
-        "name": "v1.96.0",
-        "publishedAt": "2026-11-16T11:47:58Z",
-        "htmlUrl": "https://github.com/kkkk2323/droi/releases/tag/v1.96.0"
+        "tagName": "v1.97.1",
+        "name": "v1.97.1",
+        "publishedAt": "2026-11-17T04:44:05Z",
+        "htmlUrl": "https://github.com/kkkk2323/droi/releases/tag/v1.97.1"
       },
       "shortDescription": "为 Factory Droid 打造的跨平台原生客户端（Mac、Windows 与 iPhone），基于 Go (MyGo) 与 Expo 构建，在一个窗口与手机端协同管理 Droid 会话。",
       "detailedDescription": "Droi 是专为 Factory Droid 编码智能体打造的现代跨平台客户端，覆盖 Mac、Windows 与 iOS 手机端。基于高性能纯 Go 桌面底座 MyGo 与移动端 Expo 构建，将零散的终端 Droid 会话整合至单一原生窗口与移动设备中，支持多项目工作区无缝漫游与即时会话接力。",
@@ -5429,7 +5437,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T11:47:59Z",
+      "sourcePushedAt": "2026-11-17T04:44:06Z",
       "contentSource": "github-readme"
     },
     "knockoutez/wigolo": {
@@ -5466,9 +5474,9 @@
       "repository": "KnockOutEZ/wigolo",
       "htmlUrl": "https://github.com/KnockOutEZ/wigolo",
       "homepage": "https://wigolo.app",
-      "pushedAt": "2026-11-16T13:35:55Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 5549,
+      "pushedAt": "2026-11-17T14:20:09Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 5554,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5527,7 +5535,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T13:35:55Z",
+      "sourcePushedAt": "2026-11-17T14:20:09Z",
       "contentSource": "github-readme"
     },
     "knownsec/aipyapp": {
@@ -5535,7 +5543,7 @@
       "htmlUrl": "https://github.com/knownsec/aipyapp",
       "homepage": "https://aipy.app",
       "pushedAt": "2026-02-15T22:56:49Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 4030,
       "repositoryStatus": "active",
       "archived": false,
@@ -5572,9 +5580,9 @@
       "repository": "Kohaku-Lab/KohakuTerrarium",
       "htmlUrl": "https://github.com/Kohaku-Lab/KohakuTerrarium",
       "homepage": "https://terrarium.kohaku-lab.org/",
-      "pushedAt": "2026-11-16T13:28:44Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 553,
+      "pushedAt": "2026-11-17T11:40:39Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 554,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5612,7 +5620,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T13:28:44Z",
+      "sourcePushedAt": "2026-11-17T11:40:39Z",
       "contentSource": "github-readme"
     },
     "KunAgent/Kun": {
@@ -5620,8 +5628,8 @@
       "htmlUrl": "https://github.com/KunAgent/Kun",
       "homepage": "https://www.kun-agent.com",
       "pushedAt": "2026-11-16T01:38:27Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 6382,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 6381,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5687,8 +5695,8 @@
       "htmlUrl": "https://github.com/l0ng-ai/tty7",
       "homepage": "https://tty7.io",
       "pushedAt": "2026-11-16T10:09:11Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1504,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1505,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5755,8 +5763,8 @@
       "htmlUrl": "https://github.com/lencx/Minke",
       "homepage": "",
       "pushedAt": "2026-10-18T13:48:05Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 701,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 702,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5819,9 +5827,9 @@
       "repository": "letta-ai/letta-code",
       "htmlUrl": "https://github.com/letta-ai/letta-code",
       "homepage": "https://www.letta.com/agent",
-      "pushedAt": "2026-11-17T00:39:27Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3855,
+      "pushedAt": "2026-11-17T23:44:41Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3865,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5837,10 +5845,10 @@
         "stateful-agents"
       ],
       "latestRelease": {
-        "tagName": "v0.34.63",
-        "name": "Release v0.34.63",
-        "publishedAt": "2026-11-15T21:23:29Z",
-        "htmlUrl": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.63"
+        "tagName": "v0.34.65",
+        "name": "Release v0.34.65",
+        "publishedAt": "2026-11-17T21:28:50Z",
+        "htmlUrl": "https://github.com/letta-ai/letta-code/releases/tag/v0.34.65"
       },
       "shortDescription": "由 MemGPT 原班团队打造的具身状态化编码 Agent，以革命性的持续长期记忆（Memory Blocks & MemFS）为核心，支持随交互自我进化与跨端长效记忆留存。",
       "detailedDescription": "Letta Code 由 MemGPT 原班团队倾力打造，是一款以革命性持续长期记忆为核心的有状态具身编码 Agent。系统基于 MemGPT 与 sleep-time compute 的最新科研成果，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词。所有长期记忆依托 MemFS 进行 Git 分布式版本追踪，支持在空闲时通过做梦机制周期性沉淀经验并自主演化出新技能。此外，Letta 还支持在 CLI、桌面端、Web 与聊天频道之间实现跨端记忆实时漫游，让专属智能体在不同工作场景下始终保持贯穿一致的认知与上下文。",
@@ -5867,16 +5875,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:39:27Z",
+      "sourcePushedAt": "2026-11-17T23:44:41Z",
       "contentSource": "github-readme"
     },
     "lfnovo/open-notebook": {
       "repository": "lfnovo/open-notebook",
       "htmlUrl": "https://github.com/lfnovo/open-notebook",
       "homepage": "https://www.open-notebook.ai",
-      "pushedAt": "2026-11-16T15:07:48Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 42023,
+      "pushedAt": "2026-11-17T17:49:29Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 42049,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5912,16 +5920,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T15:07:48Z",
+      "sourcePushedAt": "2026-11-17T17:49:29Z",
       "contentSource": "github-readme"
     },
     "lidge-jun/opencodex": {
       "repository": "lidge-jun/opencodex",
       "htmlUrl": "https://github.com/lidge-jun/opencodex",
       "homepage": "https://opencodex.me/",
-      "pushedAt": "2026-11-16T20:18:11Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 18599,
+      "pushedAt": "2026-11-17T15:14:31Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 18612,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5980,7 +5988,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T20:18:11Z",
+      "sourcePushedAt": "2026-11-17T15:14:31Z",
       "contentSource": "github-readme"
     },
     "Lingtai-AI/lingtai": {
@@ -5988,7 +5996,7 @@
       "htmlUrl": "https://github.com/Lingtai-AI/lingtai",
       "homepage": "",
       "pushedAt": "2026-10-18T11:47:02Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 509,
       "repositoryStatus": "active",
       "archived": false,
@@ -6035,8 +6043,8 @@
       "htmlUrl": "https://github.com/linyqh/NarratoAI",
       "homepage": "https://www.narratoai.cn",
       "pushedAt": "2026-10-24T17:22:04Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 11845,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 11858,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6088,9 +6096,9 @@
       "repository": "lobehub/lobehub",
       "htmlUrl": "https://github.com/lobehub/lobehub",
       "homepage": "https://lobehub.com",
-      "pushedAt": "2026-11-17T00:44:52Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 85645,
+      "pushedAt": "2026-11-17T23:49:50Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 85711,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6139,16 +6147,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:44:52Z",
+      "sourcePushedAt": "2026-11-17T23:49:50Z",
       "contentSource": "github-readme"
     },
     "LodyAI/Lody": {
       "repository": "LodyAI/Lody",
       "htmlUrl": "https://github.com/LodyAI/Lody",
       "homepage": "https://lody.ai",
-      "pushedAt": "2026-11-17T00:03:22Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1784,
+      "pushedAt": "2026-11-17T23:24:04Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1791,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6199,16 +6207,16 @@
           "README：Open a running web app inside the session, switch between responsive viewports, and send element-level visual annotations back to the Agent."
         ]
       },
-      "sourcePushedAt": "2026-11-17T00:03:22Z",
+      "sourcePushedAt": "2026-11-17T23:24:04Z",
       "contentSource": "github-readme"
     },
     "loopx-project/loopx": {
       "repository": "loopx-project/loopx",
       "htmlUrl": "https://github.com/loopx-project/loopx",
       "homepage": "https://loopx-project.github.io/loopx/",
-      "pushedAt": "2026-11-17T00:28:48Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 6695,
+      "pushedAt": "2026-11-17T23:21:51Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 6716,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6264,16 +6272,16 @@
           "README：loopx dashboard is the supported browser/PWA launch path. You can also download"
         ]
       },
-      "sourcePushedAt": "2026-11-17T00:28:48Z",
+      "sourcePushedAt": "2026-11-17T23:21:51Z",
       "contentSource": "github-readme"
     },
     "lsdefine/GenericAgent": {
       "repository": "lsdefine/GenericAgent",
       "htmlUrl": "https://github.com/lsdefine/GenericAgent",
       "homepage": "https://github.com/lsdefine/GenericAgent",
-      "pushedAt": "2026-11-06T00:42:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 14429,
+      "pushedAt": "2026-11-17T09:41:02Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 14433,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6330,7 +6338,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-06T00:42:45Z",
+      "sourcePushedAt": "2026-11-17T09:41:02Z",
       "contentSource": "github-readme"
     },
     "luochenw/deepseek-harness-macos": {
@@ -6338,7 +6346,7 @@
       "htmlUrl": "https://github.com/luochenw/deepseek-harness-macos",
       "homepage": "",
       "pushedAt": "2026-11-02T10:03:40Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 23,
       "repositoryStatus": "active",
       "archived": false,
@@ -6391,7 +6399,7 @@
       "htmlUrl": "https://github.com/Maidang1/hergo",
       "homepage": "https://maidang1.github.io/hergo/",
       "pushedAt": "2026-11-09T03:35:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 2,
       "repositoryStatus": "active",
       "archived": false,
@@ -6438,7 +6446,7 @@
       "htmlUrl": "https://github.com/Maidang1/knack",
       "homepage": "",
       "pushedAt": "2026-11-12T06:32:41Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 5,
       "repositoryStatus": "active",
       "archived": false,
@@ -6484,9 +6492,9 @@
       "repository": "makecindy/cindy",
       "htmlUrl": "https://github.com/makecindy/cindy",
       "homepage": "https://cindy.app",
-      "pushedAt": "2026-11-17T00:35:03Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 10225,
+      "pushedAt": "2026-11-17T23:49:53Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 10258,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6507,10 +6515,10 @@
         "windows"
       ],
       "latestRelease": {
-        "tagName": "v0.1.137",
-        "name": "v0.1.137",
-        "publishedAt": "2026-11-16T07:10:30Z",
-        "htmlUrl": "https://github.com/makecindy/cindy/releases/tag/v0.1.137"
+        "tagName": "v0.1.139",
+        "name": "v0.1.139",
+        "publishedAt": "2026-11-17T06:45:56Z",
+        "htmlUrl": "https://github.com/makecindy/cindy/releases/tag/v0.1.139"
       },
       "shortDescription": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
       "detailedDescription": "Cindy 是一套开箱即用、覆盖桌面与移动端的开源个人 AI Agent。 在具体应用场景中，不仅支持无需复杂配置即可开始执行任务，还可协同完成兼容 Claude Code、Codex 等能力。 在运行环境与生态集成方面，支持桌面与移动设备协同使用，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -6530,11 +6538,11 @@
       "platformEvidence": {
         "windows": [
           "GitHub Topics：windows",
-          "Release：cindy-0.1.137-win32-x64-cn.exe"
+          "Release：cindy-0.1.139-win32-x64-cn.exe"
         ],
         "macos": [
           "GitHub Topics：macos",
-          "Release：cindy-0.1.137-darwin-arm64-cn.dmg"
+          "Release：cindy-0.1.139-darwin-arm64-cn.dmg"
         ],
         "android": [
           "GitHub Topics：android",
@@ -6546,16 +6554,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:35:03Z",
+      "sourcePushedAt": "2026-11-17T23:49:53Z",
       "contentSource": "github-readme"
     },
     "makeplane/plane": {
       "repository": "makeplane/plane",
       "htmlUrl": "https://github.com/makeplane/plane",
       "homepage": "http://plane.so",
-      "pushedAt": "2026-11-16T20:51:56Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 62534,
+      "pushedAt": "2026-11-17T15:21:56Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 62628,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6605,16 +6613,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T20:51:56Z",
+      "sourcePushedAt": "2026-11-17T15:21:56Z",
       "contentSource": "github-readme"
     },
     "Mangi-11/Eta": {
       "repository": "Mangi-11/Eta",
       "htmlUrl": "https://github.com/Mangi-11/Eta",
       "homepage": "",
-      "pushedAt": "2026-11-16T23:21:20Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2934,
+      "pushedAt": "2026-11-17T14:49:06Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2962,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6658,15 +6666,15 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T23:21:20Z",
+      "sourcePushedAt": "2026-11-17T14:49:06Z",
       "contentSource": "github-readme"
     },
     "MayDay-wpf/snow-app": {
       "repository": "MayDay-wpf/snow-app",
       "htmlUrl": "https://github.com/MayDay-wpf/snow-app",
       "homepage": "",
-      "pushedAt": "2026-11-16T15:36:41Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T17:45:21Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 161,
       "repositoryStatus": "active",
       "archived": false,
@@ -6674,10 +6682,10 @@
       "language": "TypeScript",
       "topics": [],
       "latestRelease": {
-        "tagName": "v0.5.18",
-        "name": "v0.5.18",
-        "publishedAt": "2026-11-16T16:11:58Z",
-        "htmlUrl": "https://github.com/MayDay-wpf/snow-app/releases/tag/v0.5.18"
+        "tagName": "v0.5.19",
+        "name": "v0.5.19",
+        "publishedAt": "2026-11-17T18:19:26Z",
+        "htmlUrl": "https://github.com/MayDay-wpf/snow-app/releases/tag/v0.5.19"
       },
       "shortDescription": "把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。",
       "detailedDescription": "Snow App 是一套把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。 在核心功能上，系统支持内置支持自动化的浏览器面板。 在运行环境与生态集成方面，集成流式 AI 对话、终端、SSH 与 Git 工具，同时支持 MCP、技能系统与并行 Sub-Agent，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -6695,7 +6703,7 @@
       "platformEvidence": {
         "windows": [
           "README：- macOS : Xcode Command Line Tools ｜ Windows : Visual Studio Build Tools (C++ workload) ｜ Linux : build-essential , pkg-config",
-          "Release：Snow-App-0.5.18.exe"
+          "Release：Snow-App-0.5.19.exe"
         ],
         "macos": [
           "README：- macOS : Xcode Command Line Tools ｜ Windows : Visual Studio Build Tools (C++ workload) ｜ Linux : build-essential , pkg-config",
@@ -6705,16 +6713,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T15:36:41Z",
+      "sourcePushedAt": "2026-11-17T17:45:21Z",
       "contentSource": "github-readme"
     },
     "MemTensor/memmy-agent": {
       "repository": "MemTensor/memmy-agent",
       "htmlUrl": "https://github.com/MemTensor/memmy-agent",
       "homepage": "https://memmy.bot",
-      "pushedAt": "2026-11-16T12:21:10Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2218,
+      "pushedAt": "2026-11-17T15:26:00Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2219,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6773,16 +6781,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T12:21:10Z",
+      "sourcePushedAt": "2026-11-17T15:26:00Z",
       "contentSource": "github-readme"
     },
     "milind-soni/OpenMausBot": {
       "repository": "milind-soni/OpenMausBot",
       "htmlUrl": "https://github.com/milind-soni/OpenMausBot",
       "homepage": "https://www.mausbot.com/",
-      "pushedAt": "2026-11-16T22:55:46Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 24199,
+      "pushedAt": "2026-11-17T20:13:30Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 24766,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6801,10 +6809,10 @@
         "typescript"
       ],
       "latestRelease": {
-        "tagName": "v0.1.165",
-        "name": "OpenMausBot 0.1.165",
-        "publishedAt": "2026-11-16T19:04:47Z",
-        "htmlUrl": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.165"
+        "tagName": "v0.1.169",
+        "name": "OpenMausBot 0.1.169",
+        "publishedAt": "2026-11-17T20:13:30Z",
+        "htmlUrl": "https://github.com/milind-soni/OpenMausBot/releases/tag/v0.1.169"
       },
       "shortDescription": "开源 Grok Bot 替代方案与个人 AI 机器人协作平台，为侧边栏每位 Bot 配备独立的底层 Agent、虚拟云电脑沙箱与 App 互联能力。",
       "detailedDescription": "OpenMausBot（openmausbot.com）是一款备受瞩目的开源 Grok Bot 替代方案与自主 AI Agent 协作平台。应用以现代化多 Bot 聊天界面为载体，侧边栏中的每个 Bot 均为独立的真实 Agent（底层驱动 Claude Code 或 Codex），配备独立的个性设定、专属模型连接与隔离的虚拟机（VM）运行环境。支持在云端或本地沙箱中自主使用浏览器、终端与互联应用，帮助用户通过联系人对话与授权审批掌控强大的自动化 Agent 团队。",
@@ -6832,7 +6840,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T22:55:46Z",
+      "sourcePushedAt": "2026-11-17T20:13:30Z",
       "contentSource": "github-readme"
     },
     "mindfold-ai/Trellis": {
@@ -6840,8 +6848,8 @@
       "htmlUrl": "https://github.com/mindfold-ai/Trellis",
       "homepage": "https://docs.trytrellis.app",
       "pushedAt": "2026-09-29T12:35:32Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 15141,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 15148,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6879,8 +6887,8 @@
       "htmlUrl": "https://github.com/mingchen666/Reviva",
       "homepage": "https://www.reviva.cn",
       "pushedAt": "2026-11-15T09:55:46Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 340,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 341,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -6937,8 +6945,8 @@
       "htmlUrl": "https://github.com/mobius-system/mobius",
       "homepage": "",
       "pushedAt": "2026-11-16T10:03:11Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 142,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 143,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7039,8 +7047,8 @@
       "htmlUrl": "https://github.com/msitarzewski/agency-agents",
       "homepage": "",
       "pushedAt": "2026-11-09T00:27:04Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 168806,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 169010,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7080,9 +7088,9 @@
       "repository": "multica-ai/multica",
       "htmlUrl": "https://github.com/multica-ai/multica",
       "homepage": "https://multica.ai",
-      "pushedAt": "2026-11-16T19:27:55Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 56353,
+      "pushedAt": "2026-11-17T18:55:54Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 56473,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7127,16 +7135,16 @@
           "README：提供 multica.ai 托管 Web 工作区与自托管部署"
         ]
       },
-      "sourcePushedAt": "2026-11-16T19:27:55Z",
+      "sourcePushedAt": "2026-11-17T18:55:54Z",
       "contentSource": "github-readme"
     },
     "murray17/rovai-ai": {
       "repository": "murray17/rovai-ai",
       "htmlUrl": "https://github.com/murray17/rovai-ai",
       "homepage": "https://rovai.dev/",
-      "pushedAt": "2026-11-16T16:17:22Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 266,
+      "pushedAt": "2026-11-17T18:55:16Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 271,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7154,10 +7162,10 @@
         "rpg"
       ],
       "latestRelease": {
-        "tagName": "v0.5.12",
-        "name": "Rovai AI v0.5.12",
-        "publishedAt": "2026-11-12T16:46:26Z",
-        "htmlUrl": "https://github.com/murray17/rovai-ai/releases/tag/v0.5.12"
+        "tagName": "v0.5.14",
+        "name": "Rovai AI v0.5.14",
+        "publishedAt": "2026-11-17T18:50:04Z",
+        "htmlUrl": "https://github.com/murray17/rovai-ai/releases/tag/v0.5.14"
       },
       "shortDescription": "公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。",
       "detailedDescription": "Rovai AI 专注于公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。 在具体应用场景中，不仅支持长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契，还可协同完成营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图。 在运行环境与生态集成方面，公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行，同时跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -7175,17 +7183,17 @@
       "platformEvidence": {
         "windows": [
           "README：On your desktop Download Rovai Desktop for macOS Apple Silicon, macOS Intel, or Windows x64. Follow the installation and upgrade notes for your release.",
-          "Release：Rovai-AI-0.5.12-x64.exe"
+          "Release：Rovai-AI-0.5.14-x64.exe"
         ],
         "macos": [
           "README：On your desktop Download Rovai Desktop for macOS Apple Silicon, macOS Intel, or Windows x64. Follow the installation and upgrade notes for your release.",
-          "Release：Rovai-AI-0.5.12-arm64.dmg"
+          "Release：Rovai-AI-0.5.14-arm64.dmg"
         ],
         "android": [],
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T16:17:22Z",
+      "sourcePushedAt": "2026-11-17T18:55:16Z",
       "contentSource": "github-readme"
     },
     "Narcooo/inkos": {
@@ -7193,8 +7201,8 @@
       "htmlUrl": "https://github.com/Narcooo/inkos",
       "homepage": "",
       "pushedAt": "2026-10-24T05:30:14Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 11255,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 11287,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7243,7 +7251,7 @@
       "htmlUrl": "https://github.com/neovateai/neovate-code",
       "homepage": "https://neovateai.dev/",
       "pushedAt": "2026-03-24T06:27:53Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 1559,
       "repositoryStatus": "active",
       "archived": false,
@@ -7281,7 +7289,7 @@
       "htmlUrl": "https://github.com/nexu-io/nexu",
       "homepage": "https://nexu.io",
       "pushedAt": "2026-04-26T13:40:30Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 3296,
       "repositoryStatus": "active",
       "archived": false,
@@ -7347,9 +7355,9 @@
       "repository": "nexu-io/open-design",
       "htmlUrl": "https://github.com/nexu-io/open-design",
       "homepage": "https://open-design.ai",
-      "pushedAt": "2026-11-16T16:06:49Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 107938,
+      "pushedAt": "2026-11-17T09:41:47Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 108104,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7412,7 +7420,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T16:06:49Z",
+      "sourcePushedAt": "2026-11-17T09:41:47Z",
       "contentSource": "github-readme"
     },
     "nomyfan/mux": {
@@ -7420,7 +7428,7 @@
       "htmlUrl": "https://github.com/nomyfan/mux",
       "homepage": "",
       "pushedAt": "2026-11-07T13:23:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 0,
       "repositoryStatus": "active",
       "archived": false,
@@ -7456,9 +7464,9 @@
       "repository": "odysseus-dev/odysseus",
       "htmlUrl": "https://github.com/odysseus-dev/odysseus",
       "homepage": "https://odysseus-dev.github.io/odysseus",
-      "pushedAt": "2026-11-17T00:10:54Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 95726,
+      "pushedAt": "2026-11-17T23:42:17Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 95768,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7489,16 +7497,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:10:54Z",
+      "sourcePushedAt": "2026-11-17T23:42:17Z",
       "contentSource": "github-readme"
     },
     "omnigent-ai/omnigent": {
       "repository": "omnigent-ai/omnigent",
       "htmlUrl": "https://github.com/omnigent-ai/omnigent",
       "homepage": "https://omnigent.ai",
-      "pushedAt": "2026-11-17T00:43:35Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 11394,
+      "pushedAt": "2026-11-17T23:50:20Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 11405,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7553,16 +7561,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:43:35Z",
+      "sourcePushedAt": "2026-11-17T23:50:20Z",
       "contentSource": "github-readme"
     },
     "omnimind-ai/OmniBot": {
       "repository": "omnimind-ai/OmniBot",
       "htmlUrl": "https://github.com/omnimind-ai/OmniBot",
       "homepage": "https://omnibot.omnimind.com.cn",
-      "pushedAt": "2026-11-16T08:46:20Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2147,
+      "pushedAt": "2026-11-17T16:41:23Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2148,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7609,7 +7617,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T08:46:20Z",
+      "sourcePushedAt": "2026-11-17T16:41:23Z",
       "contentSource": "github-readme"
     },
     "op7418/pilot-harness": {
@@ -7617,8 +7625,8 @@
       "htmlUrl": "https://github.com/op7418/pilot-harness",
       "homepage": "",
       "pushedAt": "2026-09-10T20:06:01Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 282,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 281,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7676,9 +7684,9 @@
       "repository": "open-pencil/open-pencil",
       "htmlUrl": "https://github.com/open-pencil/open-pencil",
       "homepage": "https://openpencil.dev",
-      "pushedAt": "2026-11-16T20:44:02Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 9890,
+      "pushedAt": "2026-11-17T22:19:28Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 9915,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7729,7 +7737,7 @@
           "README：- 15 MB desktop app — Tauri v2 for macOS, Windows, Linux. Also runs in the browser as a PWA"
         ]
       },
-      "sourcePushedAt": "2026-11-16T20:44:02Z",
+      "sourcePushedAt": "2026-11-17T22:19:28Z",
       "contentSource": "github-readme"
     },
     "OpenBB-finance/OpenBB": {
@@ -7737,8 +7745,8 @@
       "htmlUrl": "https://github.com/openbq-org/OpenBB",
       "homepage": "https://openbb.co",
       "pushedAt": "2026-11-15T19:43:10Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 75474,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 75496,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7796,9 +7804,9 @@
       "repository": "openchamber/openchamber",
       "htmlUrl": "https://github.com/openchamber/openchamber",
       "homepage": "https://openchamber.dev/",
-      "pushedAt": "2026-11-17T00:37:13Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 12978,
+      "pushedAt": "2026-11-17T23:39:42Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 13014,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7854,7 +7862,7 @@
           "README：Web / PWA Open your workspace in a browser, install it as an app, and stay up to date through background notifications"
         ]
       },
-      "sourcePushedAt": "2026-11-17T00:37:13Z",
+      "sourcePushedAt": "2026-11-17T23:39:42Z",
       "contentSource": "github-readme"
     },
     "OpenCoworkAI/open-codesign": {
@@ -7862,8 +7870,8 @@
       "htmlUrl": "https://github.com/OpenCoworkAI/open-codesign",
       "homepage": "https://opencoworkai.github.io/open-codesign/",
       "pushedAt": "2026-11-10T07:45:31Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 8233,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 8236,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7929,9 +7937,9 @@
       "repository": "OpenHands/OpenHands",
       "htmlUrl": "https://github.com/OpenHands/OpenHands",
       "homepage": "https://openhands.dev",
-      "pushedAt": "2026-11-17T00:45:50Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 93610,
+      "pushedAt": "2026-11-17T18:04:44Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 93671,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -7979,7 +7987,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:45:50Z",
+      "sourcePushedAt": "2026-11-17T18:04:44Z",
       "contentSource": "github-readme"
     },
     "OpenMinis/OpenMinis": {
@@ -7987,8 +7995,8 @@
       "htmlUrl": "https://github.com/OpenMinis/OpenMinis",
       "homepage": "https://openminis.app",
       "pushedAt": "2026-11-15T17:22:23Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 5972,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 6000,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8034,8 +8042,8 @@
       "htmlUrl": "https://github.com/openocta/openocta",
       "homepage": "http://www.openocta.com",
       "pushedAt": "2026-09-16T07:28:57Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3247,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3250,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8092,8 +8100,8 @@
       "repository": "openswarm-ai/openswarm",
       "htmlUrl": "https://github.com/openswarm-ai/openswarm",
       "homepage": "https://openswarm.com",
-      "pushedAt": "2026-11-12T21:42:14Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T03:06:56Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 826,
       "repositoryStatus": "active",
       "archived": false,
@@ -8130,7 +8138,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-12T21:42:14Z",
+      "sourcePushedAt": "2026-11-17T03:06:56Z",
       "contentSource": "github-readme"
     },
     "openteams-lab/openteams": {
@@ -8138,7 +8146,7 @@
       "htmlUrl": "https://github.com/openteams-lab/openteams",
       "homepage": "https://openteams-lab.com",
       "pushedAt": "2026-11-10T05:48:49Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 592,
       "repositoryStatus": "active",
       "archived": false,
@@ -8196,9 +8204,9 @@
       "repository": "openvetta/open-vetta",
       "htmlUrl": "https://github.com/openvetta/open-vetta",
       "homepage": "https://www.openvetta.com",
-      "pushedAt": "2026-11-16T15:22:13Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 300,
+      "pushedAt": "2026-11-17T22:23:49Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 299,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8225,10 +8233,10 @@
         "workflow-automation"
       ],
       "latestRelease": {
-        "tagName": "v0.6.2",
-        "name": "Vetta 0.6.2",
-        "publishedAt": "2026-11-16T14:58:17Z",
-        "htmlUrl": "https://github.com/openvetta/open-vetta/releases/tag/v0.6.2"
+        "tagName": "v0.6.4",
+        "name": "Vetta 0.6.4",
+        "publishedAt": "2026-11-17T18:11:19Z",
+        "htmlUrl": "https://github.com/openvetta/open-vetta/releases/tag/v0.6.4"
       },
       "shortDescription": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
       "detailedDescription": "OpenVetta 是一款开源、本地优先的编程与自主智能体（Coding & Autonomous Agent）工作台。在核心能力方面，系统具备本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境，支持自由接入模型（BYOK）：支持主流商业模型与本地大模型，消除单一供应商依赖，并深度集成 MCP 协议、Agent Skills 技能系统、插件与自动化工作流。为开发者打造开箱即用的跨平台桌面协同体验。",
@@ -8248,11 +8256,11 @@
       "platformEvidence": {
         "windows": [
           "README：Use the desktop app Download for macOS, Windows, or Linux, then follow installation and first setup.",
-          "Release：Vetta-0.6.2-win-x64.exe"
+          "Release：Vetta-0.6.4-win-x64.exe"
         ],
         "macos": [
           "README：Use the desktop app Download for macOS, Windows, or Linux, then follow installation and first setup.",
-          "Release：Vetta-0.6.2-arm64.dmg"
+          "Release：Vetta-0.6.4-arm64.dmg"
         ],
         "android": [
           "README：apps/mobile/client-android Kotlin Multiplatform Android client (frozen at protocol v1, kept for reference)",
@@ -8263,7 +8271,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T15:22:13Z",
+      "sourcePushedAt": "2026-11-17T22:23:49Z",
       "contentSource": "github-readme"
     },
     "opopile/beichen-pi-desktop": {
@@ -8271,7 +8279,7 @@
       "htmlUrl": "https://github.com/opopile/beichen-pi-desktop",
       "homepage": "",
       "pushedAt": "2026-09-05T06:34:44Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 16,
       "repositoryStatus": "active",
       "archived": false,
@@ -8324,8 +8332,8 @@
       "repository": "OrdalieTech/orb",
       "htmlUrl": "https://github.com/OrdalieTech/orb",
       "homepage": "",
-      "pushedAt": "2026-11-16T23:21:13Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T21:17:36Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 9,
       "repositoryStatus": "active",
       "archived": false,
@@ -8333,10 +8341,10 @@
       "language": "Go",
       "topics": [],
       "latestRelease": {
-        "tagName": "v0.22.0",
-        "name": "v0.22.0",
-        "publishedAt": "2026-11-15T23:38:06Z",
-        "htmlUrl": "https://github.com/OrdalieTech/orb/releases/tag/v0.22.0"
+        "tagName": "v0.24.0",
+        "name": "v0.24.0",
+        "publishedAt": "2026-11-17T21:33:15Z",
+        "htmlUrl": "https://github.com/OrdalieTech/orb/releases/tag/v0.24.0"
       },
       "shortDescription": "由 Ordalie 开源的轻量纯 Go 语言 Pi 编码智能体实现，以 SDK 优先设计并提供静态单二进制 CLI，与 Mario Zechner 的官方 Pi 协议严格互通。",
       "detailedDescription": "Orb 是由 Ordalie 打造的超轻量纯 Go 语言智能体平台，既可作为 SDK 优先的 Go 模块嵌入，也提供独立的静态 CLI 单二进制文件。它作为官方 Pi 编码智能体（pi.dev）的忠实重写版本，在线缆协议、扩展行为与数据格式上严格遵循上游规范，内置 SQLite 本地持久化与 JSONL 导入导出，兼具极致的启动速度与广泛的平台适应性。",
@@ -8359,14 +8367,14 @@
         ],
         "android": [
           "README：to Cloudflare Durable Objects, self-hosted workerd, Windows, Android, iOS and WASI. Each",
-          "Release：orb 0.22.0 android arm64.apk"
+          "Release：orb 0.24.0 android arm64.apk"
         ],
         "ios": [
           "README：to Cloudflare Durable Objects, self-hosted workerd, Windows, Android, iOS and WASI. Each"
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T23:21:13Z",
+      "sourcePushedAt": "2026-11-17T21:17:36Z",
       "contentSource": "github-readme"
     },
     "oysterhyd/minicode": {
@@ -8374,7 +8382,7 @@
       "htmlUrl": "https://github.com/oysterhyd/minicode",
       "homepage": "",
       "pushedAt": "2026-11-10T08:53:13Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 3,
       "repositoryStatus": "active",
       "archived": false,
@@ -8416,9 +8424,9 @@
       "repository": "paperclipai/paperclip",
       "htmlUrl": "https://github.com/paperclipai/paperclip",
       "homepage": "https://paperclip.ing",
-      "pushedAt": "2026-11-17T00:45:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 114363,
+      "pushedAt": "2026-11-17T23:50:12Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 114568,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8475,16 +8483,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:45:45Z",
+      "sourcePushedAt": "2026-11-17T23:50:12Z",
       "contentSource": "github-readme"
     },
     "penpot/penpot": {
       "repository": "penpot/penpot",
       "htmlUrl": "https://github.com/penpot/penpot",
       "homepage": "https://penpot.app",
-      "pushedAt": "2026-11-16T22:02:46Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 62435,
+      "pushedAt": "2026-11-17T23:32:59Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 62482,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8521,7 +8529,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T22:02:46Z",
+      "sourcePushedAt": "2026-11-17T23:32:59Z",
       "contentSource": "github-readme"
     },
     "Peter-So/Agentic-Writing-Workbench": {
@@ -8529,7 +8537,7 @@
       "htmlUrl": "https://github.com/Peter-So/Agentic-Writing-Workbench",
       "homepage": "",
       "pushedAt": "2026-09-02T09:44:07Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 54,
       "repositoryStatus": "active",
       "archived": false,
@@ -8566,9 +8574,9 @@
       "repository": "pingdotgg/t3code",
       "htmlUrl": "https://github.com/pingdotgg/t3code",
       "homepage": "https://t3.codes",
-      "pushedAt": "2026-11-17T00:43:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 62812,
+      "pushedAt": "2026-11-17T23:40:29Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 64101,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8584,10 +8592,10 @@
         "vibe-coding"
       ],
       "latestRelease": {
-        "tagName": "v0.1.9",
-        "name": "T3 Code v0.1.9",
-        "publishedAt": "2026-11-11T11:33:49Z",
-        "htmlUrl": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.9"
+        "tagName": "v0.1.10",
+        "name": "T3 Code v0.1.10",
+        "publishedAt": "2026-11-17T01:44:04Z",
+        "htmlUrl": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.10"
       },
       "shortDescription": "面向现代开发流程的开源 AI 编程工作台。",
       "detailedDescription": "t3code 是一款专为现代开发流程打造的开源 AI 编程工作台。它集中组织 AI 编程任务与多会话开发流，针对现代 TypeScript 项目与工程架构进行了深度调优。结合直观的可视化界面与高度透明的执行过程，帮助开发者在复杂代码库中更自如地推进特性开发、重构和日常调试。",
@@ -8626,16 +8634,16 @@
           "README：This installs the t3 command. Run t3 to start the server and open the web app."
         ]
       },
-      "sourcePushedAt": "2026-11-17T00:43:34Z",
+      "sourcePushedAt": "2026-11-17T23:40:29Z",
       "contentSource": "github-readme"
     },
     "Pinvou/pinvou-agent": {
       "repository": "Pinvou/pinvou-agent",
       "htmlUrl": "https://github.com/Pinvou/pinvou-agent",
       "homepage": "https://pinvou.com/",
-      "pushedAt": "2026-11-16T19:02:35Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3041,
+      "pushedAt": "2026-11-17T19:18:34Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3042,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8662,7 +8670,12 @@
         "tauri",
         "workflow-automation"
       ],
-      "latestRelease": null,
+      "latestRelease": {
+        "tagName": "v1.0.1",
+        "name": "Pinvou 1.0.1",
+        "publishedAt": "2026-11-17T16:53:32Z",
+        "htmlUrl": "https://github.com/Pinvou/pinvou-agent/releases/tag/v1.0.1"
+      },
       "shortDescription": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
       "detailedDescription": "Pinvou Agent 是一款面向工具、文件、知识和工作流交付的本地优先桌面 Agent。 在具体应用场景中，不仅支持围绕工具、文件与知识组织 Agent 工作，还可协同完成通过工作流生成可直接使用的交付成果。 在运行环境与生态集成方面，采用 Rust 与 Tauri 构建本地优先桌面体验，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
@@ -8678,25 +8691,27 @@
       ],
       "platformEvidence": {
         "windows": [
-          "README：The source tree supports Linux, Windows, and macOS . Linux release packages target Ubuntu 22.04 or newer (glibc 2.35+) on x86 64 and arm64, and LoongArch64 (new-world; UOS V25 or d"
+          "README：The source tree supports Linux, Windows, and macOS . Linux release packages target Ubuntu 22.04 or newer (glibc 2.35+) on x86 64 and arm64, and LoongArch64 (new-world; UOS V25 or d",
+          "Release：pinvou-agent 1.0.1-windows-x64-setup.exe"
         ],
         "macos": [
-          "README：The source tree supports Linux, Windows, and macOS . Linux release packages target Ubuntu 22.04 or newer (glibc 2.35+) on x86 64 and arm64, and LoongArch64 (new-world; UOS V25 or d"
+          "README：The source tree supports Linux, Windows, and macOS . Linux release packages target Ubuntu 22.04 or newer (glibc 2.35+) on x86 64 and arm64, and LoongArch64 (new-world; UOS V25 or d",
+          "Release：pinvou-agent 1.0.1-macos-universal.dmg"
         ],
         "android": [],
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T19:02:35Z",
+      "sourcePushedAt": "2026-11-17T19:18:34Z",
       "contentSource": "github-readme"
     },
     "poco-ai/Agentero": {
       "repository": "poco-ai/Agentero",
       "htmlUrl": "https://github.com/poco-ai/Agentero",
       "homepage": "https://agentero.app",
-      "pushedAt": "2026-11-16T16:36:14Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2564,
+      "pushedAt": "2026-11-17T19:37:18Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2612,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8720,10 +8735,10 @@
         "writing-assistant"
       ],
       "latestRelease": {
-        "tagName": "v0.16.1",
-        "name": "Agentero v0.16.1",
-        "publishedAt": "2026-11-14T10:19:54Z",
-        "htmlUrl": "https://github.com/poco-ai/Agentero/releases/tag/v0.16.1"
+        "tagName": "v0.16.2",
+        "name": "Agentero v0.16.2",
+        "publishedAt": "2026-11-17T05:14:28Z",
+        "htmlUrl": "https://github.com/poco-ai/Agentero/releases/tag/v0.16.2"
       },
       "shortDescription": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
       "detailedDescription": "Agentero 是一套为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。 在核心能力方面，系统能够高效支持以 Agent 友好的结构管理文献资料与辅助提取、检索和引用论文内容，并针对连接研究资料与智能工作流进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。",
@@ -8741,21 +8756,21 @@
       ],
       "platformEvidence": {
         "windows": [
-          "Release：agentero-cli-0.16.1-x86 64-pc-windows-msvc.zip",
-          "Release：agentero-cli-0.16.1-x86 64-pc-windows-msvc.zip.sha256"
+          "Release：agentero-cli-0.16.2-aarch64-pc-windows-msvc.zip",
+          "Release：agentero-cli-0.16.2-aarch64-pc-windows-msvc.zip.sha256"
         ],
         "macos": [
           "README：macOS (Homebrew)",
-          "Release：Agentero 0.16.1 aarch64.dmg"
+          "Release：Agentero 0.16.2 aarch64.dmg"
         ],
         "android": [
-          "Release：Agentero 0.16.1 aarch64.apk",
-          "Release：Agentero 0.16.1 aarch64.apk.sha256"
+          "Release：Agentero 0.16.2 aarch64.apk",
+          "Release：Agentero 0.16.2 aarch64.apk.sha256"
         ],
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T16:36:14Z",
+      "sourcePushedAt": "2026-11-17T19:37:18Z",
       "contentSource": "github-readme"
     },
     "poco-ai/poco-claw": {
@@ -8763,7 +8778,7 @@
       "htmlUrl": "https://github.com/poco-ai/poco-claw",
       "homepage": "https://poco-docs.vercel.app/",
       "pushedAt": "2026-10-19T02:42:53Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 1358,
       "repositoryStatus": "active",
       "archived": false,
@@ -8809,8 +8824,8 @@
       "htmlUrl": "https://github.com/presenton/presenton",
       "homepage": "https://presenton.ai",
       "pushedAt": "2026-11-06T05:46:19Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 11933,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 11950,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -8868,19 +8883,19 @@
       "repository": "PrimeIntellect-ai/prime-agent",
       "htmlUrl": "https://github.com/PrimeIntellect-ai/prime-agent",
       "homepage": "",
-      "pushedAt": "2026-11-17T00:04:17Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 22783,
+      "pushedAt": "2026-11-17T19:20:32Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 22806,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
       "language": "Rust",
       "topics": [],
       "latestRelease": {
-        "tagName": "v0.10.3",
-        "name": "v0.10.3",
-        "publishedAt": "2026-11-12T17:59:11Z",
-        "htmlUrl": "https://github.com/PrimeIntellect-ai/prime-agent/releases/tag/v0.10.3"
+        "tagName": "v0.10.4",
+        "name": "v0.10.4",
+        "publishedAt": "2026-11-17T21:00:06Z",
+        "htmlUrl": "https://github.com/PrimeIntellect-ai/prime-agent/releases/tag/v0.10.4"
       },
       "shortDescription": "面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。",
       "detailedDescription": "Prime Agent 是一款面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。 在核心能力方面，系统能够高效支持以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流与内置子 Agent、并行任务与后台会话，支持长时间运行，并针对通过可回滚的 Harness 状态持续沉淀记忆、技能与工作方式进行了深度打磨。 在交互与运行形态上，支持终端与命令行工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。",
@@ -8901,14 +8916,14 @@
           "README：The Windows installer downloads the latest stable Windows x64 build and verifies its checksum before installation."
         ],
         "macos": [
-          "Release：prime-agent-0.10.3-darwin-arm64.tar.gz",
-          "Release：prime-agent-0.10.3-darwin-x64.tar.gz"
+          "Release：prime-agent-0.10.4-darwin-arm64.tar.gz",
+          "Release：prime-agent-0.10.4-darwin-x64.tar.gz"
         ],
         "android": [],
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:04:17Z",
+      "sourcePushedAt": "2026-11-17T19:20:32Z",
       "contentSource": "github-readme"
     },
     "qingj01/axiom": {
@@ -8961,7 +8976,7 @@
       "htmlUrl": "https://github.com/QingJ01/Axiom",
       "homepage": "https://axiomdocs.vercel.app",
       "pushedAt": "2026-02-15T05:56:04Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 21,
       "repositoryStatus": "active",
       "archived": false,
@@ -9005,9 +9020,9 @@
       "repository": "refactoringhq/tolaria",
       "htmlUrl": "https://github.com/refactoringhq/tolaria",
       "homepage": "https://tolaria.md",
-      "pushedAt": "2026-11-16T22:04:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 20551,
+      "pushedAt": "2026-11-17T21:37:44Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 20578,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9052,16 +9067,16 @@
           "README：Open for the browser-based mock mode, or run the native desktop app with:"
         ]
       },
-      "sourcePushedAt": "2026-11-16T22:04:37Z",
+      "sourcePushedAt": "2026-11-17T21:37:44Z",
       "contentSource": "github-readme"
     },
     "reviu-dev/reviu": {
       "repository": "reviu-dev/reviu",
       "htmlUrl": "https://github.com/reviu-dev/reviu",
       "homepage": "https://reviu.dev",
-      "pushedAt": "2026-11-16T15:34:04Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 106,
+      "pushedAt": "2026-11-17T15:56:48Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 108,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9113,7 +9128,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T15:34:04Z",
+      "sourcePushedAt": "2026-11-17T15:56:48Z",
       "contentSource": "github-readme"
     },
     "RhythmicWave/NovelForge": {
@@ -9121,8 +9136,8 @@
       "htmlUrl": "https://github.com/RhythmicWave/NovelForge",
       "homepage": "",
       "pushedAt": "2026-09-23T04:58:53Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1280,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1283,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9177,8 +9192,8 @@
       "htmlUrl": "https://github.com/RizRiyz/luvus",
       "homepage": "https://luvus.dev",
       "pushedAt": "2026-11-10T15:12:52Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1016,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1015,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9240,9 +9255,9 @@
       "repository": "RongleCat/grok-app",
       "htmlUrl": "https://github.com/RongleCat/grok-app",
       "homepage": "https://grok-app.com",
-      "pushedAt": "2026-11-14T15:37:01Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1541,
+      "pushedAt": "2026-11-17T17:19:44Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1542,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9291,16 +9306,16 @@
           "README：- Mobile Web Mirror : Lightweight token-gated web app for mobile browsers; compatible with Cloudflare Quick Tunnel for secure remote access."
         ]
       },
-      "sourcePushedAt": "2026-11-14T15:37:01Z",
+      "sourcePushedAt": "2026-11-17T17:19:44Z",
       "contentSource": "github-readme"
     },
     "rowboatlabs/rowboat": {
       "repository": "rowboatlabs/rowboat",
       "htmlUrl": "https://github.com/rowboatlabs/rowboat",
       "homepage": "https://www.rowboatlabs.com",
-      "pushedAt": "2026-11-16T09:59:35Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 18280,
+      "pushedAt": "2026-11-17T19:08:09Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 18289,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9358,7 +9373,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T09:59:35Z",
+      "sourcePushedAt": "2026-11-17T19:08:09Z",
       "contentSource": "github-readme"
     },
     "S1N6H/pentest-harness": {
@@ -9366,8 +9381,8 @@
       "htmlUrl": "https://github.com/S1N6H/pentest-harness",
       "homepage": "https://github.com/S1N6H/pentest-harness",
       "pushedAt": "2026-10-07T20:06:17Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 472,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 474,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9410,9 +9425,9 @@
       "repository": "ShenSeanChen/waku-agent",
       "htmlUrl": "https://github.com/ShenSeanChen/waku-agent",
       "homepage": "waku.one",
-      "pushedAt": "2026-11-16T23:08:42Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2182,
+      "pushedAt": "2026-11-17T23:34:05Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2185,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9454,7 +9469,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T23:08:42Z",
+      "sourcePushedAt": "2026-11-17T23:34:05Z",
       "contentSource": "github-readme"
     },
     "ship-studio/ship-studio": {
@@ -9462,7 +9477,7 @@
       "htmlUrl": "https://github.com/ship-studio/ship-studio",
       "homepage": "https://www.ship.studio",
       "pushedAt": "2026-11-11T03:56:38Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 294,
       "repositoryStatus": "active",
       "archived": false,
@@ -9516,8 +9531,8 @@
       "htmlUrl": "https://github.com/skalesapp/skales",
       "homepage": "https://skales.app",
       "pushedAt": "2026-11-10T06:00:58Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2240,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2241,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9641,7 +9656,7 @@
       "htmlUrl": "https://github.com/Skitre/PiCove",
       "homepage": "",
       "pushedAt": "2026-09-13T04:57:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 111,
       "repositoryStatus": "active",
       "archived": false,
@@ -9688,7 +9703,7 @@
       "htmlUrl": "https://github.com/sligter/LandPPT",
       "homepage": "https://landppt.com",
       "pushedAt": "2026-11-15T01:45:06Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 3651,
       "repositoryStatus": "active",
       "archived": false,
@@ -9729,8 +9744,8 @@
       "repository": "smallnest/hyla",
       "htmlUrl": "https://github.com/smallnest/hyla",
       "homepage": "https://hyla.rpcx.io",
-      "pushedAt": "2026-11-16T16:27:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T22:02:11Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 9,
       "repositoryStatus": "active",
       "archived": false,
@@ -9745,10 +9760,10 @@
         "terminal"
       ],
       "latestRelease": {
-        "tagName": "v3.14.0",
-        "name": "v3.14.0",
-        "publishedAt": "2026-11-16T17:01:54Z",
-        "htmlUrl": "https://github.com/smallnest/hyla/releases/tag/v3.14.0"
+        "tagName": "v3.16.0",
+        "name": "v3.16.0",
+        "publishedAt": "2026-11-17T13:39:54Z",
+        "htmlUrl": "https://github.com/smallnest/hyla/releases/tag/v3.16.0"
       },
       "shortDescription": "知名 Go 专家 smallnest 开源的跨平台原生 Coding Agent 终端（雨蛙 Hyla），支持在 macOS、Windows 和 Linux 上按项目分组管理 Claude Code、Codex、Pi、OpenCode 等会话。",
       "detailedDescription": "Hyla（雨蛙）是一款专为 AI 编码 Agent 设计的跨平台原生终端系统。基于 Go 与 MyGo/Ghostty 架构设计，支持在 macOS、Windows 和 Linux 上按项目工程集中对会话进行分组，实时呈现每个 Agent 会话的等待与执行状态，让多智能体并发编码井然有序。",
@@ -9776,7 +9791,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T16:27:37Z",
+      "sourcePushedAt": "2026-11-17T22:02:11Z",
       "contentSource": "github-readme"
     },
     "sourcebot-dev/sourcebot": {
@@ -9784,8 +9799,8 @@
       "htmlUrl": "https://github.com/sourcebot-dev/sourcebot",
       "homepage": "https://sourcebot.dev",
       "pushedAt": "2026-11-10T04:57:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 4031,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 4033,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9826,9 +9841,9 @@
       "repository": "stablyai/orca",
       "htmlUrl": "https://github.com/stablyai/orca",
       "homepage": "https://orca.dev",
-      "pushedAt": "2026-11-17T00:47:16Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 126783,
+      "pushedAt": "2026-11-17T23:50:12Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 127818,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9856,10 +9871,10 @@
         "yc-backed"
       ],
       "latestRelease": {
-        "tagName": "v1.4.261",
-        "name": "v1.4.261",
-        "publishedAt": "2026-11-16T10:30:50Z",
-        "htmlUrl": "https://github.com/stablyai/orca/releases/tag/v1.4.261"
+        "tagName": "v1.4.262",
+        "name": "v1.4.262",
+        "publishedAt": "2026-11-17T23:20:49Z",
+        "htmlUrl": "https://github.com/stablyai/orca/releases/tag/v1.4.262"
       },
       "shortDescription": "可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。",
       "detailedDescription": "Orca 专注于可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。 在核心能力方面，系统能够高效支持并行运行与管理一组编码 Agent与持自有订阅及多种 Agent CLI，并针对覆盖桌面、移动设备与 VPS进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时提供桌面应用体验，便于融入多样化的工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。",
@@ -9895,16 +9910,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:47:16Z",
+      "sourcePushedAt": "2026-11-17T23:50:12Z",
       "contentSource": "github-readme"
     },
     "Stack-Cairn/LiveAgent": {
       "repository": "Stack-Cairn/LiveAgent",
       "htmlUrl": "https://github.com/Stack-Cairn/LiveAgent",
       "homepage": "",
-      "pushedAt": "2026-11-16T14:33:11Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2262,
+      "pushedAt": "2026-11-17T21:20:21Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2266,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -9929,10 +9944,10 @@
         "webui"
       ],
       "latestRelease": {
-        "tagName": "v2.0.22",
-        "name": "LiveAgent v2.0.22",
-        "publishedAt": "2026-11-15T14:32:14Z",
-        "htmlUrl": "https://github.com/Stack-Cairn/LiveAgent/releases/tag/v2.0.22"
+        "tagName": "v2.0.25",
+        "name": "LiveAgent v2.0.25",
+        "publishedAt": "2026-11-17T12:44:32Z",
+        "htmlUrl": "https://github.com/Stack-Cairn/LiveAgent/releases/tag/v2.0.25"
       },
       "shortDescription": "可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。",
       "detailedDescription": "LiveAgent 专注于可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。 在核心功能上，系统支持兼容多种编码及通用 Agent。 在运行环境与生态集成方面，同时提供桌面客户端与 WebUI 访问，同时支持 MCP、技能与界面扩展，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -9964,7 +9979,7 @@
           "GitHub Topics：webui"
         ]
       },
-      "sourcePushedAt": "2026-11-16T14:33:11Z",
+      "sourcePushedAt": "2026-11-17T21:20:21Z",
       "contentSource": "github-readme"
     },
     "Stdq123/planet-windows": {
@@ -9972,7 +9987,7 @@
       "htmlUrl": "https://github.com/Stdq123/planet-windows",
       "homepage": "",
       "pushedAt": "2026-11-14T01:47:38Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 0,
       "repositoryStatus": "active",
       "archived": false,
@@ -10012,7 +10027,7 @@
       "htmlUrl": "https://github.com/strado-io/strado",
       "homepage": "",
       "pushedAt": "2026-11-06T01:39:33Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 22,
       "repositoryStatus": "active",
       "archived": false,
@@ -10054,7 +10069,7 @@
       "htmlUrl": "https://github.com/sum2yang/novel-tool",
       "homepage": "",
       "pushedAt": "2026-03-25T09:26:11Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 210,
       "repositoryStatus": "active",
       "archived": false,
@@ -10086,9 +10101,9 @@
       "repository": "superplanehq/superplane",
       "htmlUrl": "https://github.com/superplanehq/superplane",
       "homepage": "https://superplane.com",
-      "pushedAt": "2026-11-17T00:38:16Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 10060,
+      "pushedAt": "2026-11-17T23:48:20Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 10101,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10129,7 +10144,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:38:16Z",
+      "sourcePushedAt": "2026-11-17T23:48:20Z",
       "contentSource": "github-readme"
     },
     "syanbo/posse": {
@@ -10137,7 +10152,7 @@
       "htmlUrl": "https://github.com/syanbo/posse",
       "homepage": "",
       "pushedAt": "2026-11-13T19:01:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 3,
       "repositoryStatus": "active",
       "archived": false,
@@ -10200,8 +10215,8 @@
       "htmlUrl": "https://github.com/syrizelink/OpenFic",
       "homepage": "",
       "pushedAt": "2026-11-16T10:54:57Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1309,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1311,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10263,7 +10278,7 @@
       "htmlUrl": "https://github.com/t59688/arboris-novel",
       "homepage": "https://arboris.aozhiai.com",
       "pushedAt": "2026-02-25T01:17:49Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 1627,
       "repositoryStatus": "active",
       "archived": false,
@@ -10303,8 +10318,8 @@
       "htmlUrl": "https://github.com/techflag/workdsh",
       "homepage": "https://techflag.github.io/workdsh/",
       "pushedAt": "2026-10-31T12:56:44Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 335,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 338,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10365,9 +10380,9 @@
       "repository": "tellahq/opensession",
       "htmlUrl": "https://github.com/tellahq/opensession",
       "homepage": "https://opensession.com",
-      "pushedAt": "2026-11-16T16:23:46Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 424,
+      "pushedAt": "2026-11-17T21:19:22Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 425,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10412,16 +10427,16 @@
           "README：- packages/core/opensession-server/ — Bun server, web client, runner host"
         ]
       },
-      "sourcePushedAt": "2026-11-16T16:23:46Z",
+      "sourcePushedAt": "2026-11-17T21:19:22Z",
       "contentSource": "github-readme"
     },
     "TencentCloud/Octop": {
       "repository": "TencentCloud/Octop",
       "htmlUrl": "https://github.com/TencentCloud/Octop",
       "homepage": "https://octop.cloud",
-      "pushedAt": "2026-11-16T12:07:59Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 12119,
+      "pushedAt": "2026-11-17T16:38:52Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 12166,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10471,15 +10486,15 @@
           "README：- Unified message processing across Web UI, IM, and cron surfaces"
         ]
       },
-      "sourcePushedAt": "2026-11-16T12:07:59Z",
+      "sourcePushedAt": "2026-11-17T16:38:52Z",
       "contentSource": "github-readme"
     },
     "termio-sh/termio": {
       "repository": "termio-sh/termio",
       "htmlUrl": "https://github.com/termio-sh/termio",
       "homepage": "https://termio.sh",
-      "pushedAt": "2026-11-17T00:04:28Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T22:24:59Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 789,
       "repositoryStatus": "active",
       "archived": false,
@@ -10539,7 +10554,7 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:04:28Z",
+      "sourcePushedAt": "2026-11-17T22:24:59Z",
       "contentSource": "github-readme"
     },
     "text2future/flowix": {
@@ -10547,8 +10562,8 @@
       "htmlUrl": "https://github.com/text2future/flowix",
       "homepage": "https://flowix.cc",
       "pushedAt": "2026-11-15T15:57:08Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 513,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 517,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10598,8 +10613,8 @@
       "htmlUrl": "https://github.com/the-open-agent/openagent",
       "homepage": "https://openagentai.org",
       "pushedAt": "2026-11-06T13:17:10Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 5745,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 5747,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10664,8 +10679,8 @@
       "htmlUrl": "https://github.com/theopenbee/openbee",
       "homepage": "https://www.theopenbee.com/",
       "pushedAt": "2026-11-16T06:18:47Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 48,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 49,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10723,8 +10738,8 @@
       "repository": "thinkany-ai/douchat",
       "htmlUrl": "https://github.com/thinkany-ai/douchat",
       "homepage": "https://douchat.ai",
-      "pushedAt": "2026-11-15T07:37:35Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T16:25:37Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 159,
       "repositoryStatus": "active",
       "archived": false,
@@ -10767,7 +10782,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-15T07:37:35Z",
+      "sourcePushedAt": "2026-11-17T16:25:37Z",
       "contentSource": "github-readme"
     },
     "thinkany-ai/dscode": {
@@ -10775,7 +10790,7 @@
       "htmlUrl": "https://github.com/thinkany-ai/dscode",
       "homepage": "https://dscode.ai",
       "pushedAt": "2026-09-30T10:43:37Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 368,
       "repositoryStatus": "active",
       "archived": false,
@@ -10826,8 +10841,8 @@
       "htmlUrl": "https://github.com/tianjiangqiji/nova-image-studio",
       "homepage": "https://image.ccode.vip",
       "pushedAt": "2026-11-13T15:51:16Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 510,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 513,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10881,8 +10896,8 @@
       "htmlUrl": "https://github.com/tinyhumansai/openhuman",
       "homepage": "https://tinyhumans.ai/openhuman",
       "pushedAt": "2026-11-16T16:02:09Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 42723,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 42736,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -10941,7 +10956,7 @@
       "htmlUrl": "https://github.com/tioners/OpenFicM",
       "homepage": "",
       "pushedAt": "2026-11-16T15:04:12Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 48,
       "repositoryStatus": "active",
       "archived": false,
@@ -10992,8 +11007,8 @@
       "repository": "TouchAI-org/TouchAI",
       "htmlUrl": "https://github.com/TouchAI-org/TouchAI",
       "homepage": "https://Touch-AI.org",
-      "pushedAt": "2026-11-16T20:56:32Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T07:54:22Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 63,
       "repositoryStatus": "active",
       "archived": false,
@@ -11035,16 +11050,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T20:56:32Z",
+      "sourcePushedAt": "2026-11-17T07:54:22Z",
       "contentSource": "github-readme"
     },
     "trailhq/Graft": {
       "repository": "trailhq/Trail-Code",
       "htmlUrl": "https://github.com/trailhq/Trail-Code",
       "homepage": "https://trailhq.com/trail-code",
-      "pushedAt": "2026-11-16T22:00:23Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 11311,
+      "pushedAt": "2026-11-17T18:02:34Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 11321,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11086,7 +11101,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T22:00:23Z",
+      "sourcePushedAt": "2026-11-17T18:02:34Z",
       "contentSource": "github-readme"
     },
     "uluckyxh/openmoss": {
@@ -11137,7 +11152,7 @@
       "htmlUrl": "https://github.com/uluckyXH/OpenMOSS",
       "homepage": "",
       "pushedAt": "2026-06-22T13:04:48Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 1343,
       "repositoryStatus": "active",
       "archived": false,
@@ -11174,9 +11189,9 @@
       "repository": "OrchestratorInc/agent-orchestrator",
       "htmlUrl": "https://github.com/OrchestratorInc/agent-orchestrator",
       "homepage": "https://orchestrator.inc",
-      "pushedAt": "2026-11-17T00:44:35Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 14820,
+      "pushedAt": "2026-11-17T23:04:10Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 14856,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11243,16 +11258,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:44:35Z",
+      "sourcePushedAt": "2026-11-17T23:04:10Z",
       "contentSource": "github-readme"
     },
     "vastsa/PI-Desktop": {
       "repository": "vastsa/PI-Desktop",
       "htmlUrl": "https://github.com/vastsa/PI-Desktop",
       "homepage": "https://www.aiuo.net",
-      "pushedAt": "2026-11-16T23:00:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 8020,
+      "pushedAt": "2026-11-17T09:04:18Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 8049,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11306,16 +11321,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T23:00:34Z",
+      "sourcePushedAt": "2026-11-17T09:04:18Z",
       "contentSource": "github-readme"
     },
     "vercel-labs/agent-desktop": {
       "repository": "vercel-labs/agent-desktop",
       "htmlUrl": "https://github.com/vercel-labs/agent-desktop",
       "homepage": "https://agent-browser.dev/desktop",
-      "pushedAt": "2026-11-16T20:13:19Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 24609,
+      "pushedAt": "2026-11-17T23:25:24Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 24992,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11366,16 +11381,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T20:13:19Z",
+      "sourcePushedAt": "2026-11-17T23:25:24Z",
       "contentSource": "github-readme"
     },
     "vercel-labs/fx": {
       "repository": "vercel-labs/fx",
       "htmlUrl": "https://github.com/vercel-labs/fx",
       "homepage": "https://fx.sh",
-      "pushedAt": "2026-11-17T00:46:45Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3887,
+      "pushedAt": "2026-11-17T23:47:33Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3900,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11409,7 +11424,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:46:45Z",
+      "sourcePushedAt": "2026-11-17T23:47:33Z",
       "contentSource": "github-readme"
     },
     "vixues/LeAgent": {
@@ -11417,7 +11432,7 @@
       "htmlUrl": "https://github.com/vixues/LeAgent",
       "homepage": "https://vixues.com.cn",
       "pushedAt": "2026-08-11T12:28:44Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 243,
       "repositoryStatus": "active",
       "archived": false,
@@ -11474,7 +11489,7 @@
       "htmlUrl": "https://github.com/vladelaina/vlaina",
       "homepage": "http://vlaina.com",
       "pushedAt": "2026-09-30T11:45:03Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 139,
       "repositoryStatus": "active",
       "archived": false,
@@ -11519,9 +11534,9 @@
       "repository": "volcengine/OpenViking",
       "htmlUrl": "https://github.com/volcengine/OpenViking",
       "homepage": "https://openviking.ai",
-      "pushedAt": "2026-11-16T19:06:29Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 42314,
+      "pushedAt": "2026-11-17T17:03:26Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 42378,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11571,7 +11586,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T19:06:29Z",
+      "sourcePushedAt": "2026-11-17T17:03:26Z",
       "contentSource": "github-readme"
     },
     "voocel/ainovel-cli": {
@@ -11579,8 +11594,8 @@
       "htmlUrl": "https://github.com/voocel/ainovel-cli",
       "homepage": "",
       "pushedAt": "2026-11-08T10:23:58Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 2333,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 2339,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11629,9 +11644,9 @@
       "repository": "wey-gu/ducter",
       "htmlUrl": "https://github.com/wey-gu/ducter",
       "homepage": "https://ducter.ai",
-      "pushedAt": "2026-11-17T00:21:30Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 32,
+      "pushedAt": "2026-11-17T18:54:20Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 33,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11656,10 +11671,10 @@
         "typescript"
       ],
       "latestRelease": {
-        "tagName": "v0.0.65",
-        "name": "Ducter 0.0.65",
-        "publishedAt": "2026-11-17T00:25:34Z",
-        "htmlUrl": "https://github.com/wey-gu/ducter/releases/tag/v0.0.65"
+        "tagName": "v0.0.74",
+        "name": "Ducter 0.0.74",
+        "publishedAt": "2026-11-17T18:51:32Z",
+        "htmlUrl": "https://github.com/wey-gu/ducter/releases/tag/v0.0.74"
       },
       "shortDescription": "专为 Mac 设计的自托管个人 AI 伙伴：只需对它交代一次，它便将复杂任务拆解并调度 Claude Code、Codex、Pi 或 DSH 执行，并在完成后携带证明向你汇报。",
       "detailedDescription": "Ducter 是一款 macOS 平台专属的自托管个人 AI 协作伙伴。开发者只需向其发起自然语言任务，Ducter 便会在后台智能拆解并调度 Claude Code、Codex、Pi 或 DeepSeek Harness 展开执行，全程私密静默推进，在任务真正交付或需要关键确认时主动汇报，支持已有的订阅账号与 MCP 扩展体系。",
@@ -11691,15 +11706,15 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:21:30Z",
+      "sourcePushedAt": "2026-11-17T18:54:20Z",
       "contentSource": "github-readme"
     },
     "wheregmis/threadlane": {
       "repository": "wheregmis/threadlane",
       "htmlUrl": "https://github.com/wheregmis/threadlane",
       "homepage": "https://wheregmis.github.io/threadlane/",
-      "pushedAt": "2026-11-11T15:45:58Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T20:53:19Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 25,
       "repositoryStatus": "active",
       "archived": false,
@@ -11741,16 +11756,16 @@
         ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-11T15:45:58Z",
+      "sourcePushedAt": "2026-11-17T20:53:19Z",
       "contentSource": "github-readme"
     },
     "whiteguo233/OpenBiliClaw": {
       "repository": "whiteguo233/OpenBiliClaw",
       "htmlUrl": "https://github.com/whiteguo233/OpenBiliClaw",
       "homepage": "https://whiteguo233.github.io/OpenBiliClaw/",
-      "pushedAt": "2026-11-16T19:27:11Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3774,
+      "pushedAt": "2026-11-17T17:17:07Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3778,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11820,7 +11835,7 @@
           "README：打开 /m/ 后可以把手机页面保存成桌面快捷入口：iPhone / iPad 用 Safari 的「分享 → 添加到主屏幕」；Android Chrome / Chromium 浏览器用菜单里的「安装应用」或「添加到主屏幕」。局域网 HTTP 在部分 Android 浏览器上可能只生成快捷方式；如果想要更稳定的完整 PWA 安装提示，建议在可信环境里用 HT"
         ]
       },
-      "sourcePushedAt": "2026-11-16T19:27:11Z",
+      "sourcePushedAt": "2026-11-17T17:17:07Z",
       "contentSource": "github-readme"
     },
     "wibus-wee/cradle-app": {
@@ -11828,7 +11843,7 @@
       "htmlUrl": "https://github.com/wibus-wee/cradle-app",
       "homepage": "https://cradle.wibus.ren",
       "pushedAt": "2026-10-26T14:50:26Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 88,
       "repositoryStatus": "active",
       "archived": false,
@@ -11880,8 +11895,8 @@
       "htmlUrl": "https://github.com/xiamuceer-j/MuMuAINovel",
       "homepage": "https://mumuverse.space:1566/",
       "pushedAt": "2026-11-13T13:05:07Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3331,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3334,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11922,8 +11937,8 @@
       "htmlUrl": "https://github.com/spacering-net/codeg",
       "homepage": "https://docs.codeg.app",
       "pushedAt": "2026-11-16T13:43:47Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 4501,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 4521,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -11993,8 +12008,8 @@
       "htmlUrl": "https://github.com/xmanrui/dsh-im",
       "homepage": "",
       "pushedAt": "2026-11-07T05:03:35Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3652,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3681,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12051,8 +12066,8 @@
       "htmlUrl": "https://github.com/JMAN730/opendroid",
       "homepage": "https://jman730.github.io/opendroid/",
       "pushedAt": "2026-11-10T19:35:42Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 1292,
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1295,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12102,9 +12117,9 @@
       "repository": "yc-software/qm",
       "htmlUrl": "https://github.com/yc-software/qm",
       "homepage": "https://labs.ycombinator.com/qm",
-      "pushedAt": "2026-11-16T23:59:12Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 15715,
+      "pushedAt": "2026-11-17T23:43:29Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 15730,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12143,16 +12158,16 @@
           "README：If you're at a bigger company and are interested in a hosted version of QM, let us know here."
         ]
       },
-      "sourcePushedAt": "2026-11-16T23:59:12Z",
+      "sourcePushedAt": "2026-11-17T23:43:29Z",
       "contentSource": "github-readme"
     },
     "yicheng47/runner": {
       "repository": "yicheng47/runner",
       "htmlUrl": "https://github.com/yicheng47/runner",
       "homepage": "https://runnersh.dev/",
-      "pushedAt": "2026-11-16T16:02:26Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 521,
+      "pushedAt": "2026-11-17T15:18:58Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 528,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12196,22 +12211,26 @@
       ],
       "platforms": [
         "windows",
-        "macos"
+        "macos",
+        "ios"
       ],
       "platformEvidence": {
         "windows": [
           "GitHub Topics：windows",
-          "README：Alpha · Native macOS (Apple Silicon and Intel) and Windows (x64), with Linux (ARM64, x86 64) in beta."
+          "README：Native macOS (Apple Silicon and Intel) and Windows (x64), with Linux (ARM64, x86 64) in beta."
         ],
         "macos": [
           "GitHub Topics：macos",
-          "README：Alpha · Native macOS (Apple Silicon and Intel) and Windows (x64), with Linux (ARM64, x86 64) in beta."
+          "README：Native macOS (Apple Silicon and Intel) and Windows (x64), with Linux (ARM64, x86 64) in beta."
         ],
         "android": [],
-        "ios": [],
+        "ios": [
+          "README：Runner for iOS is on public TestFlight: Join on TestFlight →",
+          "README：Use your iPhone to follow live terminals, start chats and missions, and answer your crew on a paired computer."
+        ],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T16:02:26Z",
+      "sourcePushedAt": "2026-11-17T15:18:58Z",
       "contentSource": "github-readme"
     },
     "yuanlang12/openpipal": {
@@ -12243,7 +12262,7 @@
       "htmlUrl": "https://github.com/yuanlang12/OpenPipal",
       "homepage": "https://openpipal.com",
       "pushedAt": "2026-09-22T09:36:38Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 53,
       "repositoryStatus": "active",
       "archived": false,
@@ -12296,7 +12315,7 @@
       "htmlUrl": "https://github.com/YuanShiJiLoong/author",
       "homepage": "https://free.author2.com/app",
       "pushedAt": "2026-11-13T21:42:10Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 219,
       "repositoryStatus": "active",
       "archived": false,
@@ -12347,7 +12366,7 @@
       "htmlUrl": "https://github.com/zenolab124/monet",
       "homepage": "https://github.com/zenolab124/monet/releases",
       "pushedAt": "2026-11-16T17:15:13Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 283,
       "repositoryStatus": "active",
       "archived": false,
@@ -12410,9 +12429,9 @@
       "repository": "zeronsh/zeron",
       "htmlUrl": "https://github.com/zeronsh/zeron",
       "homepage": "https://zeron.sh",
-      "pushedAt": "2026-11-17T00:19:34Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 3697,
+      "pushedAt": "2026-11-17T23:48:53Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 3711,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12461,16 +12480,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-17T00:19:34Z",
+      "sourcePushedAt": "2026-11-17T23:48:53Z",
       "contentSource": "github-readme"
     },
     "zhayujie/CowAgent": {
       "repository": "zhayujie/CowAgent",
       "htmlUrl": "https://github.com/zhayujie/CowAgent",
       "homepage": "https://cowagent.ai",
-      "pushedAt": "2026-11-16T09:42:05Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 47954,
+      "pushedAt": "2026-11-17T02:27:43Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 47979,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12526,7 +12545,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T09:42:05Z",
+      "sourcePushedAt": "2026-11-17T02:27:43Z",
       "contentSource": "github-readme"
     },
     "zhazhahehedian/do-write": {
@@ -12534,7 +12553,7 @@
       "htmlUrl": "https://github.com/zhazhahehedian/do-write",
       "homepage": "",
       "pushedAt": "2026-01-13T15:12:30Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 34,
       "repositoryStatus": "active",
       "archived": false,
@@ -12567,7 +12586,7 @@
       "htmlUrl": "https://github.com/Zhou-Shilin/Aether",
       "homepage": "https://aether.baimoqilin.com",
       "pushedAt": "2026-11-07T13:27:29Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 783,
       "repositoryStatus": "active",
       "archived": false,
@@ -12626,9 +12645,9 @@
       "repository": "zhukunpenglinyutong/desktop-cc-gui",
       "htmlUrl": "https://github.com/zhukunpenglinyutong/desktop-cc-gui",
       "homepage": "https://www.mossx.ai/download",
-      "pushedAt": "2026-11-16T14:40:08Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 4601,
+      "pushedAt": "2026-11-17T07:41:08Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 4604,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12675,16 +12694,16 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T14:40:08Z",
+      "sourcePushedAt": "2026-11-17T07:41:08Z",
       "contentSource": "github-readme"
     },
     "zqiren/Orbital": {
       "repository": "zqiren/Orbital",
       "htmlUrl": "https://github.com/zqiren/Orbital",
       "homepage": "https://orbital.top/",
-      "pushedAt": "2026-11-16T17:30:32Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
-      "stars": 994,
+      "pushedAt": "2026-11-17T16:49:34Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
+      "stars": 1002,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -12697,10 +12716,10 @@
         "harness"
       ],
       "latestRelease": {
-        "tagName": "v0.22.0",
-        "name": "v0.22.0",
-        "publishedAt": "2026-11-13T02:24:35Z",
-        "htmlUrl": "https://github.com/zqiren/Orbital/releases/tag/v0.22.0"
+        "tagName": "v0.23.0",
+        "name": "v0.23.0",
+        "publishedAt": "2026-11-17T12:32:22Z",
+        "htmlUrl": "https://github.com/zqiren/Orbital/releases/tag/v0.23.0"
       },
       "shortDescription": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
       "detailedDescription": "Orbital 专注于以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。 在核心能力方面，系统能够高效支持在项目文件中维护状态、决策、经验、队列与产物与调度 Claude Code、Codex、Gemini CLI 等可替换 Worker，并针对持沙箱执行、任务恢复及 Windows/macOS 安装包进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
@@ -12717,26 +12736,26 @@
       ],
       "platformEvidence": {
         "windows": [
-          "Release：Orbital-Setup-0.22.0.exe",
+          "Release：Orbital-Setup-0.23.0.exe",
           "Release：Orbital-Setup.exe"
         ],
         "macos": [
-          "Release：Orbital-0.22.0-macOS.dmg",
+          "Release：Orbital-0.23.0-macOS.dmg",
           "Release：Orbital-macOS.dmg"
         ],
         "android": [],
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-11-16T17:30:32Z",
+      "sourcePushedAt": "2026-11-17T16:49:34Z",
       "contentSource": "github-readme"
     },
     "zucchiniEvader/baggy": {
       "repository": "zucchiniEvader/baggy",
       "htmlUrl": "https://github.com/zucchiniEvader/baggy",
       "homepage": "https://zucchinievader.github.io/baggy/",
-      "pushedAt": "2026-10-31T05:51:23Z",
-      "fetchedAt": "2026-11-17T00:47:52.108Z",
+      "pushedAt": "2026-11-17T01:44:57Z",
+      "fetchedAt": "2026-11-17T23:50:50.867Z",
       "stars": 0,
       "repositoryStatus": "active",
       "archived": false,
@@ -12775,7 +12794,7 @@
         "ios": [],
         "web": []
       },
-      "sourcePushedAt": "2026-10-31T05:51:23Z",
+      "sourcePushedAt": "2026-11-17T01:44:57Z",
       "contentSource": "github-readme"
     }
   }

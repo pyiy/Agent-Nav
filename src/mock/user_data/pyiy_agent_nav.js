@@ -339,19 +339,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openwork",
-          "name": "OpenWork",
-          "url": "https://openworklabs.com",
-          "description": "开源的 Claude Cowork 替代方案，将 AI 工作流、技能与 MCP 服务汇聚到可共享的桌面工作区。",
-          "icon": "https://github.com/different-ai.png?size=128",
-          "githubRepo": "different-ai/openwork",
-          "features": [
-            "提供 macOS、Windows 和 Linux 桌面应用",
-            "通过 MCP 复用技能、插件与已连接服务",
-            "支持团队工作区、能力发布和组织权限管理"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -364,6 +351,19 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "openwork",
+          "name": "OpenWork",
+          "url": "https://openworklabs.com",
+          "description": "开源的 Claude Cowork 替代方案，将 AI 工作流、技能与 MCP 服务汇聚到可共享的桌面工作区。",
+          "icon": "https://github.com/different-ai.png?size=128",
+          "githubRepo": "different-ai/openwork",
+          "features": [
+            "提供 macOS、Windows 和 Linux 桌面应用",
+            "通过 MCP 复用技能、插件与已连接服务",
+            "支持团队工作区、能力发布和组织权限管理"
           ]
         },
         {
@@ -734,6 +734,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
           "id": "sourcebot",
           "name": "Sourcebot",
           "url": "https://sourcebot.dev",
@@ -759,19 +772,6 @@ export const mockData = {
             "将任务拆解为计划、代码、执行与反馈闭环",
             "直接调用 Python API 与生态包完成复杂操作",
             "提供任务模式和 Python 模式两种使用方式"
-          ]
-        },
-        {
-          "id": "monocode",
-          "name": "MonoCode",
-          "url": "https://usemono.dev",
-          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-          "icon": "https://github.com/hardbeat920.png?size=128",
-          "githubRepo": "hardbeat920/monocode",
-          "features": [
-            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
-            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
-            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
@@ -1062,19 +1062,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "ensoai",
-          "name": "EnsoAI",
-          "url": "https://enso.j3.do",
-          "description": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
-          "icon": "https://github.com/J3n5en.png?size=128",
-          "githubRepo": "J3n5en/EnsoAI",
-          "features": [
-            "并行运行多个智能体任务",
-            "用可视化流程组织工作步骤",
-            "集中查看任务进度与结果"
-          ]
-        },
-        {
           "id": "orbital",
           "name": "Orbital",
           "url": "https://github.com/zqiren/Orbital",
@@ -1085,6 +1072,19 @@ export const mockData = {
             "在项目文件中维护状态、决策、经验、队列与产物",
             "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
             "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
+          "id": "ensoai",
+          "name": "EnsoAI",
+          "url": "https://enso.j3.do",
+          "description": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
+          "icon": "https://github.com/J3n5en.png?size=128",
+          "githubRepo": "J3n5en/EnsoAI",
+          "features": [
+            "并行运行多个智能体任务",
+            "用可视化流程组织工作步骤",
+            "集中查看任务进度与结果"
           ]
         },
         {
