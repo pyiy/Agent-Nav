@@ -352,19 +352,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "paseo",
-          "name": "Paseo",
-          "url": "https://paseo.sh",
-          "description": "在桌面端和移动端统一编排多个编码 Agent。",
-          "icon": "https://github.com/getpaseo.png?size=128",
-          "githubRepo": "getpaseo/paseo",
-          "features": [
-            "从桌面与手机管理编码任务",
-            "并行编排 Claude Code、Codex 等 Agent",
-            "支持跨设备持续跟进执行进度"
-          ]
-        },
-        {
           "id": "openmausbot",
           "name": "OpenMausBot",
           "url": "https://www.openmausbot.com/",
@@ -377,6 +364,19 @@ export const mockData = {
             "每个 Bot 皆为独立真实 Agent：底层直接驱动 Claude Code 或 Codex，拥有独立性格设定、专属模型与工作空间",
             "内置虚拟电脑（VM）与容器沙箱：Bot 可直接在隔离虚拟机中操作浏览器、终端与文件系统，安全执行计算机级任务",
             "本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批"
+          ]
+        },
+        {
+          "id": "paseo",
+          "name": "Paseo",
+          "url": "https://paseo.sh",
+          "description": "在桌面端和移动端统一编排多个编码 Agent。",
+          "icon": "https://github.com/getpaseo.png?size=128",
+          "githubRepo": "getpaseo/paseo",
+          "features": [
+            "从桌面与手机管理编码任务",
+            "并行编排 Claude Code、Codex 等 Agent",
+            "支持跨设备持续跟进执行进度"
           ]
         },
         {
@@ -720,6 +720,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "openbitfun",
+          "name": "OpenBitFun (原 BitFun)",
+          "url": "https://openbitfun.com",
+          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
+          "icon": "https://github.com/GCWing.png?size=128",
+          "githubRepo": "GCWing/OpenBitFun",
+          "features": [
+            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
+            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
+            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
+            "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
           "id": "sourcebot",
           "name": "Sourcebot",
           "url": "https://sourcebot.dev",
@@ -745,20 +759,6 @@ export const mockData = {
             "将任务拆解为计划、代码、执行与反馈闭环",
             "直接调用 Python API 与生态包完成复杂操作",
             "提供任务模式和 Python 模式两种使用方式"
-          ]
-        },
-        {
-          "id": "openbitfun",
-          "name": "OpenBitFun (原 BitFun)",
-          "url": "https://openbitfun.com",
-          "description": "高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。",
-          "icon": "https://github.com/GCWing.png?size=128",
-          "githubRepo": "GCWing/OpenBitFun",
-          "features": [
-            "提供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成",
-            "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
-            "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
-            "从 Mini App 插件市场到核心源码全方位可定制"
           ]
         },
         {
@@ -1541,20 +1541,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "knack",
-          "name": "Knack",
-          "url": "https://github.com/Maidang1/knack",
-          "description": "跨平台 AI Agent 技能管理器桌面应用：在一个视图里统一管理、共享和修复 Claude、Codex、Cursor 等工具分散的本地 Skills。",
-          "icon": "https://github.com/Maidang1.png?size=128",
-          "githubRepo": "Maidang1/knack",
-          "features": [
-            "统一 Agent 技能管理中心：集中查看 Claude、Codex、Cursor、Hermes 等工具的本地 Skills",
-            "技能健康与断链检测：自动扫描各智能体配置中的断链、废弃依赖与同名冲突",
-            "跨 Agent 技能共享与迁移：一键将某个工具优秀的 Skill 复制共享给其他 Agent 使用",
-            "跨平台原生桌面端：覆盖 Windows、macOS 与 Linux，水豚萌趣图标设计，开箱即用"
-          ]
-        },
-        {
           "id": "herdrup-desktop",
           "name": "Herdrup Desktop",
           "url": "https://github.com/jerryfane/herdrup-desktop",
@@ -1566,6 +1552,20 @@ export const mockData = {
             "专注请求审批流：支持“仅看我的请求”过滤模式，快速审批智能体的高危权限申请",
             "系统托盘与桌面通知：Agent 完成任务时通过系统通知和胶囊指示器即时提醒",
             "基于 MyGo 跨平台底座：极低内存消耗，跨 macOS、Windows 和 Linux 一致体验"
+          ]
+        },
+        {
+          "id": "knack",
+          "name": "Knack",
+          "url": "https://github.com/Maidang1/knack",
+          "description": "跨平台 AI Agent 技能管理器桌面应用：在一个视图里统一管理、共享和修复 Claude、Codex、Cursor 等工具分散的本地 Skills。",
+          "icon": "https://github.com/Maidang1.png?size=128",
+          "githubRepo": "Maidang1/knack",
+          "features": [
+            "统一 Agent 技能管理中心：集中查看 Claude、Codex、Cursor、Hermes 等工具的本地 Skills",
+            "技能健康与断链检测：自动扫描各智能体配置中的断链、废弃依赖与同名冲突",
+            "跨 Agent 技能共享与迁移：一键将某个工具优秀的 Skill 复制共享给其他 Agent 使用",
+            "跨平台原生桌面端：覆盖 Windows、macOS 与 Linux，水豚萌趣图标设计，开箱即用"
           ]
         },
         {
@@ -2283,19 +2283,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "lingtai",
-          "name": "LingTai",
-          "url": "https://lingtai.ai",
-          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
-          "icon": "https://github.com/Lingtai-AI.png?size=128",
-          "githubRepo": "Lingtai-AI/lingtai",
-          "features": [
-            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
-            "围绕证据、工具和实验持续推进研究问题与工程任务",
-            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
-          ]
-        },
-        {
           "id": "nova-image-studio",
           "name": "Nova Image Studio",
           "url": "https://github.com/tianjiangqiji/nova-image-studio",
@@ -2306,6 +2293,19 @@ export const mockData = {
             "在无限画布中组织图像生成与编辑流程",
             "通过 Agent 辅助完成复杂视觉创作",
             "支持自托管与 PWA 跨设备访问"
+          ]
+        },
+        {
+          "id": "lingtai",
+          "name": "LingTai",
+          "url": "https://lingtai.ai",
+          "description": "会持续成长的数字科学家：以本地文件保存长期记忆、知识与技能，面向研究和工程协作。",
+          "icon": "https://github.com/Lingtai-AI.png?size=128",
+          "githubRepo": "Lingtai-AI/lingtai",
+          "features": [
+            "以本地文件系统保存可检查、可恢复的记忆、知识、技能与日志",
+            "围绕证据、工具和实验持续推进研究问题与工程任务",
+            "支持长期目标、持久 Agent、专业子 Agent 与多渠道协作"
           ]
         },
         {
