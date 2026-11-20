@@ -259,19 +259,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "goose",
-          "name": "Goose",
-          "url": "https://goose-docs.ai/",
-          "description": "可使用任意 LLM 安装、执行、编辑和测试项目的扩展型 Agent。",
-          "icon": "https://github.com/aaif-goose.png?size=128",
-          "githubRepo": "aaif-goose/goose",
-          "features": [
-            "从代码建议延伸到完整任务执行",
-            "可安装依赖、编辑代码并运行测试",
-            "支持多模型与 MCP 扩展"
-          ]
-        },
-        {
           "id": "multica",
           "name": "Multica",
           "url": "https://multica.ai",
@@ -282,6 +269,19 @@ export const mockData = {
             "通过看板分配任务并跟踪 Agent 进度与阻塞",
             "兼容多种 Agent CLI，支持团队、项目与技能管理",
             "支持自托管及 Web、桌面和移动端协作"
+          ]
+        },
+        {
+          "id": "goose",
+          "name": "Goose",
+          "url": "https://goose-docs.ai/",
+          "description": "可使用任意 LLM 安装、执行、编辑和测试项目的扩展型 Agent。",
+          "icon": "https://github.com/aaif-goose.png?size=128",
+          "githubRepo": "aaif-goose/goose",
+          "features": [
+            "从代码建议延伸到完整任务执行",
+            "可安装依赖、编辑代码并运行测试",
+            "支持多模型与 MCP 扩展"
           ]
         },
         {
@@ -1049,19 +1049,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "agentspace",
-          "name": "AgentSpace",
-          "url": "https://hire-an-agent.online/",
-          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
-          "icon": "https://github.com/HKUDS.png?size=128",
-          "githubRepo": "HKUDS/AgentSpace",
-          "features": [
-            "在统一空间组织人与 Agent 团队",
-            "支持协作分工与共享任务上下文",
-            "面向多智能体项目提供工作台"
-          ]
-        },
-        {
           "id": "orbital",
           "name": "Orbital",
           "url": "https://github.com/zqiren/Orbital",
@@ -1072,6 +1059,19 @@ export const mockData = {
             "在项目文件中维护状态、决策、经验、队列与产物",
             "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
             "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
+          ]
+        },
+        {
+          "id": "agentspace",
+          "name": "AgentSpace",
+          "url": "https://hire-an-agent.online/",
+          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
+          "icon": "https://github.com/HKUDS.png?size=128",
+          "githubRepo": "HKUDS/AgentSpace",
+          "features": [
+            "在统一空间组织人与 Agent 团队",
+            "支持协作分工与共享任务上下文",
+            "面向多智能体项目提供工作台"
           ]
         },
         {
@@ -1293,19 +1293,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "gold-band",
-          "name": "Gold Band",
-          "url": "https://github.com/diodeme/Gold-Band",
-          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
-          "icon": "https://github.com/diodeme.png?size=128",
-          "githubRepo": "diodeme/Gold-Band",
-          "features": [
-            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
-            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
-            "支持可恢复会话、附件产物、权限管理与运行时观测"
-          ]
-        },
-        {
           "id": "snow-app",
           "name": "Snow App",
           "url": "https://github.com/MayDay-wpf/snow-app",
@@ -1316,6 +1303,19 @@ export const mockData = {
             "集成流式 AI 对话、终端、SSH 与 Git 工具",
             "内置支持自动化的浏览器面板",
             "支持 MCP、技能系统与并行 Sub-Agent"
+          ]
+        },
+        {
+          "id": "gold-band",
+          "name": "Gold Band",
+          "url": "https://github.com/diodeme/Gold-Band",
+          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
+          "icon": "https://github.com/diodeme.png?size=128",
+          "githubRepo": "diodeme/Gold-Band",
+          "features": [
+            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
+            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
+            "支持可恢复会话、附件产物、权限管理与运行时观测"
           ]
         },
         {
@@ -2242,6 +2242,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "invoice-downloader",
+          "name": "Invoice-Downloader",
+          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
+          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
+          "icon": "https://github.com/EthanYoQ.png?size=128",
+          "githubRepo": "EthanYoQ/Invoice-Downloader",
+          "features": [
+            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
+            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
+            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
+          ]
+        },
+        {
           "id": "kohakuterrarium",
           "name": "KohakuTerrarium",
           "url": "https://terrarium.kohaku-lab.org/",
@@ -2253,19 +2266,6 @@ export const mockData = {
             "丰富内置工具与子智能体系统：内置文件、网络、代码执行等多维度工具，并支持无限级递归派生 Sub-agents 协同",
             "持久化多会话管理与上下文隔离：支持状态快照、历史回溯、跨会话长期记忆与数据安全隔离",
             "双界面开箱即用：原生提供沉浸式终端 TUI 与现代响应式 Web UI，开发调试与日常使用两相宜"
-          ]
-        },
-        {
-          "id": "invoice-downloader",
-          "name": "Invoice-Downloader",
-          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
-          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
-          "icon": "https://github.com/EthanYoQ.png?size=128",
-          "githubRepo": "EthanYoQ/Invoice-Downloader",
-          "features": [
-            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
-            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
-            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
           ]
         },
         {
