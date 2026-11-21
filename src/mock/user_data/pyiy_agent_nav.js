@@ -354,19 +354,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openwork",
-          "name": "OpenWork",
-          "url": "https://openworklabs.com",
-          "description": "开源的 Claude Cowork 替代方案，将 AI 工作流、技能与 MCP 服务汇聚到可共享的桌面工作区。",
-          "icon": "https://github.com/different-ai.png?size=128",
-          "githubRepo": "different-ai/openwork",
-          "features": [
-            "提供 macOS、Windows 和 Linux 桌面应用",
-            "通过 MCP 复用技能、插件与已连接服务",
-            "支持团队工作区、能力发布和组织权限管理"
-          ]
-        },
-        {
           "id": "paseo",
           "name": "Paseo",
           "url": "https://paseo.sh",
@@ -377,6 +364,19 @@ export const mockData = {
             "从桌面与手机管理编码任务",
             "并行编排 Claude Code、Codex 等 Agent",
             "支持跨设备持续跟进执行进度"
+          ]
+        },
+        {
+          "id": "openwork",
+          "name": "OpenWork",
+          "url": "https://openworklabs.com",
+          "description": "开源的 Claude Cowork 替代方案，将 AI 工作流、技能与 MCP 服务汇聚到可共享的桌面工作区。",
+          "icon": "https://github.com/different-ai.png?size=128",
+          "githubRepo": "different-ai/openwork",
+          "features": [
+            "提供 macOS、Windows 和 Linux 桌面应用",
+            "通过 MCP 复用技能、插件与已连接服务",
+            "支持团队工作区、能力发布和组织权限管理"
           ]
         },
         {
@@ -461,19 +461,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openchamber",
-          "name": "OpenChamber",
-          "url": "https://openchamber.dev/",
-          "description": "基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。",
-          "icon": "https://github.com/openchamber.png?size=128",
-          "githubRepo": "openchamber/openchamber",
-          "features": [
-            "用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务",
-            "在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent",
-            "支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务"
-          ]
-        },
-        {
           "id": "openbot",
           "name": "OpenBot",
           "url": "https://www.copilotkit.ai/openbot",
@@ -486,6 +473,19 @@ export const mockData = {
             "全流程操作治理与事前决策：每次自动化动作前强制策略评估，事后完整写入可追溯审计记录",
             "广泛兼容 AG-UI 协议：无缝接入任意 AG-UI / LangGraph Agent，支持企业级 OAuth 与本地密钥加密存储",
             "开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入"
+          ]
+        },
+        {
+          "id": "openchamber",
+          "name": "OpenChamber",
+          "url": "https://openchamber.dev/",
+          "description": "基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。",
+          "icon": "https://github.com/openchamber.png?size=128",
+          "githubRepo": "openchamber/openchamber",
+          "features": [
+            "用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务",
+            "在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent",
+            "支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务"
           ]
         },
         {
@@ -829,19 +829,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "pinvou-agent",
-          "name": "Pinvou Agent",
-          "url": "https://pinvou.com/",
-          "description": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
-          "icon": "https://github.com/Pinvou.png?size=128",
-          "githubRepo": "Pinvou/pinvou-agent",
-          "features": [
-            "围绕工具、文件与知识组织 Agent 工作",
-            "通过工作流生成可直接使用的交付成果",
-            "采用 Rust 与 Tauri 构建本地优先桌面体验"
-          ]
-        },
-        {
           "id": "eta",
           "name": "Eta",
           "url": "https://github.com/Mangi-11/Eta",
@@ -853,6 +840,19 @@ export const mockData = {
             "屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力",
             "内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流",
             "适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电"
+          ]
+        },
+        {
+          "id": "pinvou-agent",
+          "name": "Pinvou Agent",
+          "url": "https://pinvou.com/",
+          "description": "面向工具、文件、知识和工作流交付的本地优先桌面 Agent。",
+          "icon": "https://github.com/Pinvou.png?size=128",
+          "githubRepo": "Pinvou/pinvou-agent",
+          "features": [
+            "围绕工具、文件与知识组织 Agent 工作",
+            "通过工作流生成可直接使用的交付成果",
+            "采用 Rust 与 Tauri 构建本地优先桌面体验"
           ]
         },
         {
@@ -2215,19 +2215,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "termio",
-          "name": "Termio",
-          "url": "https://termio.sh",
-          "description": "让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。",
-          "icon": "https://github.com/termio-sh.png?size=128",
-          "githubRepo": "termio-sh/termio",
-          "features": [
-            "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
-            "集中显示 Agent 状态并管理项目、会话与 Git worktree",
-            "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
-          ]
-        },
-        {
           "id": "dataagent",
           "name": "DataAgent",
           "url": "https://datagallery-ai.github.io/dataagent/",
@@ -2239,6 +2226,19 @@ export const mockData = {
             "深度协同 DataFoundry：无缝打通数据源、领域知识库、分析工具与 Agent 运行时",
             "受控治理与全程可追溯：提供全链路审计日志与安全合规策略，保障生产环境可靠落地",
             "交互式数据洞察与报表：支持特征工程、多维分析探索与自动化结构化交付"
+          ]
+        },
+        {
+          "id": "termio",
+          "name": "Termio",
+          "url": "https://termio.sh",
+          "description": "让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。",
+          "icon": "https://github.com/termio-sh.png?size=128",
+          "githubRepo": "termio-sh/termio",
+          "features": [
+            "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
+            "集中显示 Agent 状态并管理项目、会话与 Git worktree",
+            "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
           ]
         },
         {
