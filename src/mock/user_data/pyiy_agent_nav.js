@@ -3203,10 +3203,45 @@ export const mockData = {
       ]
     },
     {
+      "id": "closed-source-agents",
+      "icon": "🔒",
+      "name": "不开源Agent",
+      "order": 7,
+      "sites": [
+        {
+          "id": "remio",
+          "name": "Remio",
+          "url": "https://www.remio.ai/",
+          "description": "面向专业人士与研究者的桌面级 AI 知识管理与深度研究智能体，结合端侧私有数据与全网检索自动生成专业分析报告。",
+          "icon": "https://www.remio.ai/favicon.ico",
+          "features": [
+            "私有知识库与第二大脑：自动索引本地文件、笔记、录音与网页剪藏，支持端侧高精度 RAG 混合检索",
+            "深度研究与交付物生成：结合私有上下文与全网实时数据，一键撰写尽调报告、竞品分析与演示文稿",
+            "跨端协同与多模态采集：移动端随时录音拍照转写并即时同步桌面，支持多语种无上限语音识别",
+            "端侧隐私安全与 BYOK：核心索引与知识处理在本地优先运行，支持用户自带 API Key 保护商业隐私"
+          ]
+        },
+        {
+          "id": "appubot",
+          "name": "AppuBot",
+          "url": "https://appubot.com/",
+          "description": "跨平台桌面自动化 AI 队友（AI Teammates），能够像真人一样自主操作桌面软件与网页浏览器，执行复杂重复工作流。",
+          "icon": "https://appubot.com/favicon.ico",
+          "tag": "Bot",
+          "features": [
+            "自主桌面与网页操作 (Computer Use)：像真人般登录软件、点击界面、输入数据并完成跨软件业务流",
+            "自备已有 AI 模型 (BYO AI)：直接复用用户已订阅的 Claude、ChatGPT、Cursor 或 Grok，无强制额外订阅",
+            "高危步骤人工安全审批：关键操作强制确认，支持实时屏幕监控、随时暂停与秒级接管控制权",
+            "本地运行与云端虚拟主机：支持本地 Mac/Win/Linux 免费端侧运行，或托管至云端虚拟电脑 7x24 小时执行"
+          ]
+        }
+      ]
+    },
+    {
       "id": "category-1784791842398",
       "icon": "🛠️",
       "name": "自建工具",
-      "order": 7,
+      "order": 8,
       "sites": [
         {
           "id": "site-1785303472171",
