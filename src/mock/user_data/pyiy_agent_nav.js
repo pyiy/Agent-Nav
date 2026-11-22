@@ -3234,6 +3234,19 @@ export const mockData = {
             "高危步骤人工安全审批：关键操作强制确认，支持实时屏幕监控、随时暂停与秒级接管控制权",
             "本地运行与云端虚拟主机：支持本地 Mac/Win/Linux 免费端侧运行，或托管至云端虚拟电脑 7x24 小时执行"
           ]
+        },
+        {
+          "id": "poke",
+          "name": "Poke",
+          "url": "https://poke.com/",
+          "description": "常驻于 iMessage、WhatsApp 与 Telegram 等主流通讯软件的主动式 AI 个人助理，像真人发短信般沟通并深度整合工作与生活。",
+          "icon": "https://poke.com/icons/poke-192.png",
+          "features": [
+            "主流通讯软件原生接入：无需下载独立 App，直接在 Apple Messages (iMessage)、WhatsApp、Telegram 与 SMS 中如真人般对话",
+            "主动式伴随体验 (Proactive)：告别被动一问一答，能基于日程与外部状态主动发消息提醒日程冲突、邮件待办与监测变化",
+            "深度工作与生活工具集成：无缝连接 Gmail、Outlook、日历、Notion、Linear 与 GitHub 等日常高频服务",
+            "自然语言工作流配方 (Recipes)：通过简短聊天指令轻松编排多步骤自动化流程与定时触发任务"
+          ]
         }
       ]
     },
