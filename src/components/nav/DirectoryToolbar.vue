@@ -199,11 +199,11 @@ defineEmits([
 
 <style scoped>
 .directory-toolbar-wrapper {
-  margin-bottom: 24px;
+  margin-bottom: 16px;
 }
 
 .directory-hero {
-  padding: 16px 0 14px;
+  padding: 10px 0 8px;
 }
 
 .hero-header-row {
@@ -256,10 +256,10 @@ defineEmits([
   background: var(--color-background);
   border: 1px solid var(--color-border);
   border-radius: 12px;
-  padding: 14px 16px;
+  padding: 10px 14px;
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 8px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
 }
 

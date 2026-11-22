@@ -92,12 +92,16 @@
             v-for="category in displayedCategories"
             :key="category.id"
             class="category-section"
+            :class="{ 'is-featured-section': category.id === 'featured-agents' }"
             :id="`category-${category.id}`"
           >
             <div class="category-section-header">
               <div class="header-left-title">
                 <span class="cat-icon">{{ category.icon }}</span>
                 <h2 class="cat-name">{{ category.name }}</h2>
+                <span v-if="category.id === 'featured-agents'" class="featured-section-pill">
+                  全球标杆精选
+                </span>
               </div>
               <span class="cat-counter">{{ category.sites.length }} 个 Agent</span>
             </div>
@@ -672,6 +676,21 @@ onMounted(async () => {
   font-weight: 700;
   color: var(--color-heading);
   margin: 0;
+}
+
+.featured-section-pill {
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: 12px;
+  background: rgba(30, 102, 209, 0.1);
+  color: var(--color-accent);
+  border: 1px solid rgba(30, 102, 209, 0.22);
+  margin-left: 4px;
+}
+
+.category-section.is-featured-section .category-section-header {
+  border-bottom-color: rgba(30, 102, 209, 0.35);
 }
 
 .cat-counter {

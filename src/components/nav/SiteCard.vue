@@ -5,6 +5,7 @@
       'is-list-view': viewMode === 'list',
       'is-pinned': isPinned,
       'is-in-compare': isCompareSelected,
+      'is-featured': isFeatured,
     }"
   >
     <!-- 卡片主体（点击查看详情） -->
@@ -38,9 +39,10 @@
                 <template v-else>{{ seg.text }}</template>
               </template>
             </h3>
+            <span v-if="isFeatured" class="site-featured-badge" title="头部标杆精选 Agent">★ 旗舰</span>
             <span v-if="site.tag" class="site-tag-badge" :class="'tag-' + site.tag.toLowerCase()">{{ site.tag }}</span>
           </div>
-          <span v-if="category" class="site-category-badge">{{ category.name }}</span>
+          <span v-if="showCategoryBadge" class="site-category-badge">{{ category.name }}</span>
         </div>
 
         <p class="site-description">
@@ -49,6 +51,12 @@
             <template v-else>{{ seg.text }}</template>
           </template>
         </p>
+
+        <!-- 核心特性亮点 (Feature Highlight Snippet) -->
+        <div v-if="featureHighlight" class="site-feature-preview">
+          <span class="feature-spark" aria-hidden="true">✦</span>
+          <span class="feature-text">{{ featureHighlight }}</span>
+        </div>
 
         <!-- 匹配线索（若通过技术栈、Topic等搜索命中） -->
         <p v-if="searchMatchLabel" class="site-search-match">
@@ -80,17 +88,22 @@
         title="打开产品主页"
         @click.stop
       >
-        <span>访问主页</span>
-        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <span>访问官网</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
           <polyline points="15 3 21 3 21 9"/>
           <line x1="10" y1="14" x2="21" y2="3"/>
         </svg>
       </a>
 
-      <!-- GitHub Last Update 徽标 -->
-      <div class="site-update-badge" :class="`is-${updateState}`" :title="`最后更新: ${updateTimeLabel}`">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+      <!-- 仅在有有效维护/更新数据时展示 GitHub 更新徽标，避免无仓库商业产品出现灰色“未关联”报错感 -->
+      <div
+        v-if="hasValidUpdate"
+        class="site-update-badge"
+        :class="`is-${updateState}`"
+        :title="`最后更新: ${updateTimeLabel}`"
+      >
+        <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
           <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
         </svg>
         <span>{{ updateTimeLabel }}</span>
@@ -103,6 +116,7 @@
           class="pin-btn"
           :class="{ 'is-pinned': isPinned }"
           :title="isPinned ? '取消置顶收藏' : '置顶收藏到常用'"
+          :aria-label="isPinned ? '取消置顶收藏' : '置顶收藏到常用'"
           @click.stop="$emit('toggle-pin', productKey)"
         >
           <svg width="15" height="15" viewBox="0 0 24 24" :fill="isPinned ? '#fadb14' : 'none'" :stroke="isPinned ? '#d48806' : 'currentColor'" stroke-width="2">
@@ -116,6 +130,7 @@
           class="compare-btn"
           :class="{ 'is-selected': isCompareSelected }"
           :title="isCompareSelected ? '从对比中移除' : '加入多工具对比'"
+          :aria-label="isCompareSelected ? '从对比中移除' : '加入多工具对比'"
           @click.stop="$emit('toggle-compare', category, site)"
         >
           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
@@ -175,6 +190,21 @@ defineEmits(['open-details', 'toggle-pin', 'toggle-compare'])
 
 const productKey = computed(() => `${props.category?.id || 'cat'}:${props.site?.id || 'site'}`)
 
+const isFeatured = computed(() => {
+  return props.category?.id === 'featured-agents' || props.site?.featured === true || props.site?.tag === 'Featured'
+})
+
+const showCategoryBadge = computed(() => {
+  return Boolean(props.category?.name && (props.searchQuery.trim() || props.viewMode === 'list'))
+})
+
+const featureHighlight = computed(() => {
+  if (!props.site?.features?.length) return ''
+  const first = props.site.features[0]
+  if (!first) return ''
+  return first.length > 46 ? first.slice(0, 45) + '…' : first
+})
+
 const platforms = computed(() => {
   if (Array.isArray(props.catalogInfo?.platforms)) return props.catalogInfo.platforms
   if (props.site?.githubRepo || props.site?.url?.includes('github.com')) return []
@@ -182,6 +212,12 @@ const platforms = computed(() => {
 })
 
 const updateState = computed(() => props.updateInfo?.state || 'unavailable')
+
+const hasValidUpdate = computed(() => {
+  return (updateState.value === 'ready' && Boolean(props.updateInfo?.pushedAt)) ||
+         Boolean(props.catalogInfo?.pushedAt) ||
+         updateState.value === 'loading'
+})
 
 const updateTimeLabel = computed(() => {
   if (updateState.value === 'ready' && props.updateInfo?.pushedAt) {
@@ -240,25 +276,48 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   border: 1px solid var(--color-border);
   border-radius: 14px;
   overflow: hidden;
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-              box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.2s ease;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.22s ease;
   position: relative;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
 }
 
 .site-card:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-border-hover);
-  box-shadow: 0 10px 24px -4px rgba(0, 0, 0, 0.08), 0 0 0 1px var(--color-border-hover);
+  transform: translateY(-3px);
+  border-color: rgba(30, 102, 209, 0.38);
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.09), 0 0 0 1px rgba(30, 102, 209, 0.15);
 }
 
 .site-card:active {
   transform: scale(0.985);
 }
 
+/* 旗舰头部标杆卡片专属微质感提升 */
+.site-card.is-featured {
+  border-color: rgba(30, 102, 209, 0.28);
+  box-shadow: 0 2px 8px rgba(30, 102, 209, 0.04);
+}
+
+.site-card.is-featured::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-accent), transparent 80%);
+  pointer-events: none;
+}
+
+.site-card.is-featured:hover {
+  border-color: var(--color-accent);
+  box-shadow: 0 14px 32px -6px rgba(30, 102, 209, 0.15), 0 0 0 1px var(--color-accent);
+}
+
 .site-card.is-pinned {
-  border-color: rgba(250, 219, 20, 0.6);
-  box-shadow: 0 4px 14px rgba(250, 219, 20, 0.12);
+  border-color: rgba(250, 219, 20, 0.7);
+  box-shadow: 0 4px 14px rgba(250, 219, 20, 0.15);
 }
 
 .site-card.is-in-compare {
@@ -270,7 +329,7 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   cursor: pointer;
   outline: none;
   display: flex;
-  gap: 12px;
+  gap: 14px;
   flex: 1;
 }
 
@@ -279,9 +338,10 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 }
 
 .site-icon-wrapper {
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: 12px;
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
   display: flex;
@@ -290,11 +350,17 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   flex-shrink: 0;
   overflow: hidden;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
+}
+
+.site-card:hover .site-icon-wrapper {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .site-icon {
-  width: 26px;
-  height: 26px;
+  width: 32px;
+  height: 32px;
   object-fit: contain;
 }
 
@@ -323,13 +389,34 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 
 .site-name {
   margin: 0;
-  font-size: 15px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--color-heading);
   line-height: 1.3;
+  letter-spacing: -0.01em;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+  transition: color 0.15s ease;
+}
+
+.site-card:hover .site-name {
+  color: var(--color-accent);
+}
+
+.site-featured-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  font-size: 10.5px;
+  font-weight: 700;
+  line-height: 1.2;
+  padding: 1.5px 6px;
+  border-radius: 4px;
+  background: rgba(30, 102, 209, 0.1);
+  color: var(--color-accent);
+  border: 1px solid rgba(30, 102, 209, 0.22);
+  flex-shrink: 0;
 }
 
 .site-tag-badge {
@@ -373,6 +460,36 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   overflow: hidden;
 }
 
+/* 核心特性亮点提示 */
+.site-feature-preview {
+  margin-top: 6px;
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  color: var(--color-text-meta);
+  background: var(--color-background-soft);
+  border: 1px dashed var(--color-border);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.feature-spark {
+  color: var(--color-accent);
+  font-size: 11px;
+  line-height: 1.3;
+  flex-shrink: 0;
+}
+
+.feature-text {
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .site-search-match {
   margin: 4px 0 0;
   font-size: 11.5px;
@@ -397,12 +514,12 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   padding: 0 1px;
 }
 
-/* 底部操作区：去除生硬切割线，增强呼吸感与视觉一体化 */
+/* 底部操作区：整洁、高信噪比、主次分明 */
 .site-card-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 4px 14px 12px;
+  padding: 6px 14px 12px;
   background: transparent;
   gap: 8px;
   font-size: 12px;
@@ -411,18 +528,22 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 .card-action-link {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 5px;
   color: var(--color-accent);
   text-decoration: none;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 12px;
-  padding: 3px 6px;
+  padding: 4px 10px;
   border-radius: 6px;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  background: rgba(30, 102, 209, 0.06);
+  border: 1px solid rgba(30, 102, 209, 0.18);
+  transition: all 0.15s ease;
 }
 
 .card-action-link:hover {
-  background: rgba(30, 102, 209, 0.08);
+  background: var(--color-accent-fill);
+  color: #ffffff;
+  border-color: var(--color-accent-fill);
   text-decoration: none;
 }
 
@@ -491,6 +612,17 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   padding: 12px 16px;
 }
 
+.site-card.is-list-view .site-icon-wrapper {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+}
+
+.site-card.is-list-view .site-icon {
+  width: 28px;
+  height: 28px;
+}
+
 .site-card.is-list-view .site-card-footer {
   border-top: none;
   border-left: 1px solid var(--color-border);
@@ -502,6 +634,18 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 @media (max-width: 640px) {
   .site-card-body {
     padding: 14px 14px 10px;
+    gap: 12px;
+  }
+
+  .site-icon-wrapper {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+  .site-icon {
+    width: 28px;
+    height: 28px;
   }
 
   .site-card-footer {
