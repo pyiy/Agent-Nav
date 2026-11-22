@@ -12861,6 +12861,276 @@
       },
       "sourcePushedAt": "2026-11-22T14:28:38Z",
       "contentSource": "github-readme"
+    },
+    "ericwang915/agent-hive": {
+      "repository": "ericwang915/agent-hive",
+      "htmlUrl": "https://github.com/ericwang915/agent-hive",
+      "homepage": "https://ericwang915.github.io/agent-hive/",
+      "pushedAt": "2026-11-22T12:09:06Z",
+      "fetchedAt": "2026-11-22T15:25:20.014Z",
+      "stars": 23,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "agent-manager",
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "cursor",
+        "macos",
+        "multi-agent"
+      ],
+      "latestRelease": {
+        "tagName": "v1.6.0",
+        "name": "Agent Hive 1.6.0",
+        "publishedAt": "2026-11-21T16:14:48Z",
+        "htmlUrl": "https://github.com/ericwang915/agent-hive/releases/tag/v1.6.0"
+      },
+      "shortDescription": "【Mac Only】开源原生 Mac 应用，将 Claude Code、Codex、Gemini CLI 与 Cursor 等编码智能体组织为蜂巢协同战队，支持定时排程、事件触发与蜂巢网格看板。",
+      "detailedDescription": "Agent Hive 是一款面向 macOS 开发者的开源智能体编排桌面应用，支持将 Claude Code、Codex、Gemini CLI、Cursor Agent 等组织为协同蜂群，通过 Honeycomb 蜂巢网格实时监控任务流水线与代码审查闭环。",
+      "features": [
+        "蜂巢化多 Agent 协同：将 Claude Code、Codex、Gemini CLI 等编排为蜂群战队，支持分工与审查闭环",
+        "定时排程与事件触发：支持 Cron 定时调度、Git 事件或 Webhook 触发智能体自主执行任务",
+        "蜂巢可视化看板 (Honeycomb)：直观监控每只 Agent 的运行状态、日志流与任务进度",
+        "纯原生 Mac 体验 (Mac Only)：无缝接入已有 CLI 授权与模型订阅，无需额外配置中转 API Key"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "Mac Only",
+          "macOS 14+"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-22T12:09:06Z",
+      "contentSource": "github-readme"
+    },
+    "earayu/mingle": {
+      "repository": "earayu/Mingle",
+      "htmlUrl": "https://github.com/earayu/Mingle",
+      "homepage": "https://mingle.build/zh/",
+      "pushedAt": "2026-11-22T14:20:08Z",
+      "fetchedAt": "2026-11-22T15:25:20.015Z",
+      "stars": 92,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "chatbot",
+        "claude-code",
+        "codex",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "local-first",
+        "slack",
+        "telegram",
+        "wechat",
+        "wecom"
+      ],
+      "latestRelease": {
+        "tagName": "v0.4.9",
+        "name": "Mingle v0.4.9",
+        "publishedAt": "2026-11-22T14:41:05Z",
+        "htmlUrl": "https://github.com/earayu/Mingle/releases/tag/v0.4.9"
+      },
+      "shortDescription": "开源本地优先的 IM 协同网关，将编码 Agent 请进微信、企微、飞书、钉钉、Discord 等常用聊天软件，全平台共用同一份记忆。",
+      "detailedDescription": "Mingle 让你直接将智能体伙伴接入常用的日常即时通讯应用（微信、飞书、钉钉、Discord 等），智能体在本地运行，全渠道共享一份任务记忆与上下文，安全可控无云端数据泄露。",
+      "features": [
+        "全主流 IM 渠道集成：无缝接入微信、企业微信、飞书、钉钉、QQ、Discord、Slack 等日常聊天软件",
+        "跨平台统一记忆共享：同一个 Agent 在飞书、微信和 Discord 等渠道中共享上下文与记忆",
+        "直接复用已有 Agent：跑在用户现有的 Claude Code、Codex 等 harness 和模型订阅之上，无需额外中转费",
+        "本地优先与隐私安全：端侧运行无中央服务端，无账号绑定与数据上报，保障隐私合规"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Windows 支持"
+        ],
+        "macos": [
+          "macOS 支持"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-22T14:20:08Z",
+      "contentSource": "github-readme"
+    },
+    "zqiren/orbital": {
+      "repository": "zqiren/Orbital",
+      "htmlUrl": "https://github.com/zqiren/Orbital",
+      "homepage": "https://orbital.top/",
+      "pushedAt": "2026-11-22T15:01:40Z",
+      "fetchedAt": "2026-11-22T15:25:20.015Z",
+      "stars": 1117,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agent-memory",
+        "agent-orchestration",
+        "ai-agent",
+        "harness"
+      ],
+      "latestRelease": {
+        "tagName": "v0.24.1",
+        "name": "v0.24.1",
+        "publishedAt": "2026-11-19T03:15:05Z",
+        "htmlUrl": "https://github.com/zqiren/Orbital/releases/tag/v0.24.1"
+      },
+      "shortDescription": "开源跨 Agent 项目上下文管家，让所有编码智能体在同一份项目上下文上工作，智能体额度耗尽可无缝切换由下一个 Agent 直接接手。",
+      "detailedDescription": "Orbital 专注于项目级 Agent 上下文管理。当单次会话额度耗尽或发生故障时，下一个智能体（如 Claude Code 或 Codex）可读取同一份项目上下文即时接手，实现上下文长久沉淀与多 Agent 互为备份。",
+      "features": [
+        "会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行",
+        "项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用",
+        "多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”",
+        "提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Windows 安装包"
+        ],
+        "macos": [
+          "macOS 安装包"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-22T15:01:40Z",
+      "contentSource": "github-readme"
+    },
+    "w01fb0ss/pibot": {
+      "repository": "w01fb0ss/PiBot",
+      "htmlUrl": "https://github.com/w01fb0ss/PiBot",
+      "homepage": "https://pibot.space",
+      "pushedAt": "2026-11-22T10:52:32Z",
+      "fetchedAt": "2026-11-22T15:25:20.015Z",
+      "stars": 319,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai-agent",
+        "automation",
+        "computer-use",
+        "desktop-app",
+        "mcp",
+        "multi-agent",
+        "local-first"
+      ],
+      "latestRelease": {
+        "tagName": "v0.0.3",
+        "name": "Pi Bot 0.0.3",
+        "publishedAt": "2026-11-22T08:15:34Z",
+        "htmlUrl": "https://github.com/w01fb0ss/PiBot/releases/tag/v0.0.3"
+      },
+      "shortDescription": "基于 Pi 内核打造的开源本地优先桌面 AI 智能体团队，支持多 Agent 群聊协作、Computer Use 屏幕操作、浏览器自动化与 MCP 协议扩展。",
+      "detailedDescription": "Pi Bot 是一个基于轻量级 Pi 内核打造的本地优先 AI 团队桌面端。支持多个具名机器人分工协同，支持屏幕操作与高危行为审核批准，覆盖多操作系统与 Android 移动端。",
+      "features": [
+        "基于 Pi 智能体内核：轻量灵活的微内核架构，支持多 Named Agent 在群聊中多工协同",
+        "Computer Use 屏幕与终端控制：支持自主规划、运行终端命令、编辑本地文件与桌面图形交互",
+        "MCP 标准协议支持：无缝接入 Model Context Protocol 工具生态与外部数据源扩展",
+        "安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Windows 支持"
+        ],
+        "macos": [
+          "macOS 支持"
+        ],
+        "android": [
+          "Android 支持"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-22T10:52:32Z",
+      "contentSource": "github-readme"
+    },
+    "simplexai-labs/linger": {
+      "repository": "simplexai-labs/linger",
+      "htmlUrl": "https://github.com/simplexai-labs/linger",
+      "homepage": "https://heylinger.com",
+      "pushedAt": "2026-11-22T15:15:57Z",
+      "fetchedAt": "2026-11-22T15:25:20.015Z",
+      "stars": 3725,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-teams",
+        "local-llm",
+        "memory",
+        "personal-agent",
+        "proactive-agent"
+      ],
+      "latestRelease": {
+        "tagName": "desktop-v0.1.6",
+        "name": "Linger Desktop 0.1.6",
+        "publishedAt": "2026-11-20T17:57:59Z",
+        "htmlUrl": "https://github.com/simplexai-labs/linger/releases/tag/desktop-v0.1.6"
+      },
+      "shortDescription": "开源端侧个人智能体 Harness，通过高效模型-Harness 协同设计在普通消费级电脑上全本地运行 Claude 级智能大脑。",
+      "detailedDescription": "Linger 旨在打破科技巨头对顶尖 AI 能力的垄断，通过 PolyStrata 与 Strata 架构的高效协同，让用户在自己的消费级 PC 与 Mac 上全离线运行主动型高智力个人助手。",
+      "features": [
+        "端侧全本地高效推理：无需将隐私数据上传云端，在普通消费级 Mac 与 PC 上流畅运行高智力 Agent",
+        "模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用",
+        "主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进",
+        "完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴"
+      ],
+      "platforms": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Windows 支持"
+        ],
+        "macos": [
+          "Mac 支持"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-22T15:15:57Z",
+      "contentSource": "github-readme"
     }
   }
 }

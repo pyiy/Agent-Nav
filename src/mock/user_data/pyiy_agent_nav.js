@@ -219,6 +219,48 @@ export const mockData = {
           ]
         },
         {
+          "id": "agent-hive",
+          "name": "Agent Hive",
+          "url": "https://ericwang915.github.io/agent-hive/",
+          "description": "【Mac Only】开源原生 Mac 应用，将 Claude Code、Codex、Gemini CLI 与 Cursor 等编码智能体组织为蜂巢协同战队，支持定时排程、事件触发与蜂巢网格看板。",
+          "icon": "https://raw.githubusercontent.com/ericwang915/agent-hive/main/icon.png",
+          "githubRepo": "ericwang915/agent-hive",
+          "features": [
+            "蜂巢化多 Agent 协同：将 Claude Code、Codex、Gemini CLI 等编排为蜂群战队，支持分工与审查闭环",
+            "定时排程与事件触发：支持 Cron 定时调度、Git 事件或 Webhook 触发智能体自主执行任务",
+            "蜂巢可视化看板 (Honeycomb)：直观监控每只 Agent 的运行状态、日志流与任务进度",
+            "纯原生 Mac 体验 (Mac Only)：无缝接入已有 CLI 授权与模型订阅，无需额外配置中转 API Key"
+          ]
+        },
+        {
+          "id": "mingle",
+          "name": "Mingle",
+          "url": "https://mingle.build/zh/",
+          "description": "开源本地优先的 IM 协同网关，将编码 Agent 请进微信、企微、飞书、钉钉、Discord 等常用聊天软件，全平台共用同一份记忆。",
+          "icon": "https://github.com/earayu.png?size=128",
+          "githubRepo": "earayu/Mingle",
+          "features": [
+            "全主流 IM 渠道集成：无缝接入微信、企业微信、飞书、钉钉、QQ、Discord、Slack 等日常聊天软件",
+            "跨平台统一记忆共享：同一个 Agent 在飞书、微信和 Discord 等渠道中共享上下文与记忆",
+            "直接复用已有 Agent：跑在用户现有的 Claude Code、Codex 等 harness 和模型订阅之上，无需额外中转费",
+            "本地优先与隐私安全：端侧运行无中央服务端，无账号绑定与数据上报，保障隐私合规"
+          ]
+        },
+        {
+          "id": "orbital",
+          "name": "Orbital",
+          "url": "https://orbital.top/",
+          "description": "开源跨 Agent 项目上下文管家，让所有编码智能体在同一份项目上下文上工作，智能体额度耗尽可无缝切换由下一个 Agent 直接接手。",
+          "icon": "https://raw.githubusercontent.com/zqiren/Orbital/main/docs/screenshots/orbital-logo.png",
+          "githubRepo": "zqiren/Orbital",
+          "features": [
+            "会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行",
+            "项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用",
+            "多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”",
+            "提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游"
+          ]
+        },
+        {
           "id": "agency-agents",
           "name": "Agency Agents",
           "url": "https://agencyagents.app",
@@ -1676,6 +1718,21 @@ export const mockData = {
       "order": 2,
       "sites": [
         {
+          "id": "pibot",
+          "name": "Pi Bot",
+          "url": "https://pibot.space",
+          "description": "基于 Pi 内核打造的开源本地优先桌面 AI 智能体团队，支持多 Agent 群聊协作、Computer Use 屏幕操作、浏览器自动化与 MCP 协议扩展。",
+          "icon": "https://github.com/w01fb0ss.png?size=128",
+          "githubRepo": "w01fb0ss/PiBot",
+          "tag": "Bot",
+          "features": [
+            "基于 Pi 智能体内核：轻量灵活的微内核架构，支持多 Named Agent 在群聊中多工协同",
+            "Computer Use 屏幕与终端控制：支持自主规划、运行终端命令、编辑本地文件与桌面图形交互",
+            "MCP 标准协议支持：无缝接入 Model Context Protocol 工具生态与外部数据源扩展",
+            "安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android"
+          ]
+        },
+        {
           "id": "ekko-studio",
           "name": "Ekko Studio (原 Hermes Studio)",
           "url": "https://ekkostudio.xyz",
@@ -2778,6 +2835,20 @@ export const mockData = {
       "name": "DSH/Harness",
       "order": 5,
       "sites": [
+        {
+          "id": "linger",
+          "name": "Linger",
+          "url": "https://heylinger.com",
+          "description": "开源端侧个人智能体 Harness，通过高效模型-Harness 协同设计在普通消费级电脑上全本地运行 Claude 级智能大脑。",
+          "icon": "https://github.com/simplexai-labs.png?size=128",
+          "githubRepo": "simplexai-labs/linger",
+          "features": [
+            "端侧全本地高效推理：无需将隐私数据上传云端，在普通消费级 Mac 与 PC 上流畅运行高智力 Agent",
+            "模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用",
+            "主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进",
+            "完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴"
+          ]
+        },
         {
           "id": "anywhere-dsh-desktop",
           "name": "DSH Next (Anywhere Labs)",

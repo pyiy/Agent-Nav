@@ -2,8 +2,8 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-22T14:31:41.747Z
-> 收录规模: 8 个分类，共 234 款精选开源 Agent 与工具
+> 生成时间: 2026-11-22T15:25:28.851Z
+> 收录规模: 8 个分类，共 239 款精选开源 Agent 与工具
 
 ---
 
@@ -162,7 +162,7 @@
 
 ---
 
-## 分类：Agent (107 款)
+## 分类：Agent (110 款)
 通用 Agent 分类汇聚了开源社区覆盖面最广的编程辅助、自主搜索与办公自动化全流程智能体平台。各个项目提供了标准化的 ReAct 推理循环、动态工具调用与短期反思纠错机制，广泛支持主流商业与本地私有化大模型。是二次开发自研智能体与企业内部业务赋能的基础中枢引擎。
 
 ### oh-my-hermes (5900 Stars) [Python]
@@ -174,6 +174,36 @@
   * 自适应多模型通道路由：每条工作通道按任务类别（ultrabrain、deep、quick 等）智能匹配模型与推理强度
   * 100+ 按需专家技能扩展：内置全栈工程、Rust、安全审计等专业技能库，路由器按需自动接入协同
   * 可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据
+
+### Agent Hive (23 Stars) [JavaScript]
+- 官网/主页: https://ericwang915.github.io/agent-hive/
+- GitHub: https://github.com/ericwang915/agent-hive
+- 简介: Agent Hive 是一款面向 macOS 开发者的开源智能体编排桌面应用，支持将 Claude Code、Codex、Gemini CLI、Cursor Agent 等组织为协同蜂群，通过 Honeycomb 蜂巢网格实时监控任务流水线与代码审查闭环。
+- 主要特性:
+  * 蜂巢化多 Agent 协同：将 Claude Code、Codex、Gemini CLI 等编排为蜂群战队，支持分工与审查闭环
+  * 定时排程与事件触发：支持 Cron 定时调度、Git 事件或 Webhook 触发智能体自主执行任务
+  * 蜂巢可视化看板 (Honeycomb)：直观监控每只 Agent 的运行状态、日志流与任务进度
+  * 纯原生 Mac 体验 (Mac Only)：无缝接入已有 CLI 授权与模型订阅，无需额外配置中转 API Key
+
+### Mingle (92 Stars) [TypeScript]
+- 官网/主页: https://mingle.build/zh/
+- GitHub: https://github.com/earayu/Mingle
+- 简介: Mingle 让你直接将智能体伙伴接入常用的日常即时通讯应用（微信、飞书、钉钉、Discord 等），智能体在本地运行，全渠道共享一份任务记忆与上下文，安全可控无云端数据泄露。
+- 主要特性:
+  * 全主流 IM 渠道集成：无缝接入微信、企业微信、飞书、钉钉、QQ、Discord、Slack 等日常聊天软件
+  * 跨平台统一记忆共享：同一个 Agent 在飞书、微信和 Discord 等渠道中共享上下文与记忆
+  * 直接复用已有 Agent：跑在用户现有的 Claude Code、Codex 等 harness 和模型订阅之上，无需额外中转费
+  * 本地优先与隐私安全：端侧运行无中央服务端，无账号绑定与数据上报，保障隐私合规
+
+### Orbital (1117 Stars) [Python]
+- 官网/主页: https://orbital.top/
+- GitHub: https://github.com/zqiren/Orbital
+- 简介: Orbital 专注于项目级 Agent 上下文管理。当单次会话额度耗尽或发生故障时，下一个智能体（如 Claude Code 或 Codex）可读取同一份项目上下文即时接手，实现上下文长久沉淀与多 Agent 互为备份。
+- 主要特性:
+  * 会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行
+  * 项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用
+  * 多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”
+  * 提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游
 
 ### Agency Agents (169661 Stars) [Shell]
 - 官网/主页: https://agencyagents.app
@@ -849,15 +879,14 @@
   * 习惯与自动化日常挖掘：自动识别用户的日常高频应用操作链路，支持一键转化为自动化 Routine 快捷指令
   * 采用本地优先设计并保留用户数据控制权
 
-### Orbital (1114 Stars) [Python]
+### Orbital (1117 Stars) [Python]
 - 官网/主页: https://github.com/zqiren/Orbital
-- 简介: Orbital 专注于以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。 在核心能力方面，系统能够高效支持在项目文件中维护状态、决策、经验、队列与产物与调度 Claude Code、Codex、Gemini CLI 等可替换 Worker，并针对持沙箱执行、任务恢复及 Windows/macOS 安装包进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 简介: Orbital 专注于项目级 Agent 上下文管理。当单次会话额度耗尽或发生故障时，下一个智能体（如 Claude Code 或 Codex）可读取同一份项目上下文即时接手，实现上下文长久沉淀与多 Agent 互为备份。
 - 主要特性:
-  * 在项目文件中维护状态、决策、经验、队列与产物
-  * 调度 Claude Code、Codex、Gemini CLI 等可替换 Worker
-  * 支持沙箱执行、任务恢复及 Windows/macOS 安装包
-  * 支持移动端访问与跨设备协同
-  * 支持终端与命令行工作流
+  * 会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行
+  * 项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用
+  * 多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”
+  * 提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游
 
 ### AgentSpace (1035 Stars) [TypeScript]
 - 官网/主页: https://hire-an-agent.online/
@@ -1316,8 +1345,18 @@
 
 ---
 
-## 分类：Pi类Agent (20 款)
+## 分类：Pi类Agent (21 款)
 Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器与边缘物联网芯片上的轻量化自主代理部署。针对低算力、受限内存与离线弱网环境进行了高度指令精简与模型量化，实现低延迟本地自主控制与传感器联动。为家庭自动化、边缘机器视觉与便携式自主机器人系统提供低功耗的智能大脑。
+
+### Pi Bot (319 Stars) [TypeScript]
+- 官网/主页: https://pibot.space
+- GitHub: https://github.com/w01fb0ss/PiBot
+- 简介: Pi Bot 是一个基于轻量级 Pi 内核打造的本地优先 AI 团队桌面端。支持多个具名机器人分工协同，支持屏幕操作与高危行为审核批准，覆盖多操作系统与 Android 移动端。
+- 主要特性:
+  * 基于 Pi 智能体内核：轻量灵活的微内核架构，支持多 Named Agent 在群聊中多工协同
+  * Computer Use 屏幕与终端控制：支持自主规划、运行终端命令、编辑本地文件与桌面图形交互
+  * MCP 标准协议支持：无缝接入 Model Context Protocol 工具生态与外部数据源扩展
+  * 安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android
 
 ### Ekko Studio (原 Hermes Studio) (11812 Stars) [TypeScript]
 - 官网/主页: https://ekkostudio.xyz
@@ -2168,8 +2207,18 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 
 ---
 
-## 分类：DSH/Harness (18 款)
+## 分类：DSH/Harness (19 款)
 DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测、任务沙箱安全隔离与多子智能体路由调度的核心基建平台。为开发者提供具备确定性、可严谨复现的自动化评测场景与故障归因分析，是生产级智能体上线前不可或缺的安全防护网。有效隔离外部不可信代码运行风险并精准量化自主决策完成率。
+
+### Linger (3725 Stars) [TypeScript]
+- 官网/主页: https://heylinger.com
+- GitHub: https://github.com/simplexai-labs/linger
+- 简介: Linger 旨在打破科技巨头对顶尖 AI 能力的垄断，通过 PolyStrata 与 Strata 架构的高效协同，让用户在自己的消费级 PC 与 Mac 上全离线运行主动型高智力个人助手。
+- 主要特性:
+  * 端侧全本地高效推理：无需将隐私数据上传云端，在普通消费级 Mac 与 PC 上流畅运行高智力 Agent
+  * 模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用
+  * 主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进
+  * 完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴
 
 ### DSH Next (Anywhere Labs) (36546 Stars) [TypeScript]
 - 官网/主页: https://dshdesktop.cn
