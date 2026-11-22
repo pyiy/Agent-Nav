@@ -205,62 +205,6 @@ export const mockData = {
       "order": 1,
       "sites": [
         {
-          "id": "oh-my-hermes",
-          "name": "oh-my-hermes",
-          "url": "https://omher.app",
-          "description": "Hermes Agent 的一站式多智能体操作层套件，提供 /dag-ulw 有向无环图并行编排、通道智能模型路由、100+ 专家技能与可信长期记忆。",
-          "icon": "https://raw.githubusercontent.com/rlaope/oh-my-hermes/main/assets/omh-logo.png",
-          "githubRepo": "rlaope/oh-my-hermes",
-          "features": [
-            "有向无环图并行工程 (/dag-ulw)：将复杂目标拆分为相互独立的小任务图，多节点并行运行且执行前经严格验证门禁",
-            "自适应多模型通道路由：每条工作通道按任务类别（ultrabrain、deep、quick 等）智能匹配模型与推理强度",
-            "100+ 按需专家技能扩展：内置全栈工程、Rust、安全审计等专业技能库，路由器按需自动接入协同",
-            "可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据"
-          ]
-        },
-        {
-          "id": "agent-hive",
-          "name": "Agent Hive",
-          "url": "https://ericwang915.github.io/agent-hive/",
-          "description": "【Mac Only】开源原生 Mac 应用，将 Claude Code、Codex、Gemini CLI 与 Cursor 等编码智能体组织为蜂巢协同战队，支持定时排程、事件触发与蜂巢网格看板。",
-          "icon": "https://raw.githubusercontent.com/ericwang915/agent-hive/main/icon.png",
-          "githubRepo": "ericwang915/agent-hive",
-          "features": [
-            "蜂巢化多 Agent 协同：将 Claude Code、Codex、Gemini CLI 等编排为蜂群战队，支持分工与审查闭环",
-            "定时排程与事件触发：支持 Cron 定时调度、Git 事件或 Webhook 触发智能体自主执行任务",
-            "蜂巢可视化看板 (Honeycomb)：直观监控每只 Agent 的运行状态、日志流与任务进度",
-            "纯原生 Mac 体验 (Mac Only)：无缝接入已有 CLI 授权与模型订阅，无需额外配置中转 API Key"
-          ]
-        },
-        {
-          "id": "mingle",
-          "name": "Mingle",
-          "url": "https://mingle.build/zh/",
-          "description": "开源本地优先的 IM 协同网关，将编码 Agent 请进微信、企微、飞书、钉钉、Discord 等常用聊天软件，全平台共用同一份记忆。",
-          "icon": "https://github.com/earayu.png?size=128",
-          "githubRepo": "earayu/Mingle",
-          "features": [
-            "全主流 IM 渠道集成：无缝接入微信、企业微信、飞书、钉钉、QQ、Discord、Slack 等日常聊天软件",
-            "跨平台统一记忆共享：同一个 Agent 在飞书、微信和 Discord 等渠道中共享上下文与记忆",
-            "直接复用已有 Agent：跑在用户现有的 Claude Code、Codex 等 harness 和模型订阅之上，无需额外中转费",
-            "本地优先与隐私安全：端侧运行无中央服务端，无账号绑定与数据上报，保障隐私合规"
-          ]
-        },
-        {
-          "id": "orbital",
-          "name": "Orbital",
-          "url": "https://orbital.top/",
-          "description": "开源跨 Agent 项目上下文管家，让所有编码智能体在同一份项目上下文上工作，智能体额度耗尽可无缝切换由下一个 Agent 直接接手。",
-          "icon": "https://raw.githubusercontent.com/zqiren/Orbital/main/docs/screenshots/orbital-logo.png",
-          "githubRepo": "zqiren/Orbital",
-          "features": [
-            "会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行",
-            "项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用",
-            "多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”",
-            "提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游"
-          ]
-        },
-        {
           "id": "agency-agents",
           "name": "Agency Agents",
           "url": "https://agencyagents.app",
@@ -708,6 +652,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "oh-my-hermes",
+          "name": "oh-my-hermes",
+          "url": "https://omher.app",
+          "description": "Hermes Agent 的一站式多智能体操作层套件，提供 /dag-ulw 有向无环图并行编排、通道智能模型路由、100+ 专家技能与可信长期记忆。",
+          "icon": "https://raw.githubusercontent.com/rlaope/oh-my-hermes/main/assets/omh-logo.png",
+          "githubRepo": "rlaope/oh-my-hermes",
+          "features": [
+            "有向无环图并行工程 (/dag-ulw)：将复杂目标拆分为相互独立的小任务图，多节点并行运行且执行前经严格验证门禁",
+            "自适应多模型通道路由：每条工作通道按任务类别（ultrabrain、deep、quick 等）智能匹配模型与推理强度",
+            "100+ 按需专家技能扩展：内置全栈工程、Rust、安全审计等专业技能库，路由器按需自动接入协同",
+            "可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据"
+          ]
+        },
+        {
           "id": "openagent",
           "name": "OpenAgent",
           "url": "https://www.openagentai.org/",
@@ -1107,6 +1065,20 @@ export const mockData = {
         {
           "id": "orbital",
           "name": "Orbital",
+          "url": "https://orbital.top/",
+          "description": "开源跨 Agent 项目上下文管家，让所有编码智能体在同一份项目上下文上工作，智能体额度耗尽可无缝切换由下一个 Agent 直接接手。",
+          "icon": "https://raw.githubusercontent.com/zqiren/Orbital/main/docs/screenshots/orbital-logo.png",
+          "githubRepo": "zqiren/Orbital",
+          "features": [
+            "会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行",
+            "项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用",
+            "多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”",
+            "提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游"
+          ]
+        },
+        {
+          "id": "orbital",
+          "name": "Orbital",
           "url": "https://github.com/zqiren/Orbital",
           "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
           "icon": "https://github.com/zqiren.png?size=128",
@@ -1417,6 +1389,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "mingle",
+          "name": "Mingle",
+          "url": "https://mingle.build/zh/",
+          "description": "开源本地优先的 IM 协同网关，将编码 Agent 请进微信、企微、飞书、钉钉、Discord 等常用聊天软件，全平台共用同一份记忆。",
+          "icon": "https://github.com/earayu.png?size=128",
+          "githubRepo": "earayu/Mingle",
+          "features": [
+            "全主流 IM 渠道集成：无缝接入微信、企业微信、飞书、钉钉、QQ、Discord、Slack 等日常聊天软件",
+            "跨平台统一记忆共享：同一个 Agent 在飞书、微信和 Discord 等渠道中共享上下文与记忆",
+            "直接复用已有 Agent：跑在用户现有的 Claude Code、Codex 等 harness 和模型订阅之上，无需额外中转费",
+            "本地优先与隐私安全：端侧运行无中央服务端，无账号绑定与数据上报，保障隐私合规"
+          ]
+        },
+        {
           "id": "cradle",
           "name": "Cradle",
           "url": "https://cradle.wibus.ren",
@@ -1512,6 +1498,20 @@ export const mockData = {
             "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
             "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
             "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
+          ]
+        },
+        {
+          "id": "agent-hive",
+          "name": "Agent Hive",
+          "url": "https://ericwang915.github.io/agent-hive/",
+          "description": "【Mac Only】开源原生 Mac 应用，将 Claude Code、Codex、Gemini CLI 与 Cursor 等编码智能体组织为蜂巢协同战队，支持定时排程、事件触发与蜂巢网格看板。",
+          "icon": "https://raw.githubusercontent.com/ericwang915/agent-hive/main/icon.png",
+          "githubRepo": "ericwang915/agent-hive",
+          "features": [
+            "蜂巢化多 Agent 协同：将 Claude Code、Codex、Gemini CLI 等编排为蜂群战队，支持分工与审查闭环",
+            "定时排程与事件触发：支持 Cron 定时调度、Git 事件或 Webhook 触发智能体自主执行任务",
+            "蜂巢可视化看板 (Honeycomb)：直观监控每只 Agent 的运行状态、日志流与任务进度",
+            "纯原生 Mac 体验 (Mac Only)：无缝接入已有 CLI 授权与模型订阅，无需额外配置中转 API Key"
           ]
         },
         {
@@ -1718,21 +1718,6 @@ export const mockData = {
       "order": 2,
       "sites": [
         {
-          "id": "pibot",
-          "name": "Pi Bot",
-          "url": "https://pibot.space",
-          "description": "基于 Pi 内核打造的开源本地优先桌面 AI 智能体团队，支持多 Agent 群聊协作、Computer Use 屏幕操作、浏览器自动化与 MCP 协议扩展。",
-          "icon": "https://github.com/w01fb0ss.png?size=128",
-          "githubRepo": "w01fb0ss/PiBot",
-          "tag": "Bot",
-          "features": [
-            "基于 Pi 智能体内核：轻量灵活的微内核架构，支持多 Named Agent 在群聊中多工协同",
-            "Computer Use 屏幕与终端控制：支持自主规划、运行终端命令、编辑本地文件与桌面图形交互",
-            "MCP 标准协议支持：无缝接入 Model Context Protocol 工具生态与外部数据源扩展",
-            "安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android"
-          ]
-        },
-        {
           "id": "ekko-studio",
           "name": "Ekko Studio (原 Hermes Studio)",
           "url": "https://ekkostudio.xyz",
@@ -1784,19 +1769,6 @@ export const mockData = {
             "提供单 Agent ReAct 与并行 Agent Team 工作流",
             "在任务级沙箱中完成研究、文件处理与交付",
             "内置任务看板、操作审批、运行追踪与评估工具"
-          ]
-        },
-        {
-          "id": "nexu",
-          "name": "Nexu",
-          "url": "https://nexu.io",
-          "description": "将本地 Agent 一键连接微信、飞书、Slack 与 Discord 的客户端。",
-          "icon": "https://github.com/nexu-io.png?size=128",
-          "githubRepo": "nexu-io/nexu",
-          "features": [
-            "连接微信、飞书、Slack 与 Discord",
-            "兼容 Claude Code、Codex 与多种 LLM",
-            "支持 BYOK、OAuth 与本地优先运行"
           ]
         },
         {
@@ -1907,6 +1879,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "pibot",
+          "name": "Pi Bot",
+          "url": "https://pibot.space",
+          "description": "基于 Pi 内核打造的开源本地优先桌面 AI 智能体团队，支持多 Agent 群聊协作、Computer Use 屏幕操作、浏览器自动化与 MCP 协议扩展。",
+          "icon": "https://github.com/w01fb0ss.png?size=128",
+          "githubRepo": "w01fb0ss/PiBot",
+          "tag": "Bot",
+          "features": [
+            "基于 Pi 智能体内核：轻量灵活的微内核架构，支持多 Named Agent 在群聊中多工协同",
+            "Computer Use 屏幕与终端控制：支持自主规划、运行终端命令、编辑本地文件与桌面图形交互",
+            "MCP 标准协议支持：无缝接入 Model Context Protocol 工具生态与外部数据源扩展",
+            "安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android"
+          ]
+        },
+        {
           "id": "picove",
           "name": "PiCove",
           "url": "https://github.com/Skitre/PiCove",
@@ -1986,6 +1973,19 @@ export const mockData = {
             "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
             "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
             "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
+          ]
+        },
+        {
+          "id": "nexu",
+          "name": "Nexu",
+          "url": "https://nexu.io",
+          "description": "将本地 Agent 一键连接微信、飞书、Slack 与 Discord 的客户端。",
+          "icon": "https://github.com/nexu-io.png?size=128",
+          "githubRepo": "nexu-io/nexu",
+          "features": [
+            "连接微信、飞书、Slack 与 Discord",
+            "兼容 Claude Code、Codex 与多种 LLM",
+            "支持 BYOK、OAuth 与本地优先运行"
           ]
         },
         {
@@ -2836,20 +2836,6 @@ export const mockData = {
       "order": 5,
       "sites": [
         {
-          "id": "linger",
-          "name": "Linger",
-          "url": "https://heylinger.com",
-          "description": "开源端侧个人智能体 Harness，通过高效模型-Harness 协同设计在普通消费级电脑上全本地运行 Claude 级智能大脑。",
-          "icon": "https://github.com/simplexai-labs.png?size=128",
-          "githubRepo": "simplexai-labs/linger",
-          "features": [
-            "端侧全本地高效推理：无需将隐私数据上传云端，在普通消费级 Mac 与 PC 上流畅运行高智力 Agent",
-            "模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用",
-            "主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进",
-            "完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴"
-          ]
-        },
-        {
           "id": "anywhere-dsh-desktop",
           "name": "DSH Next (Anywhere Labs)",
           "url": "https://dshdesktop.cn",
@@ -2890,6 +2876,20 @@ export const mockData = {
             "上下文精准控制与主动行为：具备主动环境感知、动态 DAG 任务编排与长短期上下文精细化治理能力",
             "技能进化与工具自主扩容：支持在真实任务中探索、提炼并沉淀新技能，实现跨域技能网络自我进化",
             "多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同"
+          ]
+        },
+        {
+          "id": "linger",
+          "name": "Linger",
+          "url": "https://heylinger.com",
+          "description": "开源端侧个人智能体 Harness，通过高效模型-Harness 协同设计在普通消费级电脑上全本地运行 Claude 级智能大脑。",
+          "icon": "https://github.com/simplexai-labs.png?size=128",
+          "githubRepo": "simplexai-labs/linger",
+          "features": [
+            "端侧全本地高效推理：无需将隐私数据上传云端，在普通消费级 Mac 与 PC 上流畅运行高智力 Agent",
+            "模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用",
+            "主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进",
+            "完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴"
           ]
         },
         {
@@ -3209,19 +3209,6 @@ export const mockData = {
       "order": 7,
       "sites": [
         {
-          "id": "remio",
-          "name": "Remio",
-          "url": "https://www.remio.ai/",
-          "description": "面向专业人士与研究者的桌面级 AI 知识管理与深度研究智能体，结合端侧私有数据与全网检索自动生成专业分析报告。",
-          "icon": "https://www.remio.ai/favicon.ico",
-          "features": [
-            "私有知识库与第二大脑：自动索引本地文件、笔记、录音与网页剪藏，支持端侧高精度 RAG 混合检索",
-            "深度研究与交付物生成：结合私有上下文与全网实时数据，一键撰写尽调报告、竞品分析与演示文稿",
-            "跨端协同与多模态采集：移动端随时录音拍照转写并即时同步桌面，支持多语种无上限语音识别",
-            "端侧隐私安全与 BYOK：核心索引与知识处理在本地优先运行，支持用户自带 API Key 保护商业隐私"
-          ]
-        },
-        {
           "id": "appubot",
           "name": "AppuBot",
           "url": "https://appubot.com/",
@@ -3246,6 +3233,19 @@ export const mockData = {
             "主动式伴随体验 (Proactive)：告别被动一问一答，能基于日程与外部状态主动发消息提醒日程冲突、邮件待办与监测变化",
             "深度工作与生活工具集成：无缝连接 Gmail、Outlook、日历、Notion、Linear 与 GitHub 等日常高频服务",
             "自然语言工作流配方 (Recipes)：通过简短聊天指令轻松编排多步骤自动化流程与定时触发任务"
+          ]
+        },
+        {
+          "id": "remio",
+          "name": "Remio",
+          "url": "https://www.remio.ai/",
+          "description": "面向专业人士与研究者的桌面级 AI 知识管理与深度研究智能体，结合端侧私有数据与全网检索自动生成专业分析报告。",
+          "icon": "https://www.remio.ai/favicon.ico",
+          "features": [
+            "私有知识库与第二大脑：自动索引本地文件、笔记、录音与网页剪藏，支持端侧高精度 RAG 混合检索",
+            "深度研究与交付物生成：结合私有上下文与全网实时数据，一键撰写尽调报告、竞品分析与演示文稿",
+            "跨端协同与多模态采集：移动端随时录音拍照转写并即时同步桌面，支持多语种无上限语音识别",
+            "端侧隐私安全与 BYOK：核心索引与知识处理在本地优先运行，支持用户自带 API Key 保护商业隐私"
           ]
         }
       ]
