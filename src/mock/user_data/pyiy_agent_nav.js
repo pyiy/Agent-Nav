@@ -205,6 +205,20 @@ export const mockData = {
       "order": 1,
       "sites": [
         {
+          "id": "oh-my-hermes",
+          "name": "oh-my-hermes",
+          "url": "https://omher.app",
+          "description": "Hermes Agent 的一站式多智能体操作层套件，提供 /dag-ulw 有向无环图并行编排、通道智能模型路由、100+ 专家技能与可信长期记忆。",
+          "icon": "https://raw.githubusercontent.com/rlaope/oh-my-hermes/main/assets/omh-logo.png",
+          "githubRepo": "rlaope/oh-my-hermes",
+          "features": [
+            "有向无环图并行工程 (/dag-ulw)：将复杂目标拆分为相互独立的小任务图，多节点并行运行且执行前经严格验证门禁",
+            "自适应多模型通道路由：每条工作通道按任务类别（ultrabrain、deep、quick 等）智能匹配模型与推理强度",
+            "100+ 按需专家技能扩展：内置全栈工程、Rust、安全审计等专业技能库，路由器按需自动接入协同",
+            "可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据"
+          ]
+        },
+        {
           "id": "agency-agents",
           "name": "Agency Agents",
           "url": "https://agencyagents.app",

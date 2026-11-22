@@ -12805,6 +12805,62 @@
       },
       "sourcePushedAt": "2026-11-17T01:44:57Z",
       "contentSource": "github-readme"
+    },
+    "rlaope/oh-my-hermes": {
+      "repository": "rlaope/oh-my-hermes",
+      "htmlUrl": "https://github.com/rlaope/oh-my-hermes",
+      "homepage": "https://omher.app",
+      "pushedAt": "2026-11-22T14:28:38Z",
+      "fetchedAt": "2026-11-22T14:31:33.911Z",
+      "stars": 5900,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "hermes-agent",
+        "hermes-skill",
+        "skills"
+      ],
+      "latestRelease": {
+        "tagName": "v5.0.0",
+        "name": "v5.0.0",
+        "publishedAt": "2026-11-21T13:00:29Z",
+        "htmlUrl": "https://github.com/rlaope/oh-my-hermes/releases/tag/v5.0.0"
+      },
+      "shortDescription": "Hermes Agent 的一站式多智能体操作层套件，提供 /dag-ulw 有向无环图并行编排、通道智能模型路由、100+ 专家技能与可信长期记忆。",
+      "detailedDescription": "oh-my-hermes 是 Hermes Agent 之上的操作层套件。提供 /dag-ulw 有向无环图并行编排、多模型通道自适应路由、100+ 按需专家技能扩展与带理由审计的可信长期记忆机制。",
+      "features": [
+        "有向无环图并行工程 (/dag-ulw)：将复杂目标拆分为相互独立的小任务图，多节点并行运行且执行前经严格验证门禁",
+        "自适应多模型通道路由：每条工作通道按任务类别（ultrabrain、deep、quick 等）智能匹配模型与推理强度",
+        "100+ 按需专家技能扩展：内置全栈工程、Rust、安全审计等专业技能库，路由器按需自动接入协同",
+        "可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据"
+      ],
+      "platforms": [
+        "cli",
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Windows 支持"
+        ],
+        "macos": [
+          "macOS 支持"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-22T14:28:38Z",
+      "contentSource": "github-readme"
     }
   }
 }
