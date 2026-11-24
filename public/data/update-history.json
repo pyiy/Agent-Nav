@@ -1,5 +1,18 @@
 [
   {
+    "id": "update-2026-11-24",
+    "date": "2026-11-24",
+    "timestamp": "2026-11-24T03:19:53.337Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站 228 个开源项目仓库的最新提交动态、Star 关注数与元数据，并保持各子分类按 Star 降序排列。",
+    "stats": {
+      "totalProjects": 230,
+      "synced": 228,
+      "starsRanked": true
+    }
+  },
+  {
     "id": "update-2026-11-22",
     "date": "2026-11-22",
     "timestamp": "2026-11-22T22:28:11.470Z",

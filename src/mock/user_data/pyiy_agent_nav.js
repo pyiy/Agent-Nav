@@ -557,19 +557,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "terax-ai",
-          "name": "Terax",
-          "url": "https://terax.app",
-          "description": "仅约 7MB、以终端为核心的 AI 原生开发工作区。",
-          "icon": "https://github.com/crynta.png?size=128",
-          "githubRepo": "crynta/terax-ai",
-          "features": [
-            "轻量安装包与快速启动体验",
-            "围绕终端组织 AI 开发任务",
-            "支持 Windows、macOS 与 Linux"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -581,6 +568,19 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "terax-ai",
+          "name": "Terax",
+          "url": "https://terax.app",
+          "description": "仅约 7MB、以终端为核心的 AI 原生开发工作区。",
+          "icon": "https://github.com/crynta.png?size=128",
+          "githubRepo": "crynta/terax-ai",
+          "features": [
+            "轻量安装包与快速启动体验",
+            "围绕终端组织 AI 开发任务",
+            "支持 Windows、macOS 与 Linux"
           ]
         },
         {
@@ -898,6 +898,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "waku-agent",
+          "name": "Waku Agent",
+          "url": "https://github.com/ShenSeanChen/waku-agent",
+          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
+          "icon": "https://github.com/ShenSeanChen.png?size=128",
+          "githubRepo": "ShenSeanChen/waku-agent",
+          "features": [
+            "内置可读、可扩展的 Agent Loop",
+            "结合 SQLite 管理本地记忆与运行状态",
+            "提供评估机制，便于持续验证 Agent 行为"
+          ]
+        },
+        {
           "id": "skales",
           "name": "Skales",
           "url": "https://skales.app",
@@ -909,19 +922,6 @@ export const mockData = {
             "自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务",
             "本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型",
             "Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）"
-          ]
-        },
-        {
-          "id": "waku-agent",
-          "name": "Waku Agent",
-          "url": "https://github.com/ShenSeanChen/waku-agent",
-          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
-          "icon": "https://github.com/ShenSeanChen.png?size=128",
-          "githubRepo": "ShenSeanChen/waku-agent",
-          "features": [
-            "内置可读、可扩展的 Agent Loop",
-            "结合 SQLite 管理本地记忆与运行状态",
-            "提供评估机制，便于持续验证 Agent 行为"
           ]
         },
         {
@@ -1487,20 +1487,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "threadlane",
-          "name": "Threadlane",
-          "url": "https://github.com/wheregmis/threadlane",
-          "description": "基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、会话持久化、智能体执行与沙箱 WASI 扩展。",
-          "icon": "https://github.com/wheregmis.png?size=128",
-          "githubRepo": "wheregmis/threadlane",
-          "features": [
-            "原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境",
-            "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
-            "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
-            "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
-          ]
-        },
-        {
           "id": "agent-hive",
           "name": "Agent Hive",
           "url": "https://ericwang915.github.io/agent-hive/",
@@ -1512,6 +1498,20 @@ export const mockData = {
             "定时排程与事件触发：支持 Cron 定时调度、Git 事件或 Webhook 触发智能体自主执行任务",
             "蜂巢可视化看板 (Honeycomb)：直观监控每只 Agent 的运行状态、日志流与任务进度",
             "纯原生 Mac 体验 (Mac Only)：无缝接入已有 CLI 授权与模型订阅，无需额外配置中转 API Key"
+          ]
+        },
+        {
+          "id": "threadlane",
+          "name": "Threadlane",
+          "url": "https://github.com/wheregmis/threadlane",
+          "description": "基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、会话持久化、智能体执行与沙箱 WASI 扩展。",
+          "icon": "https://github.com/wheregmis.png?size=128",
+          "githubRepo": "wheregmis/threadlane",
+          "features": [
+            "原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境",
+            "多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成",
+            "沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具",
+            "跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全"
           ]
         },
         {
@@ -2192,6 +2192,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "agentero",
+          "name": "Agentero",
+          "url": "https://github.com/poco-ai/Agentero",
+          "description": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
+          "icon": "https://github.com/poco-ai.png?size=128",
+          "githubRepo": "poco-ai/Agentero",
+          "features": [
+            "以 Agent 友好的结构管理文献资料",
+            "辅助提取、检索和引用论文内容",
+            "连接研究资料与智能工作流"
+          ]
+        },
+        {
           "id": "gloomberb",
           "name": "Gloomberb",
           "url": "https://gloom.sh",
@@ -2203,19 +2216,6 @@ export const mockData = {
             "实时行情与技术图表：支持股票、外汇、加密货币等多市场数据流与交互式 ASCII/Unicode 图表",
             "投资组合跟踪与智能管理：多资产持仓损益实时计算，支持交易记录导入与仓位风险分析",
             "极速轻量与本地优先：基于 TypeScript 与终端界面引擎构建，毫秒级响应无臃肿开销"
-          ]
-        },
-        {
-          "id": "agentero",
-          "name": "Agentero",
-          "url": "https://github.com/poco-ai/Agentero",
-          "description": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
-          "icon": "https://github.com/poco-ai.png?size=128",
-          "githubRepo": "poco-ai/Agentero",
-          "features": [
-            "以 Agent 友好的结构管理文献资料",
-            "辅助提取、检索和引用论文内容",
-            "连接研究资料与智能工作流"
           ]
         },
         {
