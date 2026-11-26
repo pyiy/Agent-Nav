@@ -543,20 +543,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "munder-difflin",
-          "name": "Munder Difflin",
-          "url": "https://munderdiffl.in",
-          "description": "开源多智能体办公室编排工作台，支持在本地笔记本、隔离沙箱或任意环境中并发运行类 Claude Code / Codex 的 Coding Agent 团队，直接复用已有模型订阅。",
-          "icon": "https://github.com/HarnessMD.png?size=128",
-          "githubRepo": "HarnessMD/munder-difflin",
-          "features": [
-            "多 Agent 虚拟办公室编排：并发运行数十个类 Claude Code / Codex 的 Coding Agent 团队",
-            "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
-            "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
-            "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
-          ]
-        },
-        {
           "id": "rakazo",
           "name": "Rakazo",
           "url": "https://rakazo.com",
@@ -568,6 +554,20 @@ export const mockData = {
             "支持浏览器、终端、文件与图形桌面操作",
             "提供 Web、Electron 桌面与 Expo 移动端",
             "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
+          ]
+        },
+        {
+          "id": "munder-difflin",
+          "name": "Munder Difflin",
+          "url": "https://munderdiffl.in",
+          "description": "开源多智能体办公室编排工作台，支持在本地笔记本、隔离沙箱或任意环境中并发运行类 Claude Code / Codex 的 Coding Agent 团队，直接复用已有模型订阅。",
+          "icon": "https://github.com/HarnessMD.png?size=128",
+          "githubRepo": "HarnessMD/munder-difflin",
+          "features": [
+            "多 Agent 虚拟办公室编排：并发运行数十个类 Claude Code / Codex 的 Coding Agent 团队",
+            "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
+            "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
+            "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
           ]
         },
         {
@@ -734,19 +734,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "monocode",
-          "name": "MonoCode",
-          "url": "https://usemono.dev",
-          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
-          "icon": "https://github.com/hardbeat920.png?size=128",
-          "githubRepo": "hardbeat920/monocode",
-          "features": [
-            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
-            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
-            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
-          ]
-        },
-        {
           "id": "openbitfun",
           "name": "OpenBitFun (原 BitFun)",
           "url": "https://openbitfun.com",
@@ -758,6 +745,19 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
+          "id": "monocode",
+          "name": "MonoCode",
+          "url": "https://usemono.dev",
+          "description": "面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。",
+          "icon": "https://github.com/hardbeat920.png?size=128",
+          "githubRepo": "hardbeat920/monocode",
+          "features": [
+            "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
+            "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
+            "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
           ]
         },
         {
@@ -993,20 +993,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "neovate-code",
-          "name": "Neovate Code",
-          "url": "https://neovateai.dev/",
-          "description": "专为软件研发打造的增强型编码智能体，支持交互式与无头 Headless 模式，自主生成代码、修复缺陷与编写单测。",
-          "icon": "https://github.com/neovateai.png?size=128",
-          "githubRepo": "neovateai/neovate-code",
-          "features": [
-            "端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现",
-            "自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证",
-            "交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务",
-            "智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码"
-          ]
-        },
-        {
           "id": "grok-app",
           "name": "Grok App",
           "url": "https://grok-app.com",
@@ -1018,6 +1004,20 @@ export const mockData = {
             "整合多项目、Git worktree、代码编辑、差异审查与媒体预览",
             "支持多个并行会话、自动化任务和 MCP、技能及插件扩展",
             "可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent"
+          ]
+        },
+        {
+          "id": "neovate-code",
+          "name": "Neovate Code",
+          "url": "https://neovateai.dev/",
+          "description": "专为软件研发打造的增强型编码智能体，支持交互式与无头 Headless 模式，自主生成代码、修复缺陷与编写单测。",
+          "icon": "https://github.com/neovateai.png?size=128",
+          "githubRepo": "neovateai/neovate-code",
+          "features": [
+            "端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现",
+            "自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证",
+            "交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务",
+            "智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码"
           ]
         },
         {
@@ -1225,19 +1225,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "open-session",
-          "name": "Open Session",
-          "url": "https://opensession.com",
-          "description": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
-          "icon": "https://github.com/tellahq.png?size=128",
-          "githubRepo": "tellahq/opensession",
-          "features": [
-            "通过 Web 界面在独立 Git worktree 中管理编码会话",
-            "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
-            "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
-          ]
-        },
-        {
           "id": "open-vetta",
           "name": "OpenVetta",
           "url": "https://www.openvetta.com",
@@ -1249,6 +1236,19 @@ export const mockData = {
             "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
             "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
             "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+          ]
+        },
+        {
+          "id": "open-session",
+          "name": "Open Session",
+          "url": "https://opensession.com",
+          "description": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
+          "icon": "https://github.com/tellahq.png?size=128",
+          "githubRepo": "tellahq/opensession",
+          "features": [
+            "通过 Web 界面在独立 Git worktree 中管理编码会话",
+            "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
+            "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
           ]
         },
         {
@@ -1430,6 +1430,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "ducter",
+          "name": "Ducter (Mac Only)",
+          "url": "https://ducter.ai",
+          "description": "专为 Mac 设计的自托管个人 AI 伙伴：只需对它交代一次，它便将复杂任务拆解并调度 Claude Code、Codex、Pi 或 DSH 执行，并在完成后携带证明向你汇报。",
+          "icon": "https://github.com/wey-gu.png?size=128",
+          "githubRepo": "wey-gu/ducter",
+          "features": [
+            "macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储",
+            "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
+            "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
+            "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+          ]
+        },
+        {
           "id": "openbee",
           "name": "OpenBee",
           "url": "https://www.theopenbee.com/",
@@ -1442,20 +1456,6 @@ export const mockData = {
             "9+ 主流 IM 渠道 Bot 接入：无缝打通飞书、微信、企业微信、钉钉、Telegram 等即时聊天工具",
             "聊天即任务交接：在 IM 群聊或私聊中发送需求，结果直接回传当前会话，桌面与 Web 端同步开辟独立卡片",
             "自托管与跨平台运行：支持 Linux、macOS 与 Windows，提供 npm CLI 与开源服务端"
-          ]
-        },
-        {
-          "id": "ducter",
-          "name": "Ducter (Mac Only)",
-          "url": "https://ducter.ai",
-          "description": "专为 Mac 设计的自托管个人 AI 伙伴：只需对它交代一次，它便将复杂任务拆解并调度 Claude Code、Codex、Pi 或 DSH 执行，并在完成后携带证明向你汇报。",
-          "icon": "https://github.com/wey-gu.png?size=128",
-          "githubRepo": "wey-gu/ducter",
-          "features": [
-            "macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储",
-            "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
-            "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
-            "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
           ]
         },
         {
