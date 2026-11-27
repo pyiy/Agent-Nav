@@ -543,20 +543,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "rakazo",
-          "name": "Rakazo",
-          "url": "https://rakazo.com",
-          "description": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
-          "icon": "https://github.com/elie222.png?size=128",
-          "githubRepo": "elie222/rakazo",
-          "features": [
-            "为每个 AI Teammate 保留对话、记忆、例程与历史",
-            "支持浏览器、终端、文件与图形桌面操作",
-            "提供 Web、Electron 桌面与 Expo 移动端",
-            "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
-          ]
-        },
-        {
           "id": "munder-difflin",
           "name": "Munder Difflin",
           "url": "https://munderdiffl.in",
@@ -568,6 +554,20 @@ export const mockData = {
             "直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型",
             "本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障",
             "面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度"
+          ]
+        },
+        {
+          "id": "rakazo",
+          "name": "Rakazo",
+          "url": "https://rakazo.com",
+          "description": "可自托管、支持持久记忆与多端访问的 AI Teammate 平台。",
+          "icon": "https://github.com/elie222.png?size=128",
+          "githubRepo": "elie222/rakazo",
+          "features": [
+            "为每个 AI Teammate 保留对话、记忆、例程与历史",
+            "支持浏览器、终端、文件与图形桌面操作",
+            "提供 Web、Electron 桌面与 Expo 移动端",
+            "支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境"
           ]
         },
         {
@@ -885,19 +885,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "liveagent",
-          "name": "LiveAgent",
-          "url": "https://github.com/Stack-Cairn/LiveAgent",
-          "description": "可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。",
-          "icon": "https://github.com/Stack-Cairn.png?size=128",
-          "githubRepo": "Stack-Cairn/LiveAgent",
-          "features": [
-            "同时提供桌面客户端与 WebUI 访问",
-            "兼容多种编码及通用 Agent",
-            "支持 MCP、技能与界面扩展"
-          ]
-        },
-        {
           "id": "waku-agent",
           "name": "Waku Agent",
           "url": "https://github.com/ShenSeanChen/waku-agent",
@@ -908,6 +895,19 @@ export const mockData = {
             "内置可读、可扩展的 Agent Loop",
             "结合 SQLite 管理本地记忆与运行状态",
             "提供评估机制，便于持续验证 Agent 行为"
+          ]
+        },
+        {
+          "id": "liveagent",
+          "name": "LiveAgent",
+          "url": "https://github.com/Stack-Cairn/LiveAgent",
+          "description": "可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。",
+          "icon": "https://github.com/Stack-Cairn.png?size=128",
+          "githubRepo": "Stack-Cairn/LiveAgent",
+          "features": [
+            "同时提供桌面客户端与 WebUI 访问",
+            "兼容多种编码及通用 Agent",
+            "支持 MCP、技能与界面扩展"
           ]
         },
         {
@@ -1211,20 +1211,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "intent",
-          "name": "Intent",
-          "url": "https://intentapp.dev",
-          "description": "面向大规模编码智能体协同的桌面应用与控制中枢，统一管理工作区、任务、Git 与终端 Agent 协作。",
-          "icon": "https://github.com/intent-hq.png?size=128",
-          "githubRepo": "intent-hq/intent",
-          "features": [
-            "大规模编码智能体协同：统一管理多个工作区中的 Coding Agent，并发调度复杂软件开发工作流",
-            "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
-            "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
-            "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
-          ]
-        },
-        {
           "id": "open-vetta",
           "name": "OpenVetta",
           "url": "https://www.openvetta.com",
@@ -1236,6 +1222,20 @@ export const mockData = {
             "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
             "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
             "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+          ]
+        },
+        {
+          "id": "intent",
+          "name": "Intent",
+          "url": "https://intentapp.dev",
+          "description": "面向大规模编码智能体协同的桌面应用与控制中枢，统一管理工作区、任务、Git 与终端 Agent 协作。",
+          "icon": "https://github.com/intent-hq.png?size=128",
+          "githubRepo": "intent-hq/intent",
+          "features": [
+            "大规模编码智能体协同：统一管理多个工作区中的 Coding Agent，并发调度复杂软件开发工作流",
+            "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
+            "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
+            "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
           ]
         },
         {
@@ -1417,19 +1417,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "touchai",
-          "name": "TouchAI",
-          "url": "https://Touch-AI.org",
-          "description": "随时待命、面向日常任务的跨平台桌面 AI Agent。",
-          "icon": "https://github.com/TouchAI-org.png?size=128",
-          "githubRepo": "TouchAI-org/TouchAI",
-          "features": [
-            "提供常驻桌面的 Agent 入口",
-            "基于 Tauri 构建轻量跨平台客户端",
-            "面向日常操作提供快速任务执行"
-          ]
-        },
-        {
           "id": "ducter",
           "name": "Ducter (Mac Only)",
           "url": "https://ducter.ai",
@@ -1441,6 +1428,19 @@ export const mockData = {
             "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
             "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
             "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+          ]
+        },
+        {
+          "id": "touchai",
+          "name": "TouchAI",
+          "url": "https://Touch-AI.org",
+          "description": "随时待命、面向日常任务的跨平台桌面 AI Agent。",
+          "icon": "https://github.com/TouchAI-org.png?size=128",
+          "githubRepo": "TouchAI-org/TouchAI",
+          "features": [
+            "提供常驻桌面的 Agent 入口",
+            "基于 Tauri 构建轻量跨平台客户端",
+            "面向日常操作提供快速任务执行"
           ]
         },
         {
@@ -2052,20 +2052,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "bettafish",
-          "name": "BettaFish (微舆)",
-          "url": "https://github.com/666ghj/BettaFish",
-          "description": "【突出舆情分析系统】微舆（BettaFish）：人人可用的多 Agent 舆情分析系统与热点趋势预测平台，从零构建不依赖第三方框架，打破信息茧房并辅助决策。",
-          "icon": "https://github.com/666ghj.png?size=128",
-          "githubRepo": "666ghj/BettaFish",
-          "features": [
-            "【核心：舆情分析系统】人人可用的多 Agent 协同舆情分析系统：全自动打破信息茧房，精准还原舆情全貌与发展脉络",
-            "多渠道全网数据实时聚合：覆盖主流社交媒体、资讯与社区论坛，自动化感知突发热点并进行情感倾向研判",
-            "趋势预测与推演模型：基于多维度分析推演舆情发酵走向，输出具有参考价值的研判报告与应对策略建议",
-            "零依赖轻量原生实现：从零自主实现 Agent 核心通信与任务调度，无需臃肿框架即可私有化低成本部署"
-          ]
-        },
-        {
           "id": "openviking",
           "name": "OpenViking",
           "url": "https://openviking.ai/",
@@ -2077,6 +2063,20 @@ export const mockData = {
             "通过 L0 摘要、L1 概览、L2 详情分层加载，降低上下文与 Token 消耗",
             "采用目录递归检索并记录可观测的检索轨迹，便于调试记忆召回",
             "会话提交后自动提取用户偏好与 Agent 经验，持续形成长期记忆"
+          ]
+        },
+        {
+          "id": "bettafish",
+          "name": "BettaFish (微舆)",
+          "url": "https://github.com/666ghj/BettaFish",
+          "description": "【突出舆情分析系统】微舆（BettaFish）：人人可用的多 Agent 舆情分析系统与热点趋势预测平台，从零构建不依赖第三方框架，打破信息茧房并辅助决策。",
+          "icon": "https://github.com/666ghj.png?size=128",
+          "githubRepo": "666ghj/BettaFish",
+          "features": [
+            "【核心：舆情分析系统】人人可用的多 Agent 协同舆情分析系统：全自动打破信息茧房，精准还原舆情全貌与发展脉络",
+            "多渠道全网数据实时聚合：覆盖主流社交媒体、资讯与社区论坛，自动化感知突发热点并进行情感倾向研判",
+            "趋势预测与推演模型：基于多维度分析推演舆情发酵走向，输出具有参考价值的研判报告与应对策略建议",
+            "零依赖轻量原生实现：从零自主实现 Agent 核心通信与任务调度，无需臃肿框架即可私有化低成本部署"
           ]
         },
         {
