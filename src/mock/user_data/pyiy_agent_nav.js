@@ -2094,6 +2094,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "nekocode-desktop",
+          "name": "NekoCode Desktop",
+          "url": "https://code.nekofun.top/",
+          "description": "基于 Pi 内核的开源 Electron 桌面端编码 Agent，内嵌浏览器与真实 PTY 终端，支持 OpenUI 动态应用生成、KaTeX 公式、GitHub 工作流与原生插件扩展。",
+          "icon": "https://github.com/ChuxinNeko.png?size=128",
+          "githubRepo": "ChuxinNeko/NekoCodeDesktop",
+          "features": [
+            "内置 Pi 内核与原生插件体系：Electron 主进程直驱 AgentSession，支持 nekocode.plugin.json 扩展自定义工具、命令与生命周期",
+            "OpenUI 动态应用与交互预览：对话中直接生成带表格、图表、弹窗的交互小应用及前端预览，并支持本地 KaTeX 数学公式渲染",
+            "完整研发与 GitHub 工作台：集成 unstaged/staged/branch Diff 审查、真实 node-pty 终端、可停靠浏览器与验收中心",
+            "全端覆盖与定时自动化：支持 Interval/Daily/Cron 周期提示词自动执行，提供 Windows/macOS/Linux 桌面端及 Android/iOS 伴侣"
+          ]
+        },
+        {
           "id": "openpipal",
           "name": "OpenPipal",
           "url": "https://github.com/yuanlang12/OpenPipal",
@@ -2105,6 +2119,20 @@ export const mockData = {
             "独立专属 Agent 定制：为每项工作定制专属 Agent，具备独立指令、记忆、技能与任务",
             "屏幕与应用上下文感知：支持应用跟随、屏幕感知与跨应用聚焦粘贴交互",
             "纯本地直连通信：所有请求直接发往自定义端点，零中转服务器保障数据隐私"
+          ]
+        },
+        {
+          "id": "pi-wm",
+          "name": "Pi-Wm",
+          "url": "https://wuming-official.pages.dev/",
+          "description": "基于 Pi 的开源本地优先 AI 编程工作台，集成文件编辑、Git 差异、Playwright 浏览器验证、Computer Use 与 Agent Teams 多智能体协作。",
+          "icon": "https://raw.githubusercontent.com/333-wg/pi-wm/main/apps/web/src/assets/wuming-clover.png",
+          "githubRepo": "333-wg/pi-wm",
+          "features": [
+            "Agent Teams 团队与子任务编排：支持负责人拆解共享任务、配置依赖关系与成员消息流转，并可保存复用角色成员模板",
+            "浏览器自动验证与桌面操控：Agent 可驱动独立 Playwright 浏览器截图排错，并可在 Windows 上开启 Computer Use 操作桌面软件",
+            "统一项目工作台与手机远程接续：整合本地编码、Git、终端、MCP 与 Skills，支持扫码安全配对手机端查看进度并控制任务",
+            "自选模型与媒体扩展：支持接入自有 API Key 或 Claude/ChatGPT/Grok 本地授权，提供 Windows、macOS 桌面端与 Web 工作台"
           ]
         },
         {
@@ -2683,6 +2711,20 @@ export const mockData = {
             "全流程工程质量门禁：规范 Draft -> Review -> Decompose -> Implement 流程",
             "智能诊断与错误恢复：内置 /analyze-error 自动分析、修复与安全回滚",
             "多编程助手统一适配：兼容 Gemini CLI、Claude Code、Codex CLI 与 Copilot"
+          ]
+        },
+        {
+          "id": "alphascope",
+          "name": "AlphaScope (研策中枢)",
+          "url": "https://github.com/SuLiverse/AlphaScope",
+          "description": "本地优先的开源 AI 投研与量化决策工作台（私人投研委员会），通过多分析师 Agent 辩论、7 维 Critic 审查与证据链溯源打造可审计的股票研究与回测流程（非投资建议）。",
+          "icon": "https://github.com/SuLiverse.png?size=128",
+          "githubRepo": "SuLiverse/AlphaScope",
+          "features": [
+            "多分析师协同与风控辩论：涵盖基本面、技术面、情绪、风控与资金流等研究员 Agent，经 Critic 7 维审查与 Chairman 会签给出结论",
+            "全链路证据溯源与零幻觉校验：内置 Citation Validator 与来源健康度监控，每条研报结论均可反向追查原始行情、公告与新闻依据",
+            "A 股真实摩擦量化回测：事件驱动回测引擎严格模拟 T+1、手续费、滑点与防未来函数约束，并提供合规免责与零 Key Demo 体验",
+            "FastAPI + React 19 本地优先架构：支持 20 源自动注册与三级降级、AES-GCM 密钥加密，提供 Windows 一键安装包及 Docker 部署"
           ]
         }
       ]
