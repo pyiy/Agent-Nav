@@ -336,6 +336,34 @@ export const skillCategories = [
 5. Worktrees & Subagents: Isolate workspace with Git Worktrees and dispatch independent tasks across subagents concurrently.
 6. Verification & Code Review: Run complete test suite and gather evidence before declaring work complete.`,
       },
+      {
+        id: 'skill-comet',
+        name: 'comet',
+        type: 'skill',
+        categoryTag: '研发工作流',
+        categoryTheme: 'dev',
+        icon: '☄️',
+        description: 'Comet 可恢复长程任务工作流与 Agent Skill 平台 (by @rpamis)，支持强模型 Native 闭环、Classic (OpenSpec + Superpowers)、Supervisor 并行与 Eval 评估。',
+        ecosystem: ['Antigravity', 'Claude Code', 'Codex', 'Cursor', 'OpenCode'],
+        triggers: ['/comet', 'comet', 'comet-native', 'comet-classic', 'comet-any', 'comet-review', 'comet-memory', 'resume-probe'],
+        installCommand: 'npm install -g @rpamis/comet && comet init',
+        githubRepo: 'rpamis/comet',
+        url: 'https://docs.comet.rpamis.com',
+        keyPrinciples: [
+          '【Native 强模型工作流 (/comet-native)】基于 Loop 与阶段门禁约束结果（Brief/Specs/Verify/Archive），将规划与实现交给强模型自主决策，Token 消耗对比 Classic ↓76.8%',
+          '【Classic 五阶段治理 (/comet-classic)】完整保留 OpenSpec + Superpowers 阶段状态机与门禁检查，适配强约束流程与常规模型',
+          '【Supervisor 并行交付与断点恢复】按真实交付边界拆分子 Change 并以 DAG 管理依赖，自动在独立 Worktree 并行验证与集成，支持跨会话无损恢复',
+          '【/comet-any 与 Runtime SDK】将任意 Skill、工具与人工确认编排为可持久化 SDK 工作流应用，支持本地安装、导出与版本管理',
+          '【个人记忆与项目知识 (/comet-memory)】跨任务沉淀偏好与项目决策并按需渐进注入上下文，支持 Dashboard 可视化审计与遗忘纠正',
+          '【科学 Eval 评估体系 (comet eval)】支持 Rubric、Pass@k 与 Pass^k 量化评估，并支持接入 LangSmith 进行生产级双 Agent 对比评测',
+        ],
+        promptSnippet: `Comet Agent Skill Harness & Resumable Long-Running Workflow Platform (github: rpamis/comet, docs: https://docs.comet.rpamis.com):
+1. Unified Entry (/comet): Run 'comet workflow resolve . --activate --json' and strictly follow the configured workflow (.comet/config.yaml -> comet-native or comet-classic).
+2. Native Workflow (/comet-native): Loop-driven autonomous execution for frontier models with detailed briefs, directory checklists, verifiable targets, and one-way resumable archive.
+3. Classic Workflow (/comet-classic): Phase-guarded Spec engineering combining OpenSpec and Superpowers across specification, design, task breakdown, implementation, and archive.
+4. Supervisor Parallelism: Split complex changes into dependency-DAG sub-changes executed in isolated Git worktrees by subagents, then integrate and verify at parent level.
+5. Memory, Knowledge & Eval: Load task-relevant context manifests via 'comet task' / 'comet memory context'; build reusable SDK workflow apps via '/comet-any' and score them with Pass@k / Pass^k via 'comet eval'.`,
+      },
     ],
   },
   {
