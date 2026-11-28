@@ -68,3 +68,42 @@ test('AMP sample product page must pass official AMP validator', async () => {
   const result = validator.validateString(content)
   assert.strictEqual(result.status, 'PASS', `AMP validation failed for ${sampleFile}: ${JSON.stringify(result.errors)}`)
 })
+
+test('A9: JSON-LD scripts in AMP pages must not contain raw angle brackets', () => {
+  const ampPaths = [
+    path.join(distDir, 'amp', 'index.html'),
+    path.join(distDir, 'amp', 'product', 'featured-agents', 't3code', 'index.html'),
+  ]
+
+  for (const ampPath of ampPaths) {
+    const content = fs.readFileSync(ampPath, 'utf8')
+    const scripts = content.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g) || []
+    assert.ok(scripts.length > 0, `${ampPath} must contain JSON-LD`)
+
+    for (const script of scripts) {
+      const payload = script.replace(/^<script type="application\/ld\+json">/, '').replace(/<\/script>$/, '')
+      assert.ok(!payload.includes('<'), `${ampPath} JSON-LD must escape raw angle brackets`)
+    }
+  }
+})
+
+test('A9: formerly thin AMP product pages must validate and remain indexable', async () => {
+  const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
+  const githubIds = new Set(['t3code', 'xiaoye-ai', 'vlaina'])
+  const targets = mockData.categories.flatMap((category) =>
+    category.sites
+      .filter((site) => githubIds.has(site.id) || category.id === 'category-1784791842398')
+      .map((site) => ({ categoryId: category.id, siteId: site.id })),
+  )
+  assert.equal(targets.length, 11)
+
+  const validator = await amphtmlValidator.getInstance()
+  for (const { categoryId, siteId } of targets) {
+    const ampPath = path.join(distDir, 'amp', 'product', categoryId, siteId, 'index.html')
+    const content = fs.readFileSync(ampPath, 'utf8')
+    assert.ok(!content.includes('noindex'), `${ampPath} must remain indexable`)
+
+    const result = validator.validateString(content)
+    assert.strictEqual(result.status, 'PASS', `AMP validation failed for ${ampPath}: ${JSON.stringify(result.errors)}`)
+  }
+})

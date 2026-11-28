@@ -94,3 +94,120 @@ test('A07 & A08: Well-known MCP and Agent Skills files must be valid and served'
   const skillsIndex = JSON.parse(await readFile(resolve(distDir, '.well-known/agent-skills/index.json'), 'utf8'))
   assert.equal(skillsIndex.name, 'agent-nav-skills')
 })
+
+test('A9: JSON-LD serializer escapes raw angle brackets without double-escaping entities', async () => {
+  const { serializeJsonLd } = await import('../scripts/seoBuilders.mjs')
+  const serialized = serializeJsonLd({
+    '@type': 'SoftwareApplication',
+    name: '</script><img src=x onerror=alert(1)>',
+    description: 'a < b & c &lt; ok',
+  })
+
+  assert.ok(!serialized.includes('<'), 'serialized JSON-LD must not contain raw angle brackets')
+  assert.ok(serialized.includes('\\u003c/script\\u003e'))
+  assert.match(serialized, /&lt; ok/, 'existing HTML entities must remain readable')
+})
+
+test('A9: generated output paths stay inside dist and IDs are validated', async () => {
+  const { isValidId, resolveDistPath } = await import('../scripts/seoBuilders.mjs')
+
+  assert.equal(resolveDistPath(distDir, 'llms.txt'), resolve(distDir, 'llms.txt'))
+  assert.throws(() => resolveDistPath(distDir, '..', 'escape.txt'), /outside/i)
+  assert.throws(() => resolveDistPath(distDir, '/etc', 'passwd'), /absolute/i)
+  assert.equal(isValidId('site-1784791842398'), true)
+  assert.equal(isValidId('../bad'), false)
+})
+
+test('A10: llms.txt links every live category and keeps public and dist copies in sync', async () => {
+  const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
+  const llms = await readFile(resolve(distDir, 'llms.txt'), 'utf8')
+  const publicLlms = await readFile(resolve(rootDir, 'public/llms.txt'), 'utf8')
+  const full = await readFile(resolve(distDir, 'llms-full.txt'), 'utf8')
+  const publicFull = await readFile(resolve(rootDir, 'public/llms-full.txt'), 'utf8')
+
+  assert.equal(llms, publicLlms)
+  assert.equal(full, publicFull)
+  assert.doesNotMatch(llms, /200\+|#cat-/)
+
+  for (const category of mockData.categories) {
+    assert.ok(llms.includes(`#category-${category.id}`), `llms.txt must link #category-${category.id}`)
+  }
+})
+
+test('A10: well-known discovery files contain real skills, tools, and linkset metadata', async () => {
+  const skillsIndex = JSON.parse(await readFile(resolve(distDir, '.well-known/agent-skills/index.json'), 'utf8'))
+  assert.equal(skillsIndex.name, 'agent-nav-skills')
+  assert.ok(Array.isArray(skillsIndex.skills) && skillsIndex.skills.length >= 15)
+  for (const skill of skillsIndex.skills) {
+    for (const field of ['id', 'name', 'category', 'install', 'description', 'triggers']) {
+      assert.ok(skill[field] !== undefined, `skill ${skill.id} must expose ${field}`)
+    }
+  }
+
+  const mcpCard = JSON.parse(await readFile(resolve(distDir, '.well-known/mcp/server-card.json'), 'utf8'))
+  assert.equal(mcpCard.name, 'agent-nav-catalog')
+  assert.ok(Array.isArray(mcpCard.servers) && mcpCard.servers.length >= 14)
+  assert.ok(mcpCard.servers.some((server) => server.tools?.includes('create_issue')))
+
+  const apiCatalog = JSON.parse(await readFile(resolve(distDir, '.well-known/api-catalog'), 'utf8'))
+  assert.ok(Array.isArray(apiCatalog.endpoints) && apiCatalog.endpoints.length >= 4)
+  assert.ok(Array.isArray(apiCatalog.linkset) && apiCatalog.linkset.length >= 4)
+
+  for (const relativePath of [
+    '.well-known/agent-skills/index.json',
+    '.well-known/mcp/server-card.json',
+    '.well-known/api-catalog',
+  ]) {
+    assert.equal(
+      await readFile(resolve(distDir, relativePath), 'utf8'),
+      await readFile(resolve(rootDir, 'public', relativePath), 'utf8'),
+      `${relativePath} must be synced into dist`,
+    )
+  }
+})
+
+test('A9: _headers denies admin framing and disables sensitive route caching', async () => {
+  const headers = await readFile(resolve(distDir, '_headers'), 'utf8')
+  assert.match(headers, /\/admin\*\s*\n(?:\s*.*\n)*?\s*X-Frame-Options: DENY/)
+  assert.match(headers, /\/admin\*[\s\S]*?Content-Security-Policy: frame-ancestors 'none'/)
+  assert.match(headers, /\/api\/\*[\s\S]*?Cache-Control: no-store/)
+})
+
+test('A9: category anchors are consistent across generated HTML, AMP, and llms.txt', async () => {
+  const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
+  const indexHtml = await readFile(resolve(distDir, 'index.html'), 'utf8')
+  const ampHome = await readFile(resolve(distDir, 'amp/index.html'), 'utf8')
+  const llms = await readFile(resolve(distDir, 'llms.txt'), 'utf8')
+
+  assert.doesNotMatch(indexHtml, /id="cat-/)
+  assert.doesNotMatch(ampHome, /href="#cat-/)
+
+  for (const category of mockData.categories) {
+    assert.ok(indexHtml.includes(`id="category-${category.id}"`), `HTML must declare #category-${category.id}`)
+    assert.ok(ampHome.includes(`href="#category-${category.id}"`), `AMP must link #category-${category.id}`)
+    assert.ok(llms.includes(`#category-${category.id}`), `llms.txt must link #category-${category.id}`)
+  }
+})
+
+test('A9: formerly thin product pages are indexable in HTML, AMP, and sitemap', async () => {
+  const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
+  const githubIds = new Set(['t3code', 'xiaoye-ai', 'vlaina'])
+  const targets = mockData.categories.flatMap((category) =>
+    category.sites
+      .filter((site) => githubIds.has(site.id) || category.id === 'category-1784791842398')
+      .map((site) => ({ categoryId: category.id, siteId: site.id })),
+  )
+  assert.equal(targets.length, 11)
+
+  const sitemap = await readFile(resolve(distDir, 'sitemap.xml'), 'utf8')
+  for (const { categoryId, siteId } of targets) {
+    const productPath = `/product/${categoryId}/${siteId}`
+    const html = await readFile(resolve(distDir, 'product', categoryId, siteId, 'index.html'), 'utf8')
+    const amp = await readFile(resolve(distDir, 'amp/product', categoryId, siteId, 'index.html'), 'utf8')
+
+    assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/)
+    assert.doesNotMatch(amp, /<meta name="robots" content="[^"]*noindex/)
+    assert.ok(html.includes(`rel="amphtml" href="/amp${productPath}"`))
+    assert.ok(sitemap.includes(`https://agent.hiing.net${productPath}`))
+  }
+})
