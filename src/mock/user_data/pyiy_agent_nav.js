@@ -1418,6 +1418,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "ensocode",
+          "name": "EnsoCode",
+          "url": "https://enso.j3.do",
+          "description": "基于 Electron + pi 内核打造的本地优先自主编码 Agent 编排工作台，支持 Subagent 与长期 Coworker 分工协作、Git Checkpoint 回滚及端到端加密手机伴侣。",
+          "icon": "https://raw.githubusercontent.com/J3n5en/EnsoCode/main/build/icons/256x256.png",
+          "githubRepo": "J3n5en/EnsoCode",
+          "features": [
+            "Subagent 与 Coworker 分级调度：短任务派给一次性 Subagent，长线协作由独立 Tab 的 Coworker 承接，支持随时旁观与插话",
+            "任务隔离与 Git Checkpoint 回滚：支持 enso/* Git Worktree 并行隔离、三档执行审批流，并在写入前自动打快照支持一键回退",
+            "目标跟踪 (/goal) 与集成侧栏：内置最多 25 轮目标推进、文件树、内嵌 Diff 审查、分栏终端、内置浏览器与 SSH 直连",
+            "手机伴侣与无界面自建服务端：支持扫码配对端到端加密 PWA 手机伴侣远程审批，并可迁移现有 Claude/Codex/Cursor 配置与技能"
+          ]
+        },
+        {
           "id": "douchat",
           "name": "DouChat",
           "url": "https://douchat.ai",

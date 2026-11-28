@@ -2,8 +2,8 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-28T06:19:32.530Z
-> 收录规模: 9 个分类，共 259 款精选开源 Agent 与工具
+> 生成时间: 2026-11-28T06:50:58.721Z
+> 收录规模: 9 个分类，共 260 款精选开源 Agent 与工具
 
 ---
 
@@ -162,7 +162,7 @@
 
 ---
 
-## 分类：Agent (121 款)
+## 分类：Agent (122 款)
 通用 Agent 分类汇聚了开源社区覆盖面最广的编程辅助、自主搜索与办公自动化全流程智能体平台。各个项目提供了标准化的 ReAct 推理循环、动态工具调用与短期反思纠错机制，广泛支持主流商业与本地私有化大模型。是二次开发自研智能体与企业内部业务赋能的基础中枢引擎。
 
 ### Agency Agents (170628 Stars) [Shell]
@@ -1122,6 +1122,16 @@
   * 支持可恢复会话、附件产物、权限管理与运行时观测
   * 支持多 Agent 并行协作与任务编排
   * 提供桌面应用体验
+
+### EnsoCode (165 Stars) [TypeScript]
+- 官网/主页: https://enso.j3.do
+- GitHub: https://github.com/J3n5en/EnsoCode
+- 简介: EnsoCode 专注于基于 Electron + pi 内核打造的本地优先自主编码 Agent 编排工作台，支持 Subagent 与长期 Coworker 分工协作、Git Checkpoint 回滚及端到端加密手机伴侣。 在核心能力方面，系统提供Subagent 与 Coworker 分级调度：短任务派给一次性 Subagent，长线协作由独立 Tab 的 Coworker 承接，支持随时旁观与插话与任务隔离与 Git Checkpoint 回滚：支持 enso/* Git Worktree 并行隔离、三档执行审批流，并在写入前自动打快照支持一键回退。 在部署与运行体验上，还涵盖目标跟踪 (/goal) 与集成侧栏：内置最多 25 轮目标推进、文件树、内嵌 Diff 审查、分栏终端、内置浏览器与 SSH 直连及手机伴侣与无界面自建服务端：支持扫码配对端到端加密 PWA 手机伴侣远程审批，并可迁移现有 Claude/Codex/Cursor 配置与技能，便于开发者高效统筹多智能体协同工程流。
+- 主要特性:
+  * Subagent 与 Coworker 分级调度：短任务派给一次性 Subagent，长线协作由独立 Tab 的 Coworker 承接，支持随时旁观与插话
+  * 任务隔离与 Git Checkpoint 回滚：支持 enso/* Git Worktree 并行隔离、三档执行审批流，并在写入前自动打快照支持一键回退
+  * 目标跟踪 (/goal) 与集成侧栏：内置最多 25 轮目标推进、文件树、内嵌 Diff 审查、分栏终端、内置浏览器与 SSH 直连
+  * 手机伴侣与无界面自建服务端：支持扫码配对端到端加密 PWA 手机伴侣远程审批，并可迁移现有 Claude/Codex/Cursor 配置与技能
 
 ### DouChat (162 Stars) [TypeScript]
 - 官网/主页: https://douchat.ai

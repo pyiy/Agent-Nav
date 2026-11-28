@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T06:19:25.011Z",
-  "repositoryCount": 246,
-  "successfulCount": 244,
+  "generatedAt": "2026-11-28T06:50:54.598Z",
+  "repositoryCount": 247,
+  "successfulCount": 245,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -5762,6 +5762,53 @@
         "web": []
       },
       "sourcePushedAt": "2026-09-08T04:35:34Z",
+      "contentSource": "github-readme"
+    },
+    "J3n5en/EnsoCode": {
+      "repository": "J3n5en/EnsoCode",
+      "htmlUrl": "https://github.com/J3n5en/EnsoCode",
+      "homepage": "https://enso.j3.do",
+      "pushedAt": "2026-11-28T06:33:22Z",
+      "fetchedAt": "2026-11-28T06:50:54.598Z",
+      "stars": 165,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.3.14",
+        "name": "0.3.14",
+        "publishedAt": "2026-11-24T09:00:41Z",
+        "htmlUrl": "https://github.com/J3n5en/EnsoCode/releases/tag/v0.3.14"
+      },
+      "shortDescription": "基于 Electron + pi 内核打造的本地优先自主编码 Agent 编排工作台，支持 Subagent 与长期 Coworker 分工协作、Git Checkpoint 回滚及端到端加密手机伴侣。",
+      "detailedDescription": "EnsoCode 专注于基于 Electron + pi 内核打造的本地优先自主编码 Agent 编排工作台，支持 Subagent 与长期 Coworker 分工协作、Git Checkpoint 回滚及端到端加密手机伴侣。 在核心能力方面，系统提供Subagent 与 Coworker 分级调度：短任务派给一次性 Subagent，长线协作由独立 Tab 的 Coworker 承接，支持随时旁观与插话与任务隔离与 Git Checkpoint 回滚：支持 enso/* Git Worktree 并行隔离、三档执行审批流，并在写入前自动打快照支持一键回退。 在部署与运行体验上，还涵盖目标跟踪 (/goal) 与集成侧栏：内置最多 25 轮目标推进、文件树、内嵌 Diff 审查、分栏终端、内置浏览器与 SSH 直连及手机伴侣与无界面自建服务端：支持扫码配对端到端加密 PWA 手机伴侣远程审批，并可迁移现有 Claude/Codex/Cursor 配置与技能，便于开发者高效统筹多智能体协同工程流。",
+      "features": [
+        "Subagent 与 Coworker 分级调度：短任务派给一次性 Subagent，长线协作由独立 Tab 的 Coworker 承接，支持随时旁观与插话",
+        "任务隔离与 Git Checkpoint 回滚：支持 enso/* Git Worktree 并行隔离、三档执行审批流，并在写入前自动打快照支持一键回退",
+        "目标跟踪 (/goal) 与集成侧栏：内置最多 25 轮目标推进、文件树、内嵌 Diff 审查、分栏终端、内置浏览器与 SSH 直连",
+        "手机伴侣与无界面自建服务端：支持扫码配对端到端加密 PWA 手机伴侣远程审批，并可迁移现有 Claude/Codex/Cursor 配置与技能"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：EnsoCode-Setup-0.3.14.exe"
+        ],
+        "macos": [
+          "Release：EnsoCode-0.3.14-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：支持扫码配对端到端加密 PWA 手机伴侣及无界面服务端访问"
+        ]
+      },
+      "sourcePushedAt": "2026-11-28T06:33:22Z",
       "contentSource": "github-readme"
     },
     "jayamitkatariya/personacli": {
