@@ -2430,6 +2430,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "novanova-studio",
+          "name": "NovaNova Studio",
+          "url": "https://www.novanovastudio.cn/",
+          "description": "Agent 驱动的开源 AI 漫剧、短剧与全流程视觉创作平台，基于无限画布与 AgentScope 编排整合图片视频生成、小说转剧本及商业计费运营。",
+          "icon": "https://raw.githubusercontent.com/Swayingleaves/novanova-studio/master/logo/novanovastudio-108x108.png",
+          "githubRepo": "Swayingleaves/novanova-studio",
+          "features": [
+            "Agent 驱动连续创作上下文：基于 AgentScope 编排，自然语言即可调用生图、视频、提示词优化与画布工具协同迭代",
+            "无限画布与 AI 漫剧/短剧流水线：支持文字、参考图、视频同画布编排，并支持小说解析剧本、3D 导演台与首尾帧工作流",
+            "开放模型渠道与自定义 API：适配 OpenAI 兼容、Gemini、Seedance、MiniMax 等渠道，支持自定义模板与多云对象存储",
+            "完整商业化与并发运维底座：基于 Spring Boot + Next.js + Redis Stream 队列，内置积分流水、用户管理与 Docker 部署"
+          ]
+        },
+        {
           "id": "vozeb-pro",
           "name": "VOZEB PRO",
           "url": "https://github.com/csyqlz/VOZEB-PRO",
