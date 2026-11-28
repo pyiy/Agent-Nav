@@ -28,7 +28,7 @@
           </div>
         </div>
         <div class="status-actions">
-          <button @click="testConnection" :disabled="testing" class="test-btn">
+          <button type="button" @click="testConnection" :disabled="testing" class="test-btn">
             {{ testing ? '测试中...' : '🔄 重新测试' }}
           </button>
         </div>
@@ -41,9 +41,10 @@
       <div class="website-settings">
         <!-- 网站标题设置 -->
         <div class="setting-group">
-          <label>网站标题:</label>
+          <label for="settings-title-input">网站标题:</label>
           <div class="title-input-group">
             <input
+              id="settings-title-input"
               v-model="websiteTitle"
               type="text"
               placeholder="请输入网站标题"
@@ -51,6 +52,7 @@
               maxlength="50"
             >
             <button
+              type="button"
               @click="saveTitleToGitHub"
               :disabled="titleSaving || !websiteTitle.trim()"
               class="save-title-btn"
@@ -63,9 +65,9 @@
 
         <!-- 默认搜索引擎设置 -->
         <div class="setting-group">
-          <label>默认搜索引擎:</label>
+          <label for="settings-search-select">默认搜索引擎:</label>
           <div class="search-engine-input-group">
-            <select v-model="searchEngine" class="search-engine-select">
+            <select id="settings-search-select" v-model="searchEngine" class="search-engine-select">
               <option
                 v-for="option in searchEngineOptions"
                 :key="option.value"
@@ -75,6 +77,7 @@
               </option>
             </select>
             <button
+              type="button"
               @click="saveSearchEngineToGitHub"
               :disabled="searchEngineSaving || searchEngine === currentSearchEngine"
               class="save-search-engine-btn"
@@ -87,9 +90,10 @@
 
         <!-- 网站备案号设置 -->
         <div class="setting-group">
-          <label>网站备案号:</label>
+          <label for="settings-icp-input">网站备案号:</label>
           <div class="title-input-group">
             <input
+              id="settings-icp-input"
               v-model="icpNumber"
               type="text"
               placeholder="例如：京ICP备12345678号-1"
@@ -97,6 +101,7 @@
               maxlength="50"
             >
             <button
+              type="button"
               @click="saveIcpNumberToGitHub"
               :disabled="icpSaving || icpNumber.trim() === currentIcpNumber"
               class="save-title-btn"
@@ -137,12 +142,13 @@
                 type="file"
                 accept="image/png"
                 @change="handleLogoSelect"
-                style="display: none"
+                class="sr-hidden-input"
               >
-              <button @click="selectLogo" class="select-logo-btn">
+              <button type="button" @click="selectLogo" class="select-logo-btn">
                 📁 选择PNG文件
               </button>
               <button
+                type="button"
                 @click="saveLogoToGitHub"
                 :disabled="logoSaving || !selectedLogoFile"
                 class="save-logo-btn"
@@ -192,7 +198,7 @@
           </div>
         </div>
       </div>
-      <p class="env-hint">密钥类配置（ADMIN_PASSWORD、GITHUB_TOKEN）存储在服务端，前端代码不包含任何敏感信息。仓库信息为公开数据，可安全展示。</p>
+      <p class="env-hint">密钥与写入目标仓库配置（ADMIN_PASSWORD、GITHUB_TOKEN、GITHUB_OWNER、GITHUB_REPO、GITHUB_BRANCH）由服务端环境变量严格控制，前端无法覆盖。</p>
     </div>
 
     <!-- 配置说明 -->
@@ -206,20 +212,20 @@
             <li>点击 "Generate new token" → "Generate new token (fine-grained token)"</li>
             <li>设置 Token 名称，选择过期时间，仓库只选择 Agent-Nav 防止 Token 泄露影响其他工程</li>
             <li>
-              <strong>在 <span style="color:#3498db">Repository permissions (仓库权限)</span> 部分，勾选以下权限：</strong>
+              <strong>在 <span class="guide-highlight-info">Repository permissions (仓库权限)</span> 部分，勾选以下权限：</strong>
               <ul>
                 <li>
                   <code>Contents</code> - <strong>Read and write</strong> ✅<br>
-                  <span style="color:#888;font-size:13px;">用于读取和修改按 GitHub 账号与仓库名隔离的个人导航文件，这是管理系统的核心功能</span>
+                  <span class="guide-note">用于读取和修改按 GitHub 账号与仓库名隔离的个人导航文件，这是管理系统的核心功能</span>
                 </li>
                 <li>
                   <code>Metadata</code> - <strong>Read</strong> ✅<br>
-                  <span style="color:#888;font-size:13px;">用于访问仓库基本信息，GitHub API 的基础权限</span>
+                  <span class="guide-note">用于访问仓库基本信息，GitHub API 的基础权限</span>
                 </li>
               </ul>
-              <div style="margin-top:8px;">
-                <strong>在 <span style="color:#f39c12">Account permissions (账户权限)</span> 部分：</strong><br>
-                <span style="color:#888;font-size:13px;">不需要勾选任何账户权限 ❌，我们只操作特定仓库，不需要账户级别的权限</span>
+              <div class="guide-sub-block">
+                <strong>在 <span class="guide-highlight-warn">Account permissions (账户权限)</span> 部分：</strong><br>
+                <span class="guide-note">不需要勾选任何账户权限 ❌，我们只操作特定仓库，不需要账户级别的权限</span>
               </div>
             </li>
             <li>点击 "Generate token" 并复制 Token</li>
@@ -232,17 +238,22 @@
             在部署平台（Cloudflare Pages / Vercel / EdgeOne Pages）的「环境变量」设置中添加：
           </p>
           <div class="code-block">
-            <pre><code># === 服务端密钥（不加 VITE_ 前缀，前端不可见）===
+            <pre><code># === 服务端密钥与强制目标仓库（不加 VITE_ 前缀，前端不可见且不可覆盖）===
 ADMIN_PASSWORD=your_admin_password_here
 GITHUB_TOKEN=your_github_token_here
+GITHUB_OWNER=your_github_owner_here
+GITHUB_REPO=your_github_repo_here
+GITHUB_BRANCH=master
+# LOCK_PASSWORD=optional_lock_password_here
+# ADMIN_TOKEN_VERSION=1
 
-# === 前端配置（VITE_ 前缀，构建时注入）===
+# === 前端公开展示配置（VITE_ 前缀，构建时注入）===
 VITE_GITHUB_OWNER=your_github_owner_here
 VITE_GITHUB_REPO=your_github_repo_here
 VITE_GITHUB_BRANCH=master</code></pre>
           </div>
-          <p style="color:#27ae60;font-weight:500;">
-            密钥类变量存储在服务端，仓库信息为公开数据可安全暴露。同时支持 Cloudflare Pages、Vercel 和 EdgeOne Pages 部署。
+          <p class="guide-highlight-success">
+            认证会话采用服务端签名的 HttpOnly Cookie；仓库目标与白名单路径由服务端环境变量严格锁定，同时支持 Cloudflare Pages、Vercel 和 EdgeOne Pages 部署。
           </p>
         </div>
 
@@ -250,8 +261,8 @@ VITE_GITHUB_BRANCH=master</code></pre>
           <h4>3. 安全说明</h4>
           <ul>
             <li>🔒 所有密钥仅通过部署平台的 Serverless Functions 在服务端使用，前端代码不包含任何敏感信息</li>
-            <li>🔑 管理员登录通过服务端验证，密码不会暴露在源码中</li>
-            <li>🚫 定期更新和轮换 GitHub Token</li>
+            <li>🔑 管理员登录通过服务端 HttpOnly HMAC Cookie 验证，密码不会暴露在源码或 localStorage 中</li>
+            <li>🚫 定期更新和轮换 GitHub Token，或通过 ADMIN_TOKEN_VERSION 强制全量注销旧会话</li>
             <li>📝 GitHub Token 权限建议仅勾选 Contents (Read and write) 和 Metadata (Read)</li>
           </ul>
         </div>
@@ -272,13 +283,13 @@ VITE_GITHUB_BRANCH=master</code></pre>
 
         <div class="backup-card">
           <h4>📤 导入备份数据</h4>
-          <p>上传先前导出的 JSON 备份文件，一键恢复分类和站点配置。</p>
+          <p>上传先前导出的 JSON 备份文件，通过严格 Schema 校验后一键恢复分类和站点配置。</p>
           <input
             ref="importFileInput"
             type="file"
             accept=".json"
             @change="handleJsonImport"
-            style="display: none"
+            class="sr-hidden-input"
           />
           <button type="button" @click="$refs.importFileInput.click()" class="backup-btn import-btn">
             📂 上传并导入 JSON
@@ -327,7 +338,7 @@ VITE_GITHUB_BRANCH=master</code></pre>
 
 <script setup>
 import { ref, onMounted } from 'vue'
-import { useGitHubAPI } from '../../apis/useGitHubAPI.js'
+import { useGitHubAPI, validateNavigationImportPayload } from '../../apis/useGitHubAPI.js'
 import CustomDialog from './CustomDialog.vue'
 
 const props = defineProps({
@@ -342,6 +353,7 @@ const emit = defineEmits(['import-categories'])
 const { verifyGitHubConnection, loadCategoriesFromGitHub, saveCategoriesToGitHub, uploadBinaryFile } = useGitHubAPI()
 
 const importFileInput = ref(null)
+const MAX_IMPORT_FILE_BYTES = 5 * 1024 * 1024
 
 // 导出 JSON 备份
 const exportDataAsJson = () => {
@@ -369,33 +381,37 @@ const exportDataAsJson = () => {
   }
 }
 
-// 导入 JSON 备份
+// 导入 JSON 备份（严格 Schema 校验）
 const handleJsonImport = (e) => {
   const file = e.target.files?.[0]
   if (!file) return
+
+  if (file.size > MAX_IMPORT_FILE_BYTES) {
+    showDialog('error', '导入拒绝', '备份文件大小不能超过 5MB')
+    if (importFileInput.value) importFileInput.value.value = ''
+    return
+  }
 
   const reader = new FileReader()
   reader.onload = (event) => {
     try {
       const parsed = JSON.parse(event.target.result)
-      if (!parsed.categories || !Array.isArray(parsed.categories)) {
-        throw new Error('无效的备份文件：未包含分类数组 (categories)')
+      const validated = validateNavigationImportPayload(parsed)
+
+      emit('import-categories', validated.categories)
+      if (validated.title) {
+        websiteTitle.value = validated.title
+      }
+      if (validated.search) {
+        searchEngine.value = validated.search
+      }
+      if (validated.icp !== undefined) {
+        icpNumber.value = validated.icp
       }
 
-      emit('import-categories', parsed.categories)
-      if (parsed.title) {
-        websiteTitle.value = parsed.title
-      }
-      if (parsed.search) {
-        searchEngine.value = parsed.search
-      }
-      if (parsed.icp) {
-        icpNumber.value = parsed.icp
-      }
-
-      showDialog('success', '导入成功', `成功读取并导入 ${parsed.categories.length} 个分类，可在分类/站点管理中查看并保存！`)
+      showDialog('success', '导入成功', `已通过 Schema 安全校验并导入 ${validated.categories.length} 个分类，可在分类/站点管理中查看并保存！`)
     } catch (err) {
-      showDialog('error', '导入解析失败', err.message)
+      showDialog('error', '导入校验失败', err.message)
     } finally {
       if (importFileInput.value) importFileInput.value.value = ''
     }
@@ -403,36 +419,27 @@ const handleJsonImport = (e) => {
   reader.readAsText(file)
 }
 
-// 连接状态
 const connectionStatus = ref(null)
 const testing = ref(false)
-
-// 环境变量配置（仅用于显示状态，实际配置在服务端）
 const envConfig = ref({})
-
-// 系统信息
 const systemInfo = ref({
   vueVersion: '',
   buildTime: '',
   userAgent: ''
 })
 
-// 网站设置
 const websiteTitle = ref('')
 const currentTitle = ref('')
 const titleSaving = ref(false)
 
-// 搜索引擎设置
 const searchEngine = ref('bing')
 const currentSearchEngine = ref('bing')
 const searchEngineSaving = ref(false)
 
-// 网站备案号设置
 const icpNumber = ref('')
 const currentIcpNumber = ref('')
 const icpSaving = ref(false)
 
-// 搜索引擎选项
 const searchEngineOptions = [
   { value: 'google', label: 'Google' },
   { value: 'baidu', label: '百度' },
@@ -440,21 +447,18 @@ const searchEngineOptions = [
   { value: 'duckduckgo', label: 'DuckDuckGo' }
 ]
 
-// Logo设置
 const logoFileInput = ref(null)
 const selectedLogoFile = ref(null)
 const logoPreview = ref('')
 const currentLogo = ref('/logo.png')
 const logoSaving = ref(false)
 
-// 自定义弹框状态
 const dialogVisible = ref(false)
 const dialogType = ref('success')
 const dialogTitle = ref('')
 const dialogMessage = ref('')
 const dialogDetails = ref([])
 
-// 显示弹框
 const showDialog = (type, title, message, details = []) => {
   dialogType.value = type
   dialogTitle.value = title
@@ -463,12 +467,10 @@ const showDialog = (type, title, message, details = []) => {
   dialogVisible.value = true
 }
 
-// 关闭弹框
 const closeDialog = () => {
   dialogVisible.value = false
 }
 
-// 测试GitHub连接
 const testConnection = async () => {
   testing.value = true
   try {
@@ -483,7 +485,6 @@ const testConnection = async () => {
   }
 }
 
-// 检查前端可见的环境变量
 const checkEnvConfig = () => {
   envConfig.value = {
     githubOwner: import.meta.env.VITE_GITHUB_OWNER || '',
@@ -492,7 +493,6 @@ const checkEnvConfig = () => {
   }
 }
 
-// 获取系统信息
 const getSystemInfo = () => {
   systemInfo.value = {
     vueVersion: '3.x',
@@ -501,17 +501,13 @@ const getSystemInfo = () => {
   }
 }
 
-// 加载当前网站设置
 const loadWebsiteSettings = async () => {
   try {
     const data = await loadCategoriesFromGitHub()
     currentTitle.value = data.title || 'AI Agent 导航'
     websiteTitle.value = currentTitle.value
-
-    // 加载搜索引擎设置
     currentSearchEngine.value = data.search || 'bing'
     searchEngine.value = currentSearchEngine.value
-
     currentIcpNumber.value = typeof data.icp === 'string' ? data.icp.trim() : ''
     icpNumber.value = currentIcpNumber.value
   } catch (error) {
@@ -525,27 +521,16 @@ const loadWebsiteSettings = async () => {
   }
 }
 
-// 保存标题到GitHub
 const saveTitleToGitHub = async () => {
   if (!websiteTitle.value.trim()) {
-    showDialog(
-      'error',
-      '❌ 输入错误',
-      '请输入网站标题',
-      []
-    )
+    showDialog('error', '❌ 输入错误', '请输入网站标题', [])
     return
   }
 
   titleSaving.value = true
   try {
-    // 加载当前数据
     const data = await loadCategoriesFromGitHub()
-
-    // 更新标题
     data.title = websiteTitle.value.trim()
-
-    // 保存到GitHub
     await saveCategoriesToGitHub(data)
 
     currentTitle.value = websiteTitle.value.trim()
@@ -563,7 +548,7 @@ const saveTitleToGitHub = async () => {
     console.error('保存标题失败:', error)
     showDialog(
       'error',
-      '❌ 保存失败',
+      error?.status === 409 ? '保存冲突 (409)' : '❌ 保存失败',
       '网站标题保存过程中发生错误，请重试',
       [`• 错误详情: ${error.message}`]
     )
@@ -572,17 +557,11 @@ const saveTitleToGitHub = async () => {
   }
 }
 
-// 保存搜索引擎设置到GitHub
 const saveSearchEngineToGitHub = async () => {
   searchEngineSaving.value = true
   try {
-    // 加载当前数据
     const data = await loadCategoriesFromGitHub()
-
-    // 更新搜索引擎
     data.search = searchEngine.value
-
-    // 保存到GitHub
     await saveCategoriesToGitHub(data)
 
     currentSearchEngine.value = searchEngine.value
@@ -600,7 +579,7 @@ const saveSearchEngineToGitHub = async () => {
     console.error('保存搜索引擎设置失败:', error)
     showDialog(
       'error',
-      '❌ 保存失败',
+      error?.status === 409 ? '保存冲突 (409)' : '❌ 保存失败',
       '默认搜索引擎设置保存过程中发生错误，请重试',
       [`• 错误详情: ${error.message}`]
     )
@@ -609,13 +588,11 @@ const saveSearchEngineToGitHub = async () => {
   }
 }
 
-// 保存网站备案号到GitHub
 const saveIcpNumberToGitHub = async () => {
   icpSaving.value = true
   try {
     const data = await loadCategoriesFromGitHub()
     data.icp = icpNumber.value.trim()
-
     await saveCategoriesToGitHub(data)
 
     currentIcpNumber.value = data.icp
@@ -633,7 +610,7 @@ const saveIcpNumberToGitHub = async () => {
     console.error('保存备案号失败:', error)
     showDialog(
       'error',
-      '❌ 保存失败',
+      error?.status === 409 ? '保存冲突 (409)' : '❌ 保存失败',
       '备案号保存过程中发生错误，请重试',
       [`• 错误详情: ${error.message}`]
     )
@@ -642,41 +619,27 @@ const saveIcpNumberToGitHub = async () => {
   }
 }
 
-// 选择Logo文件
 const selectLogo = () => {
   logoFileInput.value?.click()
 }
 
-// 处理Logo文件选择
 const handleLogoSelect = (event) => {
   const file = event.target.files[0]
   if (!file) return
 
-  // 验证文件类型
   if (file.type !== 'image/png') {
-    showDialog(
-      'error',
-      '❌ 文件格式错误',
-      '请选择PNG格式的图片文件',
-      []
-    )
+    showDialog('error', '❌ 文件格式错误', '请选择PNG格式的图片文件', [])
     return
   }
 
-  // 验证文件大小 (限制为2MB)
   if (file.size > 2 * 1024 * 1024) {
-    showDialog(
-      'error',
-      '❌ 文件过大',
-      '图片文件大小不能超过2MB',
-      [`• 当前文件大小: ${(file.size / 1024 / 1024).toFixed(2)}MB`]
-    )
+    showDialog('error', '❌ 文件过大', '图片文件大小不能超过2MB', [
+      `• 当前文件大小: ${(file.size / 1024 / 1024).toFixed(2)}MB`
+    ])
     return
   }
 
   selectedLogoFile.value = file
-
-  // 创建预览
   const reader = new FileReader()
   reader.onload = (e) => {
     logoPreview.value = e.target.result
@@ -684,33 +647,20 @@ const handleLogoSelect = (event) => {
   reader.readAsDataURL(file)
 }
 
-// 保存Logo到GitHub
 const saveLogoToGitHub = async () => {
   if (!selectedLogoFile.value) {
-    showDialog(
-      'error',
-      '❌ 未选择文件',
-      '请先选择Logo文件',
-      []
-    )
+    showDialog('error', '❌ 未选择文件', '请先选择Logo文件', [])
     return
   }
 
   logoSaving.value = true
   try {
-    // 读取文件为ArrayBuffer
     const arrayBuffer = await selectedLogoFile.value.arrayBuffer()
-
-    // 上传到GitHub
     const githubPath = 'public/logo.png'
     const message = `chore: 更新网站Logo - ${new Date().toLocaleString('zh-CN')}`
-
     await uploadBinaryFile(githubPath, arrayBuffer, message)
 
-    // 更新当前Logo显示
     currentLogo.value = logoPreview.value
-
-    // 清理选择的文件
     selectedLogoFile.value = null
     logoPreview.value = ''
     logoFileInput.value.value = ''
@@ -727,18 +677,14 @@ const saveLogoToGitHub = async () => {
     )
   } catch (error) {
     console.error('上传Logo失败:', error)
-    showDialog(
-      'error',
-      '❌ 上传失败',
-      'Logo上传过程中发生错误，请重试',
-      [`• 错误详情: ${error.message}`]
-    )
+    showDialog('error', '❌ 上传失败', 'Logo上传过程中发生错误，请重试', [
+      `• 错误详情: ${error.message}`
+    ])
   } finally {
     logoSaving.value = false
   }
 }
 
-// 组件挂载时执行
 onMounted(() => {
   checkEnvConfig()
   getSystemInfo()
@@ -757,13 +703,13 @@ onMounted(() => {
 }
 
 .settings-header h2 {
-  color: #2c3e50;
+  color: var(--text-main);
   margin: 0 0 10px 0;
   font-size: 24px;
 }
 
 .settings-header p {
-  color: #7f8c8d;
+  color: var(--text-muted);
   margin: 0;
   font-size: 16px;
 }
@@ -771,16 +717,42 @@ onMounted(() => {
 .settings-section {
   margin-bottom: 40px;
   padding: 25px;
-  background: #f8f9fa;
+  background: var(--surface);
   border-radius: 8px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-border);
 }
 
 .settings-section h3 {
-  color: #2c3e50;
+  color: var(--text-main);
   margin: 0 0 20px 0;
   font-size: 18px;
   font-weight: 600;
+}
+
+.sr-hidden-input {
+  display: none;
+}
+
+.guide-highlight-info {
+  color: var(--primary);
+}
+
+.guide-highlight-warn {
+  color: var(--color-warning);
+}
+
+.guide-highlight-success {
+  color: var(--color-success);
+  font-weight: 500;
+}
+
+.guide-note {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.guide-sub-block {
+  margin-top: 8px;
 }
 
 /* GitHub状态样式 */
@@ -789,14 +761,14 @@ onMounted(() => {
   justify-content: space-between;
   align-items: flex-start;
   padding: 20px;
-  background: white;
+  background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-border);
 }
 
 .github-status.connected {
-  border-color: #27ae60;
-  background: #f8fff9;
+  border-color: var(--color-success-border);
+  background: var(--color-success-bg);
 }
 
 .status-indicator {
@@ -810,22 +782,22 @@ onMounted(() => {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: #e74c3c;
+  background: var(--color-danger);
   display: inline-block;
 }
 
 .status-dot.active {
-  background: #27ae60;
+  background: var(--color-success);
 }
 
 .status-text {
   font-weight: 500;
-  color: #2c3e50;
+  color: var(--text-main);
 }
 
 .repo-info p {
   margin: 5px 0;
-  color: #7f8c8d;
+  color: var(--text-muted);
   font-size: 14px;
 }
 
@@ -837,25 +809,27 @@ onMounted(() => {
 }
 
 .permission-badge.success {
-  background: #d4edda;
-  color: #155724;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border: 1px solid var(--color-success-border);
 }
 
 .permission-badge.warning {
-  background: #fff3cd;
-  color: #856404;
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+  border: 1px solid var(--color-warning-border);
 }
 
 .error-info p {
-  color: #e74c3c;
+  color: var(--color-danger);
   font-size: 14px;
   margin: 5px 0;
 }
 
 .test-btn {
   padding: 8px 16px;
-  background: #3498db;
-  color: white;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 4px;
   cursor: pointer;
@@ -864,11 +838,11 @@ onMounted(() => {
 }
 
 .test-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--primary-fill-hover);
 }
 
 .test-btn:disabled {
-  background: #bdc3c7;
+  background: var(--color-disabled-bg);
   cursor: not-allowed;
 }
 
@@ -884,14 +858,14 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding: 15px;
-  background: white;
+  background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-border);
 }
 
 .config-item label {
   font-weight: 500;
-  color: #2c3e50;
+  color: var(--text-main);
   flex: 1;
 }
 
@@ -902,19 +876,15 @@ onMounted(() => {
 }
 
 .value-set {
-  color: #27ae60;
-  font-weight: 500;
-}
-
-.value-missing {
-  color: #e74c3c;
+  color: var(--color-success);
   font-weight: 500;
 }
 
 .value-display {
-  color: #7f8c8d;
+  color: var(--text-muted);
   font-family: monospace;
-  background: #f8f9fa;
+  background: var(--input-bg);
+  border: 1px solid var(--surface-border);
   padding: 4px 8px;
   border-radius: 4px;
   font-size: 13px;
@@ -923,24 +893,26 @@ onMounted(() => {
 .env-hint {
   margin-top: 15px;
   padding: 10px 15px;
-  background: #e8f5e9;
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success-border);
   border-radius: 6px;
-  color: #2e7d32;
+  color: var(--color-success);
   font-size: 13px;
   line-height: 1.5;
 }
 
 /* 配置说明样式 */
 .config-guide {
-  background: white;
+  background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-border);
   overflow: hidden;
 }
 
 .guide-step {
   padding: 20px;
-  border-bottom: 1px solid #e9ecef;
+  border-bottom: 1px solid var(--surface-border);
+  color: var(--text-main);
 }
 
 .guide-step:last-child {
@@ -948,14 +920,14 @@ onMounted(() => {
 }
 
 .guide-step h4 {
-  color: #2c3e50;
+  color: var(--text-main);
   margin: 0 0 15px 0;
   font-size: 16px;
 }
 
 .guide-step ol, .guide-step ul {
   margin: 10px 0 0 20px;
-  color: #555;
+  color: var(--text-muted);
 }
 
 .guide-step ol li, .guide-step ul li {
@@ -964,13 +936,13 @@ onMounted(() => {
 }
 
 .guide-step p {
-  color: #555;
+  color: var(--text-muted);
   line-height: 1.6;
   margin: 10px 0;
 }
 
 .guide-step a {
-  color: #3498db;
+  color: var(--primary);
   text-decoration: none;
 }
 
@@ -979,17 +951,17 @@ onMounted(() => {
 }
 
 .guide-step code {
-  background: #f8f9fa;
+  background: var(--input-bg);
   padding: 2px 6px;
   border-radius: 3px;
   font-family: 'Consolas', 'Monaco', monospace;
-  color: #e74c3c;
+  color: var(--color-danger);
   font-size: 13px;
 }
 
 .code-block {
-  background: #f8f9fa;
-  border: 1px solid #e9ecef;
+  background: var(--input-bg);
+  border: 1px solid var(--surface-border);
   border-radius: 6px;
   padding: 15px;
   margin: 15px 0;
@@ -1001,14 +973,14 @@ onMounted(() => {
   font-family: 'Consolas', 'Monaco', monospace;
   font-size: 13px;
   line-height: 1.4;
-  color: #2c3e50;
+  color: var(--text-main);
 }
 
 /* 系统信息样式 */
 .system-info {
-  background: white;
+  background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-border);
   padding: 20px;
 }
 
@@ -1023,17 +995,18 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding: 10px;
-  background: #f8f9fa;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 4px;
 }
 
 .info-label {
   font-weight: 500;
-  color: #2c3e50;
+  color: var(--text-muted);
 }
 
 .info-value {
-  color: #7f8c8d;
+  color: var(--text-main);
   font-family: monospace;
   font-size: 13px;
   max-width: 200px;
@@ -1057,85 +1030,50 @@ onMounted(() => {
 
 .setting-group label {
   font-weight: 600;
-  color: #2c3e50;
+  color: var(--text-main);
   font-size: 16px;
 }
 
 .setting-description {
-  color: #7f8c8d;
+  color: var(--text-muted);
   font-size: 13px;
   margin: 5px 0 0 0;
 }
 
-/* 标题设置样式 */
-.title-input-group {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-}
-
-.title-input {
-  flex: 1;
-  padding: 10px 15px;
-  border: 2px solid #e9ecef;
-  border-radius: 6px;
-  font-size: 14px;
-  transition: border-color 0.3s ease;
-}
-
-.title-input:focus {
-  outline: none;
-  border-color: #3498db;
-}
-
-.save-title-btn {
-  padding: 10px 20px;
-  background: #3498db;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: background-color 200ms ease;
-  white-space: nowrap;
-}
-
-.save-title-btn:hover:not(:disabled) {
-  background: #2980b9;
-}
-
-.save-title-btn:disabled {
-  background: #bdc3c7;
-  cursor: not-allowed;
-}
-
-/* 搜索引擎设置样式 */
+.title-input-group,
 .search-engine-input-group {
   display: flex;
   gap: 10px;
   align-items: center;
 }
 
+.title-input,
 .search-engine-select {
   flex: 1;
   padding: 10px 15px;
-  border: 2px solid #e9ecef;
+  border: 1px solid var(--surface-border);
+  background: var(--input-bg);
+  color: var(--text-main);
   border-radius: 6px;
   font-size: 14px;
   transition: border-color 0.3s ease;
-  background: white;
+}
+
+.search-engine-select {
   cursor: pointer;
 }
 
+.title-input:focus,
 .search-engine-select:focus {
   outline: none;
-  border-color: #3498db;
+  border-color: var(--primary);
 }
 
+.save-title-btn,
 .save-search-engine-btn {
   padding: 10px 20px;
-  background: #3498db;
-  color: white;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 6px;
   font-weight: 500;
@@ -1144,12 +1082,14 @@ onMounted(() => {
   white-space: nowrap;
 }
 
+.save-title-btn:hover:not(:disabled),
 .save-search-engine-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--primary-fill-hover);
 }
 
+.save-title-btn:disabled,
 .save-search-engine-btn:disabled {
-  background: #bdc3c7;
+  background: var(--color-disabled-bg);
   cursor: not-allowed;
 }
 
@@ -1163,12 +1103,12 @@ onMounted(() => {
 .logo-preview {
   width: 128px;
   height: 128px;
-  border: 2px dashed #e9ecef;
+  border: 2px dashed var(--surface-border);
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f8f9fa;
+  background: var(--surface-subtle);
   overflow: hidden;
 }
 
@@ -1182,7 +1122,7 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: #7f8c8d;
+  color: var(--text-muted);
   text-align: center;
 }
 
@@ -1213,29 +1153,28 @@ onMounted(() => {
 }
 
 .select-logo-btn {
-  background: #95a5a6;
-  color: white;
+  background: var(--color-neutral-btn);
+  color: var(--color-on-primary);
 }
 
 .select-logo-btn:hover {
-  background: #7f8c8d;
+  background: var(--color-neutral-btn-hover);
 }
 
 .save-logo-btn {
-  background: #27ae60;
-  color: white;
+  background: var(--color-success);
+  color: var(--color-on-primary);
 }
 
 .save-logo-btn:hover:not(:disabled) {
-  background: #219a52;
+  background: var(--color-success-hover);
 }
 
 .save-logo-btn:disabled {
-  background: #bdc3c7;
+  background: var(--color-disabled-bg);
   cursor: not-allowed;
 }
 
-/* 响应式设计 */
 @media (max-width: 768px) {
   .github-status {
     flex-direction: column;
@@ -1263,11 +1202,7 @@ onMounted(() => {
     word-break: break-all;
   }
 
-  .title-input-group {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
+  .title-input-group,
   .search-engine-input-group {
     flex-direction: column;
     align-items: stretch;
@@ -1292,8 +1227,8 @@ onMounted(() => {
 }
 
 .backup-card {
-  background: var(--color-background-soft);
-  border: 1px solid var(--color-border);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   border-radius: 12px;
   padding: 20px;
   display: flex;
@@ -1304,13 +1239,13 @@ onMounted(() => {
 .backup-card h4 {
   margin: 0;
   font-size: 15px;
-  color: var(--color-heading);
+  color: var(--text-main);
 }
 
 .backup-card p {
   margin: 0;
   font-size: 13px;
-  color: var(--color-text-meta);
+  color: var(--text-muted);
   line-height: 1.5;
   flex: 1;
 }
@@ -1326,70 +1261,16 @@ onMounted(() => {
 }
 
 .export-btn {
-  background: var(--color-accent-fill);
-  color: white;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
 }
 
 .import-btn {
-  background: #27ae60;
-  color: white;
+  background: var(--color-success);
+  color: var(--color-on-primary);
 }
 
 .backup-btn:hover {
   opacity: 0.9;
-}
-
-/* 暗色模式适配 */
-:global(.dark) .system-settings h2,
-:global(.dark) .settings-section h3 {
-  color: var(--color-heading);
-}
-
-:global(.dark) .settings-section {
-  background: var(--color-background);
-  border-color: var(--color-border);
-}
-
-:global(.dark) .setting-group label,
-:global(.dark) .config-item label,
-:global(.dark) .guide-step h4 {
-  color: var(--color-heading);
-}
-
-:global(.dark) .setting-description,
-:global(.dark) .env-hint {
-  color: var(--color-text-meta);
-}
-
-:global(.dark) .title-input,
-:global(.dark) .search-engine-select {
-  background: var(--color-background-soft);
-  border-color: var(--color-border);
-  color: var(--color-heading);
-}
-
-:global(.dark) .value-display {
-  background: var(--color-background-soft);
-  border-color: var(--color-border);
-  color: var(--color-heading);
-}
-
-:global(.dark) .info-label {
-  color: var(--color-text-meta);
-}
-
-:global(.dark) .info-value {
-  color: var(--color-heading);
-}
-
-:global(.dark) .guide-step {
-  border-color: var(--color-border);
-  color: var(--color-text-body);
-}
-
-:global(.dark) .code-block pre {
-  background: var(--color-background-soft);
-  border-color: var(--color-border);
-  color: var(--color-heading);
 }
 </style>

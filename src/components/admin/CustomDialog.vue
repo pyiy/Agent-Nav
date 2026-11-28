@@ -1,28 +1,34 @@
 <template>
   <teleport to="body">
     <div v-if="visible" class="dialog-overlay" @click="handleOverlayClick">
-      <div class="dialog-container" @click.stop>
+      <div
+        class="dialog-container"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="custom-dialog-title"
+        @click.stop
+      >
         <div class="dialog-header">
           <div class="dialog-icon" :class="`is-${type}`">
-            <svg v-if="type === 'success'" class="icon-svg icon-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg v-if="type === 'success'" class="icon-svg icon-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
               <path d="M9 11l3 3L22 4"></path>
             </svg>
-            <svg v-else-if="type === 'error'" class="icon-svg icon-error" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg v-else-if="type === 'error'" class="icon-svg icon-error" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <circle cx="12" cy="12" r="10"></circle>
               <path d="M15 9l-6 6"></path>
               <path d="M9 9l6 6"></path>
             </svg>
-            <svg v-else-if="type === 'loading'" class="icon-svg icon-loading" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg v-else-if="type === 'loading'" class="icon-svg icon-loading" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9c.55 0 1.1.05 1.63.13"></path>
             </svg>
-            <svg v-else class="icon-svg icon-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg v-else class="icon-svg icon-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <circle cx="12" cy="12" r="10"></circle>
               <path d="M12 16v-4"></path>
               <path d="M12 8h.01"></path>
             </svg>
           </div>
-          <h3 class="dialog-title">{{ title }}</h3>
+          <h3 id="custom-dialog-title" class="dialog-title">{{ title }}</h3>
         </div>
 
         <div class="dialog-body">
@@ -33,10 +39,10 @@
         </div>
 
         <div class="dialog-footer">
-          <button v-if="showCancel" @click="handleCancel" class="btn btn-cancel">
+          <button type="button" v-if="showCancel" @click="handleCancel" class="btn btn-cancel">
             {{ cancelText }}
           </button>
-          <button @click="handleConfirm" class="btn btn-confirm" :class="{ 'btn-loading': loading }">
+          <button type="button" @click="handleConfirm" class="btn btn-confirm" :class="{ 'btn-loading': loading }">
             <span v-if="loading" class="loading-spinner"></span>
             <span>{{ confirmText }}</span>
           </button>
@@ -47,7 +53,7 @@
 </template>
 
 <script setup>
-import { watch } from 'vue'
+import { watch, onMounted, onBeforeUnmount } from 'vue'
 
 const props = defineProps({
   visible: {
@@ -115,6 +121,20 @@ const handleOverlayClick = () => {
   }
 }
 
+const handleKeydown = (event) => {
+  if (props.visible && props.closeOnOverlay && event.key === 'Escape') {
+    emit('close')
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
+})
+
 watch(
   () => props.visible,
   (newValue) => {
@@ -135,7 +155,7 @@ watch(
 .dialog-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.6);
+  background: var(--overlay-backdrop, rgba(0, 0, 0, 0.6));
   display: flex;
   align-items: center;
   justify-content: center;
@@ -148,7 +168,7 @@ watch(
   background: var(--color-background);
   border: 1px solid var(--color-border);
   border-radius: 16px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  box-shadow: var(--shadow-elevated, 0 20px 40px rgba(0, 0, 0, 0.2));
   max-width: 480px;
   width: 90%;
   max-height: 80vh;
@@ -175,18 +195,18 @@ watch(
 }
 
 .dialog-icon.is-success {
-  background: rgba(82, 196, 26, 0.12);
-  color: #52c41a;
+  background: var(--color-success-bg, rgba(16, 185, 129, 0.12));
+  color: var(--color-success, var(--color-accent));
 }
 
 .dialog-icon.is-error {
-  background: rgba(255, 77, 79, 0.12);
-  color: #ff4d4f;
+  background: var(--color-danger-bg, rgba(239, 68, 68, 0.12));
+  color: var(--color-danger, var(--color-accent));
 }
 
 .dialog-icon.is-info,
 .dialog-icon.is-loading {
-  background: rgba(30, 102, 209, 0.12);
+  background: var(--tag-bg, rgba(30, 102, 209, 0.12));
   color: var(--color-accent);
 }
 
@@ -265,7 +285,7 @@ watch(
 
 .btn-confirm {
   background: var(--color-accent-fill);
-  color: white;
+  color: var(--color-on-primary, white);
 }
 
 .btn-confirm:hover:not(.btn-loading) {
@@ -276,8 +296,8 @@ watch(
   display: inline-block;
   width: 14px;
   height: 14px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top: 2px solid white;
+  border: 2px solid var(--color-border);
+  border-top: 2px solid var(--color-on-primary, white);
   border-radius: 50%;
   animation: spin 1s linear infinite;
   margin-right: 6px;

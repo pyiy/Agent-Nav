@@ -1,15 +1,27 @@
 <template>
   <div v-if="isOpen" class="sheet-backdrop" @click="handleBackdropClick">
-    <div class="sheet-panel" @click.stop>
+    <div
+      class="sheet-panel"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="agent-sheet-title"
+      @click.stop
+    >
       <!-- Sheet Header -->
       <div class="sheet-header">
         <div class="sheet-title-group">
-          <h3>{{ isEditing ? '编辑 Agent 智能体' : '录入新 Agent 智能体' }}</h3>
+          <h3 id="agent-sheet-title">{{ isEditing ? '编辑 Agent 智能体' : '录入新 Agent 智能体' }}</h3>
           <p class="sheet-subtitle">
             {{ isEditing ? '修改项目元数据、分类归属与特性描述' : '录入新的开源智能体并支持从 GitHub 自动提取元数据' }}
           </p>
         </div>
-        <button type="button" class="sheet-close-btn" @click="close">
+        <button
+          type="button"
+          class="sheet-close-btn"
+          aria-label="关闭编辑抽屉"
+          title="关闭"
+          @click="close"
+        >
           ✕
         </button>
       </div>
@@ -25,6 +37,7 @@
               type="text"
               placeholder="owner/repo (如 OpenHands/OpenHands)"
               class="fetch-input"
+              aria-label="GitHub 仓库路径"
             />
           </div>
           <button
@@ -38,7 +51,7 @@
           </button>
         </div>
 
-        <div v-if="fetchError" class="fetch-alert error">
+        <div v-if="fetchError" class="fetch-alert error" role="alert">
           ⚠️ {{ fetchError }}
         </div>
         <div v-if="fetchSuccessMsg" class="fetch-alert success">
@@ -48,8 +61,9 @@
         <!-- Basic Info Group -->
         <div class="form-row">
           <div class="form-group flex-1">
-            <label class="form-label required">Agent 名称</label>
+            <label for="sheet-agent-name" class="form-label required">Agent 名称</label>
             <input
+              id="sheet-agent-name"
               v-model="formData.name"
               type="text"
               required
@@ -59,8 +73,8 @@
           </div>
 
           <div class="form-group flex-1">
-            <label class="form-label required">所属分类</label>
-            <select v-model="formData.categoryId" required class="form-select">
+            <label for="sheet-agent-category" class="form-label required">所属分类</label>
+            <select id="sheet-agent-category" v-model="formData.categoryId" required class="form-select">
               <option value="" disabled>请选择分类</option>
               <option v-for="cat in categories" :key="cat.id" :value="cat.id">
                 {{ cat.icon }} {{ cat.name }}
@@ -70,8 +84,9 @@
         </div>
 
         <div class="form-group">
-          <label class="form-label required">官网 / 演示地址 (URL)</label>
+          <label for="sheet-agent-url" class="form-label required">官网 / 演示地址 (URL)</label>
           <input
+            id="sheet-agent-url"
             v-model="formData.url"
             type="url"
             required
@@ -82,9 +97,10 @@
 
         <!-- Icon URL with preview -->
         <div class="form-group">
-          <label class="form-label required">Logo 图标 URL</label>
+          <label for="sheet-agent-icon" class="form-label required">Logo 图标 URL</label>
           <div class="icon-input-wrap">
             <input
+              id="sheet-agent-icon"
               v-model="formData.icon"
               type="url"
               required
@@ -99,8 +115,9 @@
 
         <!-- One-sentence Description -->
         <div class="form-group">
-          <label class="form-label required">一句话简介</label>
+          <label for="sheet-agent-desc" class="form-label required">一句话简介</label>
           <textarea
+            id="sheet-agent-desc"
             v-model="formData.description"
             rows="3"
             required
@@ -128,11 +145,13 @@
                 v-model="formData.features[index]"
                 type="text"
                 placeholder="特性亮点或技术支撑..."
+                :aria-label="'特性条目 ' + (index + 1)"
                 class="form-input flex-1"
               />
               <button
                 type="button"
                 class="del-feat-btn"
+                aria-label="删除该特性"
                 title="删除该特性"
                 @click="removeFeature(index)"
               >
@@ -160,7 +179,7 @@
 </template>
 
 <script setup>
-import { ref, reactive, watch } from 'vue'
+import { ref, reactive, watch, onMounted, onBeforeUnmount } from 'vue'
 
 const props = defineProps({
   isOpen: { type: Boolean, default: false },
@@ -231,6 +250,20 @@ const handleBackdropClick = () => {
   close()
 }
 
+const handleKeydown = (event) => {
+  if (props.isOpen && event.key === 'Escape') {
+    close()
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
+})
+
 // Auto fetch GitHub repo info
 const fetchGitHubMetadata = async () => {
   const repo = formData.githubRepo.trim().replace(/^https?:\/\/github\.com\//, '').replace(/\/$/, '')
@@ -245,7 +278,7 @@ const fetchGitHubMetadata = async () => {
 
   try {
     const res = await fetch(`https://api.github.com/repos/${repo}`, {
-      headers: { 'Accept': 'application/vnd.github+json' }
+      headers: { Accept: 'application/vnd.github+json' }
     })
 
     if (!res.ok) {
@@ -282,7 +315,8 @@ const handleSubmit = () => {
 }
 
 const handleImgErr = (e) => {
-  e.target.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="%2364748b"><circle cx="12" cy="12" r="10"/></svg>'
+  e.target.src = '/logo.png'
+  e.target.onerror = null
 }
 </script>
 
@@ -290,7 +324,7 @@ const handleImgErr = (e) => {
 .sheet-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.65);
+  background: var(--overlay-backdrop);
   backdrop-filter: blur(4px);
   z-index: 9998;
   display: flex;
@@ -304,12 +338,12 @@ const handleImgErr = (e) => {
 }
 
 .sheet-panel {
-  background: var(--surface, #0f172a);
-  border-left: 1px solid var(--surface-border, #1e293b);
+  background: var(--surface);
+  border-left: 1px solid var(--surface-border);
   width: 100%;
   max-width: 580px;
   height: 100vh;
-  box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+  box-shadow: var(--shadow-elevated);
   display: flex;
   flex-direction: column;
   animation: slideInRight 0.25s cubic-bezier(0.16, 1, 0.3, 1);
@@ -322,7 +356,7 @@ const handleImgErr = (e) => {
 
 .sheet-header {
   padding: 20px 24px;
-  border-bottom: 1px solid var(--surface-border, #1e293b);
+  border-bottom: 1px solid var(--surface-border);
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -331,20 +365,20 @@ const handleImgErr = (e) => {
 .sheet-title-group h3 {
   font-size: 17px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   letter-spacing: -0.3px;
   margin-bottom: 4px;
 }
 
 .sheet-subtitle {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 .sheet-close-btn {
   background: transparent;
   border: none;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   font-size: 16px;
   cursor: pointer;
   padding: 4px 8px;
@@ -353,8 +387,8 @@ const handleImgErr = (e) => {
 }
 
 .sheet-close-btn:hover {
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--text-main, #f8fafc);
+  background: var(--surface-hover);
+  color: var(--text-main);
 }
 
 .sheet-body {
@@ -368,8 +402,8 @@ const handleImgErr = (e) => {
 
 /* GitHub auto fetch */
 .fetch-card {
-  background: rgba(59, 130, 246, 0.08);
-  border: 1px solid rgba(59, 130, 246, 0.25);
+  background: var(--color-info-bg);
+  border: 1px solid var(--color-info-border);
   border-radius: 10px;
   padding: 10px 14px;
   display: flex;
@@ -386,7 +420,7 @@ const handleImgErr = (e) => {
 }
 
 .gh-prefix {
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   font-family: monospace;
 }
 
@@ -395,15 +429,15 @@ const handleImgErr = (e) => {
   background: transparent;
   border: none;
   outline: none;
-  color: #38bdf8;
+  color: var(--primary);
   font-size: 13px;
   font-weight: 500;
   min-width: 0;
 }
 
 .fetch-btn {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 6px;
   padding: 6px 12px;
@@ -418,7 +452,7 @@ const handleImgErr = (e) => {
 }
 
 .fetch-btn:hover:not(:disabled) {
-  background: #1d4ed8;
+  background: var(--primary-fill-hover);
 }
 
 .fetch-btn:disabled {
@@ -433,15 +467,15 @@ const handleImgErr = (e) => {
 }
 
 .fetch-alert.error {
-  background: rgba(239, 68, 68, 0.15);
-  color: #f87171;
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid var(--color-danger-border);
 }
 
 .fetch-alert.success {
-  background: rgba(16, 185, 129, 0.15);
-  color: #34d399;
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border: 1px solid var(--color-success-border);
 }
 
 /* Forms */
@@ -461,29 +495,29 @@ const handleImgErr = (e) => {
 .form-label {
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .form-label.required::after {
   content: " *";
-  color: #ef4444;
+  color: var(--color-danger);
 }
 
 .form-input, .form-select, .form-textarea {
-  background: var(--input-bg, rgba(255, 255, 255, 0.04));
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--input-bg);
+  border: 1px solid var(--surface-border);
   border-radius: 8px;
   padding: 9px 12px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   font-size: 13.5px;
   outline: none;
   transition: all 0.15s;
 }
 
 .form-input:focus, .form-select:focus, .form-textarea:focus {
-  border-color: var(--primary, #38bdf8);
-  background: var(--input-bg, rgba(255, 255, 255, 0.07));
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+  border-color: var(--primary);
+  background: var(--input-bg);
+  box-shadow: 0 0 0 2px var(--focus-ring);
 }
 
 .icon-input-wrap {
@@ -500,8 +534,8 @@ const handleImgErr = (e) => {
   width: 38px;
   height: 38px;
   border-radius: 8px;
-  border: 1px solid var(--surface-border, #334155);
-  background: #0f172a;
+  border: 1px solid var(--surface-border);
+  background: var(--surface-subtle);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -525,7 +559,7 @@ const handleImgErr = (e) => {
 .add-feature-btn {
   background: transparent;
   border: none;
-  color: #38bdf8;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -551,7 +585,7 @@ const handleImgErr = (e) => {
 .feat-num {
   font-size: 12px;
   font-weight: 700;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
   width: 20px;
   text-align: center;
 }
@@ -559,7 +593,7 @@ const handleImgErr = (e) => {
 .del-feat-btn {
   background: transparent;
   border: none;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   cursor: pointer;
   padding: 4px 8px;
   border-radius: 4px;
@@ -568,16 +602,16 @@ const handleImgErr = (e) => {
 }
 
 .del-feat-btn:hover {
-  background: rgba(239, 68, 68, 0.15);
-  color: #ef4444;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
 }
 
 .no-features-tip {
   font-size: 12px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
   padding: 10px 0;
   text-align: center;
-  border: 1px dashed var(--surface-border, #334155);
+  border: 1px dashed var(--surface-border);
   border-radius: 8px;
 }
 
@@ -585,16 +619,16 @@ const handleImgErr = (e) => {
 .sheet-footer {
   margin-top: 12px;
   padding-top: 16px;
-  border-top: 1px solid var(--surface-border, #1e293b);
+  border-top: 1px solid var(--surface-border);
   display: flex;
   justify-content: flex-end;
   gap: 12px;
 }
 
 .btn-cancel {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--surface-border, #334155);
-  color: var(--text-main, #f8fafc);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
+  color: var(--text-main);
   padding: 8px 18px;
   border-radius: 7px;
   font-size: 13px;
@@ -603,12 +637,12 @@ const handleImgErr = (e) => {
 }
 
 .btn-cancel:hover {
-  background: rgba(255, 255, 255, 0.08);
+  background: var(--surface-hover);
 }
 
 .btn-submit {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
   border: none;
   padding: 8px 22px;
   border-radius: 7px;
@@ -619,15 +653,15 @@ const handleImgErr = (e) => {
 }
 
 .btn-submit:hover {
-  background: #1d4ed8;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+  background: var(--primary-fill-hover);
+  box-shadow: var(--glow-primary);
 }
 
 .spin-icon {
   width: 12px;
   height: 12px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border: 2px solid var(--border-subtle);
+  border-top-color: var(--color-on-primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   display: inline-block;

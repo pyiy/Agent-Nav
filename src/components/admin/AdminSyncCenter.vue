@@ -4,7 +4,7 @@
     <div class="sync-header-banner">
       <div class="banner-info">
         <h3>🔄 GitHub 自动化与数据流水线中心</h3>
-        <p>由 GitHub Actions、多路并发爬虫与中文规则引擎驱动，保证全站 189 款开源 Agent 元数据、Star 与发布状态每日自动同步。</p>
+        <p>由 GitHub Actions、多路并发爬虫与中文规则引擎驱动，保证全站 {{ totalCatalogLabel }} 开源 Agent 元数据、Star 与发布状态每日自动同步。</p>
       </div>
       <div class="banner-action">
         <button
@@ -20,7 +20,7 @@
     </div>
 
     <!-- Alert / Message -->
-    <div v-if="actionNotice" class="action-alert" :class="actionNotice.type">
+    <div v-if="actionNotice" class="action-alert" :class="actionNotice.type" role="status">
       {{ actionNotice.message }}
     </div>
 
@@ -39,7 +39,7 @@
         <div class="card-icon-box green">🌐</div>
         <div class="card-meta">
           <span class="card-label">GitHub 目标基准</span>
-          <span class="card-val font-mono">pyiy / Agent-Nav : master</span>
+          <span class="card-val font-mono">{{ targetRepoLabel }}</span>
           <span class="card-desc">提交至 public/data/repository-catalog.json</span>
         </div>
       </div>
@@ -108,19 +108,40 @@
 </template>
 
 <script setup>
-import { ref, onMounted } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { useGitHubAPI } from '@/apis/useGitHubAPI.js'
 
 const isTriggering = ref(false)
 const actionNotice = ref(null)
 const historyList = ref([])
+const catalogCount = ref(0)
 const { triggerWorkflowDispatch } = useGitHubAPI()
+
+const targetRepoLabel = computed(() => {
+  const owner = import.meta.env.VITE_GITHUB_OWNER || 'pyiy'
+  const repo = import.meta.env.VITE_GITHUB_REPO || 'Agent-Nav'
+  const branch = import.meta.env.VITE_GITHUB_BRANCH || 'master'
+  return `${owner} / ${repo} : ${branch}`
+})
+
+const totalCatalogLabel = computed(() => {
+  const latestHistoryCount = historyList.value[0]?.stats?.totalProjects || 0
+  const count = catalogCount.value || latestHistoryCount
+  return count ? `${count} 款` : '收录的'
+})
 
 const loadHistory = async () => {
   try {
-    const res = await fetch('/data/update-history.json')
-    if (res.ok) {
-      historyList.value = await res.json()
+    const [historyRes, catalogRes] = await Promise.all([
+      fetch('/data/update-history.json'),
+      fetch('/data/repository-catalog.json'),
+    ])
+    if (historyRes.ok) {
+      historyList.value = await historyRes.json()
+    }
+    if (catalogRes.ok) {
+      const catalog = await catalogRes.json()
+      catalogCount.value = Object.keys(catalog?.repositories || {}).length
     }
   } catch (err) {
     console.error('加载历史记录失败:', err)
@@ -135,7 +156,7 @@ const triggerSync = async () => {
   }
 
   try {
-    await triggerWorkflowDispatch('sync-repository-catalog.yml', 'master')
+    await triggerWorkflowDispatch('sync-repository-catalog.yml')
     actionNotice.value = {
       type: 'success',
       message: '✓ 同步工作流已成功触发！GitHub Actions 正在运行全量仓库数据同步与 Star 重排。'
@@ -163,8 +184,8 @@ onMounted(() => {
 }
 
 .sync-header-banner {
-  background: linear-gradient(135deg, rgba(99, 102, 241, 0.12) 0%, rgba(59, 130, 246, 0.08) 100%);
-  border: 1px solid rgba(99, 102, 241, 0.3);
+  background: var(--banner-bg);
+  border: 1px solid var(--color-purple-border);
   border-radius: 14px;
   padding: 24px 28px;
   display: flex;
@@ -183,20 +204,20 @@ onMounted(() => {
 .banner-info h3 {
   font-size: 19px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   margin-bottom: 6px;
 }
 
 .banner-info p {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   line-height: 1.5;
   max-width: 780px;
 }
 
 .btn-trigger {
-  background: linear-gradient(135deg, #4f46e5, #3b82f6);
-  color: #fff;
+  background: var(--trigger-gradient);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
   padding: 10px 20px;
@@ -206,14 +227,14 @@ onMounted(() => {
   display: flex;
   align-items: center;
   gap: 8px;
-  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35);
+  box-shadow: var(--glow-primary);
   transition: all 0.15s;
   white-space: nowrap;
 }
 
 .btn-trigger:hover:not(:disabled) {
   transform: translateY(-1px);
-  box-shadow: 0 6px 18px rgba(79, 70, 229, 0.5);
+  box-shadow: var(--shadow-elevated);
 }
 
 .btn-trigger:disabled {
@@ -229,21 +250,21 @@ onMounted(() => {
 }
 
 .action-alert.info {
-  background: rgba(59, 130, 246, 0.15);
-  color: #60a5fa;
-  border: 1px solid rgba(59, 130, 246, 0.3);
+  background: var(--color-info-bg);
+  color: var(--color-info);
+  border: 1px solid var(--color-info-border);
 }
 
 .action-alert.success {
-  background: rgba(16, 185, 129, 0.15);
-  color: #34d399;
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  border: 1px solid var(--color-success-border);
 }
 
 .action-alert.error {
-  background: rgba(239, 68, 68, 0.15);
-  color: #f87171;
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid var(--color-danger-border);
 }
 
 /* 3 Cards */
@@ -260,8 +281,8 @@ onMounted(() => {
 }
 
 .pipeline-card {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 12px;
   padding: 18px 20px;
   display: flex;
@@ -280,9 +301,9 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.card-icon-box.blue { background: rgba(59, 130, 246, 0.15); border: 1px solid rgba(59, 130, 246, 0.3); }
-.card-icon-box.green { background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3); }
-.card-icon-box.purple { background: rgba(139, 92, 246, 0.15); border: 1px solid rgba(139, 92, 246, 0.3); }
+.card-icon-box.blue { background: var(--color-info-bg); border: 1px solid var(--color-info-border); }
+.card-icon-box.green { background: var(--color-success-bg); border: 1px solid var(--color-success-border); }
+.card-icon-box.purple { background: var(--color-purple-bg); border: 1px solid var(--color-purple-border); }
 
 .card-meta {
   display: flex;
@@ -293,14 +314,14 @@ onMounted(() => {
 
 .card-label {
   font-size: 11.5px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   font-weight: 500;
 }
 
 .card-val {
   font-size: 14px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .font-mono {
@@ -309,14 +330,14 @@ onMounted(() => {
 
 .card-desc {
   font-size: 11.5px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
   margin-top: 2px;
 }
 
 /* History Section */
 .history-section {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 14px;
   padding: 24px;
   display: flex;
@@ -329,18 +350,18 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding-bottom: 12px;
-  border-bottom: 1px solid var(--surface-border, #334155);
+  border-bottom: 1px solid var(--surface-border);
 }
 
 .section-top h4 {
   font-size: 16px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .history-count {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 .timeline-container {
@@ -370,20 +391,20 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.dot-major { background: #ec4899; box-shadow: 0 0 8px rgba(236, 72, 153, 0.6); }
-.dot-sync { background: #3b82f6; box-shadow: 0 0 8px rgba(59, 130, 246, 0.5); }
+.dot-major { background: var(--color-pink); }
+.dot-sync { background: var(--primary); }
 
 .time-line {
   flex: 1;
   width: 2px;
-  background: var(--surface-border, #334155);
+  background: var(--surface-border);
   margin-top: 6px;
 }
 
 .timeline-content {
   flex: 1;
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   border-radius: 10px;
   padding: 16px 18px;
   display: flex;
@@ -401,7 +422,8 @@ onMounted(() => {
 .entry-date {
   font-size: 12px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
+  font-variant-numeric: tabular-nums;
 }
 
 .entry-badge {
@@ -411,25 +433,26 @@ onMounted(() => {
   border-radius: 999px;
 }
 
-.type-major { background: rgba(236, 72, 153, 0.15); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.3); }
-.type-feature { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
-.type-sync { background: rgba(148, 163, 184, 0.15); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.25); }
+.type-major { background: var(--color-pink-bg); color: var(--color-pink); border: 1px solid var(--color-pink-border); }
+.type-feature { background: var(--color-info-bg); color: var(--color-info); border: 1px solid var(--color-info-border); }
+.type-sync { background: var(--surface-subtle); color: var(--text-muted); border: 1px solid var(--surface-border); }
 
 .entry-stat-pill {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
   margin-left: auto;
+  font-variant-numeric: tabular-nums;
 }
 
 .entry-title {
   font-size: 14px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .entry-summary {
   font-size: 12.5px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   line-height: 1.5;
 }
 
@@ -444,8 +467,8 @@ onMounted(() => {
   display: flex;
   align-items: center;
   gap: 6px;
-  background: var(--chip-bg, rgba(255, 255, 255, 0.05));
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--chip-bg);
+  border: 1px solid var(--surface-border);
   padding: 3px 8px;
   border-radius: 6px;
   font-size: 11px;
@@ -453,24 +476,24 @@ onMounted(() => {
 
 .chip-name {
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .chip-action {
-  color: #38bdf8;
+  color: var(--primary);
 }
 
 .chip-more {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
   align-self: center;
 }
 
 .spin-circle {
   width: 14px;
   height: 14px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border: 2px solid var(--border-subtle);
+  border-top-color: var(--color-on-primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   display: inline-block;

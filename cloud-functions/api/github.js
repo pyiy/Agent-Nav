@@ -1,27 +1,125 @@
+import {
+  buildSecurityHeaders,
+  validateSameOrigin,
+  verifySessionRequest,
+} from './verify.js'
+
 const GITHUB_API_BASE = 'https://api.github.com'
+const CANONICAL_DATA_PATH = 'src/mock/user_data/pyiy_agent_nav.js'
+const CANONICAL_LOGO_PATH = 'public/logo.png'
+const SITELOGO_PATH_PATTERN = /^public\/sitelogo\/[A-Za-z0-9][A-Za-z0-9._-]{0,127}\.ico$/
+const ALLOWED_WORKFLOW_ID = 'sync-repository-catalog.yml'
+const MAX_TEXT_FILE_BYTES = 5 * 1024 * 1024
+const MAX_BINARY_BYTES = 2 * 1024 * 1024
 
-const corsHeaders = {
-  'Access-Control-Allow-Origin': '*',
-  'Access-Control-Allow-Methods': 'POST, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Authorization',
-  'Content-Type': 'application/json',
+class HttpError extends Error {
+  constructor(status, message) {
+    super(message)
+    this.status = status
+  }
 }
 
-export async function onRequestOptions() {
-  return new Response(null, { headers: corsHeaders })
+export function normalizeAndValidatePath(rawPath, action) {
+  if (typeof rawPath !== 'string' || !rawPath || rawPath.length > 256) {
+    throw new HttpError(403, '文件路径无效或超出长度限制')
+  }
+  if (
+    rawPath.includes('\0') ||
+    rawPath.includes('\\') ||
+    rawPath.includes('?') ||
+    rawPath.includes('#') ||
+    rawPath.includes('%') ||
+    rawPath.startsWith('/') ||
+    rawPath.endsWith('/')
+  ) {
+    throw new HttpError(403, '禁止使用非法路径字符或绝对路径')
+  }
+
+  const segments = rawPath.split('/')
+  if (segments.some((seg) => !seg || seg === '.' || seg === '..' || seg.includes(':'))) {
+    throw new HttpError(403, '禁止使用路径穿越片段')
+  }
+
+  const normalized = segments.join('/')
+  if (action === 'updateFile') {
+    if (normalized !== CANONICAL_DATA_PATH) {
+      throw new HttpError(403, '仅允许修改规范导航数据文件')
+    }
+    return normalized
+  }
+
+  if (action === 'uploadBinary') {
+    if (normalized !== CANONICAL_LOGO_PATH && !SITELOGO_PATH_PATTERN.test(normalized)) {
+      throw new HttpError(403, '仅允许上传网站 Logo 或站点图标文件')
+    }
+    return normalized
+  }
+
+  if (action === 'getFile') {
+    if (
+      normalized !== CANONICAL_DATA_PATH &&
+      normalized !== CANONICAL_LOGO_PATH &&
+      !SITELOGO_PATH_PATTERN.test(normalized)
+    ) {
+      throw new HttpError(403, '禁止读取非白名单路径文件')
+    }
+    return normalized
+  }
+
+  throw new HttpError(403, '禁止访问目标路径')
 }
 
-async function verifyToken(token, adminPassword) {
-  const encoder = new TextEncoder()
-  const data = encoder.encode(adminPassword + ':agent-nav-auth')
-  const hashBuffer = await crypto.subtle.digest('SHA-256', data)
-  const expected = Array.from(new Uint8Array(hashBuffer)).map((b) => b.toString(16).padStart(2, '0')).join('')
+function decodeAndValidateBinary(normalizedPath, base64Content) {
+  if (typeof base64Content !== 'string' || !base64Content.trim()) {
+    throw new HttpError(400, '二进制文件内容不能为空')
+  }
+  const cleaned = base64Content.replace(/\s+/g, '')
+  if (!/^[A-Za-z0-9+/]+={0,2}$/.test(cleaned) || cleaned.length % 4 !== 0) {
+    throw new HttpError(400, '二进制内容不是有效的 Base64 编码')
+  }
 
-  const legacyData = encoder.encode(adminPassword + ':mao-nav-auth')
-  const legacyHashBuffer = await crypto.subtle.digest('SHA-256', legacyData)
-  const legacyExpected = Array.from(new Uint8Array(legacyHashBuffer)).map((b) => b.toString(16).padStart(2, '0')).join('')
+  let binary
+  try {
+    binary = atob(cleaned)
+  } catch {
+    throw new HttpError(400, '无法解码 Base64 二进制内容')
+  }
 
-  return token === expected || token === legacyExpected
+  if (binary.length === 0 || binary.length > MAX_BINARY_BYTES) {
+    throw new HttpError(400, '图标文件大小必须在 1B 到 2MB 之间')
+  }
+
+  const bytes = new Uint8Array(binary.length)
+  for (let i = 0; i < binary.length; i += 1) {
+    bytes[i] = binary.charCodeAt(i)
+  }
+
+  const isPng =
+    bytes.length >= 8 &&
+    bytes[0] === 0x89 &&
+    bytes[1] === 0x50 &&
+    bytes[2] === 0x4e &&
+    bytes[3] === 0x47 &&
+    bytes[4] === 0x0d &&
+    bytes[5] === 0x0a &&
+    bytes[6] === 0x1a &&
+    bytes[7] === 0x0a
+
+  const isIco =
+    bytes.length >= 4 &&
+    bytes[0] === 0x00 &&
+    bytes[1] === 0x00 &&
+    bytes[2] === 0x01 &&
+    bytes[3] === 0x00
+
+  if (normalizedPath === CANONICAL_LOGO_PATH && !isPng) {
+    throw new HttpError(400, 'Logo 文件必须为有效的 PNG 格式')
+  }
+  if (normalizedPath.startsWith('public/sitelogo/') && !isPng && !isIco) {
+    throw new HttpError(400, '站点图标必须为有效的 PNG 或 ICO 格式')
+  }
+
+  return cleaned
 }
 
 function encodePath(path) {
@@ -34,30 +132,38 @@ function encodePath(path) {
 async function githubFetch(url, options, timeoutMs = 15000) {
   const controller = new AbortController()
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs)
-  options.headers = { 'User-Agent': 'agent-nav-server', ...options.headers }
+  const headers = { 'User-Agent': 'agent-nav-server', ...options.headers }
 
   try {
-    const response = await fetch(url, { ...options, signal: controller.signal })
-    clearTimeout(timeoutId)
+    const response = await fetch(url, { ...options, headers, signal: controller.signal })
     return response
   } catch (error) {
-    clearTimeout(timeoutId)
-    if (error.name === 'AbortError') throw new Error('GitHub API 请求超时')
+    if (error.name === 'AbortError') throw new HttpError(504, 'GitHub API 请求超时')
     throw error
+  } finally {
+    clearTimeout(timeoutId)
   }
 }
 
-function getRepoConfig(body, env) {
-  return {
-    owner: body.owner || env.GITHUB_OWNER || '',
-    repo: body.repo || env.GITHUB_REPO || '',
-    branch: body.branch || env.GITHUB_BRANCH || 'master',
+function getStrictRepoConfig(body, env) {
+  if (body.owner !== undefined || body.repo !== undefined || body.branch !== undefined) {
+    throw new HttpError(403, '禁止在请求中覆盖服务端仓库或分支配置')
   }
+  const owner = (env.GITHUB_OWNER || '').trim()
+  const repo = (env.GITHUB_REPO || '').trim()
+  const branch = (env.GITHUB_BRANCH || 'master').trim() || 'master'
+
+  if (!owner || !repo) {
+    throw new HttpError(500, '服务端未配置 GITHUB_OWNER 或 GITHUB_REPO')
+  }
+
+  return { owner, repo, branch }
 }
 
 const actions = {
   async getFile({ path, isBinary, allowMissing }, token, { owner, repo, branch }) {
-    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/contents/${encodePath(path)}?ref=${encodeURIComponent(branch)}`
+    const safePath = normalizeAndValidatePath(path, 'getFile')
+    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/contents/${encodePath(safePath)}?ref=${encodeURIComponent(branch)}`
     const response = await githubFetch(url, {
       method: 'GET',
       headers: {
@@ -68,34 +174,42 @@ const actions = {
     })
 
     if (response.status === 404 && allowMissing) {
-      return { exists: false, path }
+      return { exists: false, path: safePath }
     }
     if (!response.ok) {
       const error = await response.json().catch(() => ({}))
-      throw new Error(error.message || `HTTP ${response.status}: ${response.statusText}`)
+      throw new HttpError(response.status, error.message || `HTTP ${response.status}: ${response.statusText}`)
     }
 
     const data = await response.json()
-    if (!data.content) throw new Error('GitHub API 返回的数据中没有 content 字段')
+    if (!data.content) throw new HttpError(502, 'GitHub API 返回的数据中没有 content 字段')
 
     let content = data.content
     if (!isBinary) {
-      const raw = atob(data.content)
+      const raw = atob(data.content.replace(/\s+/g, ''))
       content = decodeURIComponent(
         raw.split('').map((char) => `%${char.charCodeAt(0).toString(16).padStart(2, '0')}`).join(''),
       )
     }
 
-    return { exists: true, content, sha: data.sha, path: data.path }
+    return { exists: true, content, sha: data.sha, path: data.path || safePath }
   },
 
   async updateFile({ path, content, message, sha }, token, { owner, repo, branch }) {
-    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/contents/${encodePath(path)}`
+    const safePath = normalizeAndValidatePath(path, 'updateFile')
+    if (typeof content !== 'string' || !content || content.length > MAX_TEXT_FILE_BYTES) {
+      throw new HttpError(400, '提交文件内容无效或超过大小限制')
+    }
+    if (typeof message !== 'string' || !message.trim()) {
+      throw new HttpError(400, '提交说明不能为空')
+    }
+
+    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/contents/${encodePath(safePath)}`
     const base64Content = btoa(
       encodeURIComponent(content).replace(/%([0-9A-F]{2})/g, (_, hex) => String.fromCharCode(`0x${hex}`)),
     )
-    const requestBody = { message, content: base64Content, branch }
-    if (sha) requestBody.sha = sha
+    const requestBody = { message: message.trim().slice(0, 200), content: base64Content, branch }
+    if (sha) requestBody.sha = String(sha)
 
     const response = await githubFetch(url, {
       method: 'PUT',
@@ -110,14 +224,20 @@ const actions = {
 
     if (!response.ok) {
       const error = await response.json().catch(() => ({}))
-      throw new Error(error.message || `HTTP ${response.status}`)
+      throw new HttpError(response.status, error.message || `HTTP ${response.status}`)
     }
 
     return await response.json()
   },
 
   async uploadBinary({ path, content, message }, token, { owner, repo, branch }) {
-    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/contents/${encodePath(path)}`
+    const safePath = normalizeAndValidatePath(path, 'uploadBinary')
+    const validatedBase64 = decodeAndValidateBinary(safePath, content)
+    const commitMessage = typeof message === 'string' && message.trim()
+      ? message.trim().slice(0, 200)
+      : `chore: 更新资源 ${safePath}`
+
+    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/contents/${encodePath(safePath)}`
     let sha = null
 
     try {
@@ -137,7 +257,7 @@ const actions = {
       // 文件不存在时直接创建
     }
 
-    const requestBody = { message, content, branch }
+    const requestBody = { message: commitMessage, content: validatedBase64, branch }
     if (sha) requestBody.sha = sha
 
     const response = await githubFetch(url, {
@@ -153,7 +273,7 @@ const actions = {
 
     if (!response.ok) {
       const error = await response.json().catch(() => ({}))
-      throw new Error(error.message || `HTTP ${response.status}`)
+      throw new HttpError(response.status, error.message || `HTTP ${response.status}`)
     }
 
     return await response.json()
@@ -171,56 +291,117 @@ const actions = {
 
     if (!response.ok) {
       const error = await response.json().catch(() => ({}))
-      throw new Error(`GitHub 连接失败 (${response.status}): ${error.message || response.statusText}`)
+      throw new HttpError(response.status, `GitHub 连接失败 (${response.status}): ${error.message || response.statusText}`)
     }
 
     const repoInfo = await response.json()
     return { connected: true, repo: repoInfo.full_name, permissions: repoInfo.permissions }
   },
+
+  async dispatchWorkflow({ workflow_id = ALLOWED_WORKFLOW_ID, ref } = {}, token, { owner, repo, branch }) {
+    if (workflow_id !== ALLOWED_WORKFLOW_ID) {
+      throw new HttpError(403, `禁止触发非白名单工作流: ${workflow_id}`)
+    }
+    if (ref !== undefined && ref !== branch) {
+      throw new HttpError(403, '禁止指定非服务端配置分支')
+    }
+    const url = `${GITHUB_API_BASE}/repos/${owner}/${repo}/actions/workflows/${encodeURIComponent(workflow_id)}/dispatches`
+    const response = await githubFetch(url, {
+      method: 'POST',
+      headers: {
+        Authorization: `Bearer ${token}`,
+        Accept: 'application/vnd.github.v3+json',
+        'X-GitHub-Api-Version': '2022-11-28',
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ ref: branch }),
+    })
+
+    if (!response.ok) {
+      const error = await response.json().catch(() => ({}))
+      throw new HttpError(response.status, error.message || `HTTP ${response.status}: 触发工作流失败`)
+    }
+    return { success: true }
+  },
+}
+
+export async function onRequestOptions(context) {
+  const { request, env = {} } = context
+  const originCheck = validateSameOrigin(request, env)
+  const headers = buildSecurityHeaders(originCheck.corsOrigin, 'POST, OPTIONS')
+  if (!originCheck.allowed) {
+    return new Response(JSON.stringify({ success: false, error: '非法请求来源' }), { status: 403, headers })
+  }
+  return new Response(null, { status: 204, headers })
 }
 
 export async function onRequestPost(context) {
-  const { request, env } = context
+  const { request, env = {} } = context
+  const originCheck = validateSameOrigin(request, env)
+  const headers = buildSecurityHeaders(originCheck.corsOrigin, 'POST, OPTIONS')
+
+  if (!originCheck.allowed) {
+    return new Response(JSON.stringify({ success: false, error: '非法请求来源' }), {
+      status: 403,
+      headers,
+    })
+  }
 
   try {
+    const adminPassword = typeof env.ADMIN_PASSWORD === 'string' ? env.ADMIN_PASSWORD : ''
+    if (!adminPassword) {
+      return new Response(
+        JSON.stringify({ success: false, error: '服务端 ADMIN_PASSWORD 未配置' }),
+        { status: 500, headers },
+      )
+    }
+
     const githubToken = (env.GITHUB_TOKEN || '').trim()
     if (!githubToken) {
       return new Response(
         JSON.stringify({ success: false, error: '服务端 GITHUB_TOKEN 未配置' }),
-        { status: 500, headers: corsHeaders },
+        { status: 500, headers },
       )
     }
 
-    const authHeader = request.headers.get('Authorization')
-    const token = authHeader?.replace('Bearer ', '')
-    if (!token || !(await verifyToken(token, env.ADMIN_PASSWORD))) {
+    const session = await verifySessionRequest(request, env)
+    if (!session.valid) {
       return new Response(
-        JSON.stringify({ success: false, error: '认证失败，请重新登录' }),
-        { status: 401, headers: corsHeaders },
+        JSON.stringify({ success: false, error: session.error || '认证失败，请重新登录' }),
+        { status: session.status || 401, headers },
       )
     }
 
-    const body = await request.json()
-    const { action, ...params } = body
+    let body
+    try {
+      body = await request.json()
+    } catch {
+      return new Response(
+        JSON.stringify({ success: false, error: '请求体 JSON 格式无效' }),
+        { status: 400, headers },
+      )
+    }
 
-    if (!action || !actions[action]) {
+    const { action, ...params } = body || {}
+    if (!action || !Object.prototype.hasOwnProperty.call(actions, action)) {
       return new Response(
         JSON.stringify({ success: false, error: `未知操作: ${action}` }),
-        { status: 400, headers: corsHeaders },
+        { status: 400, headers },
       )
     }
 
-    const repoConfig = getRepoConfig(body, env)
+    const repoConfig = getStrictRepoConfig(body || {}, env)
     const result = await actions[action](params, githubToken, repoConfig)
 
     return new Response(JSON.stringify({ success: true, data: result }), {
       status: 200,
-      headers: corsHeaders,
+      headers,
     })
   } catch (error) {
+    const status = error instanceof HttpError ? error.status : 500
     return new Response(JSON.stringify({ success: false, error: error.message }), {
-      status: 500,
-      headers: corsHeaders,
+      status,
+      headers,
     })
   }
 }

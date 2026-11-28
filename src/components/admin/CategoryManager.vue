@@ -3,10 +3,10 @@
     <div class="manager-header">
       <h2>📁 分类管理</h2>
       <div class="header-actions">
-        <button @click="showAddModal = true" class="add-btn">
+        <button type="button" @click="showAddModal = true" class="add-btn">
           ➕ 添加分类
         </button>
-        <button @click="$emit('save')" :disabled="loading" class="save-btn">
+        <button type="button" @click="$emit('save')" :disabled="loading" class="save-btn">
           {{ loading ? '保存中...' : '💾 保存到GitHub' }}
         </button>
       </div>
@@ -29,8 +29,12 @@
       >
         <template #item="{ element: category }">
           <div
+            role="button"
+            tabindex="0"
             class="category-item clickable draggable-item"
             @click="$emit('viewSites', category.id)"
+            @keydown.enter.self.prevent="$emit('viewSites', category.id)"
+            @keydown.space.self.prevent="$emit('viewSites', category.id)"
           >
             <div class="category-header">
               <div class="category-info">
@@ -47,10 +51,10 @@
               </div>
               <div class="category-actions">
                 <span class="order-badge">排序: {{ category.order }}</span>
-                <button @click.stop="editCategory(category)" class="edit-btn">
+                <button type="button" @click.stop="editCategory(category)" class="edit-btn">
                   ✏️ 编辑
                 </button>
-                <button @click.stop="deleteCategory(category.id)" class="delete-btn">
+                <button type="button" @click.stop="deleteCategory(category.id)" class="delete-btn">
                   🗑️ 删除
                 </button>
               </div>
@@ -78,38 +82,56 @@
     </div>
 
     <!-- 添加/编辑分类弹窗 -->
-    <div v-if="showAddModal || editingCategory" class="modal-overlay">
-      <div class="modal-content">
+    <div v-if="showAddModal || editingCategory" class="modal-overlay" @click="closeModal">
+      <div
+        class="modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="category-modal-title"
+        @click.stop
+      >
         <div class="modal-header">
-          <h3>{{ editingCategory ? '编辑分类' : '添加分类' }}</h3>
-          <button @click="closeModal" class="close-btn">✕</button>
+          <h3 id="category-modal-title">{{ editingCategory ? '编辑分类' : '添加分类' }}</h3>
+          <button
+            type="button"
+            @click="closeModal"
+            class="close-btn"
+            aria-label="关闭分类弹窗"
+            title="关闭"
+          >
+            ✕
+          </button>
         </div>
 
         <form @submit.prevent="saveCategory" class="category-form">
           <div class="form-group">
-            <label>分类图标:</label>
+            <label for="cat-icon-input">分类图标:</label>
             <div class="icon-input">
               <input
+                id="cat-icon-input"
                 v-model="formData.icon"
                 placeholder="输入emoji图标"
                 class="form-input icon-preview"
               >
               <div class="emoji-suggestions">
-                <span
+                <button
                   v-for="emoji in emojiSuggestions"
                   :key="emoji"
+                  type="button"
+                  :aria-label="'选择图标 ' + emoji"
                   @click="formData.icon = emoji"
                   class="emoji-item"
                 >
                   {{ emoji }}
-                </span>
+                </button>
               </div>
             </div>
           </div>
 
           <div class="form-group">
-            <label>分类名称:</label>
+            <label for="cat-name-input">分类名称:</label>
             <input
+              id="cat-name-input"
               v-model="formData.name"
               required
               placeholder="请输入分类名称"
@@ -118,8 +140,8 @@
           </div>
 
           <div class="form-group">
-            <label>所属板块:</label>
-            <select v-model="formData.section" class="form-input">
+            <label for="cat-section-select">所属板块:</label>
+            <select id="cat-section-select" v-model="formData.section" class="form-input">
               <option value="agent">🤖 AI Agents 矩阵</option>
               <option value="skill">⚡ Agent Skills 技能库</option>
               <option value="mcp">🔌 MCP Servers 扩展</option>
@@ -127,8 +149,9 @@
           </div>
 
           <div class="form-group">
-            <label>排序顺序:</label>
+            <label for="cat-order-input">排序顺序:</label>
             <input
+              id="cat-order-input"
               v-model.number="formData.order"
               type="number"
               required
@@ -150,7 +173,7 @@
 </template>
 
 <script setup>
-import { ref, watch } from 'vue'
+import { ref, watch, onMounted, onBeforeUnmount } from 'vue'
 import draggable from 'vuedraggable'
 
 const props = defineProps({
@@ -166,14 +189,10 @@ const props = defineProps({
 
 const emit = defineEmits(['update', 'save', 'viewSites'])
 
-// 本地分类数据
 const localCategories = ref([])
-
-// 弹窗状态
 const showAddModal = ref(false)
 const editingCategory = ref(null)
 
-// 表单数据
 const formData = ref({
   icon: '📁',
   name: '',
@@ -181,23 +200,19 @@ const formData = ref({
   order: 0
 })
 
-// Emoji建议
 const emojiSuggestions = [
   '📁', '🛠️', '🎨', '📚', '👥', '⚙️', '🎮', '💼',
   '☁️', '🔧', '📊', '🎵', '📱', '💻', '🌐', '🔍'
 ]
 
-// 监听props变化
 watch(() => props.categories, (newCategories) => {
   localCategories.value = JSON.parse(JSON.stringify(newCategories))
 }, { immediate: true, deep: true })
 
-// 手动同步到父组件的函数，避免无限循环
 const syncToParent = () => {
   emit('update', localCategories.value)
 }
 
-// 拖拽排序配置
 const dragOptions = {
   animation: 200,
   handle: '.drag-handle',
@@ -209,16 +224,13 @@ const dragOptions = {
   scrollSpeed: 15
 }
 
-// 拖拽结束
 const onDragEnd = () => {
-  // 重新排序
   localCategories.value.forEach((category, idx) => {
     category.order = idx
   })
   syncToParent()
 }
 
-// 编辑分类
 const editCategory = (category) => {
   editingCategory.value = category
   formData.value = {
@@ -229,7 +241,6 @@ const editCategory = (category) => {
   }
 }
 
-// 删除分类
 const deleteCategory = (categoryId) => {
   if (confirm('确定要删除这个分类吗？这将同时删除分类下的所有站点。')) {
     localCategories.value = localCategories.value.filter(cat => cat.id !== categoryId)
@@ -237,10 +248,8 @@ const deleteCategory = (categoryId) => {
   }
 }
 
-// 保存分类
 const saveCategory = () => {
   if (editingCategory.value) {
-    // 更新现有分类
     const index = localCategories.value.findIndex(cat => cat.id === editingCategory.value.id)
     if (index !== -1) {
       localCategories.value[index] = {
@@ -249,7 +258,6 @@ const saveCategory = () => {
       }
     }
   } else {
-    // 添加新分类
     const newCategory = {
       id: `category-${Date.now()}`,
       ...formData.value,
@@ -262,22 +270,34 @@ const saveCategory = () => {
   closeModal()
 }
 
-// 关闭弹窗
 const closeModal = () => {
   showAddModal.value = false
   editingCategory.value = null
   formData.value = {
     icon: '📁',
     name: '',
+    section: 'agent',
     order: localCategories.value.length
   }
 }
 
-// 处理图片错误
+const handleKeydown = (event) => {
+  if ((showAddModal.value || editingCategory.value) && event.key === 'Escape') {
+    closeModal()
+  }
+}
+
+onMounted(() => {
+  window.addEventListener('keydown', handleKeydown)
+})
+
+onBeforeUnmount(() => {
+  window.removeEventListener('keydown', handleKeydown)
+})
+
 const handleImageError = (event) => {
-  // 设置默认的 logo 作为 fallback 图片
   event.target.src = '/logo.png'
-  event.target.onerror = null // 防止无限循环
+  event.target.onerror = null
 }
 </script>
 
@@ -292,28 +312,28 @@ const handleImageError = (event) => {
   align-items: center;
   margin-bottom: 30px;
   padding-bottom: 20px;
-  border-bottom: 2px solid #e9ecef;
+  border-bottom: 2px solid var(--surface-border);
 }
 
 .manager-header h2 {
-  color: #2c3e50;
+  color: var(--text-main);
   margin: 0;
   font-size: 24px;
 }
 
 .drag-tip {
-  background: #ebf5fb;
-  border: 1px solid #aed6f1;
+  background: var(--tag-bg);
+  border: 1px solid var(--color-info-border);
   border-radius: 6px;
   padding: 10px 16px;
   margin-bottom: 20px;
-  color: #2980b9;
+  color: var(--primary);
   font-size: 14px;
 }
 
 .tip-handle {
   display: inline-block;
-  background: #d5e8f5;
+  background: var(--color-info-bg);
   padding: 1px 6px;
   border-radius: 3px;
   font-weight: bold;
@@ -335,25 +355,25 @@ const handleImageError = (event) => {
 }
 
 .add-btn {
-  background: #27ae60;
-  color: white;
+  background: var(--color-success);
+  color: var(--color-on-primary);
 }
 
 .add-btn:hover {
-  background: #219a52;
+  background: var(--color-success-hover);
 }
 
 .save-btn {
-  background: #3498db;
-  color: white;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
 }
 
 .save-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--primary-fill-hover);
 }
 
 .save-btn:disabled {
-  background: #bdc3c7;
+  background: var(--color-disabled-bg);
   cursor: not-allowed;
 }
 
@@ -370,10 +390,10 @@ const handleImageError = (event) => {
 }
 
 .category-item {
-  background: #f8f9fa;
+  background: var(--surface);
   border-radius: 8px;
   padding: 20px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-border);
   transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 
@@ -382,9 +402,9 @@ const handleImageError = (event) => {
 }
 
 .category-item.clickable:hover {
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  background: #f1f3f4;
-  border-color: #3498db;
+  box-shadow: var(--shadow-card);
+  background: var(--surface-hover);
+  border-color: var(--primary);
 }
 
 .category-header {
@@ -409,23 +429,23 @@ const handleImageError = (event) => {
 }
 
 .category-icon:hover {
-  background: rgba(52, 152, 219, 0.1);
+  background: var(--tag-bg);
 }
 
 .category-details h3 {
   margin: 0 0 5px 0;
-  color: #2c3e50;
+  color: var(--text-main);
   cursor: pointer;
   transition: color 0.3s ease;
 }
 
 .category-details h3:hover {
-  color: #3498db;
+  color: var(--primary);
 }
 
 .category-details p {
   margin: 0;
-  color: #7f8c8d;
+  color: var(--text-muted);
   font-size: 14px;
 }
 
@@ -436,12 +456,14 @@ const handleImageError = (event) => {
 }
 
 .order-badge {
-  background: #3498db;
-  color: white;
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border: 1px solid var(--color-info-border);
   padding: 4px 8px;
   border-radius: 12px;
   font-size: 12px;
   font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
 .edit-btn, .delete-btn {
@@ -456,7 +478,7 @@ const handleImageError = (event) => {
 .drag-handle {
   cursor: grab;
   font-size: 18px;
-  color: #95a5a6;
+  color: var(--text-muted);
   user-select: none;
   padding: 5px 8px;
   border-radius: 4px;
@@ -465,8 +487,8 @@ const handleImageError = (event) => {
 }
 
 .drag-handle:hover {
-  color: #3498db;
-  background: rgba(52, 152, 219, 0.1);
+  color: var(--primary);
+  background: var(--tag-bg);
 }
 
 .drag-handle:active {
@@ -475,31 +497,33 @@ const handleImageError = (event) => {
 
 .sortable-ghost {
   opacity: 0.4;
-  border: 2px dashed #3498db !important;
-  background: #ebf5fb !important;
+  border: 2px dashed var(--primary) !important;
+  background: var(--tag-bg) !important;
 }
 
 .sortable-chosen {
-  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  box-shadow: var(--shadow-elevated);
   transform: rotate(1deg);
 }
 
 .edit-btn {
-  background: #f39c12;
-  color: white;
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+  border: 1px solid var(--color-warning-border);
 }
 
 .edit-btn:hover {
-  background: #e67e22;
+  background: var(--color-warning-border);
 }
 
 .delete-btn {
-  background: #e74c3c;
-  color: white;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid var(--color-danger-border);
 }
 
 .delete-btn:hover {
-  background: #c0392b;
+  background: var(--color-danger-border);
 }
 
 .sites-preview {
@@ -517,9 +541,9 @@ const handleImageError = (event) => {
   flex-direction: column;
   align-items: center;
   padding: 10px;
-  background: white;
+  background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-border);
 }
 
 .site-preview img {
@@ -531,7 +555,7 @@ const handleImageError = (event) => {
 
 .site-preview span {
   font-size: 12px;
-  color: #7f8c8d;
+  color: var(--text-muted);
   text-align: center;
   line-height: 1.2;
 }
@@ -541,9 +565,9 @@ const handleImageError = (event) => {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  background: #ecf0f1;
+  background: var(--chip-bg);
   border-radius: 6px;
-  color: #7f8c8d;
+  color: var(--text-muted);
   font-size: 12px;
   font-weight: 500;
 }
@@ -555,7 +579,7 @@ const handleImageError = (event) => {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.5);
+  background: var(--overlay-backdrop);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -563,12 +587,14 @@ const handleImageError = (event) => {
 }
 
 .modal-content {
-  background: white;
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 8px;
   width: 90%;
   max-width: 500px;
   max-height: 90vh;
   overflow-y: auto;
+  box-shadow: var(--shadow-elevated);
 }
 
 .modal-header {
@@ -576,12 +602,12 @@ const handleImageError = (event) => {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  border-bottom: 1px solid #e9ecef;
+  border-bottom: 1px solid var(--surface-border);
 }
 
 .modal-header h3 {
   margin: 0;
-  color: #2c3e50;
+  color: var(--text-main);
 }
 
 .close-btn {
@@ -589,14 +615,15 @@ const handleImageError = (event) => {
   border: none;
   font-size: 20px;
   cursor: pointer;
-  color: #7f8c8d;
+  color: var(--text-muted);
   padding: 5px;
   border-radius: 4px;
   transition: background-color 0.3s ease;
 }
 
 .close-btn:hover {
-  background: #f8f9fa;
+  background: var(--surface-hover);
+  color: var(--text-main);
 }
 
 .category-form {
@@ -610,14 +637,16 @@ const handleImageError = (event) => {
 .form-group label {
   display: block;
   margin-bottom: 8px;
-  color: #555;
+  color: var(--text-main);
   font-weight: 500;
 }
 
 .form-input {
   width: 100%;
   padding: 10px;
-  border: 2px solid #e1e1e1;
+  border: 1px solid var(--surface-border);
+  background: var(--input-bg);
+  color: var(--text-main);
   border-radius: 4px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -625,7 +654,7 @@ const handleImageError = (event) => {
 
 .form-input:focus {
   outline: none;
-  border-color: #3498db;
+  border-color: var(--primary);
 }
 
 .icon-input {
@@ -643,7 +672,8 @@ const handleImageError = (event) => {
   gap: 5px;
   margin-top: 10px;
   padding: 10px;
-  background: #f8f9fa;
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   border-radius: 4px;
 }
 
@@ -654,12 +684,15 @@ const handleImageError = (event) => {
   width: 30px;
   height: 30px;
   cursor: pointer;
+  border: none;
+  background: transparent;
+  font-size: 16px;
   border-radius: 4px;
   transition: background-color 0.3s ease;
 }
 
 .emoji-item:hover {
-  background: #3498db;
+  background: var(--tag-bg);
 }
 
 .form-actions {
@@ -668,7 +701,7 @@ const handleImageError = (event) => {
   gap: 10px;
   margin-top: 30px;
   padding-top: 20px;
-  border-top: 1px solid #e9ecef;
+  border-top: 1px solid var(--surface-border);
 }
 
 .cancel-btn, .submit-btn {
@@ -681,24 +714,23 @@ const handleImageError = (event) => {
 }
 
 .cancel-btn {
-  background: #95a5a6;
-  color: white;
+  background: var(--color-neutral-btn);
+  color: var(--color-on-primary);
 }
 
 .cancel-btn:hover {
-  background: #7f8c8d;
+  background: var(--color-neutral-btn-hover);
 }
 
 .submit-btn {
-  background: #27ae60;
-  color: white;
+  background: var(--color-success);
+  color: var(--color-on-primary);
 }
 
 .submit-btn:hover {
-  background: #219a52;
+  background: var(--color-success-hover);
 }
 
-/* 响应式设计 */
 @media (max-width: 768px) {
   .category-header {
     flex-direction: column;
@@ -713,70 +745,5 @@ const handleImageError = (event) => {
   .sites-grid {
     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
   }
-}
-
-/* 暗色模式适配 */
-:global(.dark) .category-manager h2 {
-  color: var(--color-heading);
-}
-
-:global(.dark) .category-item {
-  background: var(--color-background-soft);
-  border-color: var(--color-border);
-}
-
-:global(.dark) .category-item.clickable:hover {
-  background: var(--color-background-mute);
-  border-color: var(--color-accent);
-}
-
-:global(.dark) .category-details h3 {
-  color: var(--color-heading);
-}
-
-:global(.dark) .category-details p {
-  color: var(--color-text-meta);
-}
-
-:global(.dark) .drag-tip {
-  background: rgba(30, 102, 209, 0.12);
-  border-color: var(--color-border);
-  color: var(--color-accent);
-}
-
-:global(.dark) .tip-handle {
-  background: rgba(30, 102, 209, 0.25);
-  color: var(--color-accent-strong);
-}
-
-:global(.dark) .site-preview {
-  background: var(--color-background);
-  border-color: var(--color-border);
-  color: var(--color-text);
-}
-
-:global(.dark) .modal-content {
-  background: var(--color-background);
-  border: 1px solid var(--color-border);
-  color: var(--color-text);
-}
-
-:global(.dark) .modal-header h3 {
-  color: var(--color-heading);
-}
-
-:global(.dark) .form-group label {
-  color: var(--color-heading);
-}
-
-:global(.dark) .form-input {
-  background: var(--color-background-soft);
-  border-color: var(--color-border);
-  color: var(--color-heading);
-}
-
-:global(.dark) .emoji-suggestions {
-  background: var(--color-background-soft);
-  border-color: var(--color-border);
 }
 </style>

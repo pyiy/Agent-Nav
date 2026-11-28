@@ -1,8 +1,14 @@
 <template>
   <div v-if="isOpen" class="cmd-palette-backdrop" @click="close">
-    <div class="cmd-palette-dialog" @click.stop>
+    <div
+      class="cmd-palette-dialog"
+      role="dialog"
+      aria-modal="true"
+      aria-label="管理命令面板"
+      @click.stop
+    >
       <div class="cmd-search-bar">
-        <svg class="cmd-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg class="cmd-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
@@ -10,13 +16,21 @@
           ref="inputRef"
           v-model="query"
           type="text"
+          aria-label="搜索 Agent 智能体、分类或系统指令"
           placeholder="搜索 Agent 智能体、分类或系统指令... (ESC 关闭)"
           @keydown.down.prevent="navigate(1)"
           @keydown.up.prevent="navigate(-1)"
           @keydown.enter.prevent="selectCurrent"
           @keydown.esc="close"
         />
-        <kbd class="cmd-esc-badge" @click="close">ESC</kbd>
+        <button
+          type="button"
+          class="cmd-esc-badge"
+          aria-label="关闭命令面板"
+          @click="close"
+        >
+          ESC
+        </button>
       </div>
 
       <div class="cmd-results">
@@ -26,10 +40,14 @@
           <div
             v-for="(action, index) in filteredActions"
             :key="action.id"
+            role="button"
+            tabindex="0"
             class="cmd-item"
             :class="{ active: selectedIndex === index }"
             @mouseenter="selectedIndex = index"
             @click="executeAction(action)"
+            @keydown.enter.prevent="executeAction(action)"
+            @keydown.space.prevent="executeAction(action)"
           >
             <span class="cmd-item-icon">{{ action.icon }}</span>
             <div class="cmd-item-info">
@@ -45,10 +63,14 @@
           <div
             v-for="(cat, index) in filteredCategories"
             :key="cat.id"
+            role="button"
+            tabindex="0"
             class="cmd-item"
             :class="{ active: selectedIndex === filteredActions.length + index }"
             @mouseenter="selectedIndex = filteredActions.length + index"
             @click="jumpCategory(cat)"
+            @keydown.enter.prevent="jumpCategory(cat)"
+            @keydown.space.prevent="jumpCategory(cat)"
           >
             <span class="cmd-item-icon">{{ cat.icon }}</span>
             <div class="cmd-item-info">
@@ -64,10 +86,14 @@
           <div
             v-for="(site, index) in filteredSites"
             :key="site.id"
+            role="button"
+            tabindex="0"
             class="cmd-item"
             :class="{ active: selectedIndex === filteredActions.length + filteredCategories.length + index }"
             @mouseenter="selectedIndex = filteredActions.length + filteredCategories.length + index"
             @click="selectSite(site)"
+            @keydown.enter.prevent="selectSite(site)"
+            @keydown.space.prevent="selectSite(site)"
           >
             <img :src="site.icon" :alt="site.name" class="cmd-site-img" @error="handleImgErr" />
             <div class="cmd-item-info">
@@ -104,7 +130,7 @@ const props = defineProps({
   categories: { type: Array, default: () => [] }
 })
 
-const emit = defineEmits(['close', 'navigate-tab', 'select-category', 'edit-site'])
+const emit = defineEmits(['close', 'open-palette', 'navigate-tab', 'select-category', 'edit-site'])
 
 const query = ref('')
 const selectedIndex = ref(0)
@@ -200,7 +226,8 @@ const selectSite = (site) => {
 }
 
 const handleImgErr = (e) => {
-  e.target.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="%2394a3b8"><circle cx="12" cy="12" r="10"/></svg>'
+  e.target.src = '/logo.png'
+  e.target.onerror = null
 }
 
 // Global ⌘K hotkey listener
@@ -212,6 +239,8 @@ const handleGlobalKeydown = (e) => {
     } else {
       emit('open-palette')
     }
+  } else if (props.isOpen && e.key === 'Escape') {
+    close()
   }
 }
 
@@ -228,7 +257,7 @@ onBeforeUnmount(() => {
 .cmd-palette-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.65);
+  background: var(--overlay-backdrop);
   backdrop-filter: blur(6px);
   z-index: 9999;
   display: flex;
@@ -244,12 +273,12 @@ onBeforeUnmount(() => {
 }
 
 .cmd-palette-dialog {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 14px;
   width: 100%;
   max-width: 640px;
-  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  box-shadow: var(--shadow-elevated);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -260,11 +289,11 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 12px;
   padding: 16px 20px;
-  border-bottom: 1px solid var(--surface-border, #334155);
+  border-bottom: 1px solid var(--surface-border);
 }
 
 .cmd-icon {
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   flex-shrink: 0;
 }
 
@@ -272,22 +301,23 @@ onBeforeUnmount(() => {
   flex: 1;
   background: transparent;
   border: none;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   font-size: 15px;
   outline: none;
 }
 
 .cmd-search-bar input::placeholder {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
 }
 
 .cmd-esc-badge {
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.08));
-  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.15));
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
   padding: 2px 7px;
   border-radius: 5px;
   font-size: 11px;
-  color: var(--text-muted, #94a3b8);
+  font-family: inherit;
+  color: var(--text-muted);
   cursor: pointer;
 }
 
@@ -306,7 +336,7 @@ onBeforeUnmount(() => {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   padding: 6px 12px;
 }
 
@@ -321,8 +351,8 @@ onBeforeUnmount(() => {
 }
 
 .cmd-item.active, .cmd-item:hover {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.15));
-  color: var(--tag-text, #38bdf8);
+  background: var(--tag-bg);
+  color: var(--tag-text);
 }
 
 .cmd-item-icon {
@@ -338,8 +368,8 @@ onBeforeUnmount(() => {
   height: 24px;
   border-radius: 6px;
   object-fit: cover;
-  background: var(--surface, #0f172a);
-  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
 }
 
 .cmd-item-info {
@@ -359,20 +389,20 @@ onBeforeUnmount(() => {
 .cmd-item-name {
   font-size: 14px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .cmd-repo-tag {
   font-size: 11px;
-  color: var(--tag-text, #38bdf8);
-  background: var(--tag-bg, rgba(59, 130, 246, 0.1));
+  color: var(--tag-text);
+  background: var(--tag-bg);
   padding: 1px 6px;
   border-radius: 4px;
 }
 
 .cmd-item-desc {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 .truncate {
@@ -385,25 +415,25 @@ onBeforeUnmount(() => {
   text-align: center;
   padding: 32px 16px;
   font-size: 14px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 .cmd-footer {
-  border-top: 1px solid var(--surface-border, #334155);
+  border-top: 1px solid var(--surface-border);
   padding: 10px 16px;
-  background: var(--surface-subtle, rgba(0, 0, 0, 0.15));
+  background: var(--surface-subtle);
 }
 
 .cmd-keys-tip {
   display: flex;
   gap: 16px;
   font-size: 11px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 .cmd-keys-tip kbd {
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.1));
-  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.15));
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
   border-radius: 4px;
   padding: 1px 5px;
   font-family: inherit;
