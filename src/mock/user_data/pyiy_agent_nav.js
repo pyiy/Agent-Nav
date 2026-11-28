@@ -1156,6 +1156,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "lexora",
+          "name": "Lexora",
+          "url": "https://uselexora.app/",
+          "description": "在真实桌面实践中自我演化的本地优先个人 AI Agent 工作台，集结伙伴小队、专业 NPC、对话分支与自建插件协同推进编码、创作、Office 文档整理与日常任务。",
+          "icon": "https://raw.githubusercontent.com/useLexora/Lexora/master/apps/website/src/public/favicon.png",
+          "githubRepo": "useLexora/Lexora",
+          "features": [
+            "伙伴小队与专业 NPC 协作：让不同伙伴与探索、研究、执行、审查类 NPC 分工联动，支持对话分支画布与执行中插话澄清",
+            "本地模型与端侧生图：支持搜索下载 Hugging Face 等本地模型，直接在本机完成对话、识图、语音与图像生成",
+            "Office 文档整理与源码协同：集中处理文档、表格、演示文稿与 PDF，并支持引用 Word 段落及读写本地代码工作区",
+            "Skills、MCP 与对话造插件：将流程沉淀为可复用 Skills，接入外部 MCP 服务，或通过对话生成界面面板、定时与工具插件"
+          ]
+        },
+        {
           "id": "aether",
           "name": "Aether (扶摇)",
           "url": "https://aether.baimoqilin.com",
