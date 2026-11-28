@@ -7,7 +7,7 @@ AI Agent 导航（https://agent.hiing.net/）持续追踪与整理全球开源 A
 ## 核心数据与资源链接
 
 - [全站完整模型上下文文档 (llms-full.txt)](https://agent.hiing.net/llms-full.txt): 面向大模型与自主智能体抓取的全量目录与详情纯文本
-- [结构化仓库数据 (JSON)](https://agent.hiing.net/data/repository-catalog.json): 包含 200+ 开源智能体项目的元数据、Star 评分、语言与更新时间戳
+- [结构化仓库数据 (JSON)](https://agent.hiing.net/data/repository-catalog.json): 包含全部开源智能体项目的元数据、Star 评分、语言与更新时间戳
 - [Agent Skills 专区](https://agent.hiing.net/skills): 针对 Claude、Cursor、Cline 等智能体的结构化 Prompt SOP 与行动指南
 - [MCP Servers 协议中心](https://agent.hiing.net/mcp): Model Context Protocol 协议服务器精选与多客户端配置生成
 - [每日更新与变更历史](https://agent.hiing.net/updates): 基于 GitHub Actions 自动追踪的生态演进动态与排名变动
@@ -15,14 +15,15 @@ AI Agent 导航（https://agent.hiing.net/）持续追踪与整理全球开源 A
 
 ## 主要分类目录
 
-- [头部 Agent](https://agent.hiing.net/#cat-featured-agents): 顶尖通用自主软件开发与复杂任务解决智能体，如 OpenHands、DeerFlow、Cherry Studio、AgentScope
-- [通用 Agent](https://agent.hiing.net/#cat-agents): 面向编程辅助、自主搜索与办公自动化的全流程智能体
-- [垂直领域 Agent](https://agent.hiing.net/#cat-vertical-agents): 针对金融量化、生物医药、学术调研、法律合规等垂直行业的专业智能体
-- [写作与知识库 Agent](https://agent.hiing.net/#cat-writing-notes-agents): 个人第二大脑、文档自动化处理与多模态创作助手
-- [DSH 与 Harness 评估框架](https://agent.hiing.net/#cat-harness-agents): 智能体基准测试、运行沙箱隔离以及多子智能体路由调度平台
-- [自建工具与开发框架](https://agent.hiing.net/#cat-diy-tools): 适合开发者在本地或企业内网私有化构建专属 AI Agent 的开源轻量运行时与工作流框架
-- [边缘与硬件 Agent](https://agent.hiing.net/#cat-pi-agents): 针对边缘计算设备与嵌入式硬件的轻量级自主代理
-- [设计与创意 Agent](https://agent.hiing.net/#cat-design-agents): 面向 UI/UX 界面原型设计与图形生成的端到端智能体
+- [头部 Agent](https://agent.hiing.net/#category-featured-agents): 顶尖通用自主软件开发与复杂任务解决智能体，如 OpenHands、DeerFlow、Cherry Studio、AgentScope
+- [通用 Agent](https://agent.hiing.net/#category-agents): 面向编程辅助、自主搜索与办公自动化的全流程智能体
+- [Pi 类 Agent](https://agent.hiing.net/#category-pi-agents): 轻量级个性化自主代理与边缘运行时框架
+- [垂直领域 Agent](https://agent.hiing.net/#category-vertical-agents): 针对金融量化、生物医药、学术调研、法律合规等垂直行业的专业智能体
+- [写作与知识库 Agent](https://agent.hiing.net/#category-writing-agents): 个人第二大脑、文档自动化处理与多模态创作助手
+- [DSH 与 Harness 评估框架](https://agent.hiing.net/#category-dsh-agents): 智能体基准测试、运行沙箱隔离以及多子智能体路由调度平台
+- [设计与创意 Agent](https://agent.hiing.net/#category-design-agents): 面向 UI/UX 界面原型设计与图形生成的端到端智能体
+- [闭源 Agent](https://agent.hiing.net/#category-closed-source-agents): 闭源商业智能体产品与服务平台
+- [自建工具与开发框架](https://agent.hiing.net/#category-category-1784791842398): 适合开发者在本地或企业内网私有化构建专属 AI Agent 的开源轻量运行时与工作流框架
 
 ## 开放标准与接口
 

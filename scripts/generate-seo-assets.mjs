@@ -4,13 +4,60 @@ import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import amphtmlValidator from 'amphtml-validator'
 import { mockData } from '../src/mock/user_data/pyiy_agent_nav.js'
+import { mcpCategories, skillCategories } from '../src/mock/skills_and_mcp_seeds.js'
+import { isValidId, resolveDistPath, serializeJsonLd } from './seoBuilders.mjs'
 
 const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const distDirectory = resolve(rootDirectory, 'dist')
+const publicDirectory = resolve(rootDirectory, 'public')
 const siteUrl = (process.env.SITE_URL || 'https://agent.hiing.net').replace(/\/+$/, '')
 
-// 低于该正文字数的产品页加 noindex，避免薄内容被批量收录。
-const THIN_CONTENT_THRESHOLD = 210
+const isValidHttpUrl = (value) => {
+  try {
+    const url = new URL(value)
+    return url.protocol === 'http:' || url.protocol === 'https:'
+  } catch {
+    return false
+  }
+}
+
+const assertHttpUrl = (value, label) => {
+  if (!isValidHttpUrl(value)) {
+    throw new Error(`${label} must be an absolute http(s) URL: ${String(value)}`)
+  }
+  return value
+}
+
+assertHttpUrl(siteUrl, 'siteUrl')
+
+const routeSegments = (routePath) => routePath === '/'
+  ? []
+  : routePath.replace(/^\/+/, '').split('/').filter(Boolean)
+
+const assertRouteIds = (...ids) => {
+  for (const id of ids) {
+    if (!isValidId(id)) throw new Error(`invalid route id: ${id}`)
+  }
+}
+
+const writeDistText = async (relativePath, content) => {
+  const target = resolveDistPath(distDirectory, ...relativePath.split('/').filter(Boolean))
+  await mkdir(dirname(target), { recursive: true })
+  await writeFile(target, content, 'utf8')
+}
+
+const writePublicText = async (relativePath, content) => {
+  const target = resolve(publicDirectory, ...relativePath.split('/').filter(Boolean))
+  await mkdir(dirname(target), { recursive: true })
+  await writeFile(target, content, 'utf8')
+}
+
+const writeGeneratedText = async (relativePath, content) => {
+  await writeDistText(relativePath, content)
+  await writePublicText(relativePath, content)
+}
+
+const serializeGeneratedJson = (value) => `${JSON.stringify(value, null, 2)}\n`
 
 const catalog = JSON.parse(
   await readFile(resolve(rootDirectory, 'public/data/repository-catalog.json'), 'utf8')
@@ -75,7 +122,7 @@ const shellHtml = await readFile(resolve(distDirectory, 'index.html'), 'utf8')
 
 const buildHead = ({ title, description, canonicalPath, noindex = false, jsonLd, ampPath, image }) => {
   const canonical = canonicalPath ? siteUrl + canonicalPath : ''
-  const ampUrl = ampPath ? siteUrl + ampPath : ''
+  const ampUrl = ampPath ? ampPath : ''
   const ogImage = image || `${siteUrl}/preview.png`
   const tags = [
     `<title>${escapeHtml(title)}</title>`,
@@ -92,7 +139,7 @@ const buildHead = ({ title, description, canonicalPath, noindex = false, jsonLd,
     `<meta name="twitter:title" content="${escapeAttribute(title)}">`,
     `<meta name="twitter:description" content="${escapeAttribute(description)}">`,
     `<meta name="twitter:image" content="${escapeAttribute(ogImage)}">`,
-    `<link rel="alternate" type="text/markdown" href="${siteUrl}/llms.txt" title="LLM Context">`,
+    `<link rel="alternate" type="text/markdown" href="/llms.txt" title="LLM Context">`,
   ]
 
   if (canonical) {
@@ -105,7 +152,7 @@ const buildHead = ({ title, description, canonicalPath, noindex = false, jsonLd,
   }
 
   if (noindex) tags.push('<meta name="robots" content="noindex,follow">')
-  if (jsonLd) tags.push(`<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>`)
+  if (jsonLd) tags.push(`<script type="application/ld+json">${serializeJsonLd(jsonLd)}</script>`)
 
   return tags.join('\n    ')
 }
@@ -541,7 +588,7 @@ const renderAmpPage = ({ title, description, canonicalPath, body, jsonLd }) => {
     <link rel="apple-touch-icon" href="/logo.png">
     ${ampBoilerplate}
     <script async src="https://cdn.ampproject.org/v0.js"></script>
-    ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>` : ''}
+    ${jsonLd ? `<script type="application/ld+json">${serializeJsonLd(jsonLd)}</script>` : ''}
     <style amp-custom>${ampCss}</style>
   </head>
   <body>
@@ -551,11 +598,9 @@ const renderAmpPage = ({ title, description, canonicalPath, body, jsonLd }) => {
 }
 
 const writePage = async (routePath, html) => {
-  const target = routePath === '/'
-    ? resolve(distDirectory, 'index.html')
-    : resolve(distDirectory, routePath.replace(/^\/+/, ''), 'index.html')
-  await mkdir(dirname(target), { recursive: true })
-  await writeFile(target, html)
+  const segments = routeSegments(routePath)
+  assertRouteIds(...segments)
+  await writeDistText([...segments, 'index.html'].join('/'), html)
 }
 
 const categories = (mockData.categories || [])
@@ -595,7 +640,7 @@ const buildHomeBody = () => {
             <span>${escapeHtml(description)}</span></li>`
     }).join('\n          ')
 
-    return `<section class="category-section" id="cat-${category.id}">
+    return `<section class="category-section" id="category-${category.id}">
         <h2>${escapeHtml(category.name)}</h2>
         <p class="category-intro">${escapeHtml(intro)}</p>
         <p class="category-meta">本分类精选收录 <strong>${category.sites?.length || 0}</strong> 款优质开源项目，支持多种操作系统与部署环境。</p>
@@ -656,7 +701,7 @@ const buildHomeBody = () => {
 
 // 首页 AMP 极速移动端视图
 const buildHomeAmpBody = () => {
-  const catNav = `<div class="amp-cat-bar"><div class="amp-cat-scroll">${categories.map((c) => `<a href="#cat-${c.id}" class="amp-cat-pill">${escapeHtml(c.name)}</a>`).join('')}</div></div>`
+  const catNav = `<div class="amp-cat-bar"><div class="amp-cat-scroll">${categories.map((c) => `<a href="#category-${c.id}" class="amp-cat-pill">${escapeHtml(c.name)}</a>`).join('')}</div></div>`
 
   const sections = categories.map((cat) => {
     const cards = (cat.sites || []).map((site) => {
@@ -685,7 +730,7 @@ const buildHomeAmpBody = () => {
       </a>`
     }).join('\n      ')
 
-    return `<section class="amp-section" id="cat-${cat.id}">
+    return `<section class="amp-section" id="category-${cat.id}">
       <div class="amp-section-title">
         <span>${escapeHtml(cat.name)}</span>
         <span class="amp-section-count">${cat.sites?.length || 0} 款</span>
@@ -773,7 +818,7 @@ const buildProductAmpBody = ({ category, site, record, canonicalPath }) => {
     </header>
     <main class="amp-container">
       <nav class="amp-breadcrumb">
-        <a href="/amp">首页</a> / <a href="/amp#cat-${category.id}">${escapeHtml(category.name)}</a> / <span>${escapeHtml(site.name)}</span>
+        <a href="/amp">首页</a> / <a href="/amp#category-${category.id}">${escapeHtml(category.name)}</a> / <span>${escapeHtml(site.name)}</span>
       </nav>
 
       <div class="amp-hero">
@@ -820,7 +865,6 @@ const buildProductAmpBody = ({ category, site, record, canonicalPath }) => {
 
 const siteTitle = mockData.title || 'AI Agent 导航'
 const sitemapEntries = []
-let thinCount = 0
 let ampPageCount = 0
 
 // 首页 canonical 与 AMP
@@ -900,12 +944,9 @@ sitemapEntries.push({ loc: siteUrl + '/privacy', lastmod: isoDate(catalog.genera
 // 产品页生成 (Canonical + Google AMP)
 for (const { category, site } of allSites) {
   const record = recordFor(site)
-  const { html, shortDescription, detailed } = buildProductBody({ category, site, record })
+  const { html, shortDescription } = buildProductBody({ category, site, record })
   const routePath = productPath(category, site)
   const ampPath = ampProductPath(category, site)
-  const bodyLength = (detailed || '').length + (record?.features || site.features || []).join('').length
-  const isThin = bodyLength < THIN_CONTENT_THRESHOLD
-  if (isThin) thinCount += 1
 
   const title = `${site.name} - ${category.name} | ${siteTitle}`
   const description = toMetaDescription(shortDescription || `${site.name} 的产品介绍与适用平台。`)
@@ -926,7 +967,6 @@ for (const { category, site } of allSites) {
       description,
       canonicalPath: routePath,
       ampPath,
-      noindex: isThin,
       jsonLd: productJsonLd,
     }),
     body: html,
@@ -942,71 +982,62 @@ for (const { category, site } of allSites) {
   }))
   ampPageCount += 1
 
-  // 薄内容页不进 sitemap，但保留页面供访问。
-  if (!isThin) {
-    sitemapEntries.push({
-      loc: siteUrl + routePath,
-      lastmod: isoDate(record?.pushedAt || catalog.generatedAt),
-      priority: '0.7',
-    })
-  }
+  sitemapEntries.push({
+    loc: siteUrl + routePath,
+    lastmod: isoDate(record?.pushedAt || catalog.generatedAt),
+    priority: '0.7',
+  })
 }
 
-let updatesPrerenderHtml = ''
-let updatesAmpBody = ''
-try {
-  const updateHistory = JSON.parse(await readFile(resolve(rootDirectory, 'public/data/update-history.json'), 'utf8'))
-  const articles = updateHistory.slice(0, 15).map((entry) => {
-    const itemsHtml = entry.items ? `<ul>${entry.items.map((it) => `<li><strong>${escapeHtml(it.name)}</strong>（${escapeHtml(it.category)}）：${escapeHtml(it.detail)}</li>`).join('')}</ul>` : ''
-    return `<article>
-      <h2>${escapeHtml(entry.title)} <small>(${escapeHtml(entry.date)})</small></h2>
-      <p>${escapeHtml(entry.summary)}</p>
-      ${itemsHtml}
-    </article>`
-  }).join('\n      ')
+const updateHistory = JSON.parse(await readFile(resolve(rootDirectory, 'public/data/update-history.json'), 'utf8'))
+const articles = updateHistory.slice(0, 15).map((entry) => {
+  const itemsHtml = entry.items ? `<ul>${entry.items.map((it) => `<li><strong>${escapeHtml(it.name)}</strong>（${escapeHtml(it.category)}）：${escapeHtml(it.detail)}</li>`).join('')}</ul>` : ''
+  return `<article>
+    <h2>${escapeHtml(entry.title)} <small>(${escapeHtml(entry.date)})</small></h2>
+    <p>${escapeHtml(entry.summary)}</p>
+    ${itemsHtml}
+  </article>`
+}).join('\n      ')
 
-  updatesPrerenderHtml = `<div id="prerendered-updates">
-      <nav><a href="/">首页</a> / <span>更新记录</span></nav>
-      <h1>GitHub 数据抓取与更新历史记录</h1>
-      <p>AI Agent 导航每日与 GitHub 开源数据同步，记录生态演进轨迹与 Star 降序排名变动。</p>
-      ${articles}
-    </div>`
+const updatesPrerenderHtml = `<div id="prerendered-updates">
+    <nav><a href="/">首页</a> / <span>更新记录</span></nav>
+    <h1>GitHub 数据抓取与更新历史记录</h1>
+    <p>AI Agent 导航每日与 GitHub 开源数据同步，记录生态演进轨迹与 Star 降序排名变动。</p>
+    ${articles}
+  </div>`
 
-  const ampArticles = updateHistory.slice(0, 15).map((entry) => {
-    const itemsHtml = entry.items ? `<ul class="amp-feature-list">${entry.items.map((it) => `<li><strong>${escapeHtml(it.name)}</strong>（${escapeHtml(it.category)}）：${escapeHtml(it.detail)}</li>`).join('')}</ul>` : ''
-    return `<div class="amp-content-box">
-      <h2>${escapeHtml(entry.title)} <span class="amp-section-count">${escapeHtml(entry.date)}</span></h2>
-      <p>${escapeHtml(entry.summary)}</p>
-      ${itemsHtml}
-    </div>`
-  }).join('\n      ')
+const ampArticles = updateHistory.slice(0, 15).map((entry) => {
+  const itemsHtml = entry.items ? `<ul class="amp-feature-list">${entry.items.map((it) => `<li><strong>${escapeHtml(it.name)}</strong>（${escapeHtml(it.category)}）：${escapeHtml(it.detail)}</li>`).join('')}</ul>` : ''
+  return `<div class="amp-content-box">
+    <h2>${escapeHtml(entry.title)} <span class="amp-section-count">${escapeHtml(entry.date)}</span></h2>
+    <p>${escapeHtml(entry.summary)}</p>
+    ${itemsHtml}
+  </div>`
+}).join('\n      ')
 
-  updatesAmpBody = `
-    <header class="amp-header">
-      <a href="/amp" class="amp-brand">
-        <amp-img src="/logo.png" width="28" height="28" layout="fixed" alt="Logo">
-          <amp-img fallback src="/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
-        </amp-img>
-        <div><span class="amp-brand-title">更新记录 (AMP)</span></div>
-      </a>
-      <a href="/updates" class="amp-switch-full">完整交互版 →</a>
-    </header>
-    <main class="amp-container">
-      <nav class="amp-breadcrumb"><a href="/amp">首页</a> / <span>更新记录</span></nav>
-      <div class="amp-section">
-        <div class="amp-section-title">
-          <span>GitHub 数据每日同步记录</span>
-        </div>
+const updatesAmpBody = `
+  <header class="amp-header">
+    <a href="/amp" class="amp-brand">
+      <amp-img src="/logo.png" width="28" height="28" layout="fixed" alt="Logo">
+        <amp-img fallback src="/logo.png" width="28" height="28" layout="fixed" alt="Logo"></amp-img>
+      </amp-img>
+      <div><span class="amp-brand-title">更新记录 (AMP)</span></div>
+    </a>
+    <a href="/updates" class="amp-switch-full">完整交互版 →</a>
+  </header>
+  <main class="amp-container">
+    <nav class="amp-breadcrumb"><a href="/amp">首页</a> / <span>更新记录</span></nav>
+    <div class="amp-section">
+      <div class="amp-section-title">
+        <span>GitHub 数据每日同步记录</span>
       </div>
-      ${ampArticles}
-    </main>
-    <footer class="amp-footer">
-      <p>© 2026 AI Agent 导航 | <a href="/updates">切换至完整版</a> | <a href="/amp">返回首页</a></p>
-    </footer>
-  `
-} catch {
-  // Fallback to empty if update history cannot be read
-}
+    </div>
+    ${ampArticles}
+  </main>
+  <footer class="amp-footer">
+    <p>© 2026 AI Agent 导航 | <a href="/updates">切换至完整版</a> | <a href="/amp">返回首页</a></p>
+  </footer>
+`
 
 // 独立专区页：Skills、MCP 与更新记录、关于本站、隐私政策
 const showcaseRoutes = [
@@ -1201,6 +1232,88 @@ try {
   await writeFile(resolve(distDirectory, 'llms.txt'), llmsContent, 'utf8')
 } catch {}
 
+// 自动生成 .well-known Agent 发现文件（A10）
+const allSkills = skillCategories.flatMap((category) =>
+  (category.sites || []).map((site) => ({
+    id: site.id,
+    name: site.name,
+    category: site.categoryTag || category.name,
+    install: site.installCommand || `npx skills add ${site.githubRepo || site.name}`,
+    description: site.description || '',
+    triggers: Array.isArray(site.triggers) ? site.triggers : [],
+  })),
+)
+const skillsIndex = {
+  $schema: 'https://agentskills.io/schema/index.json',
+  name: 'agent-nav-skills',
+  title: 'Agent Skills 专区索引',
+  description: '精选开源 Agent Skills、Prompt SOP 规范与智能体行动工作台',
+  version: '2.0.0',
+  homepage: `${siteUrl}/skills`,
+  repository: 'https://github.com/pyiy/Agent-Nav',
+  count: allSkills.length,
+  skills: allSkills,
+}
+await writeGeneratedText('.well-known/agent-skills/index.json', serializeGeneratedJson(skillsIndex))
+
+const allMcpServers = mcpCategories.flatMap((category) =>
+  (category.sites || []).map((site) => ({
+    id: site.id,
+    name: site.name,
+    description: site.description || '',
+    protocol: site.protocol || 'stdio',
+    runtime: site.runtime || '',
+    tools: Array.isArray(site.tools) ? site.tools : [],
+  })),
+)
+const mcpCard = {
+  $schema: 'https://modelcontextprotocol.io/schema/server-card.json',
+  name: 'agent-nav-catalog',
+  title: 'AI Agent 导航',
+  description: '开源 AI Agent、Agent Skills 与 MCP Servers 精选导航大厅',
+  version: '2.0.0',
+  homepage: siteUrl,
+  repository: 'https://github.com/pyiy/Agent-Nav',
+  capabilities: { tools: true, resources: true, prompts: true },
+  endpoints: {
+    catalog: `${siteUrl}/data/repository-catalog.json`,
+    mcp: `${siteUrl}/mcp`,
+    skills: `${siteUrl}/skills`,
+  },
+  count: allMcpServers.length,
+  servers: allMcpServers,
+}
+await writeGeneratedText('.well-known/mcp/server-card.json', serializeGeneratedJson(mcpCard))
+
+const apiCatalogDoc = {
+  apiCatalog: {
+    version: '1.0.0',
+    title: 'AI Agent 导航开放数据与 API 索引',
+    endpoints: [
+      { name: 'repository-catalog', description: '全量开源 AI Agent 仓库索引与元数据', url: `${siteUrl}/data/repository-catalog.json`, format: 'application/json' },
+      { name: 'update-history', description: '每日同步变更与 Star 排名变动历史', url: `${siteUrl}/data/update-history.json`, format: 'application/json' },
+      { name: 'llms-txt', description: '面向大语言模型的站点内容提炼指南', url: `${siteUrl}/llms.txt`, format: 'text/plain' },
+      { name: 'agent-skills', description: 'Agent Skills 发现索引', url: `${siteUrl}/.well-known/agent-skills/index.json`, format: 'application/json' },
+      { name: 'mcp-server-card', description: 'MCP Server 发现卡片', url: `${siteUrl}/.well-known/mcp/server-card.json`, format: 'application/json' },
+    ],
+  },
+  endpoints: [
+      { name: 'repository-catalog', description: '全量开源 AI Agent 仓库索引与元数据', url: `${siteUrl}/data/repository-catalog.json`, format: 'application/json' },
+      { name: 'update-history', description: '每日同步变更与 Star 排名变动历史', url: `${siteUrl}/data/update-history.json`, format: 'application/json' },
+      { name: 'llms-txt', description: '面向大语言模型的站点内容提炼指南', url: `${siteUrl}/llms.txt`, format: 'text/plain' },
+      { name: 'agent-skills', description: 'Agent Skills 发现索引', url: `${siteUrl}/.well-known/agent-skills/index.json`, format: 'application/json' },
+      { name: 'mcp-server-card', description: 'MCP Server 发现卡片', url: `${siteUrl}/.well-known/mcp/server-card.json`, format: 'application/json' },
+    ],
+  linkset: [
+    { rel: 'llms', type: 'text/plain', href: `${siteUrl}/llms.txt` },
+    { rel: 'llms-full', type: 'text/plain', href: `${siteUrl}/llms-full.txt` },
+    { rel: 'agent-skills', type: 'application/json', href: `${siteUrl}/.well-known/agent-skills/index.json` },
+    { rel: 'mcp-server-card', type: 'application/json', href: `${siteUrl}/.well-known/mcp/server-card.json` },
+  ],
+}
+await writeGeneratedText('.well-known/api-catalog', serializeGeneratedJson(apiCatalogDoc))
+
+console.log(`Agent 发现文件：${allSkills.length} 项 Skills、${allMcpServers.length} 个 MCP Server、${apiCatalogDoc.linkset.length} 条 linkset`)
 // 自动化验证生成的 AMP 页面合规性 (Google AMP Validator 确定性检查)
 const validatorInstance = await amphtmlValidator.getInstance()
 const sampleAmpFiles = [
@@ -1225,5 +1338,4 @@ console.log(`预渲染页面：${allSites.length + 1}（首页 1 + 产品页 ${a
 console.log(`Google AMP 页面：${ampPageCount}（首页 1 + 更新 1 + 产品页 ${allSites.length}）[已通过 AMP Validator 认证]`)
 console.log(`应用壳页：${appShellRoutes.length}（${appShellRoutes.map((item) => item.path).join('、')}）`)
 console.log(`sitemap 收录：${sitemapEntries.length} 条`)
-console.log(`薄内容标 noindex：${thinCount} 页（阈值 ${THIN_CONTENT_THRESHOLD} 字）`)
 console.log(`站点域名：${siteUrl}`)

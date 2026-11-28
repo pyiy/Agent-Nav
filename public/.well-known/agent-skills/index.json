@@ -5,5 +5,244 @@
   "description": "精选开源 Agent Skills、Prompt SOP 规范与智能体行动工作台",
   "version": "2.0.0",
   "homepage": "https://agent.hiing.net/skills",
-  "repository": "https://github.com/pyiy/Agent-Nav"
+  "repository": "https://github.com/pyiy/Agent-Nav",
+  "count": 15,
+  "skills": [
+    {
+      "id": "skill-vercel-design-md",
+      "name": "vercel-brand-design-md",
+      "category": "UI/设计",
+      "install": "npx skills add vercel/design-md",
+      "description": "Vercel 官方 Coding Agent 设计规范与 Eval 闭环体系：双速阅读动线、反 AI 味设计禁令与公共样式 API 范式。",
+      "triggers": [
+        "design.md",
+        "vercel-brand",
+        "anti-ai-slop",
+        "agent design system",
+        "product-design",
+        "eval-loop"
+      ]
+    },
+    {
+      "id": "skill-better-interface",
+      "name": "better-interface",
+      "category": "UI/设计",
+      "install": "npx skills add jakubkrehel/skills",
+      "description": "前端跨学科全景评审总控套件 (by Jakub Krehel)，统筹协调 6 大领域子 Skill 完成整站体验验收。",
+      "triggers": [
+        "better-interface",
+        "full interface review",
+        "holistic UI audit",
+        "cross-discipline review",
+        "ui craft"
+      ]
+    },
+    {
+      "id": "skill-oil-ui",
+      "name": "oil-ui",
+      "category": "UI/设计",
+      "install": "npx skills add oil-ui",
+      "description": "以明确设计北极星组织界面的高端设计与评审套件：探索独特设计方向、多风格同屏并排比较、视觉层级精修，以及基于真实画面的 10 分制评审手册。",
+      "triggers": [
+        "oil-ui",
+        "ui design",
+        "style comparison",
+        "interface review",
+        "visual polish",
+        "design direction",
+        "review manual"
+      ]
+    },
+    {
+      "id": "skill-design-system",
+      "name": "design-system",
+      "category": "UI/设计",
+      "install": "npx skills add Nutlope/hallmark",
+      "description": "Brand-grade 视觉工艺体系：Design-System 优先思维、反 AI 廉价感（Anti-AI-slop）六大铁律。",
+      "triggers": [
+        "design system",
+        "anti-ai-slop",
+        "brand craft",
+        "visual polish",
+        "token system"
+      ]
+    },
+    {
+      "id": "skill-shadcn",
+      "name": "shadcn",
+      "category": "UI/设计",
+      "install": "npx shadcn@latest add",
+      "description": "shadcn/ui 与 Tailwind 现代组件系统规范，支持组件搜索、调试、微调与对话式拼装。",
+      "triggers": [
+        "shadcn",
+        "shadcn/ui",
+        "components.json",
+        "radix-ui",
+        "tailwind-ui"
+      ]
+    },
+    {
+      "id": "skill-editorial-card",
+      "name": "editorial-card-screenshot",
+      "category": "UI/设计",
+      "install": "npx skills add shaom/infocard-skills",
+      "description": "生成杂志级瑞士国际主义排版风格的高密度信息卡片与多比例截图 (by shaom)。",
+      "triggers": [
+        "editorial card",
+        "info card",
+        "swiss design",
+        "magazine card",
+        "screenshot generator",
+        "xiaohongshu card"
+      ]
+    },
+    {
+      "id": "skill-modern-web-guidance",
+      "name": "modern-web-guidance",
+      "category": "UI/设计",
+      "install": "npx modern-web-guidance@latest install",
+      "description": "Google Chrome 团队官方现代 Web 开发最佳实践规范，让 Coding Agent 掌握 100+ 项现代 Web API、Core Web Vitals 与 Baseline 前沿标准。",
+      "triggers": [
+        "modern-web-guidance",
+        "web best practices",
+        "core web vitals",
+        "baseline",
+        "view transitions",
+        "container queries",
+        "a11y"
+      ]
+    },
+    {
+      "id": "skill-lieflat-charts",
+      "name": "lieflat-charts",
+      "category": "图表/可视化",
+      "install": "npx skills add https://github.com/larashero3-dotcom/lieflat-charts --skill lieflat-charts",
+      "description": "面向 AI Agent 的数据可视化 Skill，将数据快速转化为精致、可交互的 HTML 图表与整页报告。",
+      "triggers": [
+        "lieflat-charts",
+        "charts",
+        "data-visualization",
+        "lupi-editorial",
+        "lupi-basics",
+        "glance-charts",
+        "html-charts",
+        "report-templates"
+      ]
+    },
+    {
+      "id": "skill-diagram-design",
+      "name": "diagram-design",
+      "category": "图表/架构可视化",
+      "install": "npx skills add https://github.com/cathrynlavery/diagram-design --skill diagram-design",
+      "description": "38+ 款专为 Claude Code、Codex 与 Pi 打磨的高级图表设计 Skill，输出纯净自包含 HTML + SVG，零阴影无 Mermaid 塑料感。",
+      "triggers": [
+        "diagram-design",
+        "flowchart",
+        "architecture-diagram",
+        "sequence-diagram",
+        "editorial-diagram",
+        "drawio",
+        "mermaid-redesign",
+        "svg-diagram"
+      ]
+    },
+    {
+      "id": "skill-tavily-search",
+      "name": "tavily-hikari-search",
+      "category": "搜索/研究",
+      "install": "curl -fsSL https://tavily.ivanli.cc/install.sh | bash",
+      "description": "Tavily Hikari 高性能代理与 Agent 深度搜索套件 (by Ivan Li)，多 Key 轮询、配额管控与审计中间件。",
+      "triggers": [
+        "tavily search",
+        "deep research",
+        "tvly-hikari",
+        "fact check",
+        "site crawl",
+        "web fetch"
+      ]
+    },
+    {
+      "id": "skill-scientific-agent",
+      "name": "scientific-agent-skills",
+      "category": "科学/科研",
+      "install": "npx skills add K-Dense-AI/scientific-agent-skills",
+      "description": "全球 190,000+ 科学家使用的开源科学 Agent Skills 库 (by K-Dense AI)，提供 165+ 项科学研究技能与 100+ 专业科学数据库对接。",
+      "triggers": [
+        "scientific-skills",
+        "bioinformatics",
+        "chemoinformatics",
+        "drug-discovery",
+        "alphafold",
+        "pubmed",
+        "clinical-trials",
+        "genomics",
+        "arxiv-search"
+      ]
+    },
+    {
+      "id": "skill-superpowers",
+      "name": "superpowers",
+      "category": "研发工作流",
+      "install": "npx skills add obra/superpowers",
+      "description": "Superpowers 软件工程与 Agentic Skills 方法论框架 (by Jesse Vincent / obra)，统筹全生命周期开发规约。",
+      "triggers": [
+        "superpowers",
+        "brainstorming",
+        "writing-plans",
+        "tdd",
+        "debugging",
+        "subagents",
+        "worktrees",
+        "code-review",
+        "verification"
+      ]
+    },
+    {
+      "id": "skill-comet",
+      "name": "comet",
+      "category": "研发工作流",
+      "install": "npm install -g @rpamis/comet && comet init",
+      "description": "Comet 可恢复长程任务工作流与 Agent Skill 平台 (by @rpamis)，支持强模型 Native 闭环、Classic (OpenSpec + Superpowers)、Supervisor 并行与 Eval 评估。",
+      "triggers": [
+        "/comet",
+        "comet",
+        "comet-native",
+        "comet-classic",
+        "comet-any",
+        "comet-review",
+        "comet-memory",
+        "resume-probe"
+      ]
+    },
+    {
+      "id": "skill-dbs-framework",
+      "name": "dbs-agent-framework",
+      "category": "思考/方法论",
+      "install": "npx skills add dontbesilent2025/dbskill",
+      "description": "DBS 商业诊断、概念原子化拆解与执行力突破工具箱 (by @dontbesilent)，统筹 6 大核心模块与 20+ 项实战子技能。",
+      "triggers": [
+        "/dbs",
+        "dbs",
+        "dbs-diagnosis",
+        "dbs-deconstruct",
+        "dbs-benchmark",
+        "dbs-unblock",
+        "austrian economics",
+        "slowisfast"
+      ]
+    },
+    {
+      "id": "skill-json-canvas",
+      "name": "json-canvas",
+      "category": "思考/方法论",
+      "install": "agy skill install json-canvas",
+      "description": "JSON Canvas 可视化白板与概念图谱规范：定义节点、连线、分组与坐标布局。",
+      "triggers": [
+        "json canvas",
+        "canvas file",
+        "node graph",
+        "visual map"
+      ]
+    }
+  ]
 }
