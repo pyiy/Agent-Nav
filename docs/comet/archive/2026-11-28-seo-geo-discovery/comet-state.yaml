@@ -1,0 +1,138 @@
+schema: comet.native.v4
+name: seo-geo-discovery
+language: zh-CN
+phase: archive
+status: done
+state_version: 1
+brief: brief.md
+spec_changes: []
+workspace:
+  isolation: worktree
+  change_branch: comet/supervisor/agent-nav-four-pillar-upgrade/seo-geo-discovery
+  target_branch: master
+  finish: merge
+loop:
+  stage: done
+  goal_cycle: 1
+  iteration: 1
+  attempt: 1
+  retry_epoch: 0
+  failed_iteration_count: 0
+  no_progress_count: 0
+  execution_failure_count: 0
+  previous_unresolved_ids: []
+  next_action: null
+acceptance:
+  - id: A10
+    source: specs/seo-geo-discovery/spec.md
+    text: 实现构建自动同步生成 llms.txt、llms-full.txt 及
+      .well-known/agent-skills/index.json、.well-known/mcp/server-card.json、.well-known/api-catalog，扩展
+      tests/geoOptimization.test.js 与 tests/ampValidator.test.js，并在 Wave 1
+      集成后完成全量同步构建（11 个原薄内容页全部正常索引且 AMP 通过校验）。
+    result: passed
+    reason:
+      text: 构建自动生成 llms.txt/llms-full.txt 及 .well-known/agent-skills/index.json(15
+        skills, 字段齐全)、.well-known/mcp/server-card.json(14 servers, 含
+        create_issue tools)、.well-known/api-catalog(4 endpoints+4 linkset)；dist
+        与 public 内容逐字一致；tests/geoOptimization.test.js 与 ampValidator.test.js
+        扩展断言通过；260 prerender/261 AMP，11 原薄页全索引。
+      truncated: false
+  - id: A9
+    source: specs/seo-geo-discovery/spec.md
+    text: "加固 scripts/generate-seo-assets.mjs 与 public/_headers：HTML 与 AMP 所有
+      JSON-LD 统一执行 < 到 \\u003c 转义、实施 ID/协议/dist 输出路径安全校验、全站统一 #category-
+      锚点且消除重复路径与 HTML/AMP noindex 漂移，为 /admin* 配置 DENY、frame-ancestors 'none' 与
+      no-store 安全头。"
+    result: passed
+    reason:
+      text: "generate-seo-assets.mjs 对所有 HTML/AMP JSON-LD 统一 < 到 \\\\u003c
+        转义，isValidId/assertHttpUrl/resolveDistPath 做 ID/协议/dist 路径校验；全站
+        #category- 锚点统一且 llms.txt 同步；public/_headers 配置 /admin* DENY、全局与 /admin*
+        的 frame-ancestors none、/api/* no-store；tests 46/46 通过。"
+      truncated: false
+builder_handoff:
+  candidate_id: 20989f4b0f92ed9660efdf80f5fa8fd7854fd66a
+  identity_provider: skill-coordinated
+  builder_execution_ref: ses_dde62a1a2ffewT6f3w8tuILgnl
+  iteration: 1
+  summary:
+    text: "A9: JSON-LD < escaping, ID/protocol/dist-path validation via
+      seoBuilders.mjs, unified #category- anchors, /admin* and /api/* DENY +
+      frame-ancestors none + no-store headers. A10: build auto-generates
+      llms-full.txt, .well-known/agent-skills/index.json (15 skills),
+      mcp/server-card.json (14 servers), api-catalog (endpoints+linkset); 11
+      formerly-thin pages indexed, AMP valid."
+    truncated: false
+  addressed_acceptance_ids:
+    - A10
+    - A9
+  checks: []
+  checks_truncated: false
+  known_limits: []
+  known_limits_truncated: false
+  review: null
+  submitted_at: 2026-11-28T22:26:33+08:00
+blockers: []
+verification:
+  candidate_id: 20989f4b0f92ed9660efdf80f5fa8fd7854fd66a
+  identity_provider: skill-coordinated
+  verifier_execution_ref: ses_dde62a1a2ffewT6f3w8tuILgnl
+  iteration: 1
+  attempt: 1
+  assurance: self-reviewed
+  verdict: pass
+  checks: []
+  reported_checks:
+    - name:
+        text: npm run build
+        truncated: false
+      result: passed
+      note:
+        text: "full build PASS: 116 modules, 260 prerender, 261 AMP validated, 2 shells,
+          sitemap 266, 15 Skills/14 MCP/4 linkset"
+        truncated: false
+    - name:
+        text: node --test tests/*.test.js
+        truncated: false
+      result: passed
+      note:
+        text: 46/46 pass incl A9 headers/anchors and A10 well-known discovery files
+        truncated: false
+    - name:
+        text: npm run check:design
+        truncated: false
+      result: passed
+      note:
+        text: strict gates PASS
+        truncated: false
+    - name:
+        text: git diff --check
+        truncated: false
+      result: passed
+      note:
+        text: clean
+        truncated: false
+  summary:
+    text: seo-geo-discovery (candidate 20989f4) 对照 A9/A10 验收：构建、46/46 单测、严格设计门禁、diff
+      检查均真实通过；JSON-LD < 转义、ID/协议/路径校验、#category- 锚点、/admin* 与 /api/*
+      安全头均落地；llms.txt/llms-full.txt 与 .well-known 三文件（15 Skills/14 MCP/4
+      linkset）构建自动生成并与 public 完全一致；11 个原薄内容页正常索引且 AMP 校验通过。
+    truncated: false
+  risks: []
+  risks_truncated: false
+  completed_at: 2026-11-28T22:26:33+08:00
+history: []
+history_overflow:
+  dropped_entries: 0
+  first_dropped_at: null
+  last_dropped_at: null
+  outcome_counts:
+    pass: 0
+    fail: 0
+    blocked: 0
+    execution-error: 0
+    recovery: 0
+verification_result: pass
+verification_report: verification.md
+archived: true
+created_at: 2026-11-28T22:26:33+08:00
