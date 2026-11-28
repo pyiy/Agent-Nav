@@ -120,6 +120,7 @@
             class="toolbar-select"
           >
             <option value="default">默认顺序</option>
+            <option value="stars">GitHub Stars</option>
             <option value="name">名称 A-Z</option>
             <option value="updated">最近更新</option>
           </select>
@@ -302,9 +303,9 @@ defineEmits([
 .filter-pill.is-active {
   background: var(--color-accent-fill);
   border-color: var(--color-accent-fill);
-  color: #ffffff;
+  color: var(--color-on-primary);
   font-weight: 600;
-  box-shadow: 0 1px 4px rgba(30, 102, 209, 0.22);
+  box-shadow: 0 1px 4px var(--color-accent-ring);
 }
 
 .directory-view-toggle {
@@ -381,16 +382,16 @@ defineEmits([
 }
 
 .cap-pill.is-active {
-  background: rgba(30, 102, 209, 0.12);
+  background: var(--color-accent-bg);
   color: var(--color-accent);
-  border-color: rgba(30, 102, 209, 0.3);
+  border-color: var(--color-accent-border);
   font-weight: 600;
 }
 
 .cap-pill.cap-pill-bot.is-active {
-  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.15));
-  color: var(--tag-bot-text, #059669);
-  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.35));
+  background: var(--tag-bot-bg);
+  color: var(--tag-bot-text);
+  border-color: var(--tag-bot-border);
 }
 
 /* 下拉与排序行 */
@@ -440,8 +441,8 @@ defineEmits([
 }
 
 .clear-filters-btn:hover {
-  color: #ff4d4f;
-  border-color: #ff4d4f;
+  color: var(--color-danger);
+  border-color: var(--color-danger);
 }
 
 @media (max-width: 768px) {

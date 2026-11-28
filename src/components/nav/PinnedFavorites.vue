@@ -2,7 +2,7 @@
   <section v-if="pinnedSites.length" class="pinned-favorites-section" aria-labelledby="pinned-title">
     <div class="pinned-header">
       <div class="pinned-title-wrapper">
-        <svg class="star-icon" width="14" height="14" viewBox="0 0 24 24" fill="#eab308">
+        <svg class="star-icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
           <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
         </svg>
         <h2 id="pinned-title" class="pinned-title">常用置顶</h2>
@@ -11,6 +11,7 @@
       <button
         type="button"
         class="clear-pinned-btn"
+        aria-label="清空所有置顶"
         title="清空所有置顶"
         @click="$emit('clear-pinned')"
       >
@@ -23,7 +24,12 @@
         v-for="item in pinnedSites"
         :key="item.key"
         class="pinned-card"
+        role="button"
+        tabindex="0"
+        :aria-label="`查看 ${item.site.name} 详情`"
         @click="$emit('open-details', item.site, item.category)"
+        @keydown.enter="handleCardActivate($event, item)"
+        @keydown.space.prevent="handleCardActivate($event, item)"
       >
         <div class="pinned-card-left">
           <img
@@ -38,15 +44,16 @@
           </div>
         </div>
 
-        <div class="pinned-card-actions" @click.stop>
+        <div class="pinned-card-actions" @click.stop @keydown.enter.stop @keydown.space.stop>
           <a
             :href="item.site.url"
             target="_blank"
             rel="noopener noreferrer"
             class="pinned-visit-link"
+            :aria-label="`访问 ${item.site.name} 主页`"
             title="直达主页"
           >
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
               <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
               <polyline points="15 3 21 3 21 9"/>
               <line x1="10" y1="14" x2="21" y2="3"/>
@@ -55,6 +62,7 @@
           <button
             type="button"
             class="unpin-btn"
+            :aria-label="`取消置顶 ${item.site.name}`"
             title="取消置顶"
             @click="$emit('remove-pin', item.key)"
           >
@@ -74,7 +82,12 @@ defineProps({
   },
 })
 
-defineEmits(['open-details', 'remove-pin', 'clear-pinned'])
+const emit = defineEmits(['open-details', 'remove-pin', 'clear-pinned'])
+
+const handleCardActivate = (event, item) => {
+  if (event.target !== event.currentTarget) return
+  emit('open-details', item.site, item.category)
+}
 
 const handleImageError = (e) => {
   e.target.src = '/logo.png'
@@ -86,9 +99,9 @@ const handleImageError = (e) => {
   margin-bottom: 24px;
   padding: 16px;
   background: var(--color-background-soft);
-  border: 1px solid rgba(250, 219, 20, 0.4);
+  border: 1px solid var(--color-pin-border);
   border-radius: 14px;
-  box-shadow: 0 4px 12px rgba(250, 219, 20, 0.06);
+  box-shadow: var(--shadow-card);
 }
 
 .pinned-header {
@@ -106,6 +119,7 @@ const handleImageError = (e) => {
 
 .star-icon {
   font-size: 15px;
+  fill: var(--color-pin-fill);
 }
 
 .pinned-title {
@@ -120,8 +134,8 @@ const handleImageError = (e) => {
   font-weight: 700;
   padding: 1px 7px;
   border-radius: 10px;
-  background: rgba(250, 219, 20, 0.2);
-  color: #d48806;
+  background: var(--color-pin-bg);
+  color: var(--color-pin);
 }
 
 .clear-pinned-btn {
@@ -133,7 +147,7 @@ const handleImageError = (e) => {
 }
 
 .clear-pinned-btn:hover {
-  color: #ff4d4f;
+  color: var(--color-danger);
 }
 
 .pinned-grid {
@@ -157,7 +171,12 @@ const handleImageError = (e) => {
 .pinned-card:hover {
   transform: translateY(-2px);
   border-color: var(--color-border-hover);
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  box-shadow: var(--shadow-card);
+}
+
+.pinned-card:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 .pinned-card-left {
@@ -226,8 +245,8 @@ const handleImageError = (e) => {
 }
 
 .unpin-btn:hover {
-  background: rgba(255, 77, 79, 0.1);
-  color: #ff4d4f;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
 }
 
 @media (max-width: 640px) {

@@ -449,10 +449,12 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/github',
         configs: {
           claude: {
-            github: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-github'],
-              env: { GITHUB_PERSONAL_ACCESS_TOKEN: '<YOUR_GITHUB_TOKEN>' },
+            mcpServers: {
+              github: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-github'],
+                env: { GITHUB_PERSONAL_ACCESS_TOKEN: '<YOUR_GITHUB_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -489,9 +491,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem',
         configs: {
           claude: {
-            filesystem: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-filesystem', '/Users/username/Desktop'],
+            mcpServers: {
+              filesystem: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-filesystem', '/Users/username/Desktop'],
+              },
             },
           },
           antigravity: {
@@ -526,9 +530,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/docker',
         configs: {
           claude: {
-            docker: {
-              command: 'uvx',
-              args: ['mcp-server-docker'],
+            mcpServers: {
+              docker: {
+                command: 'uvx',
+                args: ['mcp-server-docker'],
+              },
             },
           },
           antigravity: {
@@ -563,9 +569,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer',
         configs: {
           claude: {
-            puppeteer: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-puppeteer'],
+            mcpServers: {
+              puppeteer: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-puppeteer'],
+              },
             },
           },
           antigravity: {
@@ -600,9 +608,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/fetch',
         configs: {
           claude: {
-            fetch: {
-              command: 'uvx',
-              args: ['mcp-server-fetch'],
+            mcpServers: {
+              fetch: {
+                command: 'uvx',
+                args: ['mcp-server-fetch'],
+              },
             },
           },
           antigravity: {
@@ -637,10 +647,12 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab',
         configs: {
           claude: {
-            gitlab: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-gitlab'],
-              env: { GITLAB_PERSONAL_ACCESS_TOKEN: '<YOUR_TOKEN>' },
+            mcpServers: {
+              gitlab: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-gitlab'],
+                env: { GITLAB_PERSONAL_ACCESS_TOKEN: '<YOUR_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -677,10 +689,12 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/sentry',
         configs: {
           claude: {
-            sentry: {
-              command: 'uvx',
-              args: ['mcp-server-sentry'],
-              env: { SENTRY_AUTH_TOKEN: '<YOUR_SENTRY_TOKEN>' },
+            mcpServers: {
+              sentry: {
+                command: 'uvx',
+                args: ['mcp-server-sentry'],
+                env: { SENTRY_AUTH_TOKEN: '<YOUR_SENTRY_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -726,9 +740,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/postgres',
         configs: {
           claude: {
-            postgres: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-postgres', 'postgresql://localhost/mydb'],
+            mcpServers: {
+              postgres: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-postgres', 'postgresql://localhost/mydb'],
+              },
             },
           },
           antigravity: {
@@ -763,9 +779,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/memory',
         configs: {
           claude: {
-            memory: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-memory'],
+            mcpServers: {
+              memory: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-memory'],
+              },
             },
           },
           antigravity: {
@@ -800,9 +818,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/redis',
         configs: {
           claude: {
-            redis: {
-              command: 'uvx',
-              args: ['mcp-server-redis', '--url', 'redis://localhost:6379'],
+            mcpServers: {
+              redis: {
+                command: 'uvx',
+                args: ['mcp-server-redis', '--url', 'redis://localhost:6379'],
+              },
             },
           },
           antigravity: {
@@ -837,9 +857,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite',
         configs: {
           claude: {
-            sqlite: {
-              command: 'uvx',
-              args: ['mcp-server-sqlite', '--db-path', '~/database.sqlite'],
+            mcpServers: {
+              sqlite: {
+                command: 'uvx',
+                args: ['mcp-server-sqlite', '--db-path', '~/database.sqlite'],
+              },
             },
           },
           antigravity: {
@@ -874,10 +896,12 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search',
         configs: {
           claude: {
-            brave_search: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-brave-search'],
-              env: { BRAVE_API_KEY: '<YOUR_BRAVE_API_KEY>' },
+            mcpServers: {
+              brave_search: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-brave-search'],
+                env: { BRAVE_API_KEY: '<YOUR_BRAVE_API_KEY>' },
+              },
             },
           },
           antigravity: {
@@ -914,10 +938,12 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/slack',
         configs: {
           claude: {
-            slack: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-slack'],
-              env: { SLACK_BOT_TOKEN: '<YOUR_SLACK_TOKEN>' },
+            mcpServers: {
+              slack: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-slack'],
+                env: { SLACK_BOT_TOKEN: '<YOUR_SLACK_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -954,9 +980,11 @@ export const mcpCategories = [
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/elasticsearch',
         configs: {
           claude: {
-            elasticsearch: {
-              command: 'uvx',
-              args: ['mcp-server-elasticsearch', '--url', 'http://localhost:9200'],
+            mcpServers: {
+              elasticsearch: {
+                command: 'uvx',
+                args: ['mcp-server-elasticsearch', '--url', 'http://localhost:9200'],
+              },
             },
           },
           antigravity: {

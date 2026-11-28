@@ -50,10 +50,15 @@ export function usePinnedFavorites() {
     }
   }
 
+  const clearAllPinned = () => {
+    pinnedKeys.value = []
+  }
+
   return {
     pinnedKeys,
     isPinned,
     togglePin,
     removePin,
+    clearAllPinned,
   }
 }
