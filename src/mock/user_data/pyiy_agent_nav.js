@@ -1197,20 +1197,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "diri",
-          "name": "Diri",
-          "url": "https://diri.sh",
-          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
-          "icon": "https://github.com/cristicretu.png?size=128",
-          "githubRepo": "cristicretu/diri",
-          "features": [
-            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
-            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
-            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
-            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
-          ]
-        },
-        {
           "id": "open-vetta",
           "name": "OpenVetta",
           "url": "https://www.openvetta.com",
@@ -1222,6 +1208,20 @@ export const mockData = {
             "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
             "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
             "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+          ]
+        },
+        {
+          "id": "diri",
+          "name": "Diri",
+          "url": "https://diri.sh",
+          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
+          "icon": "https://github.com/cristicretu.png?size=128",
+          "githubRepo": "cristicretu/diri",
+          "features": [
+            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
+            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
+            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
+            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
           ]
         },
         {
@@ -3145,20 +3145,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "open-codesign",
-          "name": "Open Codesign",
-          "url": "https://opencoworkai.github.io/open-codesign/",
-          "description": "开源 Claude Design 替代方案，一键导入 Coding Agent 密钥，通过自然语言对话生成高保真原型、幻灯片与 PDF，本地优先且支持多模型。",
-          "icon": "https://github.com/OpenCoworkAI.png?size=128",
-          "githubRepo": "OpenCoworkAI/open-codesign",
-          "features": [
-            "开源 Claude Design 替代工作流：一键复用 Claude Code / Codex API Key，无需复杂配置即可体验自然语言设计",
-            "提示词一键生成多端设计：支持从自然语言直接生成交互原型、演示文稿与出版级 PDF",
-            "多模型自由适配与 BYOK：全面支持 Claude、GPT、Gemini、Kimi、GLM 与 Ollama 本地开源模型",
-            "本地优先与完全开源：MIT 开源协议，数据和设计项目全部存储在本地环境，保护核心设计资产与隐私安全"
-          ]
-        },
-        {
           "id": "rune",
           "name": "Rune",
           "url": "https://github.com/anomalyco/rune",
@@ -3170,6 +3156,20 @@ export const mockData = {
             "AI Agent 原生交互驱动：每个应用均可 Headless 无头运行，Agent 可渲染出 PNG、转储元素树并脚本化驱动操作",
             "声明式组件系统：提供丰富的开箱即用现代 UI 组件库（rune-kit），支持精细设计系统与极高帧率",
             "界面生成与端到端自动化：为 Coding Agent 生成、预览与自动化测试复杂跨平台桌面界面提供确定性运行底座"
+          ]
+        },
+        {
+          "id": "open-codesign",
+          "name": "Open Codesign",
+          "url": "https://opencoworkai.github.io/open-codesign/",
+          "description": "开源 Claude Design 替代方案，一键导入 Coding Agent 密钥，通过自然语言对话生成高保真原型、幻灯片与 PDF，本地优先且支持多模型。",
+          "icon": "https://github.com/OpenCoworkAI.png?size=128",
+          "githubRepo": "OpenCoworkAI/open-codesign",
+          "features": [
+            "开源 Claude Design 替代工作流：一键复用 Claude Code / Codex API Key，无需复杂配置即可体验自然语言设计",
+            "提示词一键生成多端设计：支持从自然语言直接生成交互原型、演示文稿与出版级 PDF",
+            "多模型自由适配与 BYOK：全面支持 Claude、GPT、Gemini、Kimi、GLM 与 Ollama 本地开源模型",
+            "本地优先与完全开源：MIT 开源协议，数据和设计项目全部存储在本地环境，保护核心设计资产与隐私安全"
           ]
         },
         {
