@@ -1267,6 +1267,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "vibex",
+          "name": "Vibex",
+          "url": "https://vibex.peatboy.com",
+          "description": "基于 ACP 协议的原生本地优先 AI 编程工作台，以 Rust + GPUI 构建，整合多 Agent 会话、Git Worktree 并行开发、内置浏览器与移动端远程操控。",
+          "icon": "https://github.com/vibex-ai.png?size=128",
+          "githubRepo": "vibex-ai/vibex",
+          "features": [
+            "多 Agent 与并行 Worktree：支持 Codex、Claude Code、ZCode、OpenCode 与 ACP 智能体在独立 Git Worktree 中并发开发与 Diff 审查",
+            "主子 Agent 团队委派：主智能体可自主或按引导将任务分派给不同 Harness 的子智能体，实现跨 Agent 协同",
+            "共享供应商与本地协议网关：支持在 OpenAI、Anthropic 与 Gemini 协议间实时转换并故障转移，统一接入多家模型",
+            "跨端原生操控（桌面 / 终端 / 手机）：提供 Mac/Win/Linux 原生客户端及 iOS/Android 移动伴侣，支持端到端加密 Relay 远程续接"
+          ]
+        },
+        {
           "id": "openghost",
           "name": "OpenGhost",
           "url": "https://github.com/ANDRETRIPOL/OpenGhost",
@@ -1278,6 +1292,20 @@ export const mockData = {
             "原生就地交互与图表编辑：生成的流程图与图表支持就地展开二次调整，自由拖拽节点排版并无缝导出",
             "开源跨平台桌面应用：全自主从零编写 Agent 引擎与渲染层，支持 Windows、macOS 与 Linux 跨平台运行",
             "本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器"
+          ]
+        },
+        {
+          "id": "tarobird",
+          "name": "TaroBird",
+          "url": "https://cloveric.github.io/tarobird-site/",
+          "description": "像即时通讯工具般易用的开源自托管 ADE（智能体开发环境），支持在桌面与手机随时指挥多台机器上的 Codex、Claude Code 与 Pi 等 CLI 智能体。",
+          "icon": "https://github.com/cloveric.png?size=128",
+          "githubRepo": "cloveric/tarobird",
+          "features": [
+            "IM 化全平台对话工作台：macOS、Windows、iOS、Android 与 Web 共享同一批 Bot 与对话，手机随时接续电脑终端任务",
+            "ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务",
+            "多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件",
+            "原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机"
           ]
         },
         {
@@ -1308,6 +1336,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "antumi",
+          "name": "Antumi",
+          "url": "https://github.com/flyhero/antumi",
+          "description": "多 Agent 智能值班与协同桌面工作台，支持任务 Bug 自动排查、群聊 @ 答疑、多账号额度自动接力以及 12 种编码 Agent 混合委派。",
+          "icon": "https://github.com/flyhero.png?size=128",
+          "githubRepo": "flyhero/antumi",
+          "features": [
+            "收件箱自动接手与回写：自动同步任务或 Bug 交由 Agent 排查并输出修复方案，支持飞书、Lark、钉钉与 Slack 群内 @ 只读答疑",
+            "额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交",
+            "委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话",
+            "全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI"
+          ]
+        },
+        {
           "id": "leagent",
           "name": "LeAgent",
           "url": "https://vixues.com.cn",
@@ -1318,6 +1360,35 @@ export const mockData = {
             "自主规划任务并在执行中自我纠正",
             "提供可视化 Agent 工作流与生成式 UI",
             "内置百余种可离线使用的工具"
+          ]
+        },
+        {
+          "id": "kettu",
+          "name": "Kettu",
+          "url": "https://www.kettu.sh",
+          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
+          "icon": "https://raw.githubusercontent.com/KettuAI/Kettu/main/build/icon.png",
+          "githubRepo": "KettuAI/Kettu",
+          "features": [
+            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
+            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
+            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
+            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
+          ]
+        },
+        {
+          "id": "botark",
+          "name": "BotArk",
+          "url": "https://qybaihe.github.io/botark/",
+          "description": "对标 Grok Bot 的定制化多 Personal Agent 原生桌面工作台，在一个 macOS / Windows 窗口集成 6 大个人智能体并支持多 Bot 协作室。",
+          "icon": "https://raw.githubusercontent.com/qybaihe/botark/main/docs/assets/logo.png",
+          "githubRepo": "qybaihe/botark",
+          "tag": "Bot",
+          "features": [
+            "六大 Personal Agent 一站收拢：同框并排驱动 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark 与开源 Hermes",
+            "多 Agent 协作室与账号车队导入：支持一键浏览器授权、Cookie/Token 导入及 Meta Muse / Dot 多账号批量车队接入",
+            "定制化 Sand 原生桌面美学：拒绝简陋网页套壳，采用手绘双色调矢量图标、弹簧物理交互与全原生三栏工作区",
+            "macOS 与 Windows 原生支持：提供苹果官方签名公证的 Apple Silicon / Intel .dmg 及 Windows 安装包"
           ]
         },
         {
@@ -1377,6 +1448,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "worldbase",
+          "name": "WorldBase",
+          "url": "https://worldbase.world",
+          "description": "本地优先的通用 AI Agent 与自然语言应用生成平台，依托 Rust 核心实现对话式全栈生成、API 自动验证与本地数据分析。",
+          "icon": "https://github.com/RZfive.png?size=128",
+          "githubRepo": "RZfive/WorldBase",
+          "features": [
+            "对话即生成与直接改码：用自然语言描述即可生成前后端完整 Web 应用，Agent 可直接读写子项目代码并实时生效",
+            "API 自动验证与数据分析：智能体可自主调用运行中子项目的 API 检验修改效果，并直连查询本地 SQLite 数据库做分析",
+            "进程托管与局域网直连：自动编排子项目进程启停与端口分配，内置 LAN Server 支持局域网直接访问所有自建项目",
+            "Rust 同核驱动三端协同：Electron 桌面（Win/Mac/Linux）、Flutter 移动（Android/iOS）与 CLI 共用同一本地 Agent 核心，数据零出本机"
+          ]
+        },
+        {
           "id": "mobius",
           "name": "Mobius",
           "url": "https://mobius.nutshellai.cn/",
@@ -1429,6 +1514,20 @@ export const mockData = {
             "整合工作区、终端、编辑器、Git worktree 与差异审查",
             "提供看板、Agent 委派、定时自动化及插件市场",
             "数据保留在本机，不依赖云端遥测"
+          ]
+        },
+        {
+          "id": "mikka",
+          "name": "Mikka",
+          "url": "https://aspectlylabs.com/mikka",
+          "description": "云端优先的多端 Agent 编排协作平台，通过 Coordinator 与 Bot 将任务统一派发至云端沙盒、本机设备或 SSH 服务器中的编码智能体。",
+          "icon": "https://github.com/aspectly-labs.png?size=128",
+          "githubRepo": "aspectly-labs/Mikka",
+          "features": [
+            "本地与云端统一调度：通过守护进程连接本机 Mac/Linux、SSH 服务器与 E2B 云端桌面，并行任务自动使用独立 Worktree 或沙盒",
+            "内置协调者与任务流水线：Coordinator 与 Bot 协助澄清需求、派发 Claude Code / Codex 执行并经审阅与 PR 检查验收闭环",
+            "工作区统一权限与 BYO 订阅：复用已有 Claude 或 ChatGPT/Codex 订阅与 API Key，统一管控 MCP Server 与设备读写权限",
+            "多形态客户端与 MCP 接入：支持 Web、macOS 与 iOS 客户端，可通过 HTTP MCP 直接接入 Claude Code 及 Telegram / Slack"
           ]
         },
         {
@@ -1515,6 +1614,20 @@ export const mockData = {
             "GOD of Agents 顶层编排：在多个并发编码智能体之上提供全局任务分解、委派与协同调度",
             "本地优先与零遥测隐私：所有凭据与执行会话本地加密存储，仅在需要时按需连接团队云端",
             "跨平台跨架构支持：支持 macOS、Windows、Linux，提供轻量 Go 静态执行文件与自托管能力"
+          ]
+        },
+        {
+          "id": "springagent",
+          "name": "SpringAgent",
+          "url": "https://spring.guoliguoli.cc",
+          "description": "面向团队与行业场景的多用户云端 AI Agent 平台（Spring Boot + FastAPI），整合 Web 流式对话、项目工作区、网站直出发布与完整积分计费。",
+          "icon": "https://raw.githubusercontent.com/Radiant303/SpringAgent/master/assets/public/log.png",
+          "githubRepo": "Radiant303/SpringAgent",
+          "features": [
+            "项目级工作区与网站一键发布：每用户独立多项目空间配合乐观并发控制文件读写，Agent 写入 page/ 目录即可直接托管公网访问",
+            "多模型协议与子代理调度：兼容 OpenAI、Anthropic、DeepSeek 与阿里等渠道，内置检索与代码审查子代理及 80% 窗口自动压缩",
+            "完整商业级后台与积分体系：内置普通用户/管理员/站长三级权限、兑换码分发、按 token 预冻结多退少补结算与用量日志",
+            "个人知识库与 Docker 开箱即用：支持跨项目 Markdown 个人知识库审批写入与联网搜索，提供完整 Docker Compose 一键部署方案"
           ]
         },
         {
@@ -1964,6 +2077,20 @@ export const mockData = {
             "读取授权的本地文件并跨会话记忆上下文",
             "通过 mini tools、Skills 与 MCP 扩展能力",
             "支持 13+ 云模型提供商及本地模型"
+          ]
+        },
+        {
+          "id": "prometheus",
+          "name": "Prometheus",
+          "url": "https://github.com/Mouseww/Prometheus",
+          "description": "开源可自托管的跨端 AI Agent 工作台，TUI、桌面、Web 与安卓共用同一会话，支持对话中途无缝切换 Pi、Claude Code、Codex 与 OpenCode。",
+          "icon": "https://github.com/Mouseww.png?size=128",
+          "githubRepo": "Mouseww/Prometheus",
+          "features": [
+            "会话内实时切换 Agent 运行时：对话中途可随时在 Pi、Claude Code、Codex、OpenCode 与 ACP 智能体间切换，上下文无损延续",
+            "四端统一会话续接：桌面端（Tauri 2）、Web 浏览器、TUI 终端与 Android 客户端共用一套服务端与协议，出门手机无缝续接",
+            "隐私面罩与先问再做防线：写文件与命令执行前弹窗完整确认，连接串与密钥等机密在出网前经 Veil 隐私面罩脱敏换化名",
+            "万物皆插件与自主目标推进：通过 definePlugin 扩展网关、知识库、MCP、Computer Use 与内置浏览器，支持 /goal 连续循环执行"
           ]
         },
         {
