@@ -10,41 +10,51 @@
         <div class="command-palette-modal" role="dialog" aria-modal="true" aria-label="全局指令搜索面板">
           <!-- 搜索输入栏 -->
           <div class="palette-input-row">
-            <span class="palette-search-icon">🔍</span>
+            <span class="palette-search-icon" aria-hidden="true">🔍</span>
             <input
               ref="inputRef"
               v-model="searchQuery"
               type="text"
               class="palette-input"
+              aria-label="全局搜索 Agent、Skill、MCP 或系统指令"
               placeholder="快速搜索 Agent、Skill、MCP 或系统指令... (支持拼音/英文)"
               @keydown.down.prevent="navigateDown"
               @keydown.up.prevent="navigateUp"
               @keydown.enter.prevent="executeActiveItem"
             />
-            <kbd class="palette-esc-kbd" @click="closePalette">ESC</kbd>
+            <button
+              type="button"
+              class="palette-esc-kbd"
+              aria-label="关闭命令面板"
+              title="关闭命令面板"
+              @click="closePalette"
+            >
+              ESC
+            </button>
           </div>
 
           <!-- 分类过滤筛选胶囊 -->
-          <div class="palette-filter-row">
+          <div class="palette-filter-row" role="group" aria-label="结果类型筛选">
             <button
               v-for="filter in typeFilters"
               :key="filter.id"
               type="button"
               class="filter-pill"
               :class="{ 'is-active': activeFilter === filter.id }"
-              @click="activeFilter = filter.id"
+              :aria-pressed="activeFilter === filter.id"
+              @click="selectFilter(filter.id)"
             >
-              <span>{{ filter.icon }}</span>
+              <span aria-hidden="true">{{ filter.icon }}</span>
               <span>{{ filter.label }}</span>
             </button>
           </div>
 
           <!-- 搜索结果列表 -->
-          <div ref="listRef" class="palette-results-list">
+          <div ref="listRef" class="palette-results-list" role="listbox" aria-label="搜索结果">
             <template v-if="groupedResults.length">
               <div v-for="group in groupedResults" :key="group.title" class="result-group">
                 <div class="group-header">
-                  <span>{{ group.icon }}</span>
+                  <span aria-hidden="true">{{ group.icon }}</span>
                   <span class="group-title">{{ group.title }}</span>
                   <span class="group-count">{{ group.items.length }}</span>
                 </div>
@@ -52,12 +62,23 @@
                 <div
                   v-for="item in group.items"
                   :key="item.uniqueKey"
+                  role="option"
+                  :aria-selected="activeIndex === item.globalIndex"
                   class="result-item"
                   :class="{ 'is-selected': activeIndex === item.globalIndex }"
-                  @mouseenter="activeIndex = item.globalIndex"
+                  @mouseenter="setActiveIndex(item.globalIndex)"
                   @click="handleItemClick(item)"
                 >
-                  <span class="item-icon">{{ item.icon }}</span>
+                  <span class="item-icon">
+                    <img
+                      v-if="isImageIcon(item.icon) && !brokenIcons[item.uniqueKey]"
+                      :src="item.icon"
+                      :alt="item.name"
+                      class="item-icon-img"
+                      @error="markIconBroken(item.uniqueKey)"
+                    />
+                    <span v-else aria-hidden="true">{{ getIconFallback(item) }}</span>
+                  </span>
                   <div class="item-content">
                     <div class="item-title-row">
                       <span class="item-title">{{ item.name }}</span>
@@ -79,7 +100,7 @@
 
             <!-- 无匹配提示 -->
             <div v-else class="palette-empty-state">
-              <span class="empty-icon">🪐</span>
+              <span class="empty-icon" aria-hidden="true">🪐</span>
               <p class="empty-title">未找到与 "{{ searchQuery }}" 相关的内容</p>
               <p class="empty-sub">尝试搜索其它 Agent 智能体、Skill SOP 或 MCP 协议</p>
             </div>
@@ -103,14 +124,24 @@
 </template>
 
 <script setup>
-import { computed, nextTick, onMounted, onUnmounted, ref } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, reactive, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import { useThemeStore } from '@/stores/theme.js'
-import { mockData } from '@/mock/user_data/pyiy_agent_nav.js'
+import { useNavigation } from '@/apis/useNavigation.js'
+import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
+import { createDirectorySearch } from '@/utils/directorySearch.js'
+import {
+  getRepositoryForSite,
+  getSiteCapabilities,
+  getSitePlatforms,
+  getSiteShortDescription,
+} from '@/utils/catalogHelpers.js'
 
 const router = useRouter()
 const themeStore = useThemeStore()
+const { categories, fetchCategories } = useNavigation()
+const { fetchRepositoryCatalog, getRepositoryRecord } = useRepositoryCatalog()
 
 const isOpen = ref(false)
 const searchQuery = ref('')
@@ -118,6 +149,7 @@ const activeFilter = ref('all')
 const activeIndex = ref(0)
 const inputRef = ref(null)
 const listRef = ref(null)
+const brokenIcons = reactive({})
 
 const typeFilters = [
   { id: 'all', label: '全部', icon: '🌐' },
@@ -127,21 +159,66 @@ const typeFilters = [
   { id: 'action', label: '系统指令', icon: '⚙️' },
 ]
 
-// 扁平化所有 Agents 数据
+// 空查询默认视图必须始终暴露这四个系统指令入口
+const REQUIRED_ACTION_KEYS = ['action-updates', 'action-about', 'action-privacy', 'action-admin']
+
+// 只有合法的绝对 HTTPS 地址才使用 <img>；http / 相对路径 / data URI 一律回退到 emoji 或首字母
+const isImageIcon = (icon) => {
+  if (typeof icon !== 'string' || !icon) return false
+  try {
+    return new URL(icon).protocol === 'https:'
+  } catch {
+    return false
+  }
+}
+
+const TYPE_ICON_FALLBACKS = { agent: '🤖', skill: '⚡', mcp: '🔌', action: '⚙️' }
+
+const getIconFallback = (item) => {
+  const icon = item?.icon
+  if (typeof icon === 'string' && icon) {
+    // 短 emoji / 符号直接展示
+    if (icon.length <= 4 && !/^(https?:|\/|data:)/i.test(icon)) return icon
+    // URL 型图标（http、相对路径、data URI）或加载失败时回退为名称首字母
+    return (item.name || '?').trim().charAt(0).toUpperCase()
+  }
+  return TYPE_ICON_FALLBACKS[item?.type] || '🤖'
+}
+
+const markIconBroken = (key) => {
+  brokenIcons[key] = true
+}
+
+const isAppLocked = () => {
+  if (typeof document === 'undefined') return false
+  return Boolean(document.querySelector('[data-lock-overlay="true"], .lock-container')) ||
+    document.documentElement.dataset.appLocked === 'true'
+}
+
+// 扁平化所有 Agents 数据 (复用 catalogHelpers 作为单一事实来源)
 const allAgents = computed(() => {
   const list = []
-  mockData.categories.forEach((cat) => {
-    (cat.sites || []).forEach((site) => {
+  ;(categories.value || []).forEach((cat) => {
+    ;(cat.sites || []).forEach((site) => {
+      const repo = getRepositoryForSite(site)
+      const catalogInfo = repo ? getRepositoryRecord(repo) : null
       list.push({
         uniqueKey: `agent-${cat.id}-${site.id}`,
         id: site.id,
         categoryId: cat.id,
         name: site.name,
-        description: site.description,
+        description: getSiteShortDescription(site, catalogInfo),
         icon: site.icon || '🤖',
         type: 'agent',
+        category: cat.name,
         badge: cat.name,
         tag: site.tag || '',
+        platforms: getSitePlatforms(site, catalogInfo),
+        capabilities: getSiteCapabilities(site, catalogInfo),
+        features: site.features || catalogInfo?.features || [],
+        language: catalogInfo?.language || '',
+        topics: catalogInfo?.topics || [],
+        searchText: [site.url, site.githubRepo, repo].filter(Boolean).join(' '),
         actionText: '查看产品详情',
         url: site.url,
       })
@@ -154,7 +231,7 @@ const allAgents = computed(() => {
 const allSkills = computed(() => {
   const list = []
   skillCategories.forEach((cat) => {
-    (cat.sites || []).forEach((skill) => {
+    ;(cat.sites || []).forEach((skill) => {
       list.push({
         uniqueKey: `skill-${skill.id}`,
         id: skill.id,
@@ -162,7 +239,12 @@ const allSkills = computed(() => {
         description: skill.description,
         icon: skill.icon || '⚡',
         type: 'skill',
+        category: cat.name,
         badge: skill.categoryTag || 'Skill',
+        platforms: skill.ecosystem || [],
+        capabilities: skill.triggers || [],
+        features: skill.keyPrinciples || [],
+        searchText: [skill.installCommand, skill.githubRepo, skill.promptSnippet].filter(Boolean).join(' '),
         actionText: '打开技能工作台',
         promptSnippet: skill.promptSnippet,
       })
@@ -175,7 +257,7 @@ const allSkills = computed(() => {
 const allMcps = computed(() => {
   const list = []
   mcpCategories.forEach((cat) => {
-    (cat.sites || []).forEach((mcp) => {
+    ;(cat.sites || []).forEach((mcp) => {
       list.push({
         uniqueKey: `mcp-${mcp.id}`,
         id: mcp.id,
@@ -183,7 +265,12 @@ const allMcps = computed(() => {
         description: mcp.description,
         icon: mcp.icon || '🔌',
         type: 'mcp',
+        category: cat.name,
         badge: mcp.protocol ? `Protocol: ${mcp.protocol}` : 'MCP',
+        platforms: [mcp.runtime, mcp.protocol].filter(Boolean),
+        capabilities: [mcp.toolsCount ? `${mcp.toolsCount} Tools` : ''].filter(Boolean),
+        features: [],
+        searchText: [mcp.githubRepo, mcp.url, JSON.stringify(mcp.configs || {})].filter(Boolean).join(' '),
         actionText: '配置生成器',
       })
     })
@@ -199,18 +286,22 @@ const systemActions = computed(() => [
     description: '快速切换全站明暗主题视觉风格',
     icon: themeStore.isDarkMode ? '☀️' : '🌙',
     type: 'action',
+    category: '系统控制',
     badge: '系统控制',
     actionText: '立即切换',
+    searchText: 'theme dark light 主题 暗黑 亮色 夜间 日间',
     handler: () => themeStore.toggleTheme(),
   },
   {
     uniqueKey: 'action-home',
     name: '返回 AI Agents 导航首页',
-    description: '浏览全网 130+ 款开源自主智能体与工作台',
+    description: `浏览全网 ${allAgents.value.length || ''} 款开源自主智能体与工作台`.trim(),
     icon: '🤖',
     type: 'action',
+    category: '页面直达',
     badge: '页面直达',
     actionText: '跳转首页',
+    searchText: 'home index agents 首页 大厅',
     handler: () => router.push('/'),
   },
   {
@@ -219,8 +310,10 @@ const systemActions = computed(() => [
     description: '查看 UI/设计、深度搜索、研发与架构 4 大分类 Prompt 工作台',
     icon: '⚡',
     type: 'action',
+    category: '页面直达',
     badge: '页面直达',
     actionText: '跳转 Skills',
+    searchText: 'skills sop prompt 技能库',
     handler: () => router.push('/skills'),
   },
   {
@@ -229,44 +322,115 @@ const systemActions = computed(() => [
     description: '多客户端 JSON 配置生成器与 stdio/SSE 协议中心',
     icon: '🔌',
     type: 'action',
+    category: '页面直达',
     badge: '页面直达',
     actionText: '跳转 MCP',
+    searchText: 'mcp server json 协议中心',
     handler: () => router.push('/mcp'),
+  },
+  {
+    uniqueKey: 'action-updates',
+    name: '查看 GitHub 更新动态 (/updates)',
+    description: '追踪全站开源项目每日同步历史与 Star 排名变动',
+    icon: '🕒',
+    type: 'action',
+    category: '页面直达',
+    badge: '页面直达',
+    actionText: '查看更新',
+    searchText: 'updates history changelog 更新记录 动态',
+    handler: () => router.push('/updates'),
+  },
+  {
+    uniqueKey: 'action-about',
+    name: '关于本站与收录标准 (/about)',
+    description: '了解开源项目收录原则、同步机制与反馈入口',
+    icon: 'ℹ️',
+    type: 'action',
+    category: '页面直达',
+    badge: '页面直达',
+    actionText: '查看关于',
+    searchText: 'about 收录标准 关于本站',
+    handler: () => router.push('/about'),
+  },
+  {
+    uniqueKey: 'action-privacy',
+    name: '隐私政策与免责声明 (/privacy)',
+    description: '查看数据隐私承诺、本地存储说明与开源版权声明',
+    icon: '🛡️',
+    type: 'action',
+    category: '页面直达',
+    badge: '页面直达',
+    actionText: '查看隐私',
+    searchText: 'privacy policy 隐私政策 免责声明',
+    handler: () => router.push('/privacy'),
+  },
+  {
+    uniqueKey: 'action-admin',
+    name: '进入管理控制台 (/admin)',
+    description: '管理导航分类、收录项目与 GitHub 数据同步',
+    icon: '⚙️',
+    type: 'action',
+    category: '系统管理',
+    badge: '系统管理',
+    actionText: '进入后台',
+    searchText: 'admin console 管理后台 控制台',
+    handler: () => router.push('/admin'),
   },
 ])
 
+const searchEngine = computed(() =>
+  createDirectorySearch([
+    ...systemActions.value,
+    ...allAgents.value,
+    ...allSkills.value,
+    ...allMcps.value,
+  ])
+)
+
 // 过滤与聚合
 const flatFilteredResults = computed(() => {
-  const q = searchQuery.value.trim().toLowerCase()
+  const q = searchQuery.value.trim()
   const filter = activeFilter.value
 
-  let pool = []
-  if (filter === 'all' || filter === 'agent') pool = pool.concat(allAgents.value)
-  if (filter === 'all' || filter === 'skill') pool = pool.concat(allSkills.value)
-  if (filter === 'all' || filter === 'mcp') pool = pool.concat(allMcps.value)
-  if (filter === 'all' || filter === 'action') pool = pool.concat(systemActions.value)
-
   if (!q) {
-    // 默认展示部分精选内容
-    return pool.slice(0, 30)
+    if (filter === 'action') return systemActions.value
+    if (filter === 'agent') return allAgents.value.slice(0, 30)
+    if (filter === 'skill') return allSkills.value.slice(0, 30)
+    if (filter === 'mcp') return allMcps.value.slice(0, 30)
+
+    // 空查询默认展示均衡组合：四个必备系统指令 + 少量其它动作 + Agents + Skills + MCPs
+    const requiredActions = systemActions.value.filter((action) =>
+      REQUIRED_ACTION_KEYS.includes(action.uniqueKey)
+    )
+    const extraActions = systemActions.value
+      .filter((action) => !REQUIRED_ACTION_KEYS.includes(action.uniqueKey))
+      .slice(0, 2)
+    return [
+      ...requiredActions,
+      ...extraActions,
+      ...allAgents.value.slice(0, 8),
+      ...allSkills.value.slice(0, 6),
+      ...allMcps.value.slice(0, 6),
+    ]
   }
 
-  return pool.filter((item) => {
-    const text = `${item.name} ${item.description} ${item.badge || ''} ${item.tag || ''}`.toLowerCase()
-    return text.includes(q)
-  })
+  return searchEngine.value
+    .search(q)
+    .map((result) => result.item)
+    .filter((item) => filter === 'all' || item.type === filter)
+    .slice(0, 40)
 })
 
-// 分组渲染
+// 分组渲染 (保持全局索引连贯)
 const groupedResults = computed(() => {
   const groups = []
   const items = flatFilteredResults.value
 
   let currentIndex = 0
+  const actionItems = items.filter((i) => i.type === 'action').map((i) => ({ ...i, globalIndex: currentIndex++ }))
   const agentItems = items.filter((i) => i.type === 'agent').map((i) => ({ ...i, globalIndex: currentIndex++ }))
   const skillItems = items.filter((i) => i.type === 'skill').map((i) => ({ ...i, globalIndex: currentIndex++ }))
   const mcpItems = items.filter((i) => i.type === 'mcp').map((i) => ({ ...i, globalIndex: currentIndex++ }))
-  const actionItems = items.filter((i) => i.type === 'action').map((i) => ({ ...i, globalIndex: currentIndex++ }))
 
   if (actionItems.length) groups.push({ title: '系统快捷指令', icon: '⚙️', items: actionItems })
   if (agentItems.length) groups.push({ title: 'AI Agents 智能体', icon: '🤖', items: agentItems })
@@ -276,7 +440,19 @@ const groupedResults = computed(() => {
   return groups
 })
 
-const totalCount = computed(() => flatFilteredResults.value.length)
+const orderedFlatResults = computed(() => groupedResults.value.flatMap((group) => group.items))
+const totalCount = computed(() => orderedFlatResults.value.length)
+
+watch([searchQuery, activeFilter], () => {
+  activeIndex.value = 0
+})
+
+// 结果集缩减时把选中项夹回有效范围，避免高亮丢失
+watch(totalCount, (count) => {
+  if (activeIndex.value >= count) {
+    activeIndex.value = count > 0 ? count - 1 : 0
+  }
+})
 
 // 键盘导航
 const navigateDown = () => {
@@ -300,22 +476,37 @@ const scrollToActive = () => {
   })
 }
 
-// 执行选择
+// 锁定态禁止任何面板交互（鼠标选中 / 过滤切换）
+const setActiveIndex = (index) => {
+  if (isAppLocked()) return
+  activeIndex.value = index
+}
+
+const selectFilter = (filterId) => {
+  if (isAppLocked()) return
+  activeFilter.value = filterId
+}
+
+// 执行选择 (支持深链直达 Skill / MCP)
 const handleItemClick = (item) => {
+  if (isAppLocked()) {
+    closePalette()
+    return
+  }
   closePalette()
   if (item.type === 'agent') {
     router.push(`/product/${item.categoryId}/${item.id}`)
   } else if (item.type === 'skill') {
-    router.push('/skills')
+    router.push({ path: '/skills', query: { skill: item.id } })
   } else if (item.type === 'mcp') {
-    router.push('/mcp')
+    router.push({ path: '/mcp', query: { mcp: item.id } })
   } else if (item.type === 'action' && item.handler) {
     item.handler()
   }
 }
 
 const executeActiveItem = () => {
-  const current = flatFilteredResults.value[activeIndex.value]
+  const current = orderedFlatResults.value[activeIndex.value]
   if (current) {
     handleItemClick(current)
   }
@@ -323,6 +514,12 @@ const executeActiveItem = () => {
 
 // 打开/关闭
 const openPalette = () => {
+  if (isAppLocked()) {
+    isOpen.value = false
+    searchQuery.value = ''
+    activeIndex.value = 0
+    return
+  }
   isOpen.value = true
   searchQuery.value = ''
   activeIndex.value = 0
@@ -335,11 +532,14 @@ const closePalette = () => {
   isOpen.value = false
 }
 
-// 快捷键全局监听
+// 快捷键全局监听 (独占 Cmd+K / Ctrl+K)
 const handleKeyDown = (e) => {
-  // Cmd + K or Ctrl + K
   if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
     e.preventDefault()
+    if (isAppLocked()) {
+      closePalette()
+      return
+    }
     if (isOpen.value) {
       closePalette()
     } else {
@@ -348,14 +548,32 @@ const handleKeyDown = (e) => {
   }
 }
 
+// 锁定层可能在面板打开后出现，监听 DOM 变化立即关闭面板
+let lockObserver = null
+
 onMounted(() => {
+  fetchCategories()
+  fetchRepositoryCatalog()
   window.addEventListener('keydown', handleKeyDown)
   window.addEventListener('open-command-palette', openPalette)
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined') {
+    lockObserver = new MutationObserver(() => {
+      if (isOpen.value && isAppLocked()) closePalette()
+    })
+    lockObserver.observe(document.documentElement, {
+      attributes: true,
+      childList: true,
+      subtree: true,
+      attributeFilter: ['data-app-locked', 'data-lock-overlay', 'class'],
+    })
+  }
 })
 
 onUnmounted(() => {
   window.removeEventListener('keydown', handleKeyDown)
   window.removeEventListener('open-command-palette', openPalette)
+  lockObserver?.disconnect()
 })
 
 defineExpose({
@@ -369,7 +587,7 @@ defineExpose({
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background: rgba(15, 23, 42, 0.6);
+  background: var(--overlay-backdrop);
   backdrop-filter: blur(12px);
   display: flex;
   align-items: flex-start;
@@ -383,7 +601,7 @@ defineExpose({
   background: var(--color-background);
   border: 1px solid var(--color-border);
   border-radius: 16px;
-  box-shadow: 0 20px 50px -10px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05);
+  box-shadow: var(--shadow-elevated);
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -473,9 +691,9 @@ defineExpose({
 }
 
 .filter-pill.is-active {
-  background: rgba(30, 102, 209, 0.12);
-  color: #1e66d1;
-  border-color: rgba(30, 102, 209, 0.3);
+  background: var(--color-accent-bg);
+  color: var(--color-accent);
+  border-color: var(--color-accent-border);
 }
 
 /* 结果列表 */
@@ -541,6 +759,14 @@ defineExpose({
   justify-content: center;
   flex-shrink: 0;
   border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.item-icon-img {
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  object-fit: contain;
 }
 
 .item-content {
@@ -567,17 +793,17 @@ defineExpose({
   font-size: 10px;
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(99, 102, 241, 0.12);
-  color: #6366f1;
+  background: var(--color-tag-indigo-bg);
+  color: var(--color-tag-indigo);
   font-weight: 600;
   line-height: 1.2;
-  border: 1px solid rgba(99, 102, 241, 0.25);
+  border: 1px solid var(--color-tag-indigo-border);
 }
 
 .item-tag-badge.tag-bot {
-  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
-  color: var(--tag-bot-text, #059669);
-  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
+  background: var(--tag-bot-bg);
+  color: var(--tag-bot-text);
+  border-color: var(--tag-bot-border);
 }
 
 .item-badge {
@@ -587,10 +813,10 @@ defineExpose({
   font-weight: 600;
 }
 
-.badge-agent { background: rgba(30, 102, 209, 0.1); color: #1e66d1; }
-.badge-skill { background: rgba(139, 92, 246, 0.1); color: #8b5cf6; }
-.badge-mcp { background: rgba(16, 185, 129, 0.1); color: #10b981; }
-.badge-action { background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+.badge-agent { background: var(--color-accent-bg); color: var(--color-accent); }
+.badge-skill { background: var(--color-domain-ui-bg); color: var(--color-domain-ui); }
+.badge-mcp { background: var(--color-domain-dev-bg); color: var(--color-domain-dev); }
+.badge-action { background: var(--color-domain-strategy-bg); color: var(--color-domain-strategy); }
 
 .item-desc {
   font-size: 12px;

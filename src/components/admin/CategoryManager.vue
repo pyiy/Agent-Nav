@@ -312,28 +312,28 @@ const handleImageError = (event) => {
   align-items: center;
   margin-bottom: 30px;
   padding-bottom: 20px;
-  border-bottom: 2px solid var(--surface-border);
+  border-bottom: 2px solid var(--surface-subtle);
 }
 
 .manager-header h2 {
-  color: var(--text-main);
+  color: var(--color-heading);
   margin: 0;
   font-size: 24px;
 }
 
 .drag-tip {
-  background: var(--tag-bg);
-  border: 1px solid var(--color-info-border);
+  background: var(--color-domain-search-bg);
+  border: 1px solid var(--color-accent-bg);
   border-radius: 6px;
   padding: 10px 16px;
   margin-bottom: 20px;
-  color: var(--primary);
+  color: var(--color-domain-search);
   font-size: 14px;
 }
 
 .tip-handle {
   display: inline-block;
-  background: var(--color-info-bg);
+  background: var(--color-accent-bg);
   padding: 1px 6px;
   border-radius: 3px;
   font-weight: bold;
@@ -356,24 +356,24 @@ const handleImageError = (event) => {
 
 .add-btn {
   background: var(--color-success);
-  color: var(--color-on-primary);
+  color: white;
 }
 
 .add-btn:hover {
-  background: var(--color-success-hover);
+  background: var(--color-success);
 }
 
 .save-btn {
-  background: var(--primary-fill);
-  color: var(--color-on-primary);
+  background: var(--color-domain-search);
+  color: white;
 }
 
 .save-btn:hover:not(:disabled) {
-  background: var(--primary-fill-hover);
+  background: var(--color-domain-search);
 }
 
 .save-btn:disabled {
-  background: var(--color-disabled-bg);
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -390,10 +390,10 @@ const handleImageError = (event) => {
 }
 
 .category-item {
-  background: var(--surface);
+  background: var(--bg);
   border-radius: 8px;
   padding: 20px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
   transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 
@@ -402,9 +402,9 @@ const handleImageError = (event) => {
 }
 
 .category-item.clickable:hover {
-  box-shadow: var(--shadow-card);
-  background: var(--surface-hover);
-  border-color: var(--primary);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  background: var(--surface-subtle);
+  border-color: var(--color-domain-search);
 }
 
 .category-header {
@@ -434,18 +434,18 @@ const handleImageError = (event) => {
 
 .category-details h3 {
   margin: 0 0 5px 0;
-  color: var(--text-main);
+  color: var(--color-heading);
   cursor: pointer;
   transition: color 0.3s ease;
 }
 
 .category-details h3:hover {
-  color: var(--primary);
+  color: var(--color-domain-search);
 }
 
 .category-details p {
   margin: 0;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   font-size: 14px;
 }
 
@@ -456,9 +456,8 @@ const handleImageError = (event) => {
 }
 
 .order-badge {
-  background: var(--tag-bg);
-  color: var(--tag-text);
-  border: 1px solid var(--color-info-border);
+  background: var(--color-domain-search);
+  color: white;
   padding: 4px 8px;
   border-radius: 12px;
   font-size: 12px;
@@ -478,7 +477,7 @@ const handleImageError = (event) => {
 .drag-handle {
   cursor: grab;
   font-size: 18px;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   user-select: none;
   padding: 5px 8px;
   border-radius: 4px;
@@ -487,8 +486,8 @@ const handleImageError = (event) => {
 }
 
 .drag-handle:hover {
-  color: var(--primary);
-  background: var(--tag-bg);
+  color: var(--color-domain-search);
+  background: rgba(52, 152, 219, 0.1);
 }
 
 .drag-handle:active {
@@ -497,8 +496,8 @@ const handleImageError = (event) => {
 
 .sortable-ghost {
   opacity: 0.4;
-  border: 2px dashed var(--primary) !important;
-  background: var(--tag-bg) !important;
+  border: 2px dashed var(--color-domain-search) !important;
+  background: var(--color-domain-search-bg) !important;
 }
 
 .sortable-chosen {
@@ -507,23 +506,21 @@ const handleImageError = (event) => {
 }
 
 .edit-btn {
-  background: var(--color-warning-bg);
-  color: var(--color-warning);
-  border: 1px solid var(--color-warning-border);
+  background: var(--color-warning);
+  color: white;
 }
 
 .edit-btn:hover {
-  background: var(--color-warning-border);
+  background: var(--color-warning);
 }
 
 .delete-btn {
-  background: var(--color-danger-bg);
-  color: var(--color-danger);
-  border: 1px solid var(--color-danger-border);
+  background: var(--color-danger);
+  color: white;
 }
 
 .delete-btn:hover {
-  background: var(--color-danger-border);
+  background: var(--color-danger);
 }
 
 .sites-preview {
@@ -543,7 +540,7 @@ const handleImageError = (event) => {
   padding: 10px;
   background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
 }
 
 .site-preview img {
@@ -555,7 +552,7 @@ const handleImageError = (event) => {
 
 .site-preview span {
   font-size: 12px;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   text-align: center;
   line-height: 1.2;
 }
@@ -565,9 +562,9 @@ const handleImageError = (event) => {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  background: var(--chip-bg);
+  background: var(--surface-subtle);
   border-radius: 6px;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   font-size: 12px;
   font-weight: 500;
 }
@@ -602,12 +599,12 @@ const handleImageError = (event) => {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  border-bottom: 1px solid var(--surface-border);
+  border-bottom: 1px solid var(--surface-subtle);
 }
 
 .modal-header h3 {
   margin: 0;
-  color: var(--text-main);
+  color: var(--color-heading);
 }
 
 .close-btn {
@@ -615,15 +612,14 @@ const handleImageError = (event) => {
   border: none;
   font-size: 20px;
   cursor: pointer;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   padding: 5px;
   border-radius: 4px;
   transition: background-color 0.3s ease;
 }
 
 .close-btn:hover {
-  background: var(--surface-hover);
-  color: var(--text-main);
+  background: var(--bg);
 }
 
 .category-form {
@@ -637,16 +633,14 @@ const handleImageError = (event) => {
 .form-group label {
   display: block;
   margin-bottom: 8px;
-  color: var(--text-main);
+  color: var(--color-text-meta);
   font-weight: 500;
 }
 
 .form-input {
   width: 100%;
   padding: 10px;
-  border: 1px solid var(--surface-border);
-  background: var(--input-bg);
-  color: var(--text-main);
+  border: 2px solid var(--border-subtle);
   border-radius: 4px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -654,7 +648,7 @@ const handleImageError = (event) => {
 
 .form-input:focus {
   outline: none;
-  border-color: var(--primary);
+  border-color: var(--color-domain-search);
 }
 
 .icon-input {
@@ -672,8 +666,7 @@ const handleImageError = (event) => {
   gap: 5px;
   margin-top: 10px;
   padding: 10px;
-  background: var(--surface-subtle);
-  border: 1px solid var(--surface-border);
+  background: var(--bg);
   border-radius: 4px;
 }
 
@@ -692,7 +685,7 @@ const handleImageError = (event) => {
 }
 
 .emoji-item:hover {
-  background: var(--tag-bg);
+  background: var(--color-domain-search);
 }
 
 .form-actions {
@@ -701,7 +694,7 @@ const handleImageError = (event) => {
   gap: 10px;
   margin-top: 30px;
   padding-top: 20px;
-  border-top: 1px solid var(--surface-border);
+  border-top: 1px solid var(--surface-subtle);
 }
 
 .cancel-btn, .submit-btn {
@@ -714,21 +707,21 @@ const handleImageError = (event) => {
 }
 
 .cancel-btn {
-  background: var(--color-neutral-btn);
-  color: var(--color-on-primary);
+  background: var(--color-text-subtle);
+  color: white;
 }
 
 .cancel-btn:hover {
-  background: var(--color-neutral-btn-hover);
+  background: var(--color-text-subtle);
 }
 
 .submit-btn {
   background: var(--color-success);
-  color: var(--color-on-primary);
+  color: white;
 }
 
 .submit-btn:hover {
-  background: var(--color-success-hover);
+  background: var(--color-success);
 }
 
 @media (max-width: 768px) {
@@ -745,5 +738,30 @@ const handleImageError = (event) => {
   .sites-grid {
     grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
   }
+}
+
+.order-badge {
+  border: 1px solid var(--color-info-border);
+}
+
+.edit-btn {
+  border: 1px solid var(--color-warning-border);
+}
+
+.delete-btn {
+  border: 1px solid var(--color-danger-border);
+}
+
+.close-btn:hover {
+  color: var(--text-main);
+}
+
+.form-input {
+  background: var(--input-bg);
+  color: var(--text-main);
+}
+
+.emoji-suggestions {
+  border: 1px solid var(--surface-border);
 }
 </style>

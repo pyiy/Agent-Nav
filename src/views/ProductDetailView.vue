@@ -22,7 +22,10 @@
             <span>返回导航</span>
           </button>
           <nav class="detail-breadcrumb" aria-label="面包屑导航">
-            <span class="crumb-category">{{ category.name }}</span>
+            <router-link
+              class="crumb-category"
+              :to="{ name: 'home', query: { cat: routeCategoryId } }"
+            >{{ category.name }}</router-link>
             <span class="crumb-separator">/</span>
             <span class="crumb-product">{{ product.name }}</span>
           </nav>
@@ -39,6 +42,19 @@
           >
             <span class="star-icon">{{ isProductPinned ? '★' : '☆' }}</span>
             <span>{{ isProductPinned ? '已收藏' : '收藏' }}</span>
+          </button>
+
+          <!-- 加入对比按钮 -->
+          <button
+            type="button"
+            class="product-detail-action-button"
+            :class="{ 'is-compared': isCompared }"
+            :aria-label="isCompared ? '从对比中移除' : '加入对比'"
+            :title="isCompared ? '从对比中移除' : '加入对比'"
+            @click="toggleProductCompare"
+          >
+            <span class="compare-icon" aria-hidden="true">⚖</span>
+            <span>{{ isCompared ? '已对比' : '加入对比' }}</span>
           </button>
 
           <!-- 复制链接按钮 -->
@@ -104,6 +120,19 @@
           </div>
           <p class="product-detail-summary">{{ displayDescription }}</p>
 
+          <div v-if="displayTopics.length || displayCapabilities.length" class="detail-tags">
+            <div v-if="displayCapabilities.length" class="detail-tag-row">
+              <span v-for="capability in displayCapabilities" :key="capability" class="detail-tag is-capability">
+                {{ capability }}
+              </span>
+            </div>
+            <div v-if="displayTopics.length" class="detail-tag-row">
+              <span v-for="topic in displayTopics" :key="topic" class="detail-tag"># {{ topic }}</span>
+            </div>
+          </div>
+
+          <p v-if="compareNotice" class="compare-inline-notice" role="status" aria-live="polite">{{ compareNotice }}</p>
+
           <div class="hero-actions">
             <a :href="product.url" target="_blank" rel="noopener noreferrer" class="hero-primary-link">
               访问产品官网 ↗
@@ -145,6 +174,10 @@
                 <div class="fact-row">
                   <dt>所属分类</dt>
                   <dd>{{ category.name }}</dd>
+                </div>
+                <div v-if="displayStars !== null" class="fact-row">
+                  <dt>GitHub Stars</dt>
+                  <dd class="numeric-cell">{{ formatStars(displayStars) }}</dd>
                 </div>
                 <div class="fact-row">
                   <dt>Last Update</dt>
@@ -209,14 +242,27 @@
 </template>
 
 <script setup>
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { useThemeStore } from '@/stores/theme.js'
-import { fetchRepositoryUpdate, normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
+import { fetchRepositoryUpdate } from '@/apis/useRepositoryUpdates.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { useNavigation } from '@/apis/useNavigation.js'
 import { usePinnedFavorites } from '@/composables/usePinnedFavorites.js'
 import PlatformSupport from '@/components/PlatformSupport.vue'
+import {
+  formatStars,
+  getCompareKey,
+  MAX_COMPARE_ITEMS,
+  getRepositoryForSite,
+  getSiteCapabilities,
+  getSitePlatforms,
+  getSiteShortDescription,
+  getSiteStars,
+  getSiteTopics,
+  readCompareKeys,
+  toggleCompareKey,
+} from '@/utils/catalogHelpers.js'
 
 const route = useRoute()
 const router = useRouter()
@@ -237,7 +283,7 @@ const supportsViewTransition = typeof document !== 'undefined' && typeof documen
 
 const routeCategoryId = computed(() => String(route.params.categoryId || ''))
 const routeSiteId = computed(() => String(route.params.siteId || ''))
-const productKey = computed(() => `${routeCategoryId.value}:${routeSiteId.value}`)
+const productKey = computed(() => getCompareKey(routeCategoryId.value, routeSiteId.value))
 
 const category = computed(() => categories.value.find((item) => String(item.id) === routeCategoryId.value) || null)
 const product = computed(() => category.value?.sites?.find((item) =>
@@ -245,16 +291,15 @@ const product = computed(() => category.value?.sites?.find((item) =>
   (routeSiteId.value === 'hermes-studio' && item.id === 'ekko-studio') ||
   (routeSiteId.value === 'bitfun' && item.id === 'openbitfun')
 ) || null)
-const repository = computed(() => normalizeGitHubRepository(product.value?.githubRepo || product.value?.github || product.value?.url))
+const repository = computed(() => getRepositoryForSite(product.value))
 const catalogInfo = computed(() => getRepositoryRecord(repository.value))
-const displayDescription = computed(() => catalogInfo.value?.shortDescription || product.value?.description || '暂未提供产品介绍。')
+const displayDescription = computed(() => getSiteShortDescription(product.value, catalogInfo.value, '暂未提供产品介绍。'))
 const detailedDescription = computed(() => catalogInfo.value?.detailedDescription || displayDescription.value)
 const displayFeatures = computed(() => (catalogInfo.value?.features?.length ? catalogInfo.value.features : (product.value?.features || [])))
-const displayPlatforms = computed(() => {
-  const platforms = catalogInfo.value?.platforms
-  if (Array.isArray(platforms)) return platforms
-  return repository.value ? [] : ['web']
-})
+const displayPlatforms = computed(() => getSitePlatforms(product.value, catalogInfo.value))
+const displayCapabilities = computed(() => getSiteCapabilities(product.value, catalogInfo.value))
+const displayTopics = computed(() => getSiteTopics(product.value, catalogInfo.value))
+const displayStars = computed(() => getSiteStars(catalogInfo.value))
 const displayLanguage = computed(() => catalogInfo.value?.language || '')
 const latestRelease = computed(() => {
   const release = catalogInfo.value?.latestRelease
@@ -266,6 +311,22 @@ const isProductPinned = computed(() => isPinned(productKey.value))
 
 const toggleProductPin = () => {
   togglePin(productKey.value)
+}
+
+const compareSelection = ref(readCompareKeys())
+const isCompared = computed(() => Boolean(productKey.value) && compareSelection.value.includes(productKey.value))
+const compareNotice = ref('')
+let compareNoticeTimer = null
+
+const toggleProductCompare = () => {
+  if (!productKey.value) return
+  const result = toggleCompareKey(compareSelection.value, productKey.value)
+  compareSelection.value = result.keys
+  if (compareNoticeTimer) clearTimeout(compareNoticeTimer)
+  compareNotice.value = result.limitReached ? `最多同时对比 ${MAX_COMPARE_ITEMS} 个工具，请先移除部分后再添加` : ''
+  if (result.limitReached) {
+    compareNoticeTimer = setTimeout(() => { compareNotice.value = '' }, 3200)
+  }
 }
 
 const copyCurrentUrl = async () => {
@@ -331,7 +392,7 @@ const handleImageError = (event) => {
 }
 
 const loadUpdateInfo = async (site) => {
-  const repositoryName = normalizeGitHubRepository(site?.githubRepo || site?.github || site?.url)
+  const repositoryName = getRepositoryForSite(site)
   if (!repositoryName) {
     updateInfo.value = { state: 'unavailable' }
     return
@@ -364,19 +425,39 @@ const loadProduct = async () => {
   loading.value = false
 }
 
-const goHome = () => router.push({ name: 'home' })
+let leaveResetTimer = null
+const resetLeaving = () => {
+  isLeaving.value = false
+  if (leaveResetTimer) {
+    clearTimeout(leaveResetTimer)
+    leaveResetTimer = null
+  }
+}
+
+const goHome = () => {
+  const navigation = router.push({ name: 'home' })
+  if (navigation && typeof navigation.catch === 'function') {
+    navigation.catch(resetLeaving)
+  }
+  return navigation
+}
 
 const goBack = () => {
   if (isLeaving.value) return
   isLeaving.value = true
   if (window.history.state?.back) {
     router.back()
+    leaveResetTimer = setTimeout(resetLeaving, 1200)
   } else {
     goHome()
   }
 }
 
 onMounted(loadProduct)
+onUnmounted(() => {
+  resetLeaving()
+  if (compareNoticeTimer) clearTimeout(compareNoticeTimer)
+})
 watch(productKey, loadProduct)
 watch(
   [product, catalogLastFetchedAt],
@@ -485,8 +566,8 @@ watch(
 }
 
 .product-detail-action-button.is-pinned {
-  border-color: #fadb14;
-  color: #d48806;
+  border-color: var(--color-pin-fill);
+  color: var(--color-pin);
   background: rgba(250, 219, 20, 0.1);
 }
 
@@ -515,7 +596,7 @@ watch(
   padding: 0 16px;
   border-radius: 8px;
   background: var(--color-accent-fill);
-  color: #ffffff;
+  color: var(--color-on-primary);
   font-size: 13px;
   font-weight: 600;
   text-decoration: none;
@@ -598,13 +679,13 @@ watch(
   padding: 3px 10px;
   border-radius: 6px;
   background: rgba(99, 102, 241, 0.12);
-  color: #6366f1;
+  color: var(--color-tag-indigo);
   border: 1px solid rgba(99, 102, 241, 0.25);
 }
 
 .product-tag-badge.tag-bot {
   background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
-  color: var(--tag-bot-text, #059669);
+  color: var(--tag-bot-text, var(--color-success));
   border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
 }
 
@@ -629,7 +710,7 @@ watch(
   padding: 10px 22px;
   border-radius: 10px;
   background: var(--color-accent-fill);
-  color: #ffffff;
+  color: var(--color-on-primary);
   font-weight: 600;
   font-size: 14px;
   text-decoration: none;
@@ -700,7 +781,7 @@ watch(
 }
 
 .feature-bullet {
-  color: #52c41a;
+  color: var(--color-success);
   font-weight: 700;
 }
 
@@ -744,12 +825,12 @@ watch(
   border-radius: 6px;
   font-size: 12px;
   background: rgba(82, 196, 26, 0.1);
-  color: #52c41a;
+  color: var(--color-success);
 }
 
 .repository-status.is-archived {
   background: rgba(250, 173, 20, 0.1);
-  color: #faad14;
+  color: var(--color-warning);
 }
 
 .platform-evidence-box {
@@ -796,6 +877,66 @@ watch(
   background: var(--color-background-mute);
   color: var(--color-text-subtle);
   font-size: 11px;
+}
+
+.crumb-category {
+  color: var(--color-text-meta);
+  text-decoration: none;
+}
+
+.crumb-category:hover {
+  color: var(--color-accent);
+  text-decoration: underline;
+}
+
+.product-detail-action-button.is-compared {
+  border-color: var(--color-accent);
+  background: var(--color-accent-bg);
+  color: var(--color-accent);
+}
+
+.detail-tags {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin: -8px 0 24px;
+}
+
+.detail-tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.detail-tag {
+  padding: 2px 9px;
+  border-radius: 6px;
+  border: 1px solid var(--color-border);
+  background: var(--color-background-soft);
+  color: var(--color-text-meta);
+  font-size: 12px;
+}
+
+.detail-tag.is-capability {
+  border-color: var(--color-accent-border);
+  background: var(--color-accent-bg);
+  color: var(--color-accent);
+}
+
+.compare-inline-notice {
+  margin: 0 0 16px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px solid var(--color-warning-border);
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+  font-size: 12.5px;
+}
+
+.product-detail-facts .numeric-cell {
+  font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 860px) {

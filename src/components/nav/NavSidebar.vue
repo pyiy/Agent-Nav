@@ -10,24 +10,31 @@
     </div>
 
     <!-- 快捷全局搜索入口 (Cmd+K) -->
-    <div class="sidebar-search-trigger" @click="openCommandPalette">
-      <svg class="search-trigger-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+    <button
+      type="button"
+      class="sidebar-search-trigger"
+      aria-label="打开全站指令搜索面板"
+      @click="openCommandPalette"
+    >
+      <svg class="search-trigger-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
         <circle cx="11" cy="11" r="8"></circle>
         <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
       </svg>
       <span class="search-trigger-text">全站指令搜索</span>
       <kbd class="sidebar-kbd">⌘K</kbd>
-    </div>
+    </button>
 
     <!-- 分类导航滚动区 -->
     <nav class="category-nav" aria-label="分类导航">
       <!-- 全部 All -->
-      <div
+      <button
+        type="button"
         class="category-item all-item"
         :class="{ 'is-active': activeCategoryId === 'all' }"
+        :aria-pressed="activeCategoryId === 'all'"
         @click="$emit('select-category', 'all')"
       >
-        <span class="category-icon">
+        <span class="category-icon" aria-hidden="true">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
             <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
             <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
@@ -37,20 +44,26 @@
         </span>
         <span class="category-name">全站 Agents 总览</span>
         <span class="category-count">{{ totalSitesCount }}</span>
-      </div>
+      </button>
 
       <!-- AI Agents 分类列表 -->
       <ul class="category-list">
         <li
           v-for="category in categories"
           :key="category.id"
-          class="category-item"
-          :class="{ 'is-active': activeCategoryId === String(category.id) }"
-          @click="$emit('select-category', category.id)"
+          class="category-list-entry"
         >
-          <span class="category-icon">{{ category.icon }}</span>
-          <span class="category-name">{{ category.name }}</span>
-          <span class="category-count">{{ category.sites?.length || 0 }}</span>
+          <button
+            type="button"
+            class="category-item"
+            :class="{ 'is-active': activeCategoryId === String(category.id) }"
+            :aria-pressed="activeCategoryId === String(category.id)"
+            @click="$emit('select-category', category.id)"
+          >
+            <span class="category-icon" aria-hidden="true">{{ category.icon }}</span>
+            <span class="category-name">{{ category.name }}</span>
+            <span class="category-count">{{ category.sites?.length || 0 }}</span>
+          </button>
         </li>
       </ul>
 
@@ -113,6 +126,7 @@
       <button
         type="button"
         class="footer-link theme-toggle-link"
+        :aria-label="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
         :title="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
         @click="themeStore.toggleTheme"
       >
@@ -125,8 +139,8 @@
       </button>
 
       <!-- 关于与收录标准入口 -->
-      <router-link to="/about" class="footer-link info-link" title="关于本站与收录标准">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <router-link to="/about" class="footer-link info-link" aria-label="关于本站与收录标准" title="关于本站与收录标准">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="12" cy="12" r="10"></circle>
           <line x1="12" y1="16" x2="12" y2="12"></line>
           <line x1="12" y1="8" x2="12.01" y2="8"></line>
@@ -134,14 +148,14 @@
       </router-link>
 
       <!-- GitHub 源码与建议入口 -->
-      <a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer" class="footer-link github-link" title="GitHub 源码仓库与反馈">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+      <a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer" class="footer-link github-link" aria-label="GitHub 源码仓库与反馈" title="GitHub 源码仓库与反馈">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
         </svg>
       </a>
 
       <!-- 管理后台入口 -->
-      <router-link to="/admin" class="footer-link admin-link" title="管理后台">
+      <router-link to="/admin" class="footer-link admin-link" aria-label="管理后台" title="管理后台">
         <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="12" cy="12" r="3"></circle>
           <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
@@ -249,6 +263,7 @@ const handleLogoError = (e) => {
 
 /* 快捷搜索入口 */
 .sidebar-search-trigger {
+  width: calc(100% - 28px);
   margin: 10px 14px 4px;
   display: flex;
   align-items: center;
@@ -258,12 +273,14 @@ const handleLogoError = (e) => {
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
   cursor: pointer;
+  font: inherit;
+  text-align: left;
   transition: all 0.15s ease;
 }
 
 .sidebar-search-trigger:hover {
-  border-color: #1e66d1;
-  color: #1e66d1;
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 .sidebar-search-trigger:active {
@@ -310,7 +327,16 @@ const handleLogoError = (e) => {
   gap: 2px;
 }
 
+.category-list-entry {
+  display: flex;
+}
+
 .category-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font: inherit;
+  text-align: left;
   display: flex;
   align-items: center;
   gap: 9px;
@@ -333,8 +359,8 @@ const handleLogoError = (e) => {
 }
 
 .category-item.is-active {
-  background: rgba(30, 102, 209, 0.1);
-  color: #1e66d1;
+  background: var(--color-accent-bg);
+  color: var(--color-accent);
   font-weight: 700;
 }
 
@@ -358,8 +384,8 @@ const handleLogoError = (e) => {
 }
 
 .category-item.is-active .category-icon {
-  background: rgba(30, 102, 209, 0.16);
-  color: #1e66d1;
+  background: var(--color-accent-ring);
+  color: var(--color-accent);
 }
 
 .category-name {
@@ -379,8 +405,8 @@ const handleLogoError = (e) => {
 }
 
 .category-item.is-active .category-count {
-  background: rgba(30, 102, 209, 0.18);
-  color: #1e66d1;
+  background: var(--color-accent-ring);
+  color: var(--color-accent);
 }
 
 /* 精选专区入口卡片 */
@@ -429,13 +455,13 @@ const handleLogoError = (e) => {
 }
 
 .skill-entry:hover {
-  border-color: #8b5cf6;
-  background: rgba(139, 92, 246, 0.08);
+  border-color: var(--color-domain-ui);
+  background: var(--color-domain-ui-bg);
 }
 
 .mcp-entry:hover {
-  border-color: #10b981;
-  background: rgba(16, 185, 129, 0.08);
+  border-color: var(--color-domain-dev);
+  background: var(--color-domain-dev-bg);
 }
 
 .entry-icon-wrap {
@@ -449,13 +475,13 @@ const handleLogoError = (e) => {
 }
 
 .skill-icon-wrap {
-  background: rgba(139, 92, 246, 0.12);
-  color: #8b5cf6;
+  background: var(--color-domain-ui-bg);
+  color: var(--color-domain-ui);
 }
 
 .mcp-icon-wrap {
-  background: rgba(16, 185, 129, 0.12);
-  color: #10b981;
+  background: var(--color-domain-dev-bg);
+  color: var(--color-domain-dev);
 }
 
 .entry-text {
@@ -486,13 +512,13 @@ const handleLogoError = (e) => {
 }
 
 .skill-pill {
-  background: rgba(139, 92, 246, 0.2);
-  color: #8b5cf6;
+  background: var(--color-domain-ui-bg);
+  color: var(--color-domain-ui);
 }
 
 .mcp-pill {
-  background: rgba(16, 185, 129, 0.2);
-  color: #10b981;
+  background: var(--color-domain-dev-bg);
+  color: var(--color-domain-dev);
 }
 
 .entry-desc {

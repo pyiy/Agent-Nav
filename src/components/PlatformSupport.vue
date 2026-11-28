@@ -72,10 +72,10 @@ const summaryLabel = computed(() => supportedLabels.value.length
   align-items: center;
   gap: 5px;
   padding: 0 8px;
-  border: 1px solid #cad7e5;
+  border: 1px solid var(--color-chip-border);
   border-radius: 5px;
-  background: #f3f7fa;
-  color: #263746;
+  background: var(--color-chip-surface);
+  color: var(--color-chip-text);
   font-size: 12px;
   line-height: 1;
 }
@@ -97,23 +97,13 @@ const summaryLabel = computed(() => supportedLabels.value.length
   min-height: 21px;
   justify-content: center;
   padding: 0;
-  border-color: transparent;
+  border-color: var(--color-chip-compact-border);
   border-radius: 4px;
+  background: var(--color-chip-compact-bg);
 }
 
 .is-compact .platform-support-item svg {
   width: 14px;
   height: 14px;
-}
-
-.is-compact .platform-support-item {
-  border-color: #dbe3ea;
-  background: #f0f4f7;
-}
-
-:global(.dark) .platform-support-item {
-  border-color: #3b4650;
-  background: #20262b;
-  color: #d4dce3;
 }
 </style>

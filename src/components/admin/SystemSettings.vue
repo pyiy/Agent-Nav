@@ -703,13 +703,13 @@ onMounted(() => {
 }
 
 .settings-header h2 {
-  color: var(--text-main);
+  color: var(--color-heading);
   margin: 0 0 10px 0;
   font-size: 24px;
 }
 
 .settings-header p {
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   margin: 0;
   font-size: 16px;
 }
@@ -717,13 +717,13 @@ onMounted(() => {
 .settings-section {
   margin-bottom: 40px;
   padding: 25px;
-  background: var(--surface);
+  background: var(--bg);
   border-radius: 8px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
 }
 
 .settings-section h3 {
-  color: var(--text-main);
+  color: var(--color-heading);
   margin: 0 0 20px 0;
   font-size: 18px;
   font-weight: 600;
@@ -763,11 +763,11 @@ onMounted(() => {
   padding: 20px;
   background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
 }
 
 .github-status.connected {
-  border-color: var(--color-success-border);
+  border-color: var(--color-success);
   background: var(--color-success-bg);
 }
 
@@ -792,12 +792,12 @@ onMounted(() => {
 
 .status-text {
   font-weight: 500;
-  color: var(--text-main);
+  color: var(--color-heading);
 }
 
 .repo-info p {
   margin: 5px 0;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   font-size: 14px;
 }
 
@@ -811,13 +811,11 @@ onMounted(() => {
 .permission-badge.success {
   background: var(--color-success-bg);
   color: var(--color-success);
-  border: 1px solid var(--color-success-border);
 }
 
 .permission-badge.warning {
   background: var(--color-warning-bg);
   color: var(--color-warning);
-  border: 1px solid var(--color-warning-border);
 }
 
 .error-info p {
@@ -828,8 +826,8 @@ onMounted(() => {
 
 .test-btn {
   padding: 8px 16px;
-  background: var(--primary-fill);
-  color: var(--color-on-primary);
+  background: var(--color-domain-search);
+  color: white;
   border: none;
   border-radius: 4px;
   cursor: pointer;
@@ -838,11 +836,11 @@ onMounted(() => {
 }
 
 .test-btn:hover:not(:disabled) {
-  background: var(--primary-fill-hover);
+  background: var(--color-domain-search);
 }
 
 .test-btn:disabled {
-  background: var(--color-disabled-bg);
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -860,12 +858,12 @@ onMounted(() => {
   padding: 15px;
   background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
 }
 
 .config-item label {
   font-weight: 500;
-  color: var(--text-main);
+  color: var(--color-heading);
   flex: 1;
 }
 
@@ -880,11 +878,15 @@ onMounted(() => {
   font-weight: 500;
 }
 
+.value-missing {
+  color: var(--color-danger);
+  font-weight: 500;
+}
+
 .value-display {
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   font-family: monospace;
-  background: var(--input-bg);
-  border: 1px solid var(--surface-border);
+  background: var(--bg);
   padding: 4px 8px;
   border-radius: 4px;
   font-size: 13px;
@@ -894,7 +896,6 @@ onMounted(() => {
   margin-top: 15px;
   padding: 10px 15px;
   background: var(--color-success-bg);
-  border: 1px solid var(--color-success-border);
   border-radius: 6px;
   color: var(--color-success);
   font-size: 13px;
@@ -905,14 +906,13 @@ onMounted(() => {
 .config-guide {
   background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
   overflow: hidden;
 }
 
 .guide-step {
   padding: 20px;
-  border-bottom: 1px solid var(--surface-border);
-  color: var(--text-main);
+  border-bottom: 1px solid var(--surface-subtle);
 }
 
 .guide-step:last-child {
@@ -920,14 +920,14 @@ onMounted(() => {
 }
 
 .guide-step h4 {
-  color: var(--text-main);
+  color: var(--color-heading);
   margin: 0 0 15px 0;
   font-size: 16px;
 }
 
 .guide-step ol, .guide-step ul {
   margin: 10px 0 0 20px;
-  color: var(--text-muted);
+  color: var(--color-text-meta);
 }
 
 .guide-step ol li, .guide-step ul li {
@@ -936,13 +936,13 @@ onMounted(() => {
 }
 
 .guide-step p {
-  color: var(--text-muted);
+  color: var(--color-text-meta);
   line-height: 1.6;
   margin: 10px 0;
 }
 
 .guide-step a {
-  color: var(--primary);
+  color: var(--color-domain-search);
   text-decoration: none;
 }
 
@@ -951,7 +951,7 @@ onMounted(() => {
 }
 
 .guide-step code {
-  background: var(--input-bg);
+  background: var(--bg);
   padding: 2px 6px;
   border-radius: 3px;
   font-family: 'Consolas', 'Monaco', monospace;
@@ -960,8 +960,8 @@ onMounted(() => {
 }
 
 .code-block {
-  background: var(--input-bg);
-  border: 1px solid var(--surface-border);
+  background: var(--bg);
+  border: 1px solid var(--surface-subtle);
   border-radius: 6px;
   padding: 15px;
   margin: 15px 0;
@@ -973,14 +973,14 @@ onMounted(() => {
   font-family: 'Consolas', 'Monaco', monospace;
   font-size: 13px;
   line-height: 1.4;
-  color: var(--text-main);
+  color: var(--color-heading);
 }
 
 /* 系统信息样式 */
 .system-info {
   background: var(--surface-subtle);
   border-radius: 6px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
   padding: 20px;
 }
 
@@ -995,18 +995,17 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding: 10px;
-  background: var(--surface);
-  border: 1px solid var(--surface-border);
+  background: var(--bg);
   border-radius: 4px;
 }
 
 .info-label {
   font-weight: 500;
-  color: var(--text-muted);
+  color: var(--color-heading);
 }
 
 .info-value {
-  color: var(--text-main);
+  color: var(--color-text-subtle);
   font-family: monospace;
   font-size: 13px;
   max-width: 200px;
@@ -1030,17 +1029,59 @@ onMounted(() => {
 
 .setting-group label {
   font-weight: 600;
-  color: var(--text-main);
+  color: var(--color-heading);
   font-size: 16px;
 }
 
 .setting-description {
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   font-size: 13px;
   margin: 5px 0 0 0;
 }
 
-.title-input-group,
+/* 标题设置样式 */
+.title-input-group {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.title-input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 2px solid var(--surface-subtle);
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s ease;
+}
+
+.title-input:focus {
+  outline: none;
+  border-color: var(--color-domain-search);
+}
+
+.save-title-btn {
+  padding: 10px 20px;
+  background: var(--color-domain-search);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 200ms ease;
+  white-space: nowrap;
+}
+
+.save-title-btn:hover:not(:disabled) {
+  background: var(--color-domain-search);
+}
+
+.save-title-btn:disabled {
+  background: var(--text-muted);
+  cursor: not-allowed;
+}
+
+/* 搜索引擎设置样式 */
 .search-engine-input-group {
   display: flex;
   gap: 10px;
@@ -1051,9 +1092,7 @@ onMounted(() => {
 .search-engine-select {
   flex: 1;
   padding: 10px 15px;
-  border: 1px solid var(--surface-border);
-  background: var(--input-bg);
-  color: var(--text-main);
+  border: 2px solid var(--surface-subtle);
   border-radius: 6px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -1066,14 +1105,14 @@ onMounted(() => {
 .title-input:focus,
 .search-engine-select:focus {
   outline: none;
-  border-color: var(--primary);
+  border-color: var(--color-domain-search);
 }
 
 .save-title-btn,
 .save-search-engine-btn {
   padding: 10px 20px;
-  background: var(--primary-fill);
-  color: var(--color-on-primary);
+  background: var(--color-domain-search);
+  color: white;
   border: none;
   border-radius: 6px;
   font-weight: 500;
@@ -1084,12 +1123,12 @@ onMounted(() => {
 
 .save-title-btn:hover:not(:disabled),
 .save-search-engine-btn:hover:not(:disabled) {
-  background: var(--primary-fill-hover);
+  background: var(--color-domain-search);
 }
 
 .save-title-btn:disabled,
 .save-search-engine-btn:disabled {
-  background: var(--color-disabled-bg);
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -1103,12 +1142,12 @@ onMounted(() => {
 .logo-preview {
   width: 128px;
   height: 128px;
-  border: 2px dashed var(--surface-border);
+  border: 2px dashed var(--surface-subtle);
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--surface-subtle);
+  background: var(--bg);
   overflow: hidden;
 }
 
@@ -1122,7 +1161,7 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   text-align: center;
 }
 
@@ -1153,25 +1192,25 @@ onMounted(() => {
 }
 
 .select-logo-btn {
-  background: var(--color-neutral-btn);
-  color: var(--color-on-primary);
+  background: var(--color-text-subtle);
+  color: white;
 }
 
 .select-logo-btn:hover {
-  background: var(--color-neutral-btn-hover);
+  background: var(--color-text-subtle);
 }
 
 .save-logo-btn {
   background: var(--color-success);
-  color: var(--color-on-primary);
+  color: white;
 }
 
 .save-logo-btn:hover:not(:disabled) {
-  background: var(--color-success-hover);
+  background: var(--color-success);
 }
 
 .save-logo-btn:disabled {
-  background: var(--color-disabled-bg);
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -1267,10 +1306,38 @@ onMounted(() => {
 
 .import-btn {
   background: var(--color-success);
-  color: var(--color-on-primary);
+  color: white;
 }
 
 .backup-btn:hover {
   opacity: 0.9;
+}
+
+.permission-badge.success {
+  border: 1px solid var(--color-success-border);
+}
+
+.permission-badge.warning {
+  border: 1px solid var(--color-warning-border);
+}
+
+.value-display {
+  border: 1px solid var(--surface-border);
+}
+
+.env-hint {
+  border: 1px solid var(--color-success-border);
+}
+
+.guide-step {
+  color: var(--text-main);
+}
+
+.info-item {
+  border: 1px solid var(--surface-border);
+}
+
+.search-engine-select {
+  color: var(--text-main);
 }
 </style>

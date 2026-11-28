@@ -1,16 +1,30 @@
 <template>
-  <aside v-if="compareEntries.length" class="compare-drawer" aria-label="产品对比">
-    <div class="compare-drawer-inner">
+  <aside v-if="compareEntries.length || notice" class="compare-drawer" aria-label="产品对比">
+    <div v-if="notice" class="compare-notice-banner" role="status" aria-live="polite">
+      <span>{{ notice }}</span>
+    </div>
+    <div v-if="compareEntries.length" class="compare-drawer-inner">
       <div class="compare-drawer-header">
         <div class="header-left">
           <span class="compare-badge">对比中</span>
           <h2 class="compare-title">多工具对比 ({{ compareEntries.length }}/4)</h2>
         </div>
         <div class="header-actions">
-          <button type="button" class="compare-clear-btn" @click="$emit('clear-compare')">
+          <button
+            type="button"
+            class="compare-clear-btn"
+            aria-label="清空对比清单"
+            @click="$emit('clear-compare')"
+          >
             清空
           </button>
-          <button type="button" class="compare-close-btn" @click="$emit('clear-compare')" title="关闭">
+          <button
+            type="button"
+            class="compare-close-btn"
+            aria-label="关闭对比抽屉"
+            title="关闭对比抽屉"
+            @click="$emit('clear-compare')"
+          >
             ✕
           </button>
         </div>
@@ -29,6 +43,7 @@
             type="button"
             class="chip-remove-btn"
             :aria-label="`移除 ${entry.site.name}`"
+            :title="`移除 ${entry.site.name}`"
             @click="$emit('remove-compare', entry.key)"
           >
             ✕
@@ -61,13 +76,19 @@
             <tr>
               <th scope="row">所属分类</th>
               <td v-for="entry in compareEntries" :key="`${entry.key}-cat`">
-                <span class="cat-pill">{{ entry.categoryData?.name }}</span>
+                <span class="cat-pill">{{ entry.category?.name || '未分类' }}</span>
+              </td>
+            </tr>
+            <tr v-if="compareEntries.some((entry) => typeof entry.catalogInfo?.stars === 'number')">
+              <th scope="row">GitHub Stars</th>
+              <td v-for="entry in compareEntries" :key="`${entry.key}-stars`" class="numeric-cell">
+                {{ formatStars(entry.catalogInfo?.stars) }}
               </td>
             </tr>
             <tr>
               <th scope="row">适用平台</th>
               <td v-for="entry in compareEntries" :key="`${entry.key}-plat`">
-                {{ entry.platforms.length ? entry.platforms.join('、') : '未检测到' }}
+                {{ entry.platforms?.length ? entry.platforms.join('、') : 'Web' }}
               </td>
             </tr>
             <tr>
@@ -77,19 +98,19 @@
                   <span v-for="cap in entry.capabilities" :key="cap" class="cell-cap-tag">
                     {{ cap }}
                   </span>
-                  <span v-if="!entry.capabilities.length" class="empty-text">基础导航</span>
+                  <span v-if="!entry.capabilities?.length" class="empty-text">基础导航</span>
                 </div>
               </td>
             </tr>
             <tr>
               <th scope="row">技术栈</th>
               <td v-for="entry in compareEntries" :key="`${entry.key}-lang`">
-                {{ entry.language || '暂无记录' }}
+                {{ entry.catalogInfo?.language || '暂无记录' }}
               </td>
             </tr>
             <tr>
               <th scope="row">Last Update</th>
-              <td v-for="entry in compareEntries" :key="`${entry.key}-update`">
+              <td v-for="entry in compareEntries" :key="`${entry.key}-update`" class="numeric-cell">
                 {{ formatLastUpdate(entry.catalogInfo?.pushedAt) }}
               </td>
             </tr>
@@ -101,10 +122,16 @@
 </template>
 
 <script setup>
+import { formatStars } from '@/utils/catalogHelpers.js'
+
 defineProps({
   compareEntries: {
     type: Array,
     default: () => [],
+  },
+  notice: {
+    type: String,
+    default: '',
   },
 })
 
@@ -134,10 +161,19 @@ const handleImageError = (e) => {
   background: var(--color-background);
   border: 1px solid var(--color-border);
   border-radius: 16px;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+  box-shadow: var(--shadow-elevated);
   backdrop-filter: blur(16px);
-  animation: slideUp 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  animation: slideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
   overflow: hidden;
+}
+
+.compare-notice-banner {
+  padding: 8px 18px;
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+  border-bottom: 1px solid var(--color-warning-border);
+  font-size: 12.5px;
+  font-weight: 600;
 }
 
 @keyframes slideUp {
@@ -176,8 +212,8 @@ const handleImageError = (e) => {
   font-weight: 700;
   padding: 2px 7px;
   border-radius: 4px;
-  background: var(--color-accent);
-  color: #ffffff;
+  background: var(--color-accent-fill);
+  color: var(--color-on-primary);
 }
 
 .compare-title {
@@ -204,9 +240,9 @@ const handleImageError = (e) => {
 }
 
 .compare-clear-btn:hover {
-  background: var(--color-background-mute);
-  color: #ff4d4f;
-  border-color: #ff4d4f;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border-color: var(--color-danger-border);
 }
 
 .compare-close-btn {
@@ -215,6 +251,13 @@ const handleImageError = (e) => {
   font-size: 16px;
   color: var(--color-text-meta);
   cursor: pointer;
+  padding: 2px 6px;
+  border-radius: 6px;
+}
+
+.compare-close-btn:hover {
+  background: var(--color-background-mute);
+  color: var(--color-heading);
 }
 
 .compare-chips-row {
@@ -257,7 +300,7 @@ const handleImageError = (e) => {
 }
 
 .chip-remove-btn:hover {
-  color: #ff4d4f;
+  color: var(--color-danger);
 }
 
 .compare-table-wrapper {
@@ -276,6 +319,11 @@ const handleImageError = (e) => {
 .compare-table td {
   padding: 8px 12px;
   border: 1px solid var(--color-border);
+}
+
+.numeric-cell {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
 }
 
 .dimension-col {
@@ -325,7 +373,7 @@ const handleImageError = (e) => {
   font-size: 11px;
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(30, 102, 209, 0.08);
+  background: var(--color-accent-bg);
   color: var(--color-accent);
 }
 

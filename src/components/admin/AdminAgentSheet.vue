@@ -338,8 +338,8 @@ const handleImgErr = (e) => {
 }
 
 .sheet-panel {
-  background: var(--surface);
-  border-left: 1px solid var(--surface-border);
+  background: var(--surface, var(--text-muted));
+  border-left: 1px solid var(--surface-border, var(--color-border));
   width: 100%;
   max-width: 580px;
   height: 100vh;
@@ -356,7 +356,7 @@ const handleImgErr = (e) => {
 
 .sheet-header {
   padding: 20px 24px;
-  border-bottom: 1px solid var(--surface-border);
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -365,20 +365,20 @@ const handleImgErr = (e) => {
 .sheet-title-group h3 {
   font-size: 17px;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
   letter-spacing: -0.3px;
   margin-bottom: 4px;
 }
 
 .sheet-subtitle {
   font-size: 12px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .sheet-close-btn {
   background: transparent;
   border: none;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   font-size: 16px;
   cursor: pointer;
   padding: 4px 8px;
@@ -387,8 +387,8 @@ const handleImgErr = (e) => {
 }
 
 .sheet-close-btn:hover {
-  background: var(--surface-hover);
-  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--text-main, var(--bg));
 }
 
 .sheet-body {
@@ -420,7 +420,7 @@ const handleImgErr = (e) => {
 }
 
 .gh-prefix {
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   font-family: monospace;
 }
 
@@ -436,7 +436,7 @@ const handleImgErr = (e) => {
 }
 
 .fetch-btn {
-  background: var(--primary-fill);
+  background: var(--primary);
   color: var(--color-on-primary);
   border: none;
   border-radius: 6px;
@@ -452,7 +452,7 @@ const handleImgErr = (e) => {
 }
 
 .fetch-btn:hover:not(:disabled) {
-  background: var(--primary-fill-hover);
+  background: var(--text-muted);
 }
 
 .fetch-btn:disabled {
@@ -467,15 +467,15 @@ const handleImgErr = (e) => {
 }
 
 .fetch-alert.error {
-  background: var(--color-danger-bg);
+  background: rgba(239, 68, 68, 0.15);
   color: var(--color-danger);
-  border: 1px solid var(--color-danger-border);
+  border: 1px solid rgba(239, 68, 68, 0.3);
 }
 
 .fetch-alert.success {
-  background: var(--color-success-bg);
+  background: rgba(16, 185, 129, 0.15);
   color: var(--color-success);
-  border: 1px solid var(--color-success-border);
+  border: 1px solid rgba(16, 185, 129, 0.3);
 }
 
 /* Forms */
@@ -495,7 +495,7 @@ const handleImgErr = (e) => {
 .form-label {
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
 }
 
 .form-label.required::after {
@@ -504,20 +504,20 @@ const handleImgErr = (e) => {
 }
 
 .form-input, .form-select, .form-textarea {
-  background: var(--input-bg);
-  border: 1px solid var(--surface-border);
+  background: var(--input-bg, rgba(255, 255, 255, 0.04));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 8px;
   padding: 9px 12px;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
   font-size: 13.5px;
   outline: none;
   transition: all 0.15s;
 }
 
 .form-input:focus, .form-select:focus, .form-textarea:focus {
-  border-color: var(--primary);
-  background: var(--input-bg);
-  box-shadow: 0 0 0 2px var(--focus-ring);
+  border-color: var(--primary, var(--color-accent));
+  background: var(--input-bg, rgba(255, 255, 255, 0.07));
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
 }
 
 .icon-input-wrap {
@@ -534,8 +534,8 @@ const handleImgErr = (e) => {
   width: 38px;
   height: 38px;
   border-radius: 8px;
-  border: 1px solid var(--surface-border);
-  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border, var(--color-border));
+  background: var(--text-muted);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -585,7 +585,7 @@ const handleImgErr = (e) => {
 .feat-num {
   font-size: 12px;
   font-weight: 700;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   width: 20px;
   text-align: center;
 }
@@ -593,7 +593,7 @@ const handleImgErr = (e) => {
 .del-feat-btn {
   background: transparent;
   border: none;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   cursor: pointer;
   padding: 4px 8px;
   border-radius: 4px;
@@ -602,16 +602,16 @@ const handleImgErr = (e) => {
 }
 
 .del-feat-btn:hover {
-  background: var(--color-danger-bg);
+  background: rgba(239, 68, 68, 0.15);
   color: var(--color-danger);
 }
 
 .no-features-tip {
   font-size: 12px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   padding: 10px 0;
   text-align: center;
-  border: 1px dashed var(--surface-border);
+  border: 1px dashed var(--surface-border, var(--color-border));
   border-radius: 8px;
 }
 
@@ -619,16 +619,16 @@ const handleImgErr = (e) => {
 .sheet-footer {
   margin-top: 12px;
   padding-top: 16px;
-  border-top: 1px solid var(--surface-border);
+  border-top: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   justify-content: flex-end;
   gap: 12px;
 }
 
 .btn-cancel {
-  background: var(--surface-subtle);
-  border: 1px solid var(--surface-border);
-  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--surface-border, var(--color-border));
+  color: var(--text-main, var(--bg));
   padding: 8px 18px;
   border-radius: 7px;
   font-size: 13px;
@@ -641,7 +641,7 @@ const handleImgErr = (e) => {
 }
 
 .btn-submit {
-  background: var(--primary-fill);
+  background: var(--primary);
   color: var(--color-on-primary);
   border: none;
   padding: 8px 22px;
@@ -653,15 +653,15 @@ const handleImgErr = (e) => {
 }
 
 .btn-submit:hover {
-  background: var(--primary-fill-hover);
-  box-shadow: var(--glow-primary);
+  background: var(--text-muted);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
 }
 
 .spin-icon {
   width: 12px;
   height: 12px;
-  border: 2px solid var(--border-subtle);
-  border-top-color: var(--color-on-primary);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: var(--surface-border);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   display: inline-block;

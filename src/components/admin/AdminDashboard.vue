@@ -281,14 +281,14 @@ const handleImgErr = (e) => {
 .banner-content h2 {
   font-size: 20px;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
   letter-spacing: -0.3px;
   margin-bottom: 6px;
 }
 
 .banner-content p {
   font-size: 13px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .banner-actions {
@@ -297,7 +297,7 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary {
-  background: var(--primary-fill);
+  background: var(--primary);
   color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
@@ -309,14 +309,14 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary:hover {
-  background: var(--primary-fill-hover);
-  box-shadow: var(--glow-primary);
+  background: var(--text-muted);
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
 }
 
 .btn-outline {
-  background: var(--surface-subtle);
-  border: 1px solid var(--surface-border);
-  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--surface-border, var(--color-border));
+  color: var(--text-main, var(--bg));
   border-radius: 8px;
   padding: 8px 16px;
   font-size: 13px;
@@ -326,8 +326,8 @@ const handleImgErr = (e) => {
 }
 
 .btn-outline:hover {
-  background: var(--surface-hover);
-  border-color: var(--primary);
+  background: rgba(255, 255, 255, 0.09);
+  border-color: var(--primary, var(--color-accent));
 }
 
 /* KPI Grid */
@@ -346,8 +346,8 @@ const handleImgErr = (e) => {
 }
 
 .kpi-card {
-  background: var(--surface);
-  border: 1px solid var(--surface-border);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 12px;
   padding: 20px;
   display: flex;
@@ -371,7 +371,7 @@ const handleImgErr = (e) => {
 .kpi-title {
   font-size: 13px;
   font-weight: 500;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .kpi-icon {
@@ -382,7 +382,7 @@ const handleImgErr = (e) => {
   font-size: 28px;
   font-weight: 800;
   letter-spacing: -0.5px;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
   margin-bottom: 12px;
   font-variant-numeric: tabular-nums;
 }
@@ -409,15 +409,15 @@ const handleImgErr = (e) => {
 }
 
 .kpi-pill {
-  background: var(--color-purple-bg);
-  color: var(--color-accent-indigo);
+  background: rgba(99, 102, 241, 0.15);
+  color: var(--color-tag-indigo);
   padding: 1px 6px;
   border-radius: 4px;
   font-weight: 600;
 }
 
 .kpi-sub {
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 /* Two Columns */
@@ -434,8 +434,8 @@ const handleImgErr = (e) => {
 }
 
 .dash-panel {
-  background: var(--surface);
-  border: 1px solid var(--surface-border);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 14px;
   padding: 22px;
   display: flex;
@@ -452,7 +452,7 @@ const handleImgErr = (e) => {
 .panel-title {
   font-size: 16px;
   font-weight: 700;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
 }
 
 .panel-link {
@@ -502,22 +502,22 @@ const handleImgErr = (e) => {
   justify-content: center;
   font-size: 11px;
   font-weight: 700;
-  background: var(--surface-subtle);
-  color: var(--text-muted);
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.07));
+  color: var(--text-muted, var(--color-text-meta));
   flex-shrink: 0;
 }
 
-.rank-badge.rank-1 { background: var(--rank-1-bg); color: var(--rank-1-text); }
-.rank-badge.rank-2 { background: var(--rank-2-bg); color: var(--rank-2-text); }
-.rank-badge.rank-3 { background: var(--rank-3-bg); color: var(--rank-3-text); }
+.rank-badge.rank-1 { background: var(--color-warning); color: var(--color-warning); }
+.rank-badge.rank-2 { background: var(--text-muted); color: var(--surface-border); }
+.rank-badge.rank-3 { background: var(--color-warning); color: var(--color-warning-bg); }
 
 .top-avatar {
   width: 30px;
   height: 30px;
   border-radius: 6px;
   object-fit: cover;
-  background: var(--surface-subtle);
-  border: 1px solid var(--border-subtle);
+  background: var(--text-muted);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   flex-shrink: 0;
 }
 
@@ -538,7 +538,7 @@ const handleImgErr = (e) => {
 .top-name {
   font-size: 13.5px;
   font-weight: 600;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -548,14 +548,14 @@ const handleImgErr = (e) => {
   font-size: 10px;
   padding: 1px 6px;
   border-radius: 4px;
-  background: var(--tag-bg);
-  color: var(--tag-text);
+  background: rgba(59, 130, 246, 0.12);
+  color: var(--color-accent);
   white-space: nowrap;
 }
 
 .top-repo {
   font-size: 11px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -605,7 +605,7 @@ const handleImgErr = (e) => {
   gap: 8px;
   font-size: 13px;
   font-weight: 500;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
 }
 
 .cat-numbers {
@@ -622,7 +622,7 @@ const handleImgErr = (e) => {
 }
 
 .cat-pct {
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cat-bar-track {
@@ -634,7 +634,7 @@ const handleImgErr = (e) => {
 
 .cat-bar-fill {
   height: 100%;
-  background: var(--bar-gradient);
+  background: linear-gradient(90deg, var(--text-muted), var(--color-tag-indigo));
   border-radius: 999px;
   transition: width 0.4s ease;
 }
@@ -642,21 +642,21 @@ const handleImgErr = (e) => {
 .recent-updates-box {
   margin-top: 20px;
   padding: 14px 16px;
-  background: var(--surface-subtle);
-  border: 1px dashed var(--surface-border);
+  background: rgba(0, 0, 0, 0.2);
+  border: 1px dashed var(--surface-border, var(--color-border));
   border-radius: 10px;
 }
 
 .recent-title {
   font-size: 12px;
   font-weight: 600;
-  color: var(--color-accent-indigo);
+  color: var(--color-tag-indigo);
   margin-bottom: 6px;
 }
 
 .recent-summary {
   font-size: 12px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   line-height: 1.5;
 }
 </style>

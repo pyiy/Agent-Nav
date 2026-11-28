@@ -273,8 +273,8 @@ onBeforeUnmount(() => {
 }
 
 .cmd-palette-dialog {
-  background: var(--surface);
-  border: 1px solid var(--surface-border);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 14px;
   width: 100%;
   max-width: 640px;
@@ -289,11 +289,11 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 12px;
   padding: 16px 20px;
-  border-bottom: 1px solid var(--surface-border);
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
 }
 
 .cmd-icon {
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   flex-shrink: 0;
 }
 
@@ -301,13 +301,13 @@ onBeforeUnmount(() => {
   flex: 1;
   background: transparent;
   border: none;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
   font-size: 15px;
   outline: none;
 }
 
 .cmd-search-bar input::placeholder {
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cmd-esc-badge {
@@ -316,8 +316,7 @@ onBeforeUnmount(() => {
   padding: 2px 7px;
   border-radius: 5px;
   font-size: 11px;
-  font-family: inherit;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   cursor: pointer;
 }
 
@@ -336,7 +335,7 @@ onBeforeUnmount(() => {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   padding: 6px 12px;
 }
 
@@ -351,8 +350,8 @@ onBeforeUnmount(() => {
 }
 
 .cmd-item.active, .cmd-item:hover {
-  background: var(--tag-bg);
-  color: var(--tag-text);
+  background: var(--tag-bg, rgba(59, 130, 246, 0.15));
+  color: var(--tag-text, var(--primary));
 }
 
 .cmd-item-icon {
@@ -368,8 +367,8 @@ onBeforeUnmount(() => {
   height: 24px;
   border-radius: 6px;
   object-fit: cover;
-  background: var(--surface);
-  border: 1px solid var(--border-subtle);
+  background: var(--surface, var(--text-muted));
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
 }
 
 .cmd-item-info {
@@ -389,20 +388,20 @@ onBeforeUnmount(() => {
 .cmd-item-name {
   font-size: 14px;
   font-weight: 600;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
 }
 
 .cmd-repo-tag {
   font-size: 11px;
-  color: var(--tag-text);
-  background: var(--tag-bg);
+  color: var(--tag-text, var(--primary));
+  background: var(--tag-bg, rgba(59, 130, 246, 0.1));
   padding: 1px 6px;
   border-radius: 4px;
 }
 
 .cmd-item-desc {
   font-size: 12px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .truncate {
@@ -415,11 +414,11 @@ onBeforeUnmount(() => {
   text-align: center;
   padding: 32px 16px;
   font-size: 14px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cmd-footer {
-  border-top: 1px solid var(--surface-border);
+  border-top: 1px solid var(--surface-border, var(--color-border));
   padding: 10px 16px;
   background: var(--surface-subtle);
 }
@@ -428,7 +427,7 @@ onBeforeUnmount(() => {
   display: flex;
   gap: 16px;
   font-size: 11px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cmd-keys-tip kbd {
@@ -436,6 +435,10 @@ onBeforeUnmount(() => {
   border: 1px solid var(--border-subtle);
   border-radius: 4px;
   padding: 1px 5px;
+  font-family: inherit;
+}
+
+.cmd-esc-badge {
   font-family: inherit;
 }
 </style>

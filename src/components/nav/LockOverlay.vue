@@ -1,5 +1,5 @@
 <template>
-  <div class="lock-container">
+  <div class="lock-container" data-lock-overlay="true">
     <div class="lock-box">
       <div class="lock-icon-badge">🔐</div>
       <h2 class="lock-title">访问验证</h2>
@@ -124,7 +124,7 @@ const handleUnlock = () => {
   width: 100%;
   padding: 12px;
   background: var(--color-accent-fill);
-  color: white;
+  color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
   font-size: 15px;
@@ -145,8 +145,9 @@ const handleUnlock = () => {
 .error-message {
   margin-top: 16px;
   padding: 10px;
-  background: rgba(255, 77, 79, 0.1);
-  color: #ff4d4f;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+  border: 1px solid var(--color-danger-border);
   border-radius: 6px;
   font-size: 13px;
 }

@@ -43,6 +43,83 @@
   --color-accent-strong: #17509f;
   /* 填充色：与白字配对，两种主题下均保持深色 */
   --color-accent-fill: #1e66d1;
+  --color-accent-bg: rgba(30, 102, 209, 0.08);
+  --color-accent-border: rgba(30, 102, 209, 0.25);
+  --color-accent-ring: rgba(30, 102, 209, 0.16);
+  --color-on-primary: #ffffff;
+
+  /* 语义状态与层级 Token */
+  --color-success: #059669;
+  --color-success-bg: rgba(16, 185, 129, 0.12);
+  --color-success-border: rgba(16, 185, 129, 0.28);
+  --color-warning: #b45309;
+  --color-warning-bg: rgba(245, 158, 11, 0.12);
+  --color-warning-border: rgba(245, 158, 11, 0.32);
+  --color-danger: #dc2626;
+  --color-danger-bg: rgba(239, 68, 68, 0.1);
+  --color-danger-border: rgba(239, 68, 68, 0.3);
+  --color-danger-hover: #b91c1c;
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-elevated: 0 16px 40px rgba(0, 0, 0, 0.16);
+  --overlay-backdrop: rgba(15, 23, 42, 0.58);
+
+  --color-success-light: #059669;
+  --color-success-dark: #34d399;
+  --color-success-bg-light: rgba(16, 185, 129, 0.12);
+  --color-success-bg-dark: rgba(16, 185, 129, 0.18);
+  --color-success-border-light: rgba(16, 185, 129, 0.28);
+  --color-success-border-dark: rgba(52, 211, 153, 0.34);
+  --color-warning-light: #b45309;
+  --color-warning-dark: #fbbf24;
+  --color-warning-bg-light: rgba(245, 158, 11, 0.12);
+  --color-warning-bg-dark: rgba(251, 191, 36, 0.16);
+  --color-warning-border-light: rgba(245, 158, 11, 0.32);
+  --color-warning-border-dark: rgba(251, 191, 36, 0.34);
+  --color-danger-light: #dc2626;
+  --color-danger-dark: #f87171;
+  --color-danger-bg-light: rgba(239, 68, 68, 0.1);
+  --color-danger-bg-dark: rgba(248, 113, 113, 0.16);
+  --color-danger-border-light: rgba(239, 68, 68, 0.3);
+  --color-danger-border-dark: rgba(248, 113, 113, 0.35);
+  --color-on-primary-light: #ffffff;
+  --color-on-primary-dark: #ffffff;
+  --shadow-card-light: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-card-dark: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-elevated-light: 0 16px 40px rgba(0, 0, 0, 0.16);
+  --shadow-elevated-dark: 0 18px 44px rgba(0, 0, 0, 0.48);
+  --overlay-backdrop-light: rgba(15, 23, 42, 0.58);
+  --overlay-backdrop-dark: rgba(0, 0, 0, 0.68);
+
+  /* 置顶、标签与专区语义色 */
+  --color-pin: #b45309;
+  --color-pin-fill: #eab308;
+  --color-pin-bg: rgba(250, 204, 21, 0.14);
+  --color-pin-border: rgba(234, 179, 8, 0.45);
+  --color-mark-bg: rgba(250, 204, 21, 0.38);
+  --color-tag-indigo: #4f46e5;
+  --color-tag-indigo-bg: rgba(99, 102, 241, 0.12);
+  --color-tag-indigo-border: rgba(99, 102, 241, 0.26);
+  --color-domain-ui: #7c3aed;
+  --color-domain-ui-fill: #7c3aed;
+  --color-domain-ui-bg: rgba(139, 92, 246, 0.12);
+  --color-domain-ui-border: rgba(139, 92, 246, 0.3);
+  --color-domain-search: #0284c7;
+  --color-domain-search-fill: #0284c7;
+  --color-domain-search-bg: rgba(14, 165, 233, 0.12);
+  --color-domain-search-border: rgba(14, 165, 233, 0.3);
+  --color-domain-dev: #059669;
+  --color-domain-dev-fill: #059669;
+  --color-domain-dev-bg: rgba(16, 185, 129, 0.12);
+  --color-domain-dev-border: rgba(16, 185, 129, 0.3);
+  --color-domain-strategy: #d97706;
+  --color-domain-strategy-fill: #d97706;
+  --color-domain-strategy-bg: rgba(245, 158, 11, 0.12);
+  --color-domain-strategy-border: rgba(245, 158, 11, 0.3);
+  --color-chip-surface: #f3f7fa;
+  --color-chip-border: #cad7e5;
+  --color-chip-text: #263746;
+  --color-chip-compact-bg: #f0f4f7;
+  --color-chip-compact-border: #dbe3ea;
 
   --section-gap: 160px;
 
@@ -87,6 +164,56 @@
   --color-accent: #8cb9fe;
   --color-accent-strong: #b0cfff;
   --color-accent-fill: #2563c9;
+  --color-accent-bg: rgba(140, 185, 254, 0.14);
+  --color-accent-border: rgba(140, 185, 254, 0.32);
+  --color-accent-ring: rgba(140, 185, 254, 0.24);
+  --color-on-primary: #ffffff;
+
+  /* 语义状态与层级 Token (Dark Mode) */
+  --color-success: #34d399;
+  --color-success-bg: rgba(16, 185, 129, 0.18);
+  --color-success-border: rgba(52, 211, 153, 0.34);
+  --color-warning: #fbbf24;
+  --color-warning-bg: rgba(251, 191, 36, 0.16);
+  --color-warning-border: rgba(251, 191, 36, 0.34);
+  --color-danger: #f87171;
+  --color-danger-bg: rgba(248, 113, 113, 0.16);
+  --color-danger-border: rgba(248, 113, 113, 0.35);
+  --color-danger-hover: #ef4444;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-elevated: 0 18px 44px rgba(0, 0, 0, 0.48);
+  --overlay-backdrop: rgba(0, 0, 0, 0.68);
+
+  /* 置顶、标签与专区语义色 (Dark Mode) */
+  --color-pin: #fbbf24;
+  --color-pin-fill: #fbbf24;
+  --color-pin-bg: rgba(251, 191, 36, 0.16);
+  --color-pin-border: rgba(251, 191, 36, 0.42);
+  --color-mark-bg: rgba(251, 191, 36, 0.28);
+  --color-tag-indigo: #a5b4fc;
+  --color-tag-indigo-bg: rgba(129, 140, 248, 0.16);
+  --color-tag-indigo-border: rgba(129, 140, 248, 0.34);
+  --color-domain-ui: #a78bfa;
+  --color-domain-ui-fill: #7c3aed;
+  --color-domain-ui-bg: rgba(139, 92, 246, 0.18);
+  --color-domain-ui-border: rgba(167, 139, 250, 0.35);
+  --color-domain-search: #38bdf8;
+  --color-domain-search-fill: #0284c7;
+  --color-domain-search-bg: rgba(56, 189, 248, 0.18);
+  --color-domain-search-border: rgba(56, 189, 248, 0.35);
+  --color-domain-dev: #34d399;
+  --color-domain-dev-fill: #059669;
+  --color-domain-dev-bg: rgba(16, 185, 129, 0.18);
+  --color-domain-dev-border: rgba(52, 211, 153, 0.35);
+  --color-domain-strategy: #fbbf24;
+  --color-domain-strategy-fill: #d97706;
+  --color-domain-strategy-bg: rgba(245, 158, 11, 0.18);
+  --color-domain-strategy-border: rgba(251, 191, 36, 0.35);
+  --color-chip-surface: #20262b;
+  --color-chip-border: #3b4650;
+  --color-chip-text: #d4dce3;
+  --color-chip-compact-bg: #20262b;
+  --color-chip-compact-border: #3b4650;
 
   /* Workspace & Admin design tokens (Dark Mode 深色基准) */
   --bg: #0b0f19;

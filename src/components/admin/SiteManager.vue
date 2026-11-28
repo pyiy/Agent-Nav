@@ -734,11 +734,11 @@ const handleSave = async () => {
   align-items: center;
   margin-bottom: 20px;
   padding-bottom: 20px;
-  border-bottom: 2px solid var(--surface-border);
+  border-bottom: 2px solid var(--surface-subtle);
 }
 
 .manager-header h2 {
-  color: var(--text-main);
+  color: var(--color-heading);
   margin: 0;
   font-size: 24px;
 }
@@ -751,7 +751,7 @@ const handleSave = async () => {
 
 .category-filter {
   padding: 8px 12px;
-  border: 1px solid var(--surface-border);
+  border: 2px solid var(--border-subtle);
   border-radius: 4px;
   font-size: 14px;
   background: var(--input-bg);
@@ -770,24 +770,24 @@ const handleSave = async () => {
 
 .add-btn {
   background: var(--color-success);
-  color: var(--color-on-primary);
+  color: white;
 }
 
 .add-btn:hover {
-  background: var(--color-success-hover);
+  background: var(--color-success);
 }
 
 .save-btn {
-  background: var(--primary-fill);
-  color: var(--color-on-primary);
+  background: var(--color-domain-search);
+  color: white;
 }
 
 .save-btn:hover:not(:disabled) {
-  background: var(--primary-fill-hover);
+  background: var(--color-domain-search);
 }
 
 .save-btn:disabled {
-  background: var(--color-disabled-bg);
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -804,21 +804,20 @@ const handleSave = async () => {
   flex-direction: column;
   align-items: center;
   padding: 15px;
-  background: var(--surface);
+  background: var(--bg);
   border-radius: 8px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
 }
 
 .stat-number {
   font-size: 24px;
   font-weight: 600;
-  color: var(--primary);
-  font-variant-numeric: tabular-nums;
+  color: var(--color-domain-search);
 }
 
 .stat-label {
   font-size: 12px;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   margin-top: 5px;
 }
 
@@ -826,10 +825,10 @@ const handleSave = async () => {
   display: flex;
   align-items: center;
   padding: 12px 15px;
-  background: var(--tag-bg);
+  background: linear-gradient(135deg, var(--color-success-bg), var(--color-accent-bg));
   border-radius: 8px;
   border-left: 4px solid var(--color-success);
-  color: var(--text-main);
+  color: var(--color-heading);
   font-size: 13px;
   font-weight: 500;
   box-shadow: var(--shadow-card);
@@ -849,7 +848,7 @@ const handleSave = async () => {
   text-align: center;
   padding: 20px;
   background: var(--color-success-bg);
-  border: 1px solid var(--color-success-border);
+  border: 1px solid var(--color-success);
   border-radius: 8px;
   color: var(--color-success);
   font-size: 14px;
@@ -859,10 +858,10 @@ const handleSave = async () => {
 .drag-help {
   text-align: center;
   padding: 12px 20px;
-  background: var(--color-info-bg);
-  border: 1px solid var(--color-info-border);
+  background: var(--color-accent-bg);
+  border: 1px solid var(--color-accent);
   border-radius: 6px;
-  color: var(--color-info);
+  color: var(--color-accent);
   font-size: 13px;
   margin-top: 15px;
 }
@@ -874,8 +873,8 @@ const handleSave = async () => {
 
 .pagination-disabled .site-item:hover {
   transform: none;
-  background: var(--surface-hover);
-  box-shadow: var(--shadow-card);
+  background: var(--bg);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
 .site-item {
@@ -883,9 +882,9 @@ const handleSave = async () => {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  background: var(--surface);
+  background: var(--bg);
   border-radius: 8px;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
   transition: box-shadow 200ms ease, border-color 200ms ease;
 }
 
@@ -899,15 +898,16 @@ const handleSave = async () => {
 }
 
 .draggable-item:hover {
-  background: var(--surface-hover);
+  background: var(--surface-subtle);
   transform: translateY(-2px);
   box-shadow: var(--shadow-card);
 }
 
 .draggable-item.sortable-chosen {
-  background: var(--color-info-bg);
-  border-color: var(--primary);
-  transform: rotate(1deg);
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
+  transform: rotate(3deg);
+  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.3);
 }
 
 .draggable-item.sortable-ghost {
@@ -921,7 +921,7 @@ const handleSave = async () => {
   left: 8px;
   top: 50%;
   transform: translateY(-50%);
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   font-size: 16px;
   font-weight: bold;
   cursor: grab;
@@ -932,12 +932,13 @@ const handleSave = async () => {
 }
 
 .drag-handle:hover {
-  color: var(--primary);
-  background: var(--tag-bg);
+  color: var(--color-domain-search);
+  background: rgba(52, 152, 219, 0.1);
 }
 
 .drag-handle:active {
   cursor: grabbing;
+  color: var(--color-domain-search);
 }
 
 .draggable-item .site-info {
@@ -959,7 +960,7 @@ const handleSave = async () => {
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid var(--surface-border);
+  border: 1px solid var(--surface-subtle);
   flex-shrink: 0;
 }
 
@@ -975,18 +976,18 @@ const handleSave = async () => {
 
 .site-details h3 {
   margin: 0 0 5px 0;
-  color: var(--text-main);
+  color: var(--color-heading);
   font-size: 16px;
 }
 
 .site-description {
   margin: 0 0 5px 0;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   font-size: 14px;
 }
 
 .site-url {
-  color: var(--primary);
+  color: var(--color-domain-search);
   text-decoration: none;
   font-size: 13px;
   display: block;
@@ -999,8 +1000,8 @@ const handleSave = async () => {
 
 .site-category {
   display: inline-block;
-  background: var(--tag-bg);
-  color: var(--tag-text);
+  background: var(--color-domain-search);
+  color: white;
   padding: 2px 8px;
   border-radius: 12px;
   font-size: 11px;
@@ -1022,23 +1023,21 @@ const handleSave = async () => {
 }
 
 .edit-btn {
-  background: var(--color-warning-bg);
-  color: var(--color-warning);
-  border: 1px solid var(--color-warning-border);
+  background: var(--color-warning);
+  color: white;
 }
 
 .edit-btn:hover {
-  background: var(--color-warning-border);
+  background: var(--color-warning);
 }
 
 .delete-btn {
-  background: var(--color-danger-bg);
-  color: var(--color-danger);
-  border: 1px solid var(--color-danger-border);
+  background: var(--color-danger);
+  color: white;
 }
 
 .delete-btn:hover {
-  background: var(--color-danger-border);
+  background: var(--color-danger);
 }
 
 /* 弹窗样式 */
@@ -1071,12 +1070,12 @@ const handleSave = async () => {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  border-bottom: 1px solid var(--surface-border);
+  border-bottom: 1px solid var(--surface-subtle);
 }
 
 .modal-header h3 {
   margin: 0;
-  color: var(--text-main);
+  color: var(--color-heading);
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -1085,8 +1084,8 @@ const handleSave = async () => {
 
 .category-hint {
   font-size: 14px;
-  color: var(--tag-text);
-  background: var(--tag-bg);
+  color: var(--color-domain-search);
+  background: var(--color-accent-bg);
   padding: 4px 8px;
   border-radius: 12px;
   font-weight: 400;
@@ -1097,15 +1096,14 @@ const handleSave = async () => {
   border: none;
   font-size: 20px;
   cursor: pointer;
-  color: var(--text-muted);
+  color: var(--color-text-subtle);
   padding: 5px;
   border-radius: 4px;
   transition: background-color 0.3s ease;
 }
 
 .close-btn:hover {
-  background: var(--surface-hover);
-  color: var(--text-main);
+  background: var(--bg);
 }
 
 .site-form {
@@ -1125,7 +1123,7 @@ const handleSave = async () => {
 .form-group label {
   display: block;
   margin-bottom: 8px;
-  color: var(--text-main);
+  color: var(--color-text-meta);
   font-weight: 500;
 }
 
@@ -1139,9 +1137,7 @@ const handleSave = async () => {
 .form-input, .form-textarea {
   width: 100%;
   padding: 10px;
-  border: 1px solid var(--surface-border);
-  background: var(--input-bg);
-  color: var(--text-main);
+  border: 2px solid var(--border-subtle);
   border-radius: 4px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -1149,7 +1145,7 @@ const handleSave = async () => {
 
 .form-input:focus, .form-textarea:focus {
   outline: none;
-  border-color: var(--primary);
+  border-color: var(--color-domain-search);
 }
 
 .form-textarea {
@@ -1164,8 +1160,8 @@ const handleSave = async () => {
 
 .auto-icon-btn {
   padding: 10px 15px;
-  background: var(--primary-fill);
-  color: var(--color-on-primary);
+  background: var(--color-domain-search);
+  color: white;
   border: none;
   border-radius: 4px;
   cursor: pointer;
@@ -1175,14 +1171,13 @@ const handleSave = async () => {
 }
 
 .auto-icon-btn:hover {
-  background: var(--primary-fill-hover);
+  background: var(--color-domain-search);
 }
 
 .icon-preview {
   margin-top: 10px;
   padding: 10px;
-  background: var(--surface-subtle);
-  border: 1px solid var(--surface-border);
+  background: var(--bg);
   border-radius: 4px;
   display: flex;
   align-items: center;
@@ -1201,7 +1196,7 @@ const handleSave = async () => {
   gap: 10px;
   margin-top: 30px;
   padding-top: 20px;
-  border-top: 1px solid var(--surface-border);
+  border-top: 1px solid var(--surface-subtle);
 }
 
 .cancel-btn, .submit-btn {
@@ -1214,21 +1209,21 @@ const handleSave = async () => {
 }
 
 .cancel-btn {
-  background: var(--color-neutral-btn);
-  color: var(--color-on-primary);
+  background: var(--color-text-subtle);
+  color: white;
 }
 
 .cancel-btn:hover {
-  background: var(--color-neutral-btn-hover);
+  background: var(--color-text-subtle);
 }
 
 .submit-btn {
   background: var(--color-success);
-  color: var(--color-on-primary);
+  color: white;
 }
 
 .submit-btn:hover {
-  background: var(--color-success-hover);
+  background: var(--color-success);
 }
 
 @media (max-width: 768px) {
@@ -1306,5 +1301,30 @@ const handleSave = async () => {
     font-size: 12px;
     margin-top: 10px;
   }
+}
+
+.stat-number {
+  font-variant-numeric: tabular-nums;
+}
+
+.edit-btn {
+  border: 1px solid var(--color-warning-border);
+}
+
+.delete-btn {
+  border: 1px solid var(--color-danger-border);
+}
+
+.close-btn:hover {
+  color: var(--text-main);
+}
+
+.form-input, .form-textarea {
+  background: var(--input-bg);
+  color: var(--text-main);
+}
+
+.icon-preview {
+  border: 1px solid var(--surface-border);
 }
 </style>

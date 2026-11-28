@@ -16,6 +16,7 @@
       :aria-label="`查看 ${site.name} 的产品详情`"
       @click="$emit('open-details', site, category)"
       @keydown.enter="$emit('open-details', site, category)"
+      @keydown.space.prevent="$emit('open-details', site, category)"
     >
       <div class="site-icon-wrapper">
         <img
@@ -119,7 +120,7 @@
           :aria-label="isPinned ? '取消置顶收藏' : '置顶收藏到常用'"
           @click.stop="$emit('toggle-pin', productKey)"
         >
-          <svg width="15" height="15" viewBox="0 0 24 24" :fill="isPinned ? '#fadb14' : 'none'" :stroke="isPinned ? '#d48806' : 'currentColor'" stroke-width="2">
+          <svg width="15" height="15" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
             <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
           </svg>
         </button>
@@ -146,6 +147,7 @@
 <script setup>
 import { computed } from 'vue'
 import PlatformSupport from '@/components/PlatformSupport.vue'
+import { getSitePlatforms, getSiteShortDescription } from '@/utils/catalogHelpers.js'
 
 const props = defineProps({
   site: {
@@ -178,7 +180,7 @@ const props = defineProps({
   },
   catalogInfo: {
     type: Object,
-    default: () => ({}),
+    default: null,
   },
   updateInfo: {
     type: Object,
@@ -205,11 +207,7 @@ const featureHighlight = computed(() => {
   return first.length > 46 ? first.slice(0, 45) + '…' : first
 })
 
-const platforms = computed(() => {
-  if (Array.isArray(props.catalogInfo?.platforms)) return props.catalogInfo.platforms
-  if (props.site?.githubRepo || props.site?.url?.includes('github.com')) return []
-  return ['web']
-})
+const platforms = computed(() => getSitePlatforms(props.site, props.catalogInfo))
 
 const updateState = computed(() => props.updateInfo?.state || 'unavailable')
 
@@ -265,7 +263,7 @@ const splitHighlight = (text = '') => {
 }
 
 const getNameSegments = () => splitHighlight(props.site.name)
-const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription || props.site.description || '暂无详细介绍')
+const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site, props.catalogInfo, '暂无详细介绍'))
 </script>
 
 <style scoped>
@@ -280,13 +278,13 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
               box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1),
               border-color 0.22s ease;
   position: relative;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  box-shadow: var(--shadow-card);
 }
 
 .site-card:hover {
   transform: translateY(-3px);
-  border-color: rgba(30, 102, 209, 0.38);
-  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.09), 0 0 0 1px rgba(30, 102, 209, 0.15);
+  border-color: var(--color-accent-border);
+  box-shadow: var(--shadow-elevated), 0 0 0 1px var(--color-accent-ring);
 }
 
 .site-card:active {
@@ -295,8 +293,8 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 
 /* 旗舰头部标杆卡片专属微质感提升 */
 .site-card.is-featured {
-  border-color: rgba(30, 102, 209, 0.28);
-  box-shadow: 0 2px 8px rgba(30, 102, 209, 0.04);
+  border-color: var(--color-accent-border);
+  box-shadow: var(--shadow-card);
 }
 
 .site-card.is-featured::before {
@@ -312,12 +310,12 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 
 .site-card.is-featured:hover {
   border-color: var(--color-accent);
-  box-shadow: 0 14px 32px -6px rgba(30, 102, 209, 0.15), 0 0 0 1px var(--color-accent);
+  box-shadow: var(--shadow-elevated), 0 0 0 1px var(--color-accent);
 }
 
 .site-card.is-pinned {
-  border-color: rgba(250, 219, 20, 0.7);
-  box-shadow: 0 4px 14px rgba(250, 219, 20, 0.15);
+  border-color: var(--color-pin-border);
+  box-shadow: var(--shadow-card);
 }
 
 .site-card.is-in-compare {
@@ -427,16 +425,16 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   line-height: 1.2;
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(99, 102, 241, 0.12);
-  color: #6366f1;
-  border: 1px solid rgba(99, 102, 241, 0.25);
+  background: var(--color-tag-indigo-bg);
+  color: var(--color-tag-indigo);
+  border: 1px solid var(--color-tag-indigo-border);
   flex-shrink: 0;
 }
 
 .site-tag-badge.tag-bot {
-  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
-  color: var(--tag-bot-text, #059669);
-  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
+  background: var(--tag-bot-bg);
+  color: var(--tag-bot-text);
+  border-color: var(--tag-bot-border);
 }
 
 .site-category-badge {
@@ -508,7 +506,7 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 }
 
 .search-mark {
-  background: rgba(255, 213, 79, 0.4);
+  background: var(--color-mark-bg);
   color: inherit;
   border-radius: 2px;
   padding: 0 1px;
@@ -535,14 +533,14 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   font-size: 12px;
   padding: 4px 10px;
   border-radius: 6px;
-  background: rgba(30, 102, 209, 0.06);
-  border: 1px solid rgba(30, 102, 209, 0.18);
+  background: var(--color-accent-bg);
+  border: 1px solid var(--color-accent-border);
   transition: all 0.15s ease;
 }
 
 .card-action-link:hover {
   background: var(--color-accent-fill);
-  color: #ffffff;
+  color: var(--color-on-primary);
   border-color: var(--color-accent-fill);
   text-decoration: none;
 }
@@ -585,9 +583,19 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
   padding: 4px 6px;
 }
 
+.pin-btn svg {
+  fill: none;
+  stroke: currentColor;
+}
+
+.pin-btn.is-pinned svg {
+  fill: var(--color-pin-fill);
+  stroke: var(--color-pin);
+}
+
 .pin-btn:hover {
-  border-color: #fadb14;
-  color: #d48806;
+  border-color: var(--color-pin-border);
+  color: var(--color-pin);
 }
 
 .compare-btn:hover {
@@ -596,9 +604,9 @@ const getDescSegments = () => splitHighlight(props.catalogInfo?.shortDescription
 }
 
 .compare-btn.is-selected {
-  background: var(--color-accent);
-  border-color: var(--color-accent);
-  color: #ffffff;
+  background: var(--color-accent-fill);
+  border-color: var(--color-accent-fill);
+  color: var(--color-on-primary);
 }
 
 /* 列表模式视图 */

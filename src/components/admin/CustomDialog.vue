@@ -195,13 +195,13 @@ watch(
 }
 
 .dialog-icon.is-success {
-  background: var(--color-success-bg, rgba(16, 185, 129, 0.12));
-  color: var(--color-success, var(--color-accent));
+  background: rgba(82, 196, 26, 0.12);
+  color: var(--color-success);
 }
 
 .dialog-icon.is-error {
-  background: var(--color-danger-bg, rgba(239, 68, 68, 0.12));
-  color: var(--color-danger, var(--color-accent));
+  background: rgba(255, 77, 79, 0.12);
+  color: var(--color-danger);
 }
 
 .dialog-icon.is-info,

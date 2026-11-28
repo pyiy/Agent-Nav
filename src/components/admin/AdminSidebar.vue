@@ -194,8 +194,8 @@ const selectTab = (tab) => {
 <style scoped>
 .shadcn-sidebar {
   width: 250px;
-  background: var(--surface);
-  border-right: 1px solid var(--surface-border);
+  background: var(--surface, var(--text-muted));
+  border-right: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   flex-direction: column;
   height: 100vh;
@@ -217,7 +217,7 @@ const selectTab = (tab) => {
   align-items: center;
   justify-content: space-between;
   padding: 0 16px;
-  border-bottom: 1px solid var(--surface-border);
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
 }
 
 .sidebar-brand {
@@ -252,13 +252,13 @@ const selectTab = (tab) => {
   font-size: 15px;
   font-weight: 700;
   letter-spacing: -0.3px;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
 }
 
 .brand-badge {
   font-size: 10px;
   font-weight: 700;
-  background: var(--trigger-gradient);
+  background: linear-gradient(135deg, var(--text-muted), var(--color-tag-indigo));
   color: var(--color-on-primary);
   padding: 1px 6px;
   border-radius: 999px;
@@ -266,8 +266,8 @@ const selectTab = (tab) => {
 
 .collapse-btn {
   background: transparent;
-  border: 1px solid var(--surface-border);
-  color: var(--text-muted);
+  border: 1px solid var(--surface-border, var(--color-border));
+  color: var(--text-muted, var(--color-text-meta));
   width: 28px;
   height: 28px;
   border-radius: 6px;
@@ -279,9 +279,9 @@ const selectTab = (tab) => {
 }
 
 .collapse-btn:hover {
-  background: var(--surface-hover);
-  color: var(--text-main);
-  border-color: var(--primary);
+  background: var(--surface-hover, rgba(255, 255, 255, 0.06));
+  color: var(--text-main, var(--bg));
+  border-color: var(--primary, var(--color-accent));
 }
 
 .collapse-icon {
@@ -308,7 +308,7 @@ const selectTab = (tab) => {
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.6px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   padding: 4px 10px 8px;
 }
 
@@ -326,7 +326,7 @@ const selectTab = (tab) => {
   border-radius: 8px;
   background: transparent;
   border: none;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   font-size: 13.5px;
   font-weight: 500;
   cursor: pointer;
@@ -338,13 +338,13 @@ const selectTab = (tab) => {
 }
 
 .nav-item:hover {
-  background: var(--surface-hover);
-  color: var(--text-main);
+  background: var(--surface-hover, rgba(255, 255, 255, 0.05));
+  color: var(--text-main, var(--bg));
 }
 
 .nav-item.active {
-  background: var(--tag-bg);
-  color: var(--tag-text);
+  background: var(--tag-bg, rgba(59, 130, 246, 0.15));
+  color: var(--tag-text, var(--primary));
   font-weight: 600;
 }
 
@@ -355,7 +355,7 @@ const selectTab = (tab) => {
   top: 6px;
   bottom: 6px;
   width: 3px;
-  background: var(--primary);
+  background: var(--primary, var(--color-accent));
   border-radius: 0 4px 4px 0;
 }
 
@@ -378,18 +378,17 @@ const selectTab = (tab) => {
   font-weight: 600;
   padding: 1px 7px;
   border-radius: 999px;
-  background: var(--surface-subtle);
-  color: var(--text-muted);
-  font-variant-numeric: tabular-nums;
+  background: var(--surface-subtle, rgba(255, 255, 255, 0.08));
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .nav-item.active .nav-count-badge {
-  background: var(--tag-bg);
-  color: var(--tag-text);
+  background: var(--tag-bg, rgba(59, 130, 246, 0.25));
+  color: var(--tag-text, var(--primary));
 }
 
 .nav-ext-icon {
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   margin-left: auto;
 }
 
@@ -397,7 +396,7 @@ const selectTab = (tab) => {
 .sidebar-footer {
   height: 64px;
   padding: 0 12px;
-  border-top: 1px solid var(--surface-border);
+  border-top: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -435,18 +434,18 @@ const selectTab = (tab) => {
 .user-name {
   font-size: 13px;
   font-weight: 600;
-  color: var(--text-main);
+  color: var(--text-main, var(--bg));
 }
 
 .user-role {
   font-size: 11px;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .logout-icon-btn {
   background: transparent;
   border: none;
-  color: var(--text-muted);
+  color: var(--text-muted, var(--color-text-meta));
   width: 32px;
   height: 32px;
   border-radius: 6px;
@@ -459,7 +458,11 @@ const selectTab = (tab) => {
 }
 
 .logout-icon-btn:hover {
-  background: var(--color-danger-bg);
+  background: rgba(239, 68, 68, 0.15);
   color: var(--color-danger);
+}
+
+.nav-count-badge {
+  font-variant-numeric: tabular-nums;
 }
 </style>

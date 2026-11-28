@@ -34,7 +34,7 @@
               placeholder="检索技能名称、核心准则或 Prompt 关键词..."
               class="search-input"
             />
-            <button v-if="searchQuery" class="clear-search" @click="searchQuery = ''">✕</button>
+            <button v-if="searchQuery" class="clear-search" aria-label="清空搜索" @click="searchQuery = ''">✕</button>
           </div>
 
           <!-- 右侧统计与视图模式切换器 -->
@@ -66,6 +66,15 @@
           </div>
         </div>
       </div>
+        <div class="toolbar-filter-row flex flex-wrap items-center gap-2 pt-3" role="group" aria-label="来源筛选">
+          <span class="text-xs opacity-70">来源</span>
+          <button v-for="host in hostOptions" :key="host" type="button" class="rounded-full border px-3 py-1 text-xs transition-opacity" :class="activeHost === host ? 'border-current font-semibold' : 'opacity-70 hover:opacity-100'" :aria-pressed="activeHost === host" @click="activeHost = host">{{ host === 'all' ? '全部来源' : host }}</button>
+        </div>
+        <div class="toolbar-filter-row flex flex-wrap items-center gap-2 pt-2" role="group" aria-label="触发场景筛选">
+          <span class="text-xs opacity-70">场景</span>
+          <button type="button" class="rounded-full border px-3 py-1 text-xs transition-opacity" :class="activeTrigger === '' ? 'border-current font-semibold' : 'opacity-70 hover:opacity-100'" :aria-pressed="activeTrigger === ''" @click="activeTrigger = ''">全部场景</button>
+          <button v-for="trigger in triggerOptions" :key="trigger" type="button" class="rounded-full border px-3 py-1 text-xs transition-opacity" :class="activeTrigger === trigger ? 'border-current font-semibold' : 'opacity-70 hover:opacity-100'" :aria-pressed="activeTrigger === trigger" @click="activeTrigger = trigger">{{ trigger }}</button>
+        </div>
     </header>
 
     <!-- 模式 A：全景 Bento 网格画廊模式 (默认首选) -->
@@ -247,13 +256,13 @@
                   type="button"
                   class="btn-copy-action"
                   :class="`btn-color-${selectedSkill.categoryTheme || 'ui'}`"
-                  @click="copyText(selectedSkill.installCommand || `agy skill install ${selectedSkill.name}`, 'cmd')"
+                  @click="copyText(selectedSkill.installCommand || `npx skills add ${selectedSkill.name}`, 'cmd')"
                 >
                   {{ copiedTarget === 'cmd' ? '✓ 已复制命令' : '📋 复制安装指令' }}
                 </button>
               </div>
               <div class="code-box-single">
-                <code>{{ selectedSkill.installCommand || `agy skill install ${selectedSkill.name}` }}</code>
+                <code>{{ selectedSkill.installCommand || `npx skills add ${selectedSkill.name}` }}</code>
               </div>
             </div>
 
@@ -318,7 +327,7 @@
     <Teleport to="body">
       <Transition name="drawer-fade">
         <div v-if="isDrawerOpen && drawerSkill" class="drawer-overlay-backdrop" @click="closeSkillDrawer">
-          <div class="drawer-slide-content" @click.stop>
+          <div class="drawer-slide-content" role="dialog" aria-modal="true" aria-label="技能详情" tabindex="-1" ref="drawerContentRef" @click.stop>
             <!-- 抽屉顶栏控制器 -->
             <div class="drawer-header-controls">
               <div class="drawer-nav-switches">
@@ -391,13 +400,13 @@
                     type="button"
                     class="btn-copy-action"
                     :class="`btn-color-${drawerSkill.categoryTheme || 'ui'}`"
-                    @click="copyText(drawerSkill.installCommand || `agy skill install ${drawerSkill.name}`, 'drawer-cmd')"
+                    @click="copyText(drawerSkill.installCommand || `npx skills add ${drawerSkill.name}`, 'drawer-cmd')"
                   >
                     {{ copiedTarget === 'drawer-cmd' ? '✓ 已复制命令' : '📋 复制安装指令' }}
                   </button>
                 </div>
                 <div class="code-box-single">
-                  <code>{{ drawerSkill.installCommand || `agy skill install ${drawerSkill.name}` }}</code>
+                  <code>{{ drawerSkill.installCommand || `npx skills add ${drawerSkill.name}` }}</code>
                 </div>
               </div>
 
@@ -462,9 +471,10 @@
 </template>
 
 <script setup>
-import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 import StandaloneTopNav from '@/components/common/StandaloneTopNav.vue'
-import { skillCategories } from '@/mock/skills_and_mcp_seeds.js'
+import { mcpCategories, skillCategories } from '@/mock/skills_and_mcp_seeds.js'
 
 const allSkills = computed(() => {
   return skillCategories.flatMap((cat) => cat.sites || [])
@@ -480,14 +490,89 @@ const copiedTarget = ref('')
 // 抽屉状态
 const isDrawerOpen = ref(false)
 const drawerSkill = ref(null)
+const drawerContentRef = ref(null)
+let elementFocusedBeforeDrawer = null
 
-const categoryTabOptions = [
+const route = useRoute()
+const router = useRouter()
+
+const CATEGORY_THEME_BY_ID = {
+  'skills-design-ui': 'ui',
+  'skills-search-research': 'search',
+  'skills-dev-workflow': 'dev',
+  'skills-brainstorm-strategy': 'strategy',
+}
+
+// 领域 Tab、宿主/来源与触发词均从数据推导，避免硬编码后与种子数据脱节
+const categoryTabOptions = computed(() => [
   { id: 'all', label: '全部领域', icon: '✨', theme: 'all' },
-  { id: 'skills-design-ui', label: 'UI 与设计', icon: '🎨', theme: 'ui' },
-  { id: 'skills-search-research', label: '搜索与科研', icon: '🔬', theme: 'search' },
-  { id: 'skills-dev-workflow', label: '研发工作流', icon: '⚡', theme: 'dev' },
-  { id: 'skills-brainstorm-strategy', label: '思考与架构', icon: '🧠', theme: 'strategy' },
-]
+  ...skillCategories.map((cat) => ({
+    id: cat.id,
+    label: cat.name || cat.tag || cat.id,
+    icon: cat.icon || '✨',
+    theme: CATEGORY_THEME_BY_ID[cat.id] || 'ui',
+  })),
+])
+
+const activeHost = ref('all')
+const activeTrigger = ref('')
+const hostOptions = computed(() => {
+  const hosts = new Set()
+  allSkills.value.forEach((skill) => {
+    ;(skill.ecosystem || []).forEach((host) => hosts.add(host))
+  })
+  return ['all', ...Array.from(hosts)]
+})
+const triggerOptions = computed(() => {
+  const triggers = new Set()
+  allSkills.value.forEach((skill) => {
+    ;(skill.triggers || []).forEach((trigger) => triggers.add(trigger))
+  })
+  return Array.from(triggers)
+})
+
+// 支持 ?skill / ?mcp / ?id 深链：进入页面或 query 变化时打开对应详情
+const applyDeepLink = () => {
+  const { skill, mcp, id } = route.query
+  const skillTarget = skill || id
+  if (skillTarget) {
+    const target = String(skillTarget).toLowerCase()
+    const match = allSkills.value.find(
+      (item) =>
+        item.id === skillTarget ||
+        String(item.name || '').toLowerCase() === target,
+    )
+    if (match) {
+      activeCategory.value = 'all'
+      activeHost.value = 'all'
+      activeTrigger.value = ''
+      searchQuery.value = ''
+      drawerSkill.value = match
+      isDrawerOpen.value = true
+      return
+    }
+  }
+  if (mcp) {
+    const target = String(mcp).toLowerCase()
+    const allMcps = mcpCategories.flatMap((cat) => cat.sites || [])
+    const match = allMcps.find(
+      (item) => item.id === mcp || String(item.name || '').toLowerCase() === target,
+    )
+    if (match) router.push({ name: 'mcp', query: { mcp: match.id } })
+  }
+}
+watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
+
+// 打开抽屉时把焦点移入对话框，关闭后还原到触发元素，满足键盘/读屏访问需求
+watch(isDrawerOpen, (open) => {
+  if (open) {
+    elementFocusedBeforeDrawer = document.activeElement
+    nextTick(() => drawerContentRef.value?.focus())
+  } else {
+    elementFocusedBeforeDrawer?.focus?.()
+    elementFocusedBeforeDrawer = null
+  }
+})
 
 const filteredSkills = computed(() => {
   const catId = activeCategory.value
@@ -499,6 +584,8 @@ const filteredSkills = computed(() => {
       const parentCat = skillCategories.find((c) => c.sites?.some((s) => s.id === skill.id))
       if (parentCat?.id !== catId) return false
     }
+    if (activeHost.value !== 'all' && !(skill.ecosystem || []).includes(activeHost.value)) return false
+    if (activeTrigger.value && !(skill.triggers || []).includes(activeTrigger.value)) return false
 
     // 2. 搜索关键字过滤 (技能名、描述、分类标签、核心准则、GitHub 仓库、Prompt 全文)
     if (!query) return true
@@ -555,6 +642,8 @@ const setViewMode = (mode) => {
 
 const clearAllFilters = () => {
   activeCategory.value = 'all'
+  activeHost.value = 'all'
+  activeTrigger.value = ''
   searchQuery.value = ''
 }
 
@@ -676,10 +765,10 @@ onUnmounted(() => {
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
 }
 
-.category-tab-btn.is-active.theme-ui { color: #8b5cf6; }
-.category-tab-btn.is-active.theme-search { color: #0ea5e9; }
-.category-tab-btn.is-active.theme-dev { color: #10b981; }
-.category-tab-btn.is-active.theme-strategy { color: #f59e0b; }
+.category-tab-btn.is-active.theme-ui { color: var(--color-domain-ui); }
+.category-tab-btn.is-active.theme-search { color: var(--color-domain-search); }
+.category-tab-btn.is-active.theme-dev { color: var(--color-success); }
+.category-tab-btn.is-active.theme-strategy { color: var(--color-warning); }
 
 /* 搜索框 */
 .search-box {
@@ -730,7 +819,7 @@ onUnmounted(() => {
 }
 
 .results-count-text strong {
-  color: #8b5cf6;
+  color: var(--color-domain-ui);
 }
 
 /* 视图模式切换器 */
@@ -768,7 +857,7 @@ onUnmounted(() => {
 
 .view-toggle-btn.is-active {
   background: var(--color-background);
-  color: #8b5cf6;
+  color: var(--color-domain-ui);
   font-weight: 700;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
 }
@@ -808,10 +897,10 @@ onUnmounted(() => {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
-.gallery-bento-card.theme-ui:hover { border-color: #8b5cf6; box-shadow: 0 8px 24px rgba(139, 92, 246, 0.12); }
-.gallery-bento-card.theme-search:hover { border-color: #0ea5e9; box-shadow: 0 8px 24px rgba(14, 165, 233, 0.12); }
-.gallery-bento-card.theme-dev:hover { border-color: #10b981; box-shadow: 0 8px 24px rgba(16, 185, 129, 0.12); }
-.gallery-bento-card.theme-strategy:hover { border-color: #f59e0b; box-shadow: 0 8px 24px rgba(245, 158, 11, 0.12); }
+.gallery-bento-card.theme-ui:hover { border-color: var(--color-domain-ui); box-shadow: 0 8px 24px rgba(139, 92, 246, 0.12); }
+.gallery-bento-card.theme-search:hover { border-color: var(--color-domain-search); box-shadow: 0 8px 24px rgba(14, 165, 233, 0.12); }
+.gallery-bento-card.theme-dev:hover { border-color: var(--color-success); box-shadow: 0 8px 24px rgba(16, 185, 129, 0.12); }
+.gallery-bento-card.theme-strategy:hover { border-color: var(--color-warning); box-shadow: 0 8px 24px rgba(245, 158, 11, 0.12); }
 
 .card-header-bar {
   display: flex;
@@ -858,10 +947,10 @@ onUnmounted(() => {
   font-weight: 600;
 }
 
-.category-badge.badge-ui { background: rgba(139, 92, 246, 0.12); color: #8b5cf6; }
-.category-badge.badge-search { background: rgba(14, 165, 233, 0.12); color: #0ea5e9; }
-.category-badge.badge-dev { background: rgba(16, 185, 129, 0.12); color: #10b981; }
-.category-badge.badge-strategy { background: rgba(245, 158, 11, 0.12); color: #f59e0b; }
+.category-badge.badge-ui { background: rgba(139, 92, 246, 0.12); color: var(--color-domain-ui); }
+.category-badge.badge-search { background: rgba(14, 165, 233, 0.12); color: var(--color-domain-search); }
+.category-badge.badge-dev { background: rgba(16, 185, 129, 0.12); color: var(--color-success); }
+.category-badge.badge-strategy { background: rgba(245, 158, 11, 0.12); color: var(--color-warning); }
 
 .card-summary {
   margin: 0;
@@ -910,7 +999,7 @@ onUnmounted(() => {
 }
 
 .bullet-dot {
-  color: #10b981;
+  color: var(--color-success);
   font-size: 10px;
 }
 
@@ -958,7 +1047,7 @@ onUnmounted(() => {
 
 .cmd-snippet-bar.is-copied {
   background: rgba(16, 185, 129, 0.12);
-  border-color: #10b981;
+  border-color: var(--color-success);
 }
 
 .cmd-code-content {
@@ -971,13 +1060,13 @@ onUnmounted(() => {
 }
 
 .cmd-prompt-symbol {
-  color: #8b5cf6;
+  color: var(--color-domain-ui);
   font-weight: 700;
   flex-shrink: 0;
 }
 
 .cmd-snippet-bar.is-copied .cmd-prompt-symbol {
-  color: #10b981;
+  color: var(--color-success);
 }
 
 .cmd-text {
@@ -1003,13 +1092,13 @@ onUnmounted(() => {
 }
 
 .cmd-snippet-bar:hover .cmd-copy-btn {
-  color: #8b5cf6;
+  color: var(--color-domain-ui);
   border-color: rgba(139, 92, 246, 0.3);
 }
 
 .cmd-snippet-bar.is-copied .cmd-copy-btn {
-  color: #10b981;
-  border-color: #10b981;
+  color: var(--color-success);
+  border-color: var(--color-success);
   background: rgba(16, 185, 129, 0.15);
 }
 
@@ -1038,8 +1127,8 @@ onUnmounted(() => {
 
 .action-btn:hover {
   background: var(--color-background-mute);
-  border-color: #8b5cf6;
-  color: #8b5cf6;
+  border-color: var(--color-domain-ui);
+  color: var(--color-domain-ui);
 }
 
 .action-btn:active {
@@ -1052,8 +1141,8 @@ onUnmounted(() => {
 
 .action-copy-prompt.is-copied {
   background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
-  border-color: #10b981;
+  color: var(--color-success);
+  border-color: var(--color-success);
 }
 
 .action-view-detail {
@@ -1095,7 +1184,7 @@ onUnmounted(() => {
   padding: 8px 16px;
   border-radius: 8px;
   border: none;
-  background: #8b5cf6;
+  background: var(--color-domain-ui);
   color: white;
   font-size: 13px;
   font-weight: 600;
@@ -1155,7 +1244,7 @@ onUnmounted(() => {
   padding: 2px 8px;
   border-radius: 10px;
   background: rgba(139, 92, 246, 0.15);
-  color: #8b5cf6;
+  color: var(--color-domain-ui);
   font-weight: 700;
 }
 
@@ -1189,24 +1278,24 @@ onUnmounted(() => {
 }
 
 .skill-bento-card.theme-ui.is-selected {
-  border-color: #8b5cf6;
+  border-color: var(--color-domain-ui);
   background: rgba(139, 92, 246, 0.05);
-  box-shadow: 0 0 0 1.5px #8b5cf6;
+  box-shadow: 0 0 0 1.5px var(--color-domain-ui);
 }
 .skill-bento-card.theme-search.is-selected {
-  border-color: #0ea5e9;
+  border-color: var(--color-domain-search);
   background: rgba(14, 165, 233, 0.05);
-  box-shadow: 0 0 0 1.5px #0ea5e9;
+  box-shadow: 0 0 0 1.5px var(--color-domain-search);
 }
 .skill-bento-card.theme-dev.is-selected {
-  border-color: #10b981;
+  border-color: var(--color-success);
   background: rgba(16, 185, 129, 0.05);
-  box-shadow: 0 0 0 1.5px #10b981;
+  box-shadow: 0 0 0 1.5px var(--color-success);
 }
 .skill-bento-card.theme-strategy.is-selected {
-  border-color: #f59e0b;
+  border-color: var(--color-warning);
   background: rgba(245, 158, 11, 0.05);
-  box-shadow: 0 0 0 1.5px #f59e0b;
+  box-shadow: 0 0 0 1.5px var(--color-warning);
 }
 
 .card-top-row {
@@ -1252,10 +1341,10 @@ onUnmounted(() => {
   font-weight: 600;
 }
 
-.pill-ui { background: rgba(139, 92, 246, 0.12); color: #8b5cf6; }
-.pill-search { background: rgba(14, 165, 233, 0.12); color: #0ea5e9; }
-.pill-dev { background: rgba(16, 185, 129, 0.12); color: #10b981; }
-.pill-strategy { background: rgba(245, 158, 11, 0.12); color: #f59e0b; }
+.pill-ui { background: rgba(139, 92, 246, 0.12); color: var(--color-domain-ui); }
+.pill-search { background: rgba(14, 165, 233, 0.12); color: var(--color-domain-search); }
+.pill-dev { background: rgba(16, 185, 129, 0.12); color: var(--color-success); }
+.pill-strategy { background: rgba(245, 158, 11, 0.12); color: var(--color-warning); }
 
 .card-desc {
   margin: 0;
@@ -1340,10 +1429,10 @@ onUnmounted(() => {
   font-weight: 700;
 }
 
-.badge-ui { background: rgba(139, 92, 246, 0.15); color: #8b5cf6; }
-.badge-search { background: rgba(14, 165, 233, 0.15); color: #0ea5e9; }
-.badge-dev { background: rgba(16, 185, 129, 0.15); color: #10b981; }
-.badge-strategy { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+.badge-ui { background: rgba(139, 92, 246, 0.15); color: var(--color-domain-ui); }
+.badge-search { background: rgba(14, 165, 233, 0.15); color: var(--color-domain-search); }
+.badge-dev { background: rgba(16, 185, 129, 0.15); color: var(--color-success); }
+.badge-strategy { background: rgba(245, 158, 11, 0.15); color: var(--color-warning); }
 
 .badge-sop {
   font-size: 11px;
@@ -1386,7 +1475,7 @@ onUnmounted(() => {
 }
 
 .principle-bullet {
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 700;
 }
 
@@ -1424,10 +1513,10 @@ onUnmounted(() => {
   transition: all 0.15s ease;
 }
 
-.btn-color-ui { color: #8b5cf6; }
-.btn-color-search { color: #0ea5e9; }
-.btn-color-dev { color: #10b981; }
-.btn-color-strategy { color: #f59e0b; }
+.btn-color-ui { color: var(--color-domain-ui); }
+.btn-color-search { color: var(--color-domain-search); }
+.btn-color-dev { color: var(--color-success); }
+.btn-color-strategy { color: var(--color-warning); }
 
 .btn-copy-action:hover {
   background: rgba(139, 92, 246, 0.12);
@@ -1499,8 +1588,8 @@ onUnmounted(() => {
 }
 
 .action-link-btn:hover {
-  color: #8b5cf6;
-  border-color: #8b5cf6;
+  color: var(--color-domain-ui);
+  border-color: var(--color-domain-ui);
 }
 
 .btn-hero-primary {
@@ -1517,10 +1606,10 @@ onUnmounted(() => {
 .btn-hero-primary:hover { opacity: 0.9; }
 .btn-hero-primary:active { transform: scale(0.96); }
 
-.btn-bg-ui { background: #8b5cf6; }
-.btn-bg-search { background: #0ea5e9; }
-.btn-bg-dev { background: #10b981; }
-.btn-bg-strategy { background: #f59e0b; }
+.btn-bg-ui { background: var(--color-domain-ui); }
+.btn-bg-search { background: var(--color-domain-search); }
+.btn-bg-dev { background: var(--color-success); }
+.btn-bg-strategy { background: var(--color-warning); }
 
 /* ==========================================================================
    抽屉式工作台 (Slide-Over Drawer)

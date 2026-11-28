@@ -443,16 +443,22 @@ export const mcpCategories = [
         description: '官方 GitHub MCP 服务：管理仓库、拉取代码、搜索代码库、审查 PR 与管理 Issues。',
         protocol: 'stdio',
         toolsCount: 26,
+      tools: ['create_issue', 'list_issues', 'create_pull_request', 'search_code', 'get_file_contents'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 4,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/github',
         configs: {
           claude: {
-            github: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-github'],
-              env: { GITHUB_PERSONAL_ACCESS_TOKEN: '<YOUR_GITHUB_TOKEN>' },
+            mcpServers: {
+              github: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-github'],
+                env: { GITHUB_PERSONAL_ACCESS_TOKEN: '<YOUR_GITHUB_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -483,15 +489,21 @@ export const mcpCategories = [
         description: '官方本地文件系统 MCP 服务：安全受限沙箱模式下读写、搜索与管理本地文件。',
         protocol: 'stdio',
         toolsCount: 14,
+      tools: ['read_file', 'write_file', 'list_directory', 'create_directory', 'search_files'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 0,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem',
         configs: {
           claude: {
-            filesystem: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-filesystem', '/Users/username/Desktop'],
+            mcpServers: {
+              filesystem: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-filesystem', '/Users/username/Desktop'],
+              },
             },
           },
           antigravity: {
@@ -520,15 +532,21 @@ export const mcpCategories = [
         description: 'Docker 容器管理 MCP：查看容器列表、检查镜像、获取实时日志与启停容器。',
         protocol: 'stdio',
         toolsCount: 18,
+      tools: ['list_containers', 'start_container', 'stop_container', 'get_container_logs', 'run_command'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 2,
         runtime: 'Python',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/docker',
         configs: {
           claude: {
-            docker: {
-              command: 'uvx',
-              args: ['mcp-server-docker'],
+            mcpServers: {
+              docker: {
+                command: 'uvx',
+                args: ['mcp-server-docker'],
+              },
             },
           },
           antigravity: {
@@ -557,15 +575,21 @@ export const mcpCategories = [
         description: '基于无头浏览器的网页自动化 MCP：页面截图、点击交互、表单提交与 JavaScript 渲染。',
         protocol: 'stdio',
         toolsCount: 12,
+      tools: ['navigate', 'screenshot', 'click', 'fill', 'evaluate'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 1,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/puppeteer',
         configs: {
           claude: {
-            puppeteer: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-puppeteer'],
+            mcpServers: {
+              puppeteer: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-puppeteer'],
+              },
             },
           },
           antigravity: {
@@ -594,15 +618,21 @@ export const mcpCategories = [
         description: '轻量高效的网页正文抓取 MCP：自动剥离 HTML 标签，返回干净的 Markdown 结构。',
         protocol: 'stdio',
         toolsCount: 4,
+      tools: ['fetch_url'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 0,
         runtime: 'Python',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/fetch',
         configs: {
           claude: {
-            fetch: {
-              command: 'uvx',
-              args: ['mcp-server-fetch'],
+            mcpServers: {
+              fetch: {
+                command: 'uvx',
+                args: ['mcp-server-fetch'],
+              },
             },
           },
           antigravity: {
@@ -631,16 +661,22 @@ export const mcpCategories = [
         description: 'GitLab 官方协同 MCP：管理 GitLab 项目仓库、分支、Merge Requests 与流水线日志。',
         protocol: 'stdio',
         toolsCount: 22,
+      tools: ['list_projects', 'create_issue', 'create_merge_request', 'search_code'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 2,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/gitlab',
         configs: {
           claude: {
-            gitlab: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-gitlab'],
-              env: { GITLAB_PERSONAL_ACCESS_TOKEN: '<YOUR_TOKEN>' },
+            mcpServers: {
+              gitlab: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-gitlab'],
+                env: { GITLAB_PERSONAL_ACCESS_TOKEN: '<YOUR_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -671,16 +707,22 @@ export const mcpCategories = [
         description: 'Sentry 监控告警 MCP：实时检索生产环境异常崩溃、StackTrace 分析与 Issue 状态指派。',
         protocol: 'stdio',
         toolsCount: 10,
+      tools: ['list_projects', 'list_issues', 'get_issue_details'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 1,
         runtime: 'Python',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/sentry',
         configs: {
           claude: {
-            sentry: {
-              command: 'uvx',
-              args: ['mcp-server-sentry'],
-              env: { SENTRY_AUTH_TOKEN: '<YOUR_SENTRY_TOKEN>' },
+            mcpServers: {
+              sentry: {
+                command: 'uvx',
+                args: ['mcp-server-sentry'],
+                env: { SENTRY_AUTH_TOKEN: '<YOUR_SENTRY_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -720,15 +762,21 @@ export const mcpCategories = [
         description: '官方 Postgres 数据库 MCP：直接查询表结构、执行只读或写操作 SQL、检查索引。',
         protocol: 'stdio',
         toolsCount: 8,
+      tools: ['query', 'list_tables', 'describe_table', 'execute'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 2,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/postgres',
         configs: {
           claude: {
-            postgres: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-postgres', 'postgresql://localhost/mydb'],
+            mcpServers: {
+              postgres: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-postgres', 'postgresql://localhost/mydb'],
+              },
             },
           },
           antigravity: {
@@ -757,15 +805,21 @@ export const mcpCategories = [
         description: '基于知识图谱的长期记忆 MCP：实体关系抽取、节点查询与跨会话记忆留存。',
         protocol: 'stdio',
         toolsCount: 9,
+      tools: ['create_entities', 'create_relations', 'search_nodes', 'read_graph', 'add_observations'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 0,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/memory',
         configs: {
           claude: {
-            memory: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-memory'],
+            mcpServers: {
+              memory: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-memory'],
+              },
             },
           },
           antigravity: {
@@ -794,15 +848,21 @@ export const mcpCategories = [
         description: 'Redis 键值数据库 MCP：实时检查缓存 Key、TTL 过期时间、哈希表与发布订阅消息通道。',
         protocol: 'stdio',
         toolsCount: 11,
+      tools: ['get', 'set', 'hgetall', 'lrange', 'keys'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 1,
         runtime: 'Python',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/redis',
         configs: {
           claude: {
-            redis: {
-              command: 'uvx',
-              args: ['mcp-server-redis', '--url', 'redis://localhost:6379'],
+            mcpServers: {
+              redis: {
+                command: 'uvx',
+                args: ['mcp-server-redis', '--url', 'redis://localhost:6379'],
+              },
             },
           },
           antigravity: {
@@ -831,15 +891,21 @@ export const mcpCategories = [
         description: '轻量级 SQLite 文件数据库 MCP：快速挂载本地 .db 文件并进行 SQL 交互与报表生成。',
         protocol: 'stdio',
         toolsCount: 6,
+      tools: ['query', 'list_tables', 'describe_table', 'execute'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 0,
         runtime: 'Python',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/sqlite',
         configs: {
           claude: {
-            sqlite: {
-              command: 'uvx',
-              args: ['mcp-server-sqlite', '--db-path', '~/database.sqlite'],
+            mcpServers: {
+              sqlite: {
+                command: 'uvx',
+                args: ['mcp-server-sqlite', '--db-path', '~/database.sqlite'],
+              },
             },
           },
           antigravity: {
@@ -868,16 +934,22 @@ export const mcpCategories = [
         description: 'Brave 搜索引擎 MCP：隐私优先的网络检索与本地商家地点查询能力。',
         protocol: 'stdio',
         toolsCount: 6,
+      tools: ['web_search', 'local_search'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 1,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search',
         configs: {
           claude: {
-            brave_search: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-brave-search'],
-              env: { BRAVE_API_KEY: '<YOUR_BRAVE_API_KEY>' },
+            mcpServers: {
+              brave_search: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-brave-search'],
+                env: { BRAVE_API_KEY: '<YOUR_BRAVE_API_KEY>' },
+              },
             },
           },
           antigravity: {
@@ -908,16 +980,22 @@ export const mcpCategories = [
         description: 'Slack 团队消息协作 MCP：列出频道、读取历史消息、发送通知与创建讨论主题。',
         protocol: 'stdio',
         toolsCount: 12,
+      tools: ['list_channels', 'post_message', 'search_messages', 'get_channel_history'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 1,
         runtime: 'Node.js',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/slack',
         configs: {
           claude: {
-            slack: {
-              command: 'npx',
-              args: ['-y', '@modelcontextprotocol/server-slack'],
-              env: { SLACK_BOT_TOKEN: '<YOUR_SLACK_TOKEN>' },
+            mcpServers: {
+              slack: {
+                command: 'npx',
+                args: ['-y', '@modelcontextprotocol/server-slack'],
+                env: { SLACK_BOT_TOKEN: '<YOUR_SLACK_TOKEN>' },
+              },
             },
           },
           antigravity: {
@@ -948,15 +1026,21 @@ export const mcpCategories = [
         description: 'Elasticsearch 向量与全文检索 MCP：执行复杂 DSL 查询、检索集群 Mapping 与状态。',
         protocol: 'stdio',
         toolsCount: 8,
+      tools: ['search', 'index_document', 'get_mapping', 'list_indices'],
+      features: ['通过 MCP 协议暴露可调用工具', '支持客户端配置中的 command / args / env 参数'],
+      parameters: ['command', 'args', 'env'],
+      installHint: '在右侧选择客户端并复制配置，填入对应的 MCP 配置文件后重启客户端即可生效。',
         promptsCount: 1,
         runtime: 'Python',
         githubRepo: 'modelcontextprotocol/servers',
         url: 'https://github.com/modelcontextprotocol/servers/tree/main/src/elasticsearch',
         configs: {
           claude: {
-            elasticsearch: {
-              command: 'uvx',
-              args: ['mcp-server-elasticsearch', '--url', 'http://localhost:9200'],
+            mcpServers: {
+              elasticsearch: {
+                command: 'uvx',
+                args: ['mcp-server-elasticsearch', '--url', 'http://localhost:9200'],
+              },
             },
           },
           antigravity: {

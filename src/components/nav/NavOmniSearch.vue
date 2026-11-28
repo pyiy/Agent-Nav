@@ -2,8 +2,8 @@
   <header class="omni-header">
     <!-- 移动端专属 Brand -->
     <div class="mobile-brand">
-      <img src="/logo.png" alt="logo" class="mobile-logo" @error="handleLogoError" />
-      <span class="mobile-title">{{ title || 'away Nav' }}</span>
+      <img src="/logo.png" alt="logo" class="mobile-logo" />
+      <span v-if="title" class="mobile-title">{{ title }}</span>
     </div>
 
     <!-- 聚合 Omnibox 搜索容器 -->
@@ -15,26 +15,30 @@
             type="button"
             class="engine-trigger"
             @click="toggleEngineMenu"
+            :aria-label="`切换搜索引擎，当前为 ${currentEngineConfig.label}`"
+            :aria-expanded="showEngineMenu"
             :title="`当前引擎：${currentEngineConfig.label} (点击切换)`"
           >
             <img :src="currentEngineConfig.icon" :alt="selectedEngine" class="engine-icon" />
-            <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24" fill="currentColor">
+            <svg class="dropdown-arrow" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M7 10l5 5 5-5z" />
             </svg>
           </button>
 
           <!-- 下拉选择菜单 -->
-          <div v-if="showEngineMenu" class="engine-menu" @click.stop>
-            <div
+          <div v-if="showEngineMenu" class="engine-menu" role="menu" @click.stop>
+            <button
               v-for="(engine, key) in searchEngines"
               :key="key"
+              type="button"
+              role="menuitem"
               class="engine-menu-item"
               :class="{ 'is-selected': selectedEngine === key }"
               @click="selectEngine(key)"
             >
               <img :src="engine.icon" :alt="engine.label" class="engine-menu-icon" />
               <span>{{ engine.label }}</span>
-            </div>
+            </button>
           </div>
         </div>
 
@@ -42,7 +46,7 @@
 
         <!-- 搜索输入框 -->
         <div class="input-inner">
-          <svg class="search-lens-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <svg class="search-lens-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
             <circle cx="11" cy="11" r="8"/>
             <line x1="21" y1="21" x2="16.65" y2="16.65"/>
           </svg>
@@ -52,6 +56,7 @@
             :value="modelValue"
             @input="$emit('update:modelValue', $event.target.value)"
             :placeholder="`搜索本页工具、能力，或回车使用 ${currentEngineConfig.label} 搜索…`"
+            aria-label="站内检索或外部搜索"
             class="omni-input"
             @focus="isInputFocused = true"
             @blur="isInputFocused = false"
@@ -62,6 +67,7 @@
             v-if="modelValue"
             type="button"
             class="clear-input-btn"
+            aria-label="清空搜索"
             title="清空搜索 (Esc)"
             @click="$emit('update:modelValue', ''); focusSearch()"
           >
@@ -70,8 +76,8 @@
         </div>
 
         <!-- 快捷键徽标 -->
-        <kbd class="shortcut-badge" title="全局搜索快捷键 (Ctrl+K / ⌘K)">
-          {{ isMac ? '⌘K' : 'Ctrl+K' }}
+        <kbd class="shortcut-badge" title="按 / 键聚焦站内搜索框">
+          /
         </kbd>
       </div>
     </div>
@@ -112,12 +118,13 @@
         type="button"
         class="theme-toggle-btn"
         @click="themeStore.toggleTheme"
+        :aria-label="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
         :title="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
       >
-        <svg v-if="!themeStore.isDarkMode" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <svg v-if="!themeStore.isDarkMode" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16ZM11 1H13V4H11V1ZM11 20H13V23H11V20ZM3.51472 4.92893L4.92893 3.51472L7.05025 5.63604L5.63604 7.05025L3.51472 4.92893ZM16.9497 18.364L18.364 16.9497L20.4853 19.0711L19.0711 20.4853L16.9497 18.364ZM19.0711 3.51472L20.4853 4.92893L18.364 7.05025L16.9497 5.63604L19.0711 3.51472ZM5.63604 16.9497L7.05025 18.364L4.92893 20.4853L3.51472 19.0711L5.63604 16.9497ZM23 11V13H20V11H23ZM4 11V13H1V11H4Z"/>
         </svg>
-        <svg v-else width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+        <svg v-else width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
           <path d="M10 7C10 10.866 13.134 14 17 14C18.9584 14 20.729 13.1957 21.9995 11.8995C22 11.933 22 11.9665 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C12.0335 2 12.067 2 12.1005 2.00049C10.8043 3.27098 10 5.04157 10 7ZM4 12C4 16.4183 7.58172 20 12 20C15.0583 20 17.7158 18.2839 19.062 15.7621C18.3945 15.9187 17.7035 16 17 16C12.0294 16 8 11.9706 8 7C8 6.29648 8.08133 5.60547 8.2379 4.938C5.71611 6.28423 4 8.9417 4 12Z"/>
         </svg>
       </button>
@@ -128,8 +135,9 @@
         class="mobile-menu-btn"
         @click="showMobileMenu = !showMobileMenu"
         aria-label="打开分类菜单"
+        title="打开分类菜单"
       >
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <line x1="3" y1="12" x2="21" y2="12"/>
           <line x1="3" y1="6" x2="21" y2="6"/>
           <line x1="3" y1="18" x2="21" y2="18"/>
@@ -139,28 +147,36 @@
 
     <!-- 移动端抽屉菜单 -->
     <div v-if="showMobileMenu" class="mobile-drawer-overlay" @click="showMobileMenu = false">
-      <div class="mobile-drawer" @click.stop>
+      <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="全部分类与专区" @click.stop>
         <div class="drawer-header">
           <h3>全部分类与专区</h3>
-          <button class="drawer-close-btn" @click="showMobileMenu = false">✕</button>
+          <button type="button" class="drawer-close-btn" aria-label="关闭分类菜单" title="关闭分类菜单" @click="showMobileMenu = false">✕</button>
         </div>
         <ul class="drawer-category-list">
-          <li
-            class="drawer-category-item"
-            @click="$emit('select-category', 'all'); showMobileMenu = false"
-          >
-            <span class="drawer-icon">🌐</span>
-            <span class="drawer-name">全站 Agents 总览</span>
+          <li class="drawer-category-entry">
+            <button
+              type="button"
+              class="drawer-category-item"
+              @click="$emit('select-category', 'all'); showMobileMenu = false"
+            >
+              <span class="drawer-icon" aria-hidden="true">🌐</span>
+              <span class="drawer-name">全站 Agents 总览</span>
+            </button>
           </li>
           <li
             v-for="cat in categories"
             :key="cat.id"
-            class="drawer-category-item"
-            @click="$emit('select-category', cat.id); showMobileMenu = false"
+            class="drawer-category-entry"
           >
-            <span class="drawer-icon">{{ cat.icon }}</span>
-            <span class="drawer-name">{{ cat.name }}</span>
-            <span class="drawer-count">{{ cat.sites?.length || 0 }}</span>
+            <button
+              type="button"
+              class="drawer-category-item"
+              @click="$emit('select-category', cat.id); showMobileMenu = false"
+            >
+              <span class="drawer-icon" aria-hidden="true">{{ cat.icon }}</span>
+              <span class="drawer-name">{{ cat.name }}</span>
+              <span class="drawer-count">{{ cat.sites?.length || 0 }}</span>
+            </button>
           </li>
         </ul>
         <div class="drawer-footer">
@@ -216,7 +232,7 @@ const props = defineProps({
   },
 })
 
-const emit = defineEmits(['update:modelValue', 'select-category', 'external-search'])
+const emit = defineEmits(['update:modelValue', 'select-category'])
 
 const themeStore = useThemeStore()
 const searchInputRef = ref(null)
@@ -227,8 +243,6 @@ const selectedEngine = ref(props.defaultEngine || 'duckduckgo')
 watch(() => props.defaultEngine, (value) => {
   if (value && searchEngines[value]) selectedEngine.value = value
 })
-
-const isMac = typeof navigator !== 'undefined' && /Mac|iPhone|iPod|iPad/i.test(navigator.platform)
 
 const searchEngines = {
   bing: {
@@ -288,9 +302,20 @@ const handleEscKey = () => {
   }
 }
 
-// Global Ctrl+K / Cmd+K listener
+// `/` focuses the directory omnibox when not typing in another field; Cmd/Ctrl+K belongs exclusively to GlobalCommandPalette.
+const isEditableTarget = (target) => {
+  if (!target) return false
+  const tag = target.tagName
+  return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target.isContentEditable
+}
+
 const handleGlobalKeydown = (e) => {
-  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+  if (e.key === 'Escape') {
+    if (showEngineMenu.value) showEngineMenu.value = false
+    if (showMobileMenu.value) showMobileMenu.value = false
+    return
+  }
+  if (e.key === '/' && !e.ctrlKey && !e.metaKey && !e.altKey && !isEditableTarget(e.target)) {
     e.preventDefault()
     focusSearch()
   }
@@ -300,10 +325,6 @@ const handleDocumentClick = (e) => {
   if (!e.target.closest('.engine-dropdown')) {
     showEngineMenu.value = false
   }
-}
-
-const handleLogoError = (e) => {
-  e.target.src = '/logo.png'
 }
 
 onMounted(() => {
@@ -426,6 +447,11 @@ defineExpose({ focusSearch })
 }
 
 .engine-menu-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font: inherit;
+  text-align: left;
   display: flex;
   align-items: center;
   gap: 8px;
@@ -581,13 +607,13 @@ defineExpose({ focusSearch })
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: #10b981;
-  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+  background: var(--color-success);
+  box-shadow: 0 0 0 2px var(--color-success-bg);
 }
 
 .status-dot.is-pending {
-  background: #f59e0b;
-  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+  background: var(--color-warning);
+  box-shadow: 0 0 0 2px var(--color-warning-bg);
 }
 
 .theme-toggle-btn,
@@ -669,7 +695,16 @@ defineExpose({ focusSearch })
   gap: 6px;
 }
 
+.drawer-category-entry {
+  display: flex;
+}
+
 .drawer-category-item {
+  width: 100%;
+  border: none;
+  background: transparent;
+  font: inherit;
+  text-align: left;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -730,8 +765,8 @@ defineExpose({ focusSearch })
 }
 
 .drawer-amp-link:hover {
-  background: var(--color-accent);
-  color: #ffffff;
+  background: var(--color-accent-fill);
+  color: var(--color-on-primary);
 }
 
 .drawer-updates-link:hover,

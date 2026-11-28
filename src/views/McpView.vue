@@ -24,7 +24,7 @@
                 placeholder="搜索 MCP 服务名称、Tools 或关键词..."
                 class="search-input"
               />
-              <button v-if="searchQuery" class="clear-search" @click="searchQuery = ''">✕</button>
+              <button v-if="searchQuery" class="clear-search" aria-label="清空搜索" @click="searchQuery = ''">✕</button>
             </div>
 
             <!-- 协议筛选胶囊 -->
@@ -64,7 +64,7 @@
                 <div class="card-meta-right">
                   <h3 class="card-title">{{ mcp.name }}</h3>
                   <div class="mcp-tags-row">
-                    <span class="status-indicator-dot" title="Ready">●</span>
+                    <span class="status-indicator-dot" title="配置示例（未验证连通性）" aria-label="未验证连通性">●</span>
                     <span class="mini-proto-pill">{{ mcp.protocol || 'stdio' }}</span>
                     <span v-if="mcp.toolsCount" class="mini-tools-pill">{{ mcp.toolsCount }} Tools</span>
                   </div>
@@ -208,7 +208,8 @@
 </template>
 
 <script setup>
-import { computed, ref, watch } from 'vue'
+ import { computed, ref, watch } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 import StandaloneTopNav from '@/components/common/StandaloneTopNav.vue'
 import { mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
 
@@ -228,6 +229,22 @@ const protocolOptions = [
   { id: 'sse', label: 'Server-Sent Events (SSE)' },
 ]
 
+function collectConfigKeywords(value, out = []) {
+  if (Array.isArray(value)) {
+    value.forEach((item) => collectConfigKeywords(item, out))
+    return out
+  }
+  if (value && typeof value === 'object') {
+    Object.entries(value).forEach(([key, item]) => {
+      out.push(key)
+      collectConfigKeywords(item, out)
+    })
+    return out
+  }
+  if (typeof value === 'string') out.push(value)
+  return out
+}
+
 const filteredMcps = computed(() => {
   const query = searchQuery.value.trim().toLowerCase()
   const proto = activeProtocol.value.toLowerCase()
@@ -241,12 +258,21 @@ const filteredMcps = computed(() => {
 
     // 搜索过滤
     if (!query) return true
+    const toolNames = Array.isArray(mcp.tools)
+      ? mcp.tools.map((t) => (typeof t === 'string' ? t : t && t.name ? t.name : ''))
+      : []
+      const configKeywords = collectConfigKeywords(mcp.configs || {})
+      ? Object.values(mcp.configs).flatMap((c) => (c && typeof c === 'object' ? Object.keys(c) : []))
+      : []
     const text = [
       mcp.name,
       mcp.description,
       mcp.runtime,
       mcp.protocol,
       mcp.githubRepo,
+      ...(mcp.ecosystem || []),
+      ...toolNames,
+      ...configKeywords,
     ].join(' ').toLowerCase()
 
     return text.includes(query)
@@ -266,9 +292,11 @@ watch(
 
 // 当前客户端 JSON 配置字符串
 const activeClientConfigJson = computed(() => {
-  if (!selectedMcp.value?.configs) return '{}'
-  const config = selectedMcp.value.configs[activeClient.value] || selectedMcp.value.configs.claude
-  return JSON.stringify(config, null, 2)
+  if (!selectedMcp.value?.configs) return JSON.stringify({ mcpServers: {} }, null, 2)
+  const config = selectedMcp.value.configs[activeClient.value] || selectedMcp.value.configs.claude || {}
+  if (config.mcpServers) return JSON.stringify(config, null, 2)
+  const serverKey = selectedMcp.value.id || selectedMcp.value.name
+  return JSON.stringify({ mcpServers: { [serverKey]: config } }, null, 2)
 })
 
 // 客户端配置文件路径提示
@@ -291,6 +319,18 @@ const copyText = async (text, target) => {
     console.error('Copy failed', err)
   }
 }
+const route = useRoute()
+const router = useRouter()
+const applyDeepLink = () => {
+  const { skill, mcp, id } = route.query
+  const targetId = mcp || id
+  if (targetId) {
+    const found = allMcps.value.find((item) => item.id === targetId || item.name?.toLowerCase() === String(targetId).toLowerCase())
+    if (found) { activeProtocol.value = 'all'; searchQuery.value = ''; selectedMcp.value = found }
+  }
+  if (skill) router.push({ name: 'skills', query: { skill } })
+}
+watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
 </script>
 
 <style scoped>
@@ -359,7 +399,7 @@ const copyText = async (text, target) => {
   padding: 2px 8px;
   border-radius: 10px;
   background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 700;
 }
 
@@ -429,7 +469,7 @@ const copyText = async (text, target) => {
 
 .eco-pill.is-active {
   background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
+  color: var(--color-success);
   border-color: rgba(16, 185, 129, 0.3);
   font-weight: 600;
 }
@@ -457,7 +497,7 @@ const copyText = async (text, target) => {
 }
 
 .mcp-bento-card:hover {
-  border-color: #10b981;
+  border-color: var(--color-success);
   transform: translateY(-1px);
 }
 
@@ -466,9 +506,9 @@ const copyText = async (text, target) => {
 }
 
 .mcp-bento-card.is-selected {
-  border-color: #10b981;
+  border-color: var(--color-success);
   background: rgba(16, 185, 129, 0.05);
-  box-shadow: 0 0 0 1.5px #10b981;
+  box-shadow: 0 0 0 1.5px var(--color-success);
 }
 
 .card-top-row {
@@ -521,7 +561,7 @@ const copyText = async (text, target) => {
 
 .status-indicator-dot {
   font-size: 10px;
-  color: #10b981;
+  color: var(--color-success);
 }
 
 .mini-proto-pill {
@@ -529,7 +569,7 @@ const copyText = async (text, target) => {
   padding: 1px 6px;
   border-radius: 4px;
   background: rgba(16, 185, 129, 0.12);
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 600;
 }
 
@@ -632,7 +672,7 @@ const copyText = async (text, target) => {
   padding: 2px 8px;
   border-radius: 4px;
   background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 700;
 }
 
@@ -724,14 +764,14 @@ const copyText = async (text, target) => {
 
 .client-tab-btn.is-active {
   background: var(--color-background-soft);
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 600;
 }
 
 .btn-copy-action-mcp {
   background: transparent;
   border: none;
-  color: #10b981;
+  color: var(--color-success);
   font-size: 12.5px;
   font-weight: 600;
   cursor: pointer;
@@ -773,7 +813,7 @@ const copyText = async (text, target) => {
 }
 
 .config-guide-box code {
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 600;
 }
 
@@ -806,12 +846,12 @@ const copyText = async (text, target) => {
 }
 
 .action-link-btn:hover {
-  color: #10b981;
-  border-color: #10b981;
+  color: var(--color-success);
+  border-color: var(--color-success);
 }
 
 .btn-hero-primary-mcp {
-  background: #10b981;
+  background: var(--color-success);
   color: white;
   border: none;
   padding: 9px 20px;

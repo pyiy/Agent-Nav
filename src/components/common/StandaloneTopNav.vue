@@ -11,13 +11,13 @@
       </router-link>
 
       <!-- 中间：核心三大板块切换分段器 -->
-      <div class="nav-segmented-tabs" role="tablist" aria-label="板块导航">
+      <nav class="nav-segmented-tabs" aria-label="板块导航">
         <router-link
           to="/"
           class="tab-link"
           :class="{ 'is-active': activeSection === 'agent' }"
         >
-          <span class="tab-icon">🤖</span>
+          <span class="tab-icon" aria-hidden="true">🤖</span>
           <span>AI Agents</span>
         </router-link>
 
@@ -26,7 +26,7 @@
           class="tab-link"
           :class="{ 'is-active': activeSection === 'skill' }"
         >
-          <span class="tab-icon">⚡</span>
+          <span class="tab-icon" aria-hidden="true">⚡</span>
           <span>Agent Skills</span>
           <span class="tab-badge skill-badge">{{ totalSkillsCount }}款</span>
         </router-link>
@@ -36,7 +36,7 @@
           class="tab-link"
           :class="{ 'is-active': activeSection === 'mcp' }"
         >
-          <span class="tab-icon">🔌</span>
+          <span class="tab-icon" aria-hidden="true">🔌</span>
           <span>MCP Servers</span>
           <span class="tab-badge mcp-badge">{{ totalMcpCount }}款</span>
         </router-link>
@@ -46,10 +46,10 @@
           class="tab-link"
           :class="{ 'is-active': activeSection === 'updates' }"
         >
-          <span class="tab-icon">🕒</span>
+          <span class="tab-icon" aria-hidden="true">🕒</span>
           <span>更新记录</span>
         </router-link>
-      </div>
+      </nav>
 
       <!-- 右侧：快捷操作 (Cmd+K 搜索 + 返回首页 + 主题切换) -->
       <div class="nav-right-actions">
@@ -60,7 +60,7 @@
           title="打开全局指令搜索 (Cmd+K / Ctrl+K)"
           @click="openCommandPalette"
         >
-          <span class="search-btn-icon">🔍</span>
+          <span class="search-btn-icon" aria-hidden="true">🔍</span>
           <span class="search-btn-text">全局搜索</span>
           <kbd class="kbd-badge">⌘K</kbd>
         </button>
@@ -74,11 +74,12 @@
         <button
           type="button"
           class="action-icon-btn"
+          :aria-label="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
           :title="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
           @click="themeStore.toggleTheme"
         >
-          <span v-if="themeStore.isDarkMode">☀️</span>
-          <span v-else>🌙</span>
+          <span v-if="themeStore.isDarkMode" aria-hidden="true">☀️</span>
+          <span v-else aria-hidden="true">🌙</span>
         </button>
       </div>
     </div>
@@ -214,8 +215,8 @@ const handleLogoError = (e) => {
 
 .tab-link.is-active {
   background: var(--color-background);
-  color: #1e66d1;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  color: var(--color-accent);
+  box-shadow: var(--shadow-card);
 }
 
 .tab-icon {
@@ -230,13 +231,13 @@ const handleLogoError = (e) => {
 }
 
 .skill-badge {
-  background: rgba(139, 92, 246, 0.15);
-  color: #8b5cf6;
+  background: var(--color-domain-ui-bg);
+  color: var(--color-domain-ui);
 }
 
 .mcp-badge {
-  background: rgba(16, 185, 129, 0.15);
-  color: #10b981;
+  background: var(--color-domain-dev-bg);
+  color: var(--color-domain-dev);
 }
 
 /* 右侧操作区 */
@@ -264,8 +265,8 @@ const handleLogoError = (e) => {
 }
 
 .search-trigger-btn:hover {
-  border-color: #1e66d1;
-  color: #1e66d1;
+  border-color: var(--color-accent);
+  color: var(--color-accent);
 }
 
 .search-trigger-btn:active {
@@ -303,8 +304,8 @@ const handleLogoError = (e) => {
 }
 
 .back-home-btn:hover {
-  color: #1e66d1;
-  border-color: #1e66d1;
+  color: var(--color-accent);
+  border-color: var(--color-accent);
 }
 
 .back-home-btn:active {

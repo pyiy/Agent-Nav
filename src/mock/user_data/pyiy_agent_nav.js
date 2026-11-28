@@ -79,13 +79,14 @@ export const mockData = {
           "id": "t3code",
           "name": "t3code",
           "url": "https://t3.codes",
-          "description": "面向现代开发流程的开源 AI 编程工作台。",
+          "description": "Ping Labs 开源的 AI 编程工作台与智能体控制平面，可在统一界面中编排本地 Claude Code、Codex、OpenCode 与 Cursor 等多款 CLI 编码智能体，复用开发者现有本地订阅与授权而不额外加价转售额度。",
           "icon": "https://github.com/pingdotgg.png?size=128",
           "githubRepo": "pingdotgg/t3code",
           "features": [
-            "集中组织 AI 编程任务与开发会话",
-            "面向现代 TypeScript 项目工作流",
-            "提供开源代码与独立产品体验"
+            "多智能体控制平面：直接调用本机已配置的 Claude Code、Codex、OpenCode 等 CLI 智能体会话并自由切换",
+            "Git 分支隔离与内联审查：每个 Agent 会话运行在独立分支，支持实时 Diff 审查及一键提交、推送与生成 PR",
+            "权限与交互模式分离：独立配置自动审批权限边界与对话/规划交互模式，针对现代 TypeScript 工程工作流深度优化",
+            "本地服务跨端同步：提供 macOS、Windows 与 Linux 桌面客户端，以及 Web 与 iOS/Android 移动端远程协同体验"
           ]
         },
         {
@@ -1077,19 +1078,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "orbital",
-          "name": "Orbital",
-          "url": "https://github.com/zqiren/Orbital",
-          "description": "以项目为长期上下文、可调度多个编码 Agent 的本地优先项目智能体。",
-          "icon": "https://github.com/zqiren.png?size=128",
-          "githubRepo": "zqiren/Orbital",
-          "features": [
-            "在项目文件中维护状态、决策、经验、队列与产物",
-            "调度 Claude Code、Codex、Gemini CLI 等可替换 Worker",
-            "支持沙箱执行、任务恢复及 Windows/macOS 安装包"
-          ]
-        },
-        {
           "id": "agentspace",
           "name": "AgentSpace",
           "url": "https://hire-an-agent.online/",
@@ -2026,19 +2014,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "pi-desktop",
-          "name": "Pi Desktop",
-          "url": "https://pi-desktop.com",
-          "description": "集聊天、文件编辑、终端和 Diff 审查于一体的 Pi 桌面端。",
-          "icon": "https://github.com/FaqFirebase.png?size=128",
-          "githubRepo": "FaqFirebase/pi-desktop",
-          "features": [
-            "在同一窗口完成聊天、编辑与终端操作",
-            "可视化审查 Agent 产生的代码差异",
-            "支持 Linux、macOS 与 Windows"
-          ]
-        },
-        {
           "id": "pi-app",
           "name": "Pi App",
           "url": "https://github.com/justhil/pi-app",
@@ -2638,13 +2613,14 @@ export const mockData = {
           "id": "xiaoye-ai",
           "name": "Xiaoye AI",
           "url": "https://github.com/capybara-zy/xiaoye-ai",
-          "description": "面向图像与视频生成的一站式多模态 AI 内容创作平台。",
+          "description": "基于 Vue 3 与 Go (Gin) 打造的开源多模态 AI 内容创作平台，集文生图、图生视频、电商套图批量生成、提示词工程与灵感社区于一体，覆盖从创意构思到高分辨率视觉成片的全流程创作工作流。",
           "icon": "https://github.com/capybara-zy.png?size=128",
           "githubRepo": "capybara-zy/xiaoye-ai",
           "features": [
-            "集中使用多种图像与视频生成模型",
-            "管理提示词、素材与创作结果",
-            "覆盖从灵感到多模态内容交付的流程"
+            "多模型 AI 图像生成：支持 Gemini、Seedream 等生图模型切换，提供参考图控制与最高 4K 高清出图能力",
+            "异步视频生成工作流：支持 Seedance、Veo 3.1 等模型的文生视频与图生视频任务调度及状态轮询",
+            "电商营销图与提示词工程：内置模板化商品图批量生成、DeepSeek 驱动的提示词改写与以图反推提示词工具",
+            "社区广场与积分体系：内置作品展示广场支持点赞与 Remix 二创，并结合邮箱、OAuth 登录与任务积分流转管理"
           ]
         },
         {
@@ -2995,13 +2971,14 @@ export const mockData = {
           "id": "vlaina",
           "name": "Vlaina",
           "url": "http://vlaina.com",
-          "description": "强调现代编辑体验与知识整理的开源笔记应用。",
+          "description": "融合现代 Markdown 编辑器与内置 AI 助手的开源笔记与个人知识管理桌面应用（支持 Windows 与 macOS），将双向链接、知识图谱、可绘制白板与联网 AI 对话集于同一本地工作区。",
           "icon": "https://github.com/vladelaina.png?size=128",
           "githubRepo": "vladelaina/vlaina",
           "features": [
-            "通过现代编辑器记录和组织笔记",
-            "集中管理个人知识与创作素材",
-            "提供面向日常写作的清晰工作区"
+            "高保真 Markdown 与学术排版：支持 Frontmatter 边界保护、Wiki-link 双向链接、公式选择器与 Mermaid 实时预览",
+            "交互式知识图谱与白板：通过关联图谱梳理笔记脉络，内置支持图形识别、箭头吸附与文本标注的白板画布",
+            "多模型 AI 助手与联网检索：支持 Anthropic、xAI、OpenRouter 等流式对话、联网搜索与模型健康检查",
+            "Git 版本同步与多格式导出：支持将笔记库直接绑定 Git 仓库同步管理，并支持 DOCX、PNG 与 PDF 批量导出"
           ]
         },
         {
@@ -3529,96 +3506,104 @@ export const mockData = {
           "id": "site-1785303472171",
           "name": "4K壁纸",
           "url": "https://wallpaper.step.qzz.io/",
-          "description": "精选超清 4K 壁纸图库与视觉灵感画廊",
+          "description": "面向桌面美化与视觉创作参考的高清 4K/8K 壁纸图库与灵感画廊，收录动漫插画、自然风光、建筑摄影与极简抽象等多元题材，提供按分辨率、主色调与标签快速检索以及无压缩原图预览下载服务。",
           "icon": "https://www.faviconextractor.com/favicon/wallpaper.step.qzz.io",
           "features": [
-            "海量 4K/8K 超高清动漫、自然与极简风格壁纸",
-            "支持按色系、标签与分辨率多维筛选",
-            "无压缩原图极速下载与响应式瀑布流浏览"
+            "海量 4K/8K 超高清壁纸库：持续整理动漫、自然景观、赛博美学与极简主义等高分辨率壁纸资源",
+            "多维度色彩与规格筛选：支持按分辨率比例、主题分类、标签关键词与主色系快速定位心仪画面",
+            "无压缩原图极速下载：保留完整画质与原始色彩细节，一键直出适配桌面与宽屏显示器的高清原图",
+            "响应式瀑布流浏览体验：针对桌面端与移动端屏幕自适应排版，支持即时预览与流畅加载翻页"
           ]
         },
         {
           "id": "site-1784791896095",
           "name": "away's API",
           "url": "https://api.hiing.net/",
-          "description": "个人专属 AI 与工具 API 中转路由服务",
+          "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
           "icon": "https://www.faviconextractor.com/favicon/api.hiing.net",
           "features": [
-            "统一接入与多渠道大模型 API 负载均衡转发",
-            "提供低延迟代理、鉴权管理与安全请求过滤",
-            "支持 OpenAI、Claude、Gemini 等主流客户端协议适配"
+            "主流模型协议统一适配：兼容 OpenAI、Claude、Gemini 等标准接口格式，无缝对接各类开源与桌面客户端",
+            "多渠道负载均衡与故障转移：支持按权重分配上游通道与多 Key 轮询调度，提升高并发调用稳定性",
+            "精细化鉴权与请求安全过滤：内置 API 令牌分发、模型权限隔离与异常请求拦截，保障个人与团队网关安全",
+            "低延迟边缘代理与调用审计：优化跨区域 API 请求链路延迟，支持接口调用用量与消耗统计追踪"
           ]
         },
         {
           "id": "site-1784792072434",
           "name": "Sublink Worker",
           "url": "https://sublink1.away.nyc.mn/",
-          "description": "订阅转换与规则定制处理服务",
+          "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
           "icon": "https://www.faviconextractor.com/favicon/sublink1.away.nyc.mn",
           "features": [
-            "基于 Cloudflare Workers 的边缘无服务器订阅转换",
-            "支持自定义节点分组、过滤规则与分流策略",
-            "兼容 Clash、Sing-box、Surge 等多种主流格式"
+            "Cloudflare Workers 边缘无服务器架构：依托全球边缘节点按需实时处理订阅请求，免维护独立后台服务器",
+            "主流客户端格式全面兼容：支持 Clash、Sing-box、Surge 等多种常见客户端配置文件解析与目标格式转换",
+            "灵活的节点过滤与分组策略：支持按地区关键词、正则匹配重命名、协议筛选及自定义策略组编排",
+            "可视化链接优化与即时导出：支持在线快速预览转换结果并生成可订阅链接，简化多设备配置维护流程"
           ]
         },
         {
           "id": "site-1784791930795",
           "name": "umami站点统计",
           "url": "https://umami.hiing.net/",
-          "description": "自托管轻量级隐私友好的网站访问分析平台",
+          "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
           "icon": "https://www.faviconextractor.com/favicon/umami.hiing.net",
           "features": [
-            "无 Cookie 追踪，完全符合 GDPR 与隐私合规标准",
-            "实时监控页面 PV/UV、来源引荐与地理分布",
-            "轻量级服务端架构，极低系统资源占用"
+            "隐私友好且无 Cookie 追踪：不依赖跨站 Cookie 与指纹识别，默认符合 GDPR 等现代数据隐私合规要求",
+            "实时访客与核心指标看板：直观展示站点 PV、UV、跳出率、平均停留时长与热门受访页面排行",
+            "来源引荐与受众画像分析：清晰统计搜索引擎、社交媒体与外部链接引荐流量及访客设备、系统与地域分布",
+            "极简轻量化自托管部署：超低客户端脚本体积与服务端资源占用，不影响业务站点自身加载速度"
           ]
         },
         {
           "id": "site-1784792128776",
           "name": "在线画图",
           "url": "https://draw.away.nyc.mn/",
-          "description": "基于 Excalidraw / 画板的在线协作图表绘制工具",
+          "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
           "icon": "https://www.faviconextractor.com/favicon/draw.away.nyc.mn",
           "features": [
-            "手绘风格架构图、思维导图与流程拓扑自由绘制",
-            "支持端到端加密在线实时多端协同",
-            "一键导出高清 PNG、SVG 矢量图与 JSON 源码"
+            "多模型 AI 图像生成：内置 Z-Image Turbo 与 Qwen 等图像生成模型，快速响应多样化风格出图需求",
+            "智能提示词优化辅助：内置提示词润色与扩展能力，帮助用户将简短灵感转化为高细节描述词",
+            "4 倍高清超分放大 (4x Upscaling)：支持对生成图像进行无损感官级清晰度增强，输出更锐利的高分辨率成品",
+            "深色创作界面与历史画廊：采用专注视觉呈现的暗色工作区，自动留存历史创作记录便于随时回溯与导出"
           ]
         },
         {
           "id": "site-1784791955305",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
-          "description": "多节点服务器运行状态与性能监控探针",
+          "description": "自建多节点服务器运行状态与基础性能实时监控探针平台，将分布在不同区域与云厂商的服务器硬件负载、网络吞吐及节点延迟汇总至统一 Web 状态大屏，辅助运维与开发者快速掌握集群健康度。",
           "icon": "https://www.faviconextractor.com/favicon/tz.step.qzz.io",
           "features": [
-            "实时呈现 CPU、内存、磁盘与带宽负载曲线",
-            "多节点全球网络连通性与延迟探测",
-            "直观的 Web 状态大屏与告警提示"
+            "多维度资源指标实时监控：持续追踪各节点 CPU 使用率、内存占用、磁盘空间与实时上下行带宽曲线",
+            "全球多节点网络延迟探测：支持跨区域节点在线状态检查与网络连通性监测，直观反映链路波动",
+            "高信息密度状态监控大屏：通过卡片与进度条集中呈现各节点在线时长、系统架构与负载概况",
+            "异常状态预警与故障排查：当节点离线或核心资源持续高负载时及时呈现告警标记，便于第一时间介入处置"
           ]
         },
         {
           "id": "site-1785728802288",
           "name": "模拟黑洞",
           "url": "https://blackhole.pull.eu.org/",
-          "description": "基于 WebGL 的天体物理黑洞引力透镜模拟渲染 (by Hy3)",
+          "description": "由 Hy3 部署的 GARGANTUA 史瓦西黑洞实时光线追踪模拟程序，完全运行于浏览器 WebGL 片元着色器中，通过逐像素积分广义相对论零测地线，实时计算黑洞引力透镜弯曲、爱因斯坦环与吸积盘多普勒效应。",
           "icon": "https://www.faviconextractor.com/favicon/blackhole.pull.eu.org",
           "features": [
-            "基于广义相对论测地线的光线追踪物理渲染",
-            "实时计算吸积盘多普勒效应与爱因斯坦环",
-            "支持 60FPS 交互式调整质量、自旋参数与观测视角"
+            "WebGL 实时测地线光线追踪：在片元着色器中逐像素积分弯曲时空中的光线轨迹，还原真实引力透镜畸变",
+            "吸积盘物理光影与多普勒效应：模拟高速旋转吸积盘的相对论性多普勒频移、光行差与爱因斯坦环视觉特征",
+            "60FPS 交互式天体参数调节：支持实时拖动观测视角并动态调节黑洞质量、自旋及渲染画质参数",
+            "零安装浏览器原生运行：依托 GPU 并行计算能力在网页端流畅呈现宇宙奇点与事件视界的震撼视觉效果"
           ]
         },
         {
           "id": "site-1784792103605",
           "name": "深度研究",
           "url": "https://research.away.nyc.mn/",
-          "description": "AI 深度研究分析与自动化检索工作区",
+          "description": "自建 AI 深度研究与自动化信息检索工作区（Deep Research），支持灵活接入任意主流大语言模型，围绕复杂研究命题自动拆解子问题、多轮并发检索公开网页与交叉核验信源，最终生成附带引用依据的结构化深度研报。",
           "icon": "https://www.faviconextractor.com/favicon/research.away.nyc.mn",
           "features": [
-            "多阶段自主搜索、信源交叉验证与综合研报输出",
-            "支持复杂多主题深度发散探索与长文本综述",
-            "全流程可视化追踪 Agent 思考链与检索证据"
+            "兼容任意大语言模型接入：支持用户配置不同厂商或自建网关 LLM 驱动核心推理、规划与总结撰写",
+            "多阶段自主发散与迭代检索：自动将复杂问题拆解为多条检索子路径，并根据中间结果动态追问补全盲区",
+            "全流程思考链与证据可追溯：可视化展示检索关键词、已阅读信源列表与推理过程，降低黑箱幻觉风险",
+            "结构化长篇综述研报输出：将多源信息去重、对比与交叉验证后，直接整理为逻辑清晰、带来源引用的研究报告"
           ]
         }
       ]

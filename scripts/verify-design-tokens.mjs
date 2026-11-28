@@ -10,6 +10,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { collectDesignViolations } from './designRulesUtils.mjs'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -44,11 +45,11 @@ if (!fs.existsSync(designMdPath)) {
 
 // 2. 检查 base.css 中的 Token 对称性与 Primitives 完整性
 const baseCssPath = path.join(rootDir, 'src', 'assets', 'base.css')
+const baseCssContent = fs.existsSync(baseCssPath) ? fs.readFileSync(baseCssPath, 'utf8') : ''
 if (!fs.existsSync(baseCssPath)) {
   console.error('❌ [CRITICAL] 缺失 src/assets/base.css 文件！')
   hasErrors = true
 } else {
-  const baseCssContent = fs.readFileSync(baseCssPath, 'utf8')
 
   // 必须存在的核心语义变量
   const requiredTokens = [
@@ -90,45 +91,51 @@ if (!fs.existsSync(baseCssPath)) {
   console.log('✅ [base.css] 核心语义 Token 与 Design Primitives 校验通过')
 }
 
-// 3. 扫描核心组件的无障碍与结构合规性
-function scanVueFiles(dir) {
-  const files = fs.readdirSync(dir)
-  const results = []
-  for (const file of files) {
-    const fullPath = path.join(dir, file)
-    const stat = fs.statSync(fullPath)
-    if (stat.isDirectory()) {
-      results.push(...scanVueFiles(fullPath))
-    } else if (file.endsWith('.vue')) {
-      results.push(fullPath)
-    }
-  }
-  return results
-}
-
-const vueFiles = [
-  ...scanVueFiles(path.join(rootDir, 'src', 'views')),
-  ...scanVueFiles(path.join(rootDir, 'src', 'components')),
+const adminViewPath = path.join(rootDir, 'src', 'views', 'AdminView.vue')
+const adminViewContent = fs.existsSync(adminViewPath) ? fs.readFileSync(adminViewPath, 'utf8') : ''
+const sharedTokens = [
+  '--color-success',
+  '--color-success-bg',
+  '--color-success-border',
+  '--color-warning',
+  '--color-warning-bg',
+  '--color-warning-border',
+  '--color-danger',
+  '--color-danger-bg',
+  '--color-danger-border',
+  '--color-on-primary',
+  '--shadow-card',
+  '--shadow-elevated',
+  '--overlay-backdrop',
 ]
 
-let buttonCheckCount = 0
-for (const filePath of vueFiles) {
-  const relativePath = path.relative(rootDir, filePath)
-  const content = fs.readFileSync(filePath, 'utf8')
-
-  // 简单检查纯图标 button 是否缺少 aria-label 或 title
-  const iconOnlyButtonRegex = /<button\b(?![^>]*\b(aria-label|title)\b)[^>]*>\s*<span[^>]*class="[^"]*(icon|emoji)[^"]*"[^>]*>[^<]*<\/span>\s*<\/button>/gi
-  const matches = content.match(iconOnlyButtonRegex)
-  if (matches) {
-    for (const m of matches) {
-      console.warn(`⚠️ [A11y Warning] ${relativePath}: 发现纯图标按钮未设置 aria-label 或 title -> ${m.slice(0, 60)}...`)
-      warningCount++
-    }
+for (const token of sharedTokens) {
+  if (!baseCssContent.includes(token)) {
+    console.error(`❌ [base.css] 缺失共享语义 Token: ${token}`)
+    hasErrors = true
   }
-  buttonCheckCount++
+
+  if (!adminViewContent.includes(token)) {
+    console.error(`❌ [AdminView.vue] 缺失共享语义 Token: ${token}`)
+    hasErrors = true
+  }
 }
 
-console.log(`✅ [A11y Check] 已扫描 ${buttonCheckCount} 个 Vue 单文件组件`)
+console.log('✅ [Token Parity] base.css 与 AdminView.vue 共享语义 Token 一致')
+
+const designViolations = collectDesignViolations(rootDir)
+
+for (const violation of designViolations.styleHex) {
+  console.error(`❌ [Hardcoded Hex] ${violation.file}:${violation.line} 使用硬编码颜色 #${violation.hex}，必须改用 design token`)
+  hasErrors = true
+}
+
+for (const violation of designViolations.iconButtons) {
+  console.error(`❌ [A11y] ${violation.file}:${violation.line} 纯图标按钮缺少 aria-label 或 title -> ${violation.snippet}`)
+  hasErrors = true
+}
+
+console.log(`✅ [Design Scan] 已扫描 ${designViolations.files.length} 个 Vue 单文件组件`)
 
 console.log('\n----------------------------------------')
 if (hasErrors) {
