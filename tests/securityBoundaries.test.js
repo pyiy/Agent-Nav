@@ -267,6 +267,27 @@ test('repository-update：非法仓库格式 400、未收录仓库 403', async (
   assert.equal(notAllowed.statusCode, 403)
 })
 
+test('私有仓返回 404（real handler + 模拟 GitHub 响应）', async () => {
+  const { default: handler, resetRepositoryCacheForTests } = await load('api/repository-update.js')
+  resetRepositoryCacheForTests()
+
+  const originalFetch = globalThis.fetch
+  globalThis.fetch = async () => ({
+    ok: true,
+    status: 200,
+    json: async () => ({ private: true, full_name: 'bytedance/deer-flow' }),
+  })
+  try {
+    const res = createRes()
+    await handler(createReq({ query: { repo: 'bytedance/deer-flow' } }), res)
+    assert.equal(res.statusCode, 404)
+    assert.equal(res.body.success, false)
+    assert.match(res.body.error, /不存在或不可访问/)
+  } finally {
+    globalThis.fetch = originalFetch
+  }
+})
+
 test('导入 Schema 拒绝非法备份（导入校验）', async () => {
   const { validateNavigationImportPayload } = await load('src/apis/useGitHubAPI.js')
   assert.throws(() => validateNavigationImportPayload(null), /备份文件/)
