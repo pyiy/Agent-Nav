@@ -183,20 +183,20 @@ onMounted(() => {
 .banner-info h3 {
   font-size: 19px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   margin-bottom: 6px;
 }
 
 .banner-info p {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   line-height: 1.5;
   max-width: 780px;
 }
 
 .btn-trigger {
-  background: linear-gradient(135deg, #4f46e5, #3b82f6);
-  color: #fff;
+  background: linear-gradient(135deg, var(--color-tag-indigo), var(--text-muted));
+  color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
   padding: 10px 20px;
@@ -230,19 +230,19 @@ onMounted(() => {
 
 .action-alert.info {
   background: rgba(59, 130, 246, 0.15);
-  color: #60a5fa;
+  color: var(--color-accent);
   border: 1px solid rgba(59, 130, 246, 0.3);
 }
 
 .action-alert.success {
   background: rgba(16, 185, 129, 0.15);
-  color: #34d399;
+  color: var(--color-success);
   border: 1px solid rgba(16, 185, 129, 0.3);
 }
 
 .action-alert.error {
   background: rgba(239, 68, 68, 0.15);
-  color: #f87171;
+  color: var(--color-danger);
   border: 1px solid rgba(239, 68, 68, 0.3);
 }
 
@@ -260,8 +260,8 @@ onMounted(() => {
 }
 
 .pipeline-card {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 12px;
   padding: 18px 20px;
   display: flex;
@@ -293,14 +293,14 @@ onMounted(() => {
 
 .card-label {
   font-size: 11.5px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   font-weight: 500;
 }
 
 .card-val {
   font-size: 14px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .font-mono {
@@ -309,14 +309,14 @@ onMounted(() => {
 
 .card-desc {
   font-size: 11.5px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   margin-top: 2px;
 }
 
 /* History Section */
 .history-section {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 14px;
   padding: 24px;
   display: flex;
@@ -329,18 +329,18 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding-bottom: 12px;
-  border-bottom: 1px solid var(--surface-border, #334155);
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
 }
 
 .section-top h4 {
   font-size: 16px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .history-count {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .timeline-container {
@@ -370,20 +370,20 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.dot-major { background: #ec4899; box-shadow: 0 0 8px rgba(236, 72, 153, 0.6); }
-.dot-sync { background: #3b82f6; box-shadow: 0 0 8px rgba(59, 130, 246, 0.5); }
+.dot-major { background: var(--color-domain-ui-fill); box-shadow: 0 0 8px rgba(236, 72, 153, 0.6); }
+.dot-sync { background: var(--text-muted); box-shadow: 0 0 8px rgba(59, 130, 246, 0.5); }
 
 .time-line {
   flex: 1;
   width: 2px;
-  background: var(--surface-border, #334155);
+  background: var(--surface-border, var(--color-border));
   margin-top: 6px;
 }
 
 .timeline-content {
   flex: 1;
   background: rgba(255, 255, 255, 0.02);
-  border: 1px solid var(--surface-border, #334155);
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 10px;
   padding: 16px 18px;
   display: flex;
@@ -401,7 +401,7 @@ onMounted(() => {
 .entry-date {
   font-size: 12px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .entry-badge {
@@ -411,25 +411,25 @@ onMounted(() => {
   border-radius: 999px;
 }
 
-.type-major { background: rgba(236, 72, 153, 0.15); color: #f472b6; border: 1px solid rgba(236, 72, 153, 0.3); }
-.type-feature { background: rgba(59, 130, 246, 0.15); color: #60a5fa; border: 1px solid rgba(59, 130, 246, 0.3); }
-.type-sync { background: rgba(148, 163, 184, 0.15); color: #94a3b8; border: 1px solid rgba(148, 163, 184, 0.25); }
+.type-major { background: rgba(236, 72, 153, 0.15); color: var(--color-domain-ui-fill); border: 1px solid rgba(236, 72, 153, 0.3); }
+.type-feature { background: rgba(59, 130, 246, 0.15); color: var(--color-accent); border: 1px solid rgba(59, 130, 246, 0.3); }
+.type-sync { background: rgba(148, 163, 184, 0.15); color: var(--text-muted); border: 1px solid rgba(148, 163, 184, 0.25); }
 
 .entry-stat-pill {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   margin-left: auto;
 }
 
 .entry-title {
   font-size: 14px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .entry-summary {
   font-size: 12.5px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   line-height: 1.5;
 }
 
@@ -445,7 +445,7 @@ onMounted(() => {
   align-items: center;
   gap: 6px;
   background: var(--chip-bg, rgba(255, 255, 255, 0.05));
-  border: 1px solid var(--surface-border, #334155);
+  border: 1px solid var(--surface-border, var(--color-border));
   padding: 3px 8px;
   border-radius: 6px;
   font-size: 11px;
@@ -453,16 +453,16 @@ onMounted(() => {
 
 .chip-name {
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .chip-action {
-  color: #38bdf8;
+  color: var(--primary);
 }
 
 .chip-more {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   align-self: center;
 }
 
@@ -470,7 +470,7 @@ onMounted(() => {
   width: 14px;
   height: 14px;
   border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border-top-color: var(--surface-border);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   display: inline-block;

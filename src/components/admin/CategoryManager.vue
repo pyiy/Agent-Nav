@@ -82,7 +82,7 @@
       <div class="modal-content">
         <div class="modal-header">
           <h3>{{ editingCategory ? '编辑分类' : '添加分类' }}</h3>
-          <button @click="closeModal" class="close-btn">✕</button>
+          <button aria-label="关闭弹窗" @click="closeModal" class="close-btn">✕</button>
         </div>
 
         <form @submit.prevent="saveCategory" class="category-form">
@@ -292,28 +292,28 @@ const handleImageError = (event) => {
   align-items: center;
   margin-bottom: 30px;
   padding-bottom: 20px;
-  border-bottom: 2px solid #e9ecef;
+  border-bottom: 2px solid var(--surface-subtle);
 }
 
 .manager-header h2 {
-  color: #2c3e50;
+  color: var(--color-heading);
   margin: 0;
   font-size: 24px;
 }
 
 .drag-tip {
-  background: #ebf5fb;
-  border: 1px solid #aed6f1;
+  background: var(--color-domain-search-bg);
+  border: 1px solid var(--color-accent-bg);
   border-radius: 6px;
   padding: 10px 16px;
   margin-bottom: 20px;
-  color: #2980b9;
+  color: var(--color-domain-search);
   font-size: 14px;
 }
 
 .tip-handle {
   display: inline-block;
-  background: #d5e8f5;
+  background: var(--color-accent-bg);
   padding: 1px 6px;
   border-radius: 3px;
   font-weight: bold;
@@ -335,25 +335,25 @@ const handleImageError = (event) => {
 }
 
 .add-btn {
-  background: #27ae60;
+  background: var(--color-success);
   color: white;
 }
 
 .add-btn:hover {
-  background: #219a52;
+  background: var(--color-success);
 }
 
 .save-btn {
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
 }
 
 .save-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--color-domain-search);
 }
 
 .save-btn:disabled {
-  background: #bdc3c7;
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -370,10 +370,10 @@ const handleImageError = (event) => {
 }
 
 .category-item {
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 8px;
   padding: 20px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
   transition: background-color 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
 }
 
@@ -383,8 +383,8 @@ const handleImageError = (event) => {
 
 .category-item.clickable:hover {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-  background: #f1f3f4;
-  border-color: #3498db;
+  background: var(--surface-subtle);
+  border-color: var(--color-domain-search);
 }
 
 .category-header {
@@ -414,18 +414,18 @@ const handleImageError = (event) => {
 
 .category-details h3 {
   margin: 0 0 5px 0;
-  color: #2c3e50;
+  color: var(--color-heading);
   cursor: pointer;
   transition: color 0.3s ease;
 }
 
 .category-details h3:hover {
-  color: #3498db;
+  color: var(--color-domain-search);
 }
 
 .category-details p {
   margin: 0;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   font-size: 14px;
 }
 
@@ -436,7 +436,7 @@ const handleImageError = (event) => {
 }
 
 .order-badge {
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
   padding: 4px 8px;
   border-radius: 12px;
@@ -456,7 +456,7 @@ const handleImageError = (event) => {
 .drag-handle {
   cursor: grab;
   font-size: 18px;
-  color: #95a5a6;
+  color: var(--color-text-subtle);
   user-select: none;
   padding: 5px 8px;
   border-radius: 4px;
@@ -465,7 +465,7 @@ const handleImageError = (event) => {
 }
 
 .drag-handle:hover {
-  color: #3498db;
+  color: var(--color-domain-search);
   background: rgba(52, 152, 219, 0.1);
 }
 
@@ -475,8 +475,8 @@ const handleImageError = (event) => {
 
 .sortable-ghost {
   opacity: 0.4;
-  border: 2px dashed #3498db !important;
-  background: #ebf5fb !important;
+  border: 2px dashed var(--color-domain-search) !important;
+  background: var(--color-domain-search-bg) !important;
 }
 
 .sortable-chosen {
@@ -485,21 +485,21 @@ const handleImageError = (event) => {
 }
 
 .edit-btn {
-  background: #f39c12;
+  background: var(--color-warning);
   color: white;
 }
 
 .edit-btn:hover {
-  background: #e67e22;
+  background: var(--color-warning);
 }
 
 .delete-btn {
-  background: #e74c3c;
+  background: var(--color-danger);
   color: white;
 }
 
 .delete-btn:hover {
-  background: #c0392b;
+  background: var(--color-danger);
 }
 
 .sites-preview {
@@ -519,7 +519,7 @@ const handleImageError = (event) => {
   padding: 10px;
   background: white;
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
 }
 
 .site-preview img {
@@ -531,7 +531,7 @@ const handleImageError = (event) => {
 
 .site-preview span {
   font-size: 12px;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   text-align: center;
   line-height: 1.2;
 }
@@ -541,9 +541,9 @@ const handleImageError = (event) => {
   align-items: center;
   justify-content: center;
   padding: 10px;
-  background: #ecf0f1;
+  background: var(--surface-subtle);
   border-radius: 6px;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   font-size: 12px;
   font-weight: 500;
 }
@@ -576,12 +576,12 @@ const handleImageError = (event) => {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  border-bottom: 1px solid #e9ecef;
+  border-bottom: 1px solid var(--surface-subtle);
 }
 
 .modal-header h3 {
   margin: 0;
-  color: #2c3e50;
+  color: var(--color-heading);
 }
 
 .close-btn {
@@ -589,14 +589,14 @@ const handleImageError = (event) => {
   border: none;
   font-size: 20px;
   cursor: pointer;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   padding: 5px;
   border-radius: 4px;
   transition: background-color 0.3s ease;
 }
 
 .close-btn:hover {
-  background: #f8f9fa;
+  background: var(--bg);
 }
 
 .category-form {
@@ -610,14 +610,14 @@ const handleImageError = (event) => {
 .form-group label {
   display: block;
   margin-bottom: 8px;
-  color: #555;
+  color: var(--color-text-meta);
   font-weight: 500;
 }
 
 .form-input {
   width: 100%;
   padding: 10px;
-  border: 2px solid #e1e1e1;
+  border: 2px solid var(--border-subtle);
   border-radius: 4px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -625,7 +625,7 @@ const handleImageError = (event) => {
 
 .form-input:focus {
   outline: none;
-  border-color: #3498db;
+  border-color: var(--color-domain-search);
 }
 
 .icon-input {
@@ -643,7 +643,7 @@ const handleImageError = (event) => {
   gap: 5px;
   margin-top: 10px;
   padding: 10px;
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 4px;
 }
 
@@ -659,7 +659,7 @@ const handleImageError = (event) => {
 }
 
 .emoji-item:hover {
-  background: #3498db;
+  background: var(--color-domain-search);
 }
 
 .form-actions {
@@ -668,7 +668,7 @@ const handleImageError = (event) => {
   gap: 10px;
   margin-top: 30px;
   padding-top: 20px;
-  border-top: 1px solid #e9ecef;
+  border-top: 1px solid var(--surface-subtle);
 }
 
 .cancel-btn, .submit-btn {
@@ -681,21 +681,21 @@ const handleImageError = (event) => {
 }
 
 .cancel-btn {
-  background: #95a5a6;
+  background: var(--color-text-subtle);
   color: white;
 }
 
 .cancel-btn:hover {
-  background: #7f8c8d;
+  background: var(--color-text-subtle);
 }
 
 .submit-btn {
-  background: #27ae60;
+  background: var(--color-success);
   color: white;
 }
 
 .submit-btn:hover {
-  background: #219a52;
+  background: var(--color-success);
 }
 
 /* 响应式设计 */

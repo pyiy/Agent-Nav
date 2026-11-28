@@ -46,19 +46,19 @@ const checkEnvVars = () => {
 .test-section {
   margin-bottom: 40px;
   padding: 20px;
-  border: 1px solid #ddd;
+  border: 1px solid var(--border-subtle);
   border-radius: 8px;
 }
 
 .test-section h2 {
   margin-top: 0;
-  color: #333;
+  color: var(--color-heading);
 }
 
 .results {
   margin-top: 20px;
   padding: 15px;
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 5px;
   max-height: 400px;
   overflow-y: auto;
@@ -75,7 +75,7 @@ pre {
 
 button {
   padding: 10px 20px;
-  background: #007bff;
+  background: var(--primary);
   color: white;
   border: none;
   border-radius: 5px;
@@ -83,6 +83,6 @@ button {
 }
 
 button:hover {
-  background: #0056b3;
+  background: var(--primary-hover);
 }
 </style>

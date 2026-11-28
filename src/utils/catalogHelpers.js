@@ -71,6 +71,31 @@ export function getSiteCapabilities(site = {}, catalogInfo = null) {
   return matched
 }
 
+export function getCompareKey(categoryId, siteId) {
+  if (categoryId === null || categoryId === undefined || siteId === null || siteId === undefined) return ''
+  return `${categoryId}:${siteId}`
+}
+
+export function getSiteTopics(site = {}, catalogInfo = null) {
+  const topics = [...(catalogInfo?.topics || []), ...(site?.topics || [])]
+  return [...new Set(
+    topics
+      .filter((topic) => typeof topic === 'string' && topic.trim())
+      .map((topic) => topic.trim())
+  )]
+}
+
+export function getSiteStars(catalogInfo = null) {
+  const stars = catalogInfo?.stars
+  return typeof stars === 'number' && Number.isFinite(stars) && stars >= 0 ? stars : null
+}
+
+export function formatStars(stars) {
+  if (typeof stars !== 'number' || !Number.isFinite(stars) || stars < 0) return '—'
+  if (stars >= 1000) return `★ ${(stars / 1000).toFixed(1)}k`
+  return `★ ${stars}`
+}
+
 export function readCompareKeys() {
   if (typeof window === 'undefined' || !window.localStorage) return []
   try {

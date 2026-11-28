@@ -42,7 +42,7 @@
               class="filter-pill"
               :class="{ 'is-active': activeFilter === filter.id }"
               :aria-pressed="activeFilter === filter.id"
-              @click="activeFilter = filter.id"
+              @click="selectFilter(filter.id)"
             >
               <span aria-hidden="true">{{ filter.icon }}</span>
               <span>{{ filter.label }}</span>
@@ -66,7 +66,7 @@
                   :aria-selected="activeIndex === item.globalIndex"
                   class="result-item"
                   :class="{ 'is-selected': activeIndex === item.globalIndex }"
-                  @mouseenter="activeIndex = item.globalIndex"
+                  @mouseenter="setActiveIndex(item.globalIndex)"
                   @click="handleItemClick(item)"
                 >
                   <span class="item-icon">
@@ -77,7 +77,7 @@
                       class="item-icon-img"
                       @error="markIconBroken(item.uniqueKey)"
                     />
-                    <span v-else aria-hidden="true">{{ isImageIcon(item.icon) ? '🤖' : (item.icon || '🤖') }}</span>
+                    <span v-else aria-hidden="true">{{ getIconFallback(item) }}</span>
                   </span>
                   <div class="item-content">
                     <div class="item-title-row">
@@ -159,7 +159,32 @@ const typeFilters = [
   { id: 'action', label: '系统指令', icon: '⚙️' },
 ]
 
-const isImageIcon = (icon) => typeof icon === 'string' && /^(https?:\/\/|\/|data:image\/)/i.test(icon)
+// 空查询默认视图必须始终暴露这四个系统指令入口
+const REQUIRED_ACTION_KEYS = ['action-updates', 'action-about', 'action-privacy', 'action-admin']
+
+// 只有合法的绝对 HTTPS 地址才使用 <img>；http / 相对路径 / data URI 一律回退到 emoji 或首字母
+const isImageIcon = (icon) => {
+  if (typeof icon !== 'string' || !icon) return false
+  try {
+    return new URL(icon).protocol === 'https:'
+  } catch {
+    return false
+  }
+}
+
+const TYPE_ICON_FALLBACKS = { agent: '🤖', skill: '⚡', mcp: '🔌', action: '⚙️' }
+
+const getIconFallback = (item) => {
+  const icon = item?.icon
+  if (typeof icon === 'string' && icon) {
+    // 短 emoji / 符号直接展示
+    if (icon.length <= 4 && !/^(https?:|\/|data:)/i.test(icon)) return icon
+    // URL 型图标（http、相对路径、data URI）或加载失败时回退为名称首字母
+    return (item.name || '?').trim().charAt(0).toUpperCase()
+  }
+  return TYPE_ICON_FALLBACKS[item?.type] || '🤖'
+}
+
 const markIconBroken = (key) => {
   brokenIcons[key] = true
 }
@@ -373,10 +398,17 @@ const flatFilteredResults = computed(() => {
     if (filter === 'skill') return allSkills.value.slice(0, 30)
     if (filter === 'mcp') return allMcps.value.slice(0, 30)
 
-    // 空查询默认展示均衡组合：系统动作 + Agents + Skills + MCPs
+    // 空查询默认展示均衡组合：四个必备系统指令 + 少量其它动作 + Agents + Skills + MCPs
+    const requiredActions = systemActions.value.filter((action) =>
+      REQUIRED_ACTION_KEYS.includes(action.uniqueKey)
+    )
+    const extraActions = systemActions.value
+      .filter((action) => !REQUIRED_ACTION_KEYS.includes(action.uniqueKey))
+      .slice(0, 2)
     return [
-      ...systemActions.value,
-      ...allAgents.value.slice(0, 10),
+      ...requiredActions,
+      ...extraActions,
+      ...allAgents.value.slice(0, 8),
       ...allSkills.value.slice(0, 6),
       ...allMcps.value.slice(0, 6),
     ]
@@ -415,6 +447,13 @@ watch([searchQuery, activeFilter], () => {
   activeIndex.value = 0
 })
 
+// 结果集缩减时把选中项夹回有效范围，避免高亮丢失
+watch(totalCount, (count) => {
+  if (activeIndex.value >= count) {
+    activeIndex.value = count > 0 ? count - 1 : 0
+  }
+})
+
 // 键盘导航
 const navigateDown = () => {
   if (totalCount.value === 0) return
@@ -437,8 +476,23 @@ const scrollToActive = () => {
   })
 }
 
+// 锁定态禁止任何面板交互（鼠标选中 / 过滤切换）
+const setActiveIndex = (index) => {
+  if (isAppLocked()) return
+  activeIndex.value = index
+}
+
+const selectFilter = (filterId) => {
+  if (isAppLocked()) return
+  activeFilter.value = filterId
+}
+
 // 执行选择 (支持深链直达 Skill / MCP)
 const handleItemClick = (item) => {
+  if (isAppLocked()) {
+    closePalette()
+    return
+  }
   closePalette()
   if (item.type === 'agent') {
     router.push(`/product/${item.categoryId}/${item.id}`)
@@ -462,6 +516,8 @@ const executeActiveItem = () => {
 const openPalette = () => {
   if (isAppLocked()) {
     isOpen.value = false
+    searchQuery.value = ''
+    activeIndex.value = 0
     return
   }
   isOpen.value = true
@@ -492,16 +548,32 @@ const handleKeyDown = (e) => {
   }
 }
 
+// 锁定层可能在面板打开后出现，监听 DOM 变化立即关闭面板
+let lockObserver = null
+
 onMounted(() => {
   fetchCategories()
   fetchRepositoryCatalog()
   window.addEventListener('keydown', handleKeyDown)
   window.addEventListener('open-command-palette', openPalette)
+
+  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined') {
+    lockObserver = new MutationObserver(() => {
+      if (isOpen.value && isAppLocked()) closePalette()
+    })
+    lockObserver.observe(document.documentElement, {
+      attributes: true,
+      childList: true,
+      subtree: true,
+      attributeFilter: ['data-app-locked', 'data-lock-overlay', 'class'],
+    })
+  }
 })
 
 onUnmounted(() => {
   window.removeEventListener('keydown', handleKeyDown)
   window.removeEventListener('open-command-palette', openPalette)
+  lockObserver?.disconnect()
 })
 
 defineExpose({

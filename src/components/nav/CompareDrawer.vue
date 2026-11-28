@@ -79,7 +79,7 @@
                 <span class="cat-pill">{{ entry.category?.name || '未分类' }}</span>
               </td>
             </tr>
-            <tr>
+            <tr v-if="compareEntries.some((entry) => typeof entry.catalogInfo?.stars === 'number')">
               <th scope="row">GitHub Stars</th>
               <td v-for="entry in compareEntries" :key="`${entry.key}-stars`" class="numeric-cell">
                 {{ formatStars(entry.catalogInfo?.stars) }}
@@ -122,6 +122,8 @@
 </template>
 
 <script setup>
+import { formatStars } from '@/utils/catalogHelpers.js'
+
 defineProps({
   compareEntries: {
     type: Array,
@@ -134,12 +136,6 @@ defineProps({
 })
 
 defineEmits(['remove-compare', 'clear-compare'])
-
-const formatStars = (stars) => {
-  if (typeof stars !== 'number' || stars < 0) return '—'
-  if (stars >= 1000) return `★ ${(stars / 1000).toFixed(1)}k`
-  return `★ ${stars}`
-}
 
 const formatLastUpdate = (val) => {
   if (!val) return '暂无记录'

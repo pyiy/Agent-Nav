@@ -113,8 +113,8 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 <style scoped>
 .shadcn-header {
   height: 60px;
-  background: var(--surface, #0f172a);
-  border-bottom: 1px solid var(--surface-border, #1e293b);
+  background: var(--surface, var(--text-muted));
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -135,7 +135,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   display: none;
   background: transparent;
   border: none;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   cursor: pointer;
   padding: 6px;
   border-radius: 6px;
@@ -155,16 +155,16 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .bc-root {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   font-weight: 500;
 }
 
 .bc-sep {
-  color: var(--surface-border, #334155);
+  color: var(--surface-border, var(--color-border));
 }
 
 .bc-current {
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   font-weight: 600;
 }
 
@@ -187,19 +187,19 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   align-items: center;
   gap: 10px;
   background: var(--surface-subtle, rgba(255, 255, 255, 0.04));
-  border: 1px solid var(--surface-border, #334155);
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 8px;
   padding: 7px 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   font-size: 12.5px;
   cursor: pointer;
   transition: all 0.15s;
 }
 
 .cmd-trigger-btn:hover {
-  border-color: var(--primary, #38bdf8);
+  border-color: var(--primary, var(--color-accent));
   background: var(--surface-hover, rgba(255, 255, 255, 0.07));
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .cmd-text {
@@ -214,7 +214,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   padding: 1px 6px;
   font-size: 10px;
   font-family: inherit;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 /* Header Right Actions */
@@ -229,11 +229,11 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   align-items: center;
   gap: 6px;
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   padding: 4px 10px;
   border-radius: 999px;
   background: var(--surface-subtle, rgba(255, 255, 255, 0.03));
-  border: 1px solid var(--surface-border, #1e293b);
+  border: 1px solid var(--surface-border, var(--color-border));
 }
 
 @media (max-width: 900px) {
@@ -246,16 +246,16 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #10b981;
-  box-shadow: 0 0 8px #10b981;
+  background: var(--color-success);
+  box-shadow: 0 0 8px var(--color-success);
 }
 
 .save-gh-btn {
   display: flex;
   align-items: center;
   gap: 6px;
-  background: var(--primary, #2563eb);
-  color: #fff;
+  background: var(--primary, var(--color-accent));
+  color: var(--color-on-primary);
   border: none;
   border-radius: 7px;
   padding: 6px 14px;
@@ -266,7 +266,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .save-gh-btn:hover:not(:disabled) {
-  background: var(--primary-hover, #1d4ed8);
+  background: var(--primary-hover, var(--text-muted));
   box-shadow: 0 0 12px rgba(37, 99, 235, 0.4);
 }
 
@@ -280,27 +280,27 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   height: 32px;
   border-radius: 7px;
   background: transparent;
-  border: 1px solid var(--surface-border, #334155);
+  border: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 14px;
   cursor: pointer;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   text-decoration: none;
   transition: all 0.15s;
 }
 
 .icon-action-btn:hover {
   background: var(--surface-hover, rgba(255, 255, 255, 0.08));
-  border-color: var(--primary, #38bdf8);
+  border-color: var(--primary, var(--color-accent));
 }
 
 .spin-loader {
   width: 12px;
   height: 12px;
   border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border-top-color: var(--surface-border);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }

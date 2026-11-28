@@ -554,21 +554,23 @@ const buildQueryFromState = () => {
   return query
 }
 
+const syncQueryToUrl = () => {
+  const nextQuery = buildQueryFromState()
+  const currentComparable = {
+    ...(typeof route.query.q === 'string' && route.query.q.trim() ? { q: route.query.q.trim() } : {}),
+    ...(typeof route.query.cat === 'string' && route.query.cat && route.query.cat !== 'all' ? { cat: route.query.cat } : {}),
+    ...(typeof route.query.plat === 'string' && validQuickFilterIds.has(route.query.plat) && route.query.plat !== 'all' ? { plat: route.query.plat } : {}),
+    ...(typeof route.query.cap === 'string' && capabilityFilters.includes(route.query.cap) ? { cap: route.query.cap } : {}),
+    ...(typeof route.query.sort === 'string' && validSortModes.has(route.query.sort) && route.query.sort !== 'default' ? { sort: route.query.sort } : {}),
+  }
+  if (JSON.stringify(nextQuery) !== JSON.stringify(currentComparable)) {
+    router.replace({ query: nextQuery, hash: route.hash })
+  }
+}
+
 watch(
   [directoryQuery, activeCategoryId, activeQuickFilter, activeCapability, sortMode],
-  () => {
-    const nextQuery = buildQueryFromState()
-    const currentComparable = {
-      ...(typeof route.query.q === 'string' && route.query.q.trim() ? { q: route.query.q.trim() } : {}),
-      ...(typeof route.query.cat === 'string' && route.query.cat && route.query.cat !== 'all' ? { cat: route.query.cat } : {}),
-      ...(typeof route.query.plat === 'string' && validQuickFilterIds.has(route.query.plat) && route.query.plat !== 'all' ? { plat: route.query.plat } : {}),
-      ...(typeof route.query.cap === 'string' && capabilityFilters.includes(route.query.cap) ? { cap: route.query.cap } : {}),
-      ...(typeof route.query.sort === 'string' && validSortModes.has(route.query.sort) && route.query.sort !== 'default' ? { sort: route.query.sort } : {}),
-    }
-    if (JSON.stringify(nextQuery) !== JSON.stringify(currentComparable)) {
-      router.replace({ query: nextQuery, hash: route.hash })
-    }
-  }
+  syncQueryToUrl
 )
 
 watch(
@@ -596,6 +598,7 @@ watch(viewMode, (newMode) => {
 onMounted(async () => {
   compareSelection.value = readCompareKeys()
   await Promise.all([fetchCategories(), fetchRepositoryCatalog()])
+  syncQueryToUrl()
   if (activeCategoryId.value !== 'all') {
     await scrollToCategoryAnchor(activeCategoryId.value)
   } else if (route.hash && route.hash.startsWith('#category-')) {
@@ -615,6 +618,7 @@ onUnmounted(() => {
 
 <style scoped>
 .nav-layout {
+  --compare-drawer-clearance: 340px;
   display: flex;
   min-height: 100vh;
   background: var(--color-background-soft);
@@ -636,7 +640,7 @@ onUnmounted(() => {
 }
 
 .content-scroll-area.has-compare-drawer {
-  padding-bottom: 340px;
+  padding-bottom: var(--compare-drawer-clearance);
 }
 
 .directory-container {
@@ -841,7 +845,7 @@ onUnmounted(() => {
     padding: 0 16px 32px;
   }
   .content-scroll-area.has-compare-drawer {
-    padding-bottom: 340px;
+    padding-bottom: var(--compare-drawer-clearance);
   }
 }
 
@@ -850,7 +854,7 @@ onUnmounted(() => {
     padding: 0 12px calc(24px + env(safe-area-inset-bottom, 0px));
   }
   .content-scroll-area.has-compare-drawer {
-    padding-bottom: calc(360px + env(safe-area-inset-bottom, 0px));
+    padding-bottom: calc(var(--compare-drawer-clearance) + 20px + env(safe-area-inset-bottom, 0px));
   }
   .sites-container {
     grid-template-columns: 1fr;

@@ -258,14 +258,14 @@ const handleImgErr = (e) => {
 .banner-content h2 {
   font-size: 20px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   letter-spacing: -0.3px;
   margin-bottom: 6px;
 }
 
 .banner-content p {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .banner-actions {
@@ -274,8 +274,8 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
   padding: 8px 18px;
@@ -286,14 +286,14 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary:hover {
-  background: #1d4ed8;
+  background: var(--text-muted);
   box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
 }
 
 .btn-outline {
   background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--surface-border, #334155);
-  color: var(--text-main, #f8fafc);
+  border: 1px solid var(--surface-border, var(--color-border));
+  color: var(--text-main, var(--bg));
   border-radius: 8px;
   padding: 8px 16px;
   font-size: 13px;
@@ -304,7 +304,7 @@ const handleImgErr = (e) => {
 
 .btn-outline:hover {
   background: rgba(255, 255, 255, 0.09);
-  border-color: var(--primary, #38bdf8);
+  border-color: var(--primary, var(--color-accent));
 }
 
 /* KPI Grid */
@@ -323,8 +323,8 @@ const handleImgErr = (e) => {
 }
 
 .kpi-card {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 12px;
   padding: 20px;
   display: flex;
@@ -348,7 +348,7 @@ const handleImgErr = (e) => {
 .kpi-title {
   font-size: 13px;
   font-weight: 500;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .kpi-icon {
@@ -359,12 +359,12 @@ const handleImgErr = (e) => {
   font-size: 28px;
   font-weight: 800;
   letter-spacing: -0.5px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   margin-bottom: 12px;
 }
 
 .kpi-value.status-active {
-  color: #10b981;
+  color: var(--color-success);
 }
 
 .kpi-footer {
@@ -375,25 +375,25 @@ const handleImgErr = (e) => {
 }
 
 .trend-up {
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 600;
 }
 
 .status-live {
-  color: #38bdf8;
+  color: var(--primary);
   font-weight: 600;
 }
 
 .kpi-pill {
   background: rgba(99, 102, 241, 0.15);
-  color: #818cf8;
+  color: var(--color-tag-indigo);
   padding: 1px 6px;
   border-radius: 4px;
   font-weight: 600;
 }
 
 .kpi-sub {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 /* Two Columns */
@@ -410,8 +410,8 @@ const handleImgErr = (e) => {
 }
 
 .dash-panel {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 14px;
   padding: 22px;
   display: flex;
@@ -428,13 +428,13 @@ const handleImgErr = (e) => {
 .panel-title {
   font-size: 16px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .panel-link {
   background: transparent;
   border: none;
-  color: #38bdf8;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 500;
   cursor: pointer;
@@ -479,20 +479,20 @@ const handleImgErr = (e) => {
   font-size: 11px;
   font-weight: 700;
   background: var(--surface-subtle, rgba(255, 255, 255, 0.07));
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   flex-shrink: 0;
 }
 
-.rank-badge.rank-1 { background: #fbbf24; color: #78350f; }
-.rank-badge.rank-2 { background: #94a3b8; color: #1e293b; }
-.rank-badge.rank-3 { background: #b45309; color: #fef3c7; }
+.rank-badge.rank-1 { background: var(--color-warning); color: var(--color-warning); }
+.rank-badge.rank-2 { background: var(--text-muted); color: var(--surface-border); }
+.rank-badge.rank-3 { background: var(--color-warning); color: var(--color-warning-bg); }
 
 .top-avatar {
   width: 30px;
   height: 30px;
   border-radius: 6px;
   object-fit: cover;
-  background: #0f172a;
+  background: var(--text-muted);
   border: 1px solid rgba(255, 255, 255, 0.1);
   flex-shrink: 0;
 }
@@ -514,7 +514,7 @@ const handleImgErr = (e) => {
 .top-name {
   font-size: 13.5px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -525,13 +525,13 @@ const handleImgErr = (e) => {
   padding: 1px 6px;
   border-radius: 4px;
   background: rgba(59, 130, 246, 0.12);
-  color: #60a5fa;
+  color: var(--color-accent);
   white-space: nowrap;
 }
 
 .top-repo {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -543,7 +543,7 @@ const handleImgErr = (e) => {
   gap: 4px;
   font-size: 12.5px;
   font-weight: 600;
-  color: #fbbf24;
+  color: var(--color-warning);
   flex-shrink: 0;
 }
 
@@ -580,7 +580,7 @@ const handleImgErr = (e) => {
   gap: 8px;
   font-size: 13px;
   font-weight: 500;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .cat-numbers {
@@ -591,12 +591,12 @@ const handleImgErr = (e) => {
 }
 
 .cat-count {
-  color: #38bdf8;
+  color: var(--primary);
   font-weight: 600;
 }
 
 .cat-pct {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cat-bar-track {
@@ -608,7 +608,7 @@ const handleImgErr = (e) => {
 
 .cat-bar-fill {
   height: 100%;
-  background: linear-gradient(90deg, #3b82f6, #6366f1);
+  background: linear-gradient(90deg, var(--text-muted), var(--color-tag-indigo));
   border-radius: 999px;
   transition: width 0.4s ease;
 }
@@ -617,20 +617,20 @@ const handleImgErr = (e) => {
   margin-top: 20px;
   padding: 14px 16px;
   background: rgba(0, 0, 0, 0.2);
-  border: 1px dashed var(--surface-border, #334155);
+  border: 1px dashed var(--surface-border, var(--color-border));
   border-radius: 10px;
 }
 
 .recent-title {
   font-size: 12px;
   font-weight: 600;
-  color: #818cf8;
+  color: var(--color-tag-indigo);
   margin-bottom: 6px;
 }
 
 .recent-summary {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   line-height: 1.5;
 }
 </style>

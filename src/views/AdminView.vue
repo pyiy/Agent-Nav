@@ -389,48 +389,76 @@ onMounted(() => {
 
 <style scoped>
 .shadcn-admin-root {
-  --bg: #f8fafc;
-  --surface: #ffffff;
-  --surface-border: #e2e8f0;
-  --text-main: #0f172a;
-  --text-muted: #64748b;
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
-  --surface-subtle: #f1f5f9;
+  --bg: var(--bg);
+  --surface: var(--color-on-primary);
+  --surface-border: var(--surface-border);
+  --text-main: var(--text-muted);
+  --text-muted: var(--text-muted);
+  --primary: var(--primary);
+  --primary-hover: var(--text-muted);
+  --surface-subtle: var(--surface-subtle);
   --surface-hover: rgba(0, 0, 0, 0.04);
-  --border-subtle: #e2e8f0;
-  --input-bg: #ffffff;
-  --card-bg: #ffffff;
+  --border-subtle: var(--surface-border);
+  --input-bg: var(--color-on-primary);
+  --card-bg: var(--color-on-primary);
   --tag-bg: rgba(37, 99, 235, 0.08);
-  --tag-text: #2563eb;
-  --stat-box-bg: #f8fafc;
-  --chip-bg: #f1f5f9;
+  --tag-text: var(--primary);
+  --stat-box-bg: var(--bg);
+  --chip-bg: var(--surface-subtle);
+
+  --color-success: var(--color-success-light);
+  --color-success-bg: var(--color-success-bg-light);
+  --color-success-border: var(--color-success-border-light);
+  --color-warning: var(--color-warning-light);
+  --color-warning-bg: var(--color-warning-bg-light);
+  --color-warning-border: var(--color-warning-border-light);
+  --color-danger: var(--color-danger-light);
+  --color-danger-bg: var(--color-danger-bg-light);
+  --color-danger-border: var(--color-danger-border-light);
+  --color-on-primary: var(--color-on-primary-light);
+  --shadow-card: var(--shadow-card-light);
+  --shadow-elevated: var(--shadow-elevated-light);
+  --overlay-backdrop: var(--overlay-backdrop-light);
 
   min-height: 100vh;
-  background: var(--bg, #0b0f19);
-  color: var(--text-main, #f8fafc);
+  background: var(--bg, var(--color-background-soft));
+  color: var(--text-main, var(--bg));
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .shadcn-admin-root.dark,
 :global(.dark) .shadcn-admin-root {
-  --bg: #0b0f19;
-  --surface: #111827;
-  --surface-border: #1f293d;
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --primary: #38bdf8;
-  --primary-hover: #0284c7;
+  --bg: var(--bg);
+  --surface: var(--surface);
+  --surface-border: var(--surface-border);
+  --text-main: var(--bg);
+  --text-muted: var(--text-muted);
+  --primary: var(--primary);
+  --primary-hover: var(--color-domain-search);
   --surface-subtle: rgba(255, 255, 255, 0.03);
   --surface-hover: rgba(255, 255, 255, 0.06);
   --border-subtle: rgba(255, 255, 255, 0.08);
   --input-bg: rgba(255, 255, 255, 0.04);
-  --card-bg: #111827;
+  --card-bg: var(--surface);
   --tag-bg: rgba(56, 189, 248, 0.15);
-  --tag-text: #38bdf8;
+  --tag-text: var(--primary);
   --stat-box-bg: rgba(255, 255, 255, 0.02);
   --chip-bg: rgba(255, 255, 255, 0.05);
+
+  --color-success: var(--color-success-dark);
+  --color-success-bg: var(--color-success-bg-dark);
+  --color-success-border: var(--color-success-border-dark);
+  --color-warning: var(--color-warning-dark);
+  --color-warning-bg: var(--color-warning-bg-dark);
+  --color-warning-border: var(--color-warning-border-dark);
+  --color-danger: var(--color-danger-dark);
+  --color-danger-bg: var(--color-danger-bg-dark);
+  --color-danger-border: var(--color-danger-border-dark);
+  --color-on-primary: var(--color-on-primary-dark);
+  --shadow-card: var(--shadow-card-dark);
+  --shadow-elevated: var(--shadow-elevated-dark);
+  --overlay-backdrop: var(--overlay-backdrop-dark);
 }
 
 /* 1. Login Wrapper */
@@ -440,14 +468,14 @@ onMounted(() => {
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background: radial-gradient(circle at 50% 20%, rgba(37, 99, 235, 0.12) 0%, transparent 60%), var(--bg, #0b0f19);
+  background: radial-gradient(circle at 50% 20%, rgba(37, 99, 235, 0.12) 0%, transparent 60%), var(--bg, var(--color-background-soft));
 }
 
 .login-card {
   width: 100%;
   max-width: 420px;
-  background: var(--surface, #111827);
-  border: 1px solid var(--surface-border, #1f293d);
+  background: var(--surface, var(--bg));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 16px;
   padding: 36px 32px;
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 0 0 1px var(--surface-border, rgba(255, 255, 255, 0.05));
@@ -481,12 +509,12 @@ onMounted(() => {
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.5px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .login-desc {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   line-height: 1.4;
 }
 
@@ -508,12 +536,12 @@ onMounted(() => {
   align-items: center;
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .hint-tag {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   background: var(--surface-subtle, rgba(255, 255, 255, 0.05));
   padding: 1px 6px;
   border-radius: 4px;
@@ -527,18 +555,18 @@ onMounted(() => {
 
 .form-input {
   width: 100%;
-  background: var(--input-bg, #ffffff);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--input-bg, var(--surface));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 8px;
   padding: 10px 42px 10px 14px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   font-size: 14px;
   outline: none;
   transition: all 0.15s;
 }
 
 .form-input:focus {
-  border-color: var(--primary, #38bdf8);
+  border-color: var(--primary, var(--color-accent));
   background: var(--input-bg, rgba(255, 255, 255, 0.07));
   box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
 }
@@ -552,7 +580,7 @@ onMounted(() => {
   font-size: 14px;
   padding: 4px;
   opacity: 0.7;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   transition: opacity 0.15s;
 }
 
@@ -561,8 +589,8 @@ onMounted(() => {
 }
 
 .submit-login-btn {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
   padding: 11px;
@@ -578,7 +606,7 @@ onMounted(() => {
 }
 
 .submit-login-btn:hover:not(:disabled) {
-  background: #1d4ed8;
+  background: var(--text-muted);
   box-shadow: 0 6px 18px rgba(37, 99, 235, 0.5);
 }
 
@@ -591,7 +619,7 @@ onMounted(() => {
   padding: 10px 14px;
   background: rgba(239, 68, 68, 0.15);
   border: 1px solid rgba(239, 68, 68, 0.3);
-  color: #f87171;
+  color: var(--color-danger);
   border-radius: 8px;
   font-size: 13px;
   text-align: center;
@@ -604,13 +632,13 @@ onMounted(() => {
 
 .back-link {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   text-decoration: none;
   transition: color 0.15s;
 }
 
 .back-link:hover {
-  color: #38bdf8;
+  color: var(--primary);
   text-decoration: underline;
 }
 
@@ -625,7 +653,7 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  background: var(--bg, #0b0f19);
+  background: var(--bg, var(--color-background-soft));
 }
 
 .admin-view-content {
@@ -659,8 +687,8 @@ onMounted(() => {
 }
 
 .loading-box {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 12px;
   padding: 24px 32px;
   display: flex;
@@ -668,22 +696,22 @@ onMounted(() => {
   align-items: center;
   gap: 12px;
   font-size: 13.5px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .spin-big {
   width: 32px;
   height: 32px;
   border: 3px solid rgba(255, 255, 255, 0.1);
-  border-top-color: #38bdf8;
+  border-top-color: var(--primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
 
 .btn-skip {
   background: transparent;
-  border: 1px solid var(--surface-border, #334155);
-  color: var(--text-muted, #94a3b8);
+  border: 1px solid var(--surface-border, var(--color-border));
+  color: var(--text-muted, var(--color-text-meta));
   padding: 4px 12px;
   border-radius: 6px;
   font-size: 12px;
@@ -694,7 +722,7 @@ onMounted(() => {
   width: 14px;
   height: 14px;
   border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border-top-color: var(--surface-border);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -715,13 +743,13 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding-bottom: 16px;
-  border-bottom: 1px solid var(--surface-border, #1e293b);
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
 }
 
 :deep(.manager-header h2), :deep(.settings-header h2) {
   font-size: 18px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   letter-spacing: -0.3px;
 }
 
@@ -732,9 +760,9 @@ onMounted(() => {
 }
 
 :deep(.category-filter), :deep(.form-select), :deep(.form-input), :deep(.title-input) {
-  background: var(--input-bg, #ffffff) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
-  color: var(--text-main, #f8fafc) !important;
+  background: var(--input-bg, var(--surface)) !important;
+  border: 1px solid var(--surface-border, var(--color-border)) !important;
+  color: var(--text-main, var(--bg)) !important;
   border-radius: 8px !important;
   padding: 8px 12px !important;
   font-size: 13px !important;
@@ -752,19 +780,19 @@ onMounted(() => {
 }
 
 :deep(.add-btn) {
-  background: #2563eb !important;
-  color: #fff !important;
+  background: var(--primary) !important;
+  color: var(--color-on-primary) !important;
 }
 :deep(.add-btn:hover) {
-  background: #1d4ed8 !important;
+  background: var(--text-muted) !important;
 }
 
 :deep(.save-btn), :deep(.save-title-btn) {
-  background: #059669 !important;
-  color: #fff !important;
+  background: var(--color-success) !important;
+  color: var(--color-on-primary) !important;
 }
 :deep(.save-btn:hover) {
-  background: #047857 !important;
+  background: var(--color-success) !important;
 }
 
 /* Stats bar */
@@ -776,20 +804,20 @@ onMounted(() => {
 }
 
 :deep(.stat-item) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface, var(--surface-border)) !important;
+  border: 1px solid var(--surface-border, var(--color-border)) !important;
   border-radius: 10px !important;
   padding: 14px !important;
 }
 
 :deep(.stat-number) {
-  color: var(--primary, #38bdf8) !important;
+  color: var(--primary, var(--color-accent)) !important;
   font-size: 22px !important;
   font-weight: 700 !important;
 }
 
 :deep(.stat-label) {
-  color: var(--text-muted, #94a3b8) !important;
+  color: var(--text-muted, var(--color-text-meta)) !important;
   font-size: 12px !important;
 }
 
@@ -797,15 +825,15 @@ onMounted(() => {
   background: var(--tag-bg, rgba(59, 130, 246, 0.08)) !important;
   border: 1px solid var(--border-subtle, rgba(59, 130, 246, 0.25)) !important;
   border-radius: 8px !important;
-  color: var(--primary, #60a5fa) !important;
+  color: var(--primary, var(--color-accent)) !important;
   padding: 12px 16px !important;
   font-size: 12.5px !important;
 }
 
 /* Site & Category Card items */
 :deep(.site-item), :deep(.category-item) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface, var(--surface-border)) !important;
+  border: 1px solid var(--surface-border, var(--color-border)) !important;
   border-radius: 12px !important;
   padding: 16px !important;
   transition: all 0.2s ease !important;
@@ -818,19 +846,19 @@ onMounted(() => {
 }
 
 :deep(.site-details h3), :deep(.category-details h3) {
-  color: var(--text-main, #f8fafc) !important;
+  color: var(--text-main, var(--bg)) !important;
   font-size: 15px !important;
   font-weight: 600 !important;
 }
 
 :deep(.site-description), :deep(.category-details p) {
-  color: var(--text-muted, #94a3b8) !important;
+  color: var(--text-muted, var(--color-text-meta)) !important;
   font-size: 12.5px !important;
 }
 
 :deep(.site-category) {
   background: var(--tag-bg, rgba(59, 130, 246, 0.15)) !important;
-  color: var(--tag-text, #60a5fa) !important;
+  color: var(--tag-text, var(--color-accent)) !important;
   border-radius: 4px !important;
   font-size: 11px !important;
   padding: 2px 8px !important;
@@ -838,8 +866,8 @@ onMounted(() => {
 
 :deep(.edit-btn) {
   background: var(--surface-subtle, rgba(255, 255, 255, 0.06)) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
-  color: var(--text-main, #f8fafc) !important;
+  border: 1px solid var(--surface-border, var(--color-border)) !important;
+  color: var(--text-main, var(--bg)) !important;
   border-radius: 6px !important;
   padding: 6px 12px !important;
   font-size: 12px !important;
@@ -848,13 +876,13 @@ onMounted(() => {
 
 :deep(.edit-btn:hover) {
   background: var(--surface-hover, rgba(255, 255, 255, 0.1)) !important;
-  border-color: var(--primary, #38bdf8) !important;
+  border-color: var(--primary, var(--color-accent)) !important;
 }
 
 :deep(.delete-btn) {
   background: rgba(239, 68, 68, 0.12) !important;
   border: 1px solid rgba(239, 68, 68, 0.25) !important;
-  color: #f87171 !important;
+  color: var(--color-danger) !important;
   border-radius: 6px !important;
   padding: 6px 12px !important;
   font-size: 12px !important;
@@ -866,21 +894,21 @@ onMounted(() => {
 }
 
 :deep(.modal-content) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface, var(--surface-border)) !important;
+  border: 1px solid var(--surface-border, var(--color-border)) !important;
   border-radius: 14px !important;
-  color: var(--text-main, #f8fafc) !important;
+  color: var(--text-main, var(--bg)) !important;
 }
 
 :deep(.settings-section) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface, var(--surface-border)) !important;
+  border: 1px solid var(--surface-border, var(--color-border)) !important;
   border-radius: 12px !important;
   padding: 20px !important;
 }
 
 :deep(.settings-section h3) {
-  color: var(--text-main, #f8fafc) !important;
+  color: var(--text-main, var(--bg)) !important;
   font-size: 15px !important;
   font-weight: 600 !important;
 }

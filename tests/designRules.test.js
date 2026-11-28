@@ -3,6 +3,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { collectDesignViolations } from '../scripts/designRulesUtils.mjs'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -47,4 +48,49 @@ test('base.css must define standard design tokens and primitives', () => {
   for (const prim of primitives) {
     assert.ok(css.includes(prim), `base.css should declare primitive ${prim}`)
   }
+
+  const adminViewPath = path.join(rootDir, 'src', 'views', 'AdminView.vue')
+  assert.ok(fs.existsSync(adminViewPath), 'src/views/AdminView.vue should exist')
+
+  const adminView = fs.readFileSync(adminViewPath, 'utf8')
+  const sharedTokens = [
+    '--color-success',
+    '--color-success-bg',
+    '--color-success-border',
+    '--color-warning',
+    '--color-warning-bg',
+    '--color-warning-border',
+    '--color-danger',
+    '--color-danger-bg',
+    '--color-danger-border',
+    '--color-on-primary',
+    '--shadow-card',
+    '--shadow-elevated',
+    '--overlay-backdrop',
+  ]
+
+  for (const token of sharedTokens) {
+    assert.ok(css.includes(token), `base.css should define shared token ${token}`)
+    assert.ok(adminView.includes(token), `AdminView.vue should define shared token ${token}`)
+  }
+})
+
+test('Vue style blocks must use design tokens instead of hardcoded hex colors', () => {
+  const { styleHex } = collectDesignViolations(rootDir)
+
+  const details = styleHex
+    .map(({ file, line, hex }) => `${file}:${line} #${hex}`)
+    .join('\n')
+
+  assert.deepEqual(styleHex, [], `hardcoded hex colors found in Vue style blocks:\n${details}`)
+})
+
+test('icon-only buttons must expose aria-label or title', () => {
+  const { iconButtons } = collectDesignViolations(rootDir)
+
+  const details = iconButtons
+    .map(({ file, line, snippet }) => `${file}:${line} ${snippet}`)
+    .join('\n')
+
+  assert.deepEqual(iconButtons, [], `icon-only buttons missing accessible names:\n${details}`)
 })

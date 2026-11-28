@@ -232,7 +232,7 @@ const isAboutPage = computed(() => route.path.startsWith('/about'))
 
 .btn-primary {
   background: var(--color-accent);
-  color: #ffffff;
+  color: var(--color-on-primary);
 }
 
 .btn-primary:hover {

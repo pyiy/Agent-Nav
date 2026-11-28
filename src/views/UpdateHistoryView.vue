@@ -27,7 +27,7 @@
             <div class="hero-stat-card">
               <span class="stat-label">收录开源项目</span>
               <span class="stat-value">{{ latestTotalProjects }} <small>款</small></span>
-              <span class="stat-hint">覆盖 7 大核心智能体分类</span>
+              <span class="stat-hint">覆盖 {{ totalCategories }} 大核心智能体分类</span>
             </div>
             <div class="hero-stat-card">
               <span class="stat-label">小类序列规则</span>
@@ -86,6 +86,14 @@
         <div v-if="isLoading" class="loading-state">
           <div class="loading-spinner"></div>
           <p>正在读取全量更新履历...</p>
+        </div>
+
+        <!-- 加载失败状态 -->
+        <div v-else-if="loadError" class="error-state">
+          <span class="empty-icon">⚠️</span>
+          <h3>更新记录加载失败</h3>
+          <p>{{ loadError }}</p>
+          <button type="button" class="retry-btn" @click="loadHistory">重新加载</button>
         </div>
 
         <!-- 空状态 -->
@@ -203,7 +211,7 @@
 
               <!-- 底部小字时间戳 -->
               <div class="card-footer-meta">
-                <span>同步时间戳: {{ entry.timestamp }}</span>
+                <span>同步时间戳: {{ formatLocalDateTime(entry.timestamp) }}</span>
               </div>
             </div>
           </article>
@@ -220,6 +228,7 @@ import { mockData } from '@/mock/user_data/pyiy_agent_nav.js'
 
 const historyList = ref([])
 const isLoading = ref(true)
+const loadError = ref('')
 const currentFilter = ref('all') // 'all' | 'major' | 'sync'
 const searchKeyword = ref('')
 
@@ -247,18 +256,24 @@ const findProductLink = (repo) => {
   return repoToProductMap.value.get(repo.toLowerCase()) || null
 }
 
+const totalCategories = computed(() => mockData.categories?.length || 0)
+
 const latestTotalProjects = computed(() => {
-  const latestWithStats = historyList.value.find((item) => item.stats?.totalProjects)
-  return latestWithStats?.stats?.totalProjects || 149
+  const latestWithStats = historyList.value.find((item) => typeof item.stats?.totalProjects === 'number')
+  if (latestWithStats) return latestWithStats.stats.totalProjects
+  return (mockData.categories || []).reduce((total, category) => total + (category.sites?.length || 0), 0)
 })
 
 const loadHistory = async () => {
+  isLoading.value = true
+  loadError.value = ''
   try {
     const res = await fetch('/data/update-history.json')
-    if (res.ok) {
-      historyList.value = await res.json()
-    }
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    const data = await res.json()
+    historyList.value = Array.isArray(data) ? data : []
   } catch (error) {
+    loadError.value = '暂时无法读取更新记录，请稍后重试。'
     console.warn('Failed to load update history:', error)
   } finally {
     isLoading.value = false
@@ -295,22 +310,43 @@ const filteredList = computed(() => {
   })
 })
 
+const padDatePart = (value) => String(value).padStart(2, '0')
+
+const parseLocalDate = (value) => {
+  if (typeof value !== 'string') return new Date(value)
+  const dateOnly = /^(\d{4})-(\d{2})-(\d{2})$/.exec(value)
+  if (dateOnly) {
+    return new Date(Number(dateOnly[1]), Number(dateOnly[2]) - 1, Number(dateOnly[3]))
+  }
+  return new Date(value)
+}
+
+const localDateKey = (date) => `${date.getFullYear()}-${padDatePart(date.getMonth() + 1)}-${padDatePart(date.getDate())}`
+
+const formatLocalDate = (value) => {
+  const date = parseLocalDate(value)
+  if (Number.isNaN(date.getTime())) return ''
+  return `${date.getFullYear()}/${padDatePart(date.getMonth() + 1)}/${padDatePart(date.getDate())}`
+}
+
+const formatLocalDateTime = (value) => {
+  const date = new Date(value)
+  if (Number.isNaN(date.getTime())) return ''
+  return `${formatLocalDate(value)} ${padDatePart(date.getHours())}:${padDatePart(date.getMinutes())}`
+}
+
 const formatRelativeDate = (dateStr) => {
-  if (!dateStr) return ''
-  const target = new Date(dateStr)
+  const target = parseLocalDate(dateStr)
   if (Number.isNaN(target.getTime())) return ''
-
-  const now = new Date()
-  const todayStr = now.toISOString().slice(0, 10)
-
-  if (dateStr === todayStr) return '今天'
-
-  const diffDays = Math.floor((now.getTime() - target.getTime()) / (1000 * 60 * 60 * 24))
-  if (diffDays <= 0) return '今天'
-  if (diffDays === 1) return '昨天'
+  const today = new Date()
+  if (localDateKey(target) === localDateKey(today)) return '今天'
+  const yesterday = new Date(today.getFullYear(), today.getMonth(), today.getDate() - 1)
+  if (localDateKey(target) === localDateKey(yesterday)) return '昨天'
+  const startOfLocalDay = (date) => Date.UTC(date.getFullYear(), date.getMonth(), date.getDate())
+  const diffDays = Math.round((startOfLocalDay(today) - startOfLocalDay(target)) / 86400000)
   if (diffDays === 2) return '前天'
-  if (diffDays <= 30) return `${diffDays} 天前`
-  return dateStr
+  if (diffDays > 0 && diffDays <= 30) return `${diffDays} 天前`
+  return formatLocalDate(dateStr)
 }
 
 const resetFilters = () => {
@@ -427,11 +463,11 @@ onMounted(() => {
 }
 
 .stat-value.highlight-gold {
-  color: #d97706;
+  color: var(--color-domain-strategy);
 }
 
 .stat-value.highlight-green {
-  color: #16a34a;
+  color: var(--color-success);
 }
 
 .stat-hint {
@@ -576,15 +612,15 @@ onMounted(() => {
 }
 
 .node-type-major .node-bullet {
-  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
-  color: #fff;
+  background: linear-gradient(135deg, var(--color-domain-ui), var(--primary));
+  color: var(--color-on-primary);
   box-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
 }
 
 .node-type-sync .node-bullet {
   background: var(--color-background-soft);
   border: 2px solid var(--color-border);
-  color: #10b981;
+  color: var(--color-success);
 }
 
 .node-line {
@@ -644,13 +680,13 @@ onMounted(() => {
 
 .badge-major {
   background: rgba(139, 92, 246, 0.15);
-  color: #8b5cf6;
+  color: var(--color-domain-ui);
   border: 1px solid rgba(139, 92, 246, 0.25);
 }
 
 .badge-sync {
   background: rgba(16, 185, 129, 0.12);
-  color: #10b981;
+  color: var(--color-success);
   border: 1px solid rgba(16, 185, 129, 0.22);
 }
 
@@ -686,7 +722,7 @@ onMounted(() => {
 }
 
 .stats-chip.highlight-chip {
-  color: #d97706;
+  color: var(--color-domain-strategy);
   border-color: rgba(245, 158, 11, 0.3);
   background: rgba(245, 158, 11, 0.08);
   font-weight: 600;
@@ -754,7 +790,7 @@ onMounted(() => {
   padding: 1px 5px;
   border-radius: 4px;
   background: rgba(59, 130, 246, 0.15);
-  color: #3b82f6;
+  color: var(--primary);
   font-weight: 600;
 }
 
@@ -846,6 +882,35 @@ onMounted(() => {
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
   color: var(--color-heading);
+  cursor: pointer;
+  font-size: 12.5px;
+}
+
+.error-state {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.error-state h3 {
+  font-size: 16px;
+  color: var(--color-heading);
+  margin: 0 0 8px;
+}
+
+.error-state p {
+  font-size: 13px;
+  color: var(--color-text-meta);
+  margin: 0;
+}
+
+.retry-btn {
+  margin-top: 14px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  background: var(--color-accent-fill);
+  border: 1px solid var(--color-accent-fill);
+  color: var(--color-on-primary);
+  font-weight: 600;
   cursor: pointer;
   font-size: 12.5px;
 }

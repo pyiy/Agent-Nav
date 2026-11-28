@@ -106,7 +106,7 @@
               → {{ getCategoryName(formData.categoryId) }}
             </span>
           </h3>
-          <button @click="closeModal" class="close-btn">✕</button>
+          <button aria-label="关闭弹窗" @click="closeModal" class="close-btn">✕</button>
         </div>
 
         <form @submit.prevent="saveSite" class="site-form">
@@ -932,11 +932,11 @@ watch(selectedCategoryId, () => {
   align-items: center;
   margin-bottom: 20px;
   padding-bottom: 20px;
-  border-bottom: 2px solid #e9ecef;
+  border-bottom: 2px solid var(--surface-subtle);
 }
 
 .manager-header h2 {
-  color: #2c3e50;
+  color: var(--color-heading);
   margin: 0;
   font-size: 24px;
 }
@@ -949,7 +949,7 @@ watch(selectedCategoryId, () => {
 
 .category-filter {
   padding: 8px 12px;
-  border: 2px solid #e1e1e1;
+  border: 2px solid var(--border-subtle);
   border-radius: 4px;
   font-size: 14px;
   background: white;
@@ -966,25 +966,25 @@ watch(selectedCategoryId, () => {
 }
 
 .add-btn {
-  background: #27ae60;
+  background: var(--color-success);
   color: white;
 }
 
 .add-btn:hover {
-  background: #219a52;
+  background: var(--color-success);
 }
 
 .save-btn {
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
 }
 
 .save-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--color-domain-search);
 }
 
 .save-btn:disabled {
-  background: #bdc3c7;
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -1001,20 +1001,20 @@ watch(selectedCategoryId, () => {
   flex-direction: column;
   align-items: center;
   padding: 15px;
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 8px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
 }
 
 .stat-number {
   font-size: 24px;
   font-weight: 600;
-  color: #3498db;
+  color: var(--color-domain-search);
 }
 
 .stat-label {
   font-size: 12px;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   margin-top: 5px;
 }
 
@@ -1022,10 +1022,10 @@ watch(selectedCategoryId, () => {
   display: flex;
   align-items: center;
   padding: 12px 15px;
-  background: linear-gradient(135deg, #e8f5e8, #f0f8ff);
+  background: linear-gradient(135deg, var(--color-success-bg), var(--color-accent-bg));
   border-radius: 8px;
-  border-left: 4px solid #27ae60;
-  color: #2c3e50;
+  border-left: 4px solid var(--color-success);
+  color: var(--color-heading);
   font-size: 13px;
   font-weight: 500;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
@@ -1046,10 +1046,10 @@ watch(selectedCategoryId, () => {
 .pagination-notice {
   text-align: center;
   padding: 20px;
-  background: #e8f5e8;
-  border: 1px solid #4caf50;
+  background: var(--color-success-bg);
+  border: 1px solid var(--color-success);
   border-radius: 8px;
-  color: #2e7d32;
+  color: var(--color-success);
   font-size: 14px;
   margin-top: 20px;
 }
@@ -1057,10 +1057,10 @@ watch(selectedCategoryId, () => {
 .drag-help {
   text-align: center;
   padding: 12px 20px;
-  background: #e3f2fd;
-  border: 1px solid #2196f3;
+  background: var(--color-accent-bg);
+  border: 1px solid var(--color-accent);
   border-radius: 6px;
-  color: #1565c0;
+  color: var(--color-accent);
   font-size: 13px;
   margin-top: 15px;
   opacity: 0.9;
@@ -1073,7 +1073,7 @@ watch(selectedCategoryId, () => {
 
 .pagination-disabled .site-item:hover {
   transform: none;
-  background: #f8f9fa;
+  background: var(--bg);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
 
@@ -1082,9 +1082,9 @@ watch(selectedCategoryId, () => {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 8px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
   transition: box-shadow 200ms ease, border-color 200ms ease;
 }
 
@@ -1098,22 +1098,22 @@ watch(selectedCategoryId, () => {
 }
 
 .draggable-item:hover {
-  background: #f1f3f4;
+  background: var(--surface-subtle);
   transform: translateY(-2px);
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 }
 
 .draggable-item.sortable-chosen {
-  background: #e3f2fd;
-  border-color: #2196f3;
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent);
   transform: rotate(3deg);
   box-shadow: 0 8px 20px rgba(33, 150, 243, 0.3);
 }
 
 .draggable-item.sortable-ghost {
   opacity: 0.5;
-  background: #e8f5e8;
-  border: 2px dashed #4caf50;
+  background: var(--color-success-bg);
+  border: 2px dashed var(--color-success);
 }
 
 .drag-handle {
@@ -1121,7 +1121,7 @@ watch(selectedCategoryId, () => {
   left: 8px;
   top: 50%;
   transform: translateY(-50%);
-  color: #95a5a6;
+  color: var(--color-text-subtle);
   font-size: 16px;
   font-weight: bold;
   cursor: grab;
@@ -1132,13 +1132,13 @@ watch(selectedCategoryId, () => {
 }
 
 .drag-handle:hover {
-  color: #3498db;
+  color: var(--color-domain-search);
   background: rgba(52, 152, 219, 0.1);
 }
 
 .drag-handle:active {
   cursor: grabbing;
-  color: #2980b9;
+  color: var(--color-domain-search);
 }
 
 .draggable-item .site-info {
@@ -1160,7 +1160,7 @@ watch(selectedCategoryId, () => {
   display: flex;
   align-items: center;
   justify-content: center;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
   flex-shrink: 0;
 }
 
@@ -1176,18 +1176,18 @@ watch(selectedCategoryId, () => {
 
 .site-details h3 {
   margin: 0 0 5px 0;
-  color: #2c3e50;
+  color: var(--color-heading);
   font-size: 16px;
 }
 
 .site-description {
   margin: 0 0 5px 0;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   font-size: 14px;
 }
 
 .site-url {
-  color: #3498db;
+  color: var(--color-domain-search);
   text-decoration: none;
   font-size: 13px;
   display: block;
@@ -1200,7 +1200,7 @@ watch(selectedCategoryId, () => {
 
 .site-category {
   display: inline-block;
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
   padding: 2px 8px;
   border-radius: 12px;
@@ -1223,21 +1223,21 @@ watch(selectedCategoryId, () => {
 }
 
 .edit-btn {
-  background: #f39c12;
+  background: var(--color-warning);
   color: white;
 }
 
 .edit-btn:hover {
-  background: #e67e22;
+  background: var(--color-warning);
 }
 
 .delete-btn {
-  background: #e74c3c;
+  background: var(--color-danger);
   color: white;
 }
 
 .delete-btn:hover {
-  background: #c0392b;
+  background: var(--color-danger);
 }
 
 
@@ -1270,12 +1270,12 @@ watch(selectedCategoryId, () => {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  border-bottom: 1px solid #e9ecef;
+  border-bottom: 1px solid var(--surface-subtle);
 }
 
 .modal-header h3 {
   margin: 0;
-  color: #2c3e50;
+  color: var(--color-heading);
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -1284,8 +1284,8 @@ watch(selectedCategoryId, () => {
 
 .category-hint {
   font-size: 14px;
-  color: #3498db;
-  background: #e8f4fd;
+  color: var(--color-domain-search);
+  background: var(--color-accent-bg);
   padding: 4px 8px;
   border-radius: 12px;
   font-weight: 400;
@@ -1296,14 +1296,14 @@ watch(selectedCategoryId, () => {
   border: none;
   font-size: 20px;
   cursor: pointer;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   padding: 5px;
   border-radius: 4px;
   transition: background-color 0.3s ease;
 }
 
 .close-btn:hover {
-  background: #f8f9fa;
+  background: var(--bg);
 }
 
 .site-form {
@@ -1323,13 +1323,13 @@ watch(selectedCategoryId, () => {
 .form-group label {
   display: block;
   margin-bottom: 8px;
-  color: #555;
+  color: var(--color-text-meta);
   font-weight: 500;
 }
 
 .field-hint {
   margin: 6px 0 0;
-  color: #6b7280;
+  color: var(--text-muted);
   font-size: 13px;
   line-height: 1.5;
 }
@@ -1337,7 +1337,7 @@ watch(selectedCategoryId, () => {
 .form-input, .form-textarea {
   width: 100%;
   padding: 10px;
-  border: 2px solid #e1e1e1;
+  border: 2px solid var(--border-subtle);
   border-radius: 4px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -1345,7 +1345,7 @@ watch(selectedCategoryId, () => {
 
 .form-input:focus, .form-textarea:focus {
   outline: none;
-  border-color: #3498db;
+  border-color: var(--color-domain-search);
 }
 
 .form-textarea {
@@ -1360,7 +1360,7 @@ watch(selectedCategoryId, () => {
 
 .auto-icon-btn {
   padding: 10px 15px;
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
   border: none;
   border-radius: 4px;
@@ -1371,13 +1371,13 @@ watch(selectedCategoryId, () => {
 }
 
 .auto-icon-btn:hover {
-  background: #2980b9;
+  background: var(--color-domain-search);
 }
 
 .icon-preview {
   margin-top: 10px;
   padding: 10px;
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 4px;
   display: flex;
   align-items: center;
@@ -1396,7 +1396,7 @@ watch(selectedCategoryId, () => {
   gap: 10px;
   margin-top: 30px;
   padding-top: 20px;
-  border-top: 1px solid #e9ecef;
+  border-top: 1px solid var(--surface-subtle);
 }
 
 .cancel-btn, .submit-btn {
@@ -1409,21 +1409,21 @@ watch(selectedCategoryId, () => {
 }
 
 .cancel-btn {
-  background: #95a5a6;
+  background: var(--color-text-subtle);
   color: white;
 }
 
 .cancel-btn:hover {
-  background: #7f8c8d;
+  background: var(--color-text-subtle);
 }
 
 .submit-btn {
-  background: #27ae60;
+  background: var(--color-success);
   color: white;
 }
 
 .submit-btn:hover {
-  background: #219a52;
+  background: var(--color-success);
 }
 
 /* 响应式设计 */

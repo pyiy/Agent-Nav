@@ -757,13 +757,13 @@ onMounted(() => {
 }
 
 .settings-header h2 {
-  color: #2c3e50;
+  color: var(--color-heading);
   margin: 0 0 10px 0;
   font-size: 24px;
 }
 
 .settings-header p {
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   margin: 0;
   font-size: 16px;
 }
@@ -771,13 +771,13 @@ onMounted(() => {
 .settings-section {
   margin-bottom: 40px;
   padding: 25px;
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 8px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
 }
 
 .settings-section h3 {
-  color: #2c3e50;
+  color: var(--color-heading);
   margin: 0 0 20px 0;
   font-size: 18px;
   font-weight: 600;
@@ -791,12 +791,12 @@ onMounted(() => {
   padding: 20px;
   background: white;
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
 }
 
 .github-status.connected {
-  border-color: #27ae60;
-  background: #f8fff9;
+  border-color: var(--color-success);
+  background: var(--color-success-bg);
 }
 
 .status-indicator {
@@ -810,22 +810,22 @@ onMounted(() => {
   width: 12px;
   height: 12px;
   border-radius: 50%;
-  background: #e74c3c;
+  background: var(--color-danger);
   display: inline-block;
 }
 
 .status-dot.active {
-  background: #27ae60;
+  background: var(--color-success);
 }
 
 .status-text {
   font-weight: 500;
-  color: #2c3e50;
+  color: var(--color-heading);
 }
 
 .repo-info p {
   margin: 5px 0;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   font-size: 14px;
 }
 
@@ -837,24 +837,24 @@ onMounted(() => {
 }
 
 .permission-badge.success {
-  background: #d4edda;
-  color: #155724;
+  background: var(--color-success-bg);
+  color: var(--color-success);
 }
 
 .permission-badge.warning {
-  background: #fff3cd;
-  color: #856404;
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
 }
 
 .error-info p {
-  color: #e74c3c;
+  color: var(--color-danger);
   font-size: 14px;
   margin: 5px 0;
 }
 
 .test-btn {
   padding: 8px 16px;
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
   border: none;
   border-radius: 4px;
@@ -864,11 +864,11 @@ onMounted(() => {
 }
 
 .test-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--color-domain-search);
 }
 
 .test-btn:disabled {
-  background: #bdc3c7;
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -886,12 +886,12 @@ onMounted(() => {
   padding: 15px;
   background: white;
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
 }
 
 .config-item label {
   font-weight: 500;
-  color: #2c3e50;
+  color: var(--color-heading);
   flex: 1;
 }
 
@@ -902,19 +902,19 @@ onMounted(() => {
 }
 
 .value-set {
-  color: #27ae60;
+  color: var(--color-success);
   font-weight: 500;
 }
 
 .value-missing {
-  color: #e74c3c;
+  color: var(--color-danger);
   font-weight: 500;
 }
 
 .value-display {
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   font-family: monospace;
-  background: #f8f9fa;
+  background: var(--bg);
   padding: 4px 8px;
   border-radius: 4px;
   font-size: 13px;
@@ -923,9 +923,9 @@ onMounted(() => {
 .env-hint {
   margin-top: 15px;
   padding: 10px 15px;
-  background: #e8f5e9;
+  background: var(--color-success-bg);
   border-radius: 6px;
-  color: #2e7d32;
+  color: var(--color-success);
   font-size: 13px;
   line-height: 1.5;
 }
@@ -934,13 +934,13 @@ onMounted(() => {
 .config-guide {
   background: white;
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
   overflow: hidden;
 }
 
 .guide-step {
   padding: 20px;
-  border-bottom: 1px solid #e9ecef;
+  border-bottom: 1px solid var(--surface-subtle);
 }
 
 .guide-step:last-child {
@@ -948,14 +948,14 @@ onMounted(() => {
 }
 
 .guide-step h4 {
-  color: #2c3e50;
+  color: var(--color-heading);
   margin: 0 0 15px 0;
   font-size: 16px;
 }
 
 .guide-step ol, .guide-step ul {
   margin: 10px 0 0 20px;
-  color: #555;
+  color: var(--color-text-meta);
 }
 
 .guide-step ol li, .guide-step ul li {
@@ -964,13 +964,13 @@ onMounted(() => {
 }
 
 .guide-step p {
-  color: #555;
+  color: var(--color-text-meta);
   line-height: 1.6;
   margin: 10px 0;
 }
 
 .guide-step a {
-  color: #3498db;
+  color: var(--color-domain-search);
   text-decoration: none;
 }
 
@@ -979,17 +979,17 @@ onMounted(() => {
 }
 
 .guide-step code {
-  background: #f8f9fa;
+  background: var(--bg);
   padding: 2px 6px;
   border-radius: 3px;
   font-family: 'Consolas', 'Monaco', monospace;
-  color: #e74c3c;
+  color: var(--color-danger);
   font-size: 13px;
 }
 
 .code-block {
-  background: #f8f9fa;
-  border: 1px solid #e9ecef;
+  background: var(--bg);
+  border: 1px solid var(--surface-subtle);
   border-radius: 6px;
   padding: 15px;
   margin: 15px 0;
@@ -1001,14 +1001,14 @@ onMounted(() => {
   font-family: 'Consolas', 'Monaco', monospace;
   font-size: 13px;
   line-height: 1.4;
-  color: #2c3e50;
+  color: var(--color-heading);
 }
 
 /* 系统信息样式 */
 .system-info {
   background: white;
   border-radius: 6px;
-  border: 1px solid #e9ecef;
+  border: 1px solid var(--surface-subtle);
   padding: 20px;
 }
 
@@ -1023,17 +1023,17 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding: 10px;
-  background: #f8f9fa;
+  background: var(--bg);
   border-radius: 4px;
 }
 
 .info-label {
   font-weight: 500;
-  color: #2c3e50;
+  color: var(--color-heading);
 }
 
 .info-value {
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   font-family: monospace;
   font-size: 13px;
   max-width: 200px;
@@ -1057,12 +1057,12 @@ onMounted(() => {
 
 .setting-group label {
   font-weight: 600;
-  color: #2c3e50;
+  color: var(--color-heading);
   font-size: 16px;
 }
 
 .setting-description {
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   font-size: 13px;
   margin: 5px 0 0 0;
 }
@@ -1077,7 +1077,7 @@ onMounted(() => {
 .title-input {
   flex: 1;
   padding: 10px 15px;
-  border: 2px solid #e9ecef;
+  border: 2px solid var(--surface-subtle);
   border-radius: 6px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -1085,12 +1085,12 @@ onMounted(() => {
 
 .title-input:focus {
   outline: none;
-  border-color: #3498db;
+  border-color: var(--color-domain-search);
 }
 
 .save-title-btn {
   padding: 10px 20px;
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
   border: none;
   border-radius: 6px;
@@ -1101,11 +1101,11 @@ onMounted(() => {
 }
 
 .save-title-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--color-domain-search);
 }
 
 .save-title-btn:disabled {
-  background: #bdc3c7;
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -1119,7 +1119,7 @@ onMounted(() => {
 .search-engine-select {
   flex: 1;
   padding: 10px 15px;
-  border: 2px solid #e9ecef;
+  border: 2px solid var(--surface-subtle);
   border-radius: 6px;
   font-size: 14px;
   transition: border-color 0.3s ease;
@@ -1129,12 +1129,12 @@ onMounted(() => {
 
 .search-engine-select:focus {
   outline: none;
-  border-color: #3498db;
+  border-color: var(--color-domain-search);
 }
 
 .save-search-engine-btn {
   padding: 10px 20px;
-  background: #3498db;
+  background: var(--color-domain-search);
   color: white;
   border: none;
   border-radius: 6px;
@@ -1145,11 +1145,11 @@ onMounted(() => {
 }
 
 .save-search-engine-btn:hover:not(:disabled) {
-  background: #2980b9;
+  background: var(--color-domain-search);
 }
 
 .save-search-engine-btn:disabled {
-  background: #bdc3c7;
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -1163,12 +1163,12 @@ onMounted(() => {
 .logo-preview {
   width: 128px;
   height: 128px;
-  border: 2px dashed #e9ecef;
+  border: 2px dashed var(--surface-subtle);
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #f8f9fa;
+  background: var(--bg);
   overflow: hidden;
 }
 
@@ -1182,7 +1182,7 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   align-items: center;
-  color: #7f8c8d;
+  color: var(--color-text-subtle);
   text-align: center;
 }
 
@@ -1213,25 +1213,25 @@ onMounted(() => {
 }
 
 .select-logo-btn {
-  background: #95a5a6;
+  background: var(--color-text-subtle);
   color: white;
 }
 
 .select-logo-btn:hover {
-  background: #7f8c8d;
+  background: var(--color-text-subtle);
 }
 
 .save-logo-btn {
-  background: #27ae60;
+  background: var(--color-success);
   color: white;
 }
 
 .save-logo-btn:hover:not(:disabled) {
-  background: #219a52;
+  background: var(--color-success);
 }
 
 .save-logo-btn:disabled {
-  background: #bdc3c7;
+  background: var(--text-muted);
   cursor: not-allowed;
 }
 
@@ -1331,7 +1331,7 @@ onMounted(() => {
 }
 
 .import-btn {
-  background: #27ae60;
+  background: var(--color-success);
   color: white;
 }
 

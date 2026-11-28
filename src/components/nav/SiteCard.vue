@@ -179,7 +179,7 @@ const props = defineProps({
     default: '',
   },
   catalogInfo: {
-    type: [Object, null],
+    type: Object,
     default: null,
   },
   updateInfo: {

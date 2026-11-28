@@ -63,6 +63,33 @@
   --shadow-elevated: 0 16px 40px rgba(0, 0, 0, 0.16);
   --overlay-backdrop: rgba(15, 23, 42, 0.58);
 
+  --color-success-light: #059669;
+  --color-success-dark: #34d399;
+  --color-success-bg-light: rgba(16, 185, 129, 0.12);
+  --color-success-bg-dark: rgba(16, 185, 129, 0.18);
+  --color-success-border-light: rgba(16, 185, 129, 0.28);
+  --color-success-border-dark: rgba(52, 211, 153, 0.34);
+  --color-warning-light: #b45309;
+  --color-warning-dark: #fbbf24;
+  --color-warning-bg-light: rgba(245, 158, 11, 0.12);
+  --color-warning-bg-dark: rgba(251, 191, 36, 0.16);
+  --color-warning-border-light: rgba(245, 158, 11, 0.32);
+  --color-warning-border-dark: rgba(251, 191, 36, 0.34);
+  --color-danger-light: #dc2626;
+  --color-danger-dark: #f87171;
+  --color-danger-bg-light: rgba(239, 68, 68, 0.1);
+  --color-danger-bg-dark: rgba(248, 113, 113, 0.16);
+  --color-danger-border-light: rgba(239, 68, 68, 0.3);
+  --color-danger-border-dark: rgba(248, 113, 113, 0.35);
+  --color-on-primary-light: #ffffff;
+  --color-on-primary-dark: #ffffff;
+  --shadow-card-light: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-card-dark: 0 2px 8px rgba(0, 0, 0, 0.28);
+  --shadow-elevated-light: 0 16px 40px rgba(0, 0, 0, 0.16);
+  --shadow-elevated-dark: 0 18px 44px rgba(0, 0, 0, 0.48);
+  --overlay-backdrop-light: rgba(15, 23, 42, 0.58);
+  --overlay-backdrop-dark: rgba(0, 0, 0, 0.68);
+
   /* 置顶、标签与专区语义色 */
   --color-pin: #b45309;
   --color-pin-fill: #eab308;

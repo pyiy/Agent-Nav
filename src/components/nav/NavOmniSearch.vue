@@ -2,8 +2,8 @@
   <header class="omni-header">
     <!-- 移动端专属 Brand -->
     <div class="mobile-brand">
-      <img src="/logo.png" alt="logo" class="mobile-logo" @error="handleLogoError" />
-      <span class="mobile-title">{{ title || 'AI Agent 导航' }}</span>
+      <img src="/logo.png" alt="logo" class="mobile-logo" />
+      <span v-if="title" class="mobile-title">{{ title }}</span>
     </div>
 
     <!-- 聚合 Omnibox 搜索容器 -->
@@ -325,10 +325,6 @@ const handleDocumentClick = (e) => {
   if (!e.target.closest('.engine-dropdown')) {
     showEngineMenu.value = false
   }
-}
-
-const handleLogoError = (e) => {
-  e.target.src = '/logo.png'
 }
 
 onMounted(() => {

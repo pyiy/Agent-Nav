@@ -9,7 +9,7 @@
             {{ isEditing ? '修改项目元数据、分类归属与特性描述' : '录入新的开源智能体并支持从 GitHub 自动提取元数据' }}
           </p>
         </div>
-        <button type="button" class="sheet-close-btn" @click="close">
+        <button type="button" class="sheet-close-btn" aria-label="关闭详情" @click="close">
           ✕
         </button>
       </div>
@@ -304,8 +304,8 @@ const handleImgErr = (e) => {
 }
 
 .sheet-panel {
-  background: var(--surface, #0f172a);
-  border-left: 1px solid var(--surface-border, #1e293b);
+  background: var(--surface, var(--text-muted));
+  border-left: 1px solid var(--surface-border, var(--color-border));
   width: 100%;
   max-width: 580px;
   height: 100vh;
@@ -322,7 +322,7 @@ const handleImgErr = (e) => {
 
 .sheet-header {
   padding: 20px 24px;
-  border-bottom: 1px solid var(--surface-border, #1e293b);
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -331,20 +331,20 @@ const handleImgErr = (e) => {
 .sheet-title-group h3 {
   font-size: 17px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   letter-spacing: -0.3px;
   margin-bottom: 4px;
 }
 
 .sheet-subtitle {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .sheet-close-btn {
   background: transparent;
   border: none;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   font-size: 16px;
   cursor: pointer;
   padding: 4px 8px;
@@ -354,7 +354,7 @@ const handleImgErr = (e) => {
 
 .sheet-close-btn:hover {
   background: rgba(255, 255, 255, 0.08);
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .sheet-body {
@@ -386,7 +386,7 @@ const handleImgErr = (e) => {
 }
 
 .gh-prefix {
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   font-family: monospace;
 }
 
@@ -395,15 +395,15 @@ const handleImgErr = (e) => {
   background: transparent;
   border: none;
   outline: none;
-  color: #38bdf8;
+  color: var(--primary);
   font-size: 13px;
   font-weight: 500;
   min-width: 0;
 }
 
 .fetch-btn {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 6px;
   padding: 6px 12px;
@@ -418,7 +418,7 @@ const handleImgErr = (e) => {
 }
 
 .fetch-btn:hover:not(:disabled) {
-  background: #1d4ed8;
+  background: var(--text-muted);
 }
 
 .fetch-btn:disabled {
@@ -434,13 +434,13 @@ const handleImgErr = (e) => {
 
 .fetch-alert.error {
   background: rgba(239, 68, 68, 0.15);
-  color: #f87171;
+  color: var(--color-danger);
   border: 1px solid rgba(239, 68, 68, 0.3);
 }
 
 .fetch-alert.success {
   background: rgba(16, 185, 129, 0.15);
-  color: #34d399;
+  color: var(--color-success);
   border: 1px solid rgba(16, 185, 129, 0.3);
 }
 
@@ -461,27 +461,27 @@ const handleImgErr = (e) => {
 .form-label {
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .form-label.required::after {
   content: " *";
-  color: #ef4444;
+  color: var(--color-danger);
 }
 
 .form-input, .form-select, .form-textarea {
   background: var(--input-bg, rgba(255, 255, 255, 0.04));
-  border: 1px solid var(--surface-border, #334155);
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 8px;
   padding: 9px 12px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   font-size: 13.5px;
   outline: none;
   transition: all 0.15s;
 }
 
 .form-input:focus, .form-select:focus, .form-textarea:focus {
-  border-color: var(--primary, #38bdf8);
+  border-color: var(--primary, var(--color-accent));
   background: var(--input-bg, rgba(255, 255, 255, 0.07));
   box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
 }
@@ -500,8 +500,8 @@ const handleImgErr = (e) => {
   width: 38px;
   height: 38px;
   border-radius: 8px;
-  border: 1px solid var(--surface-border, #334155);
-  background: #0f172a;
+  border: 1px solid var(--surface-border, var(--color-border));
+  background: var(--text-muted);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -525,7 +525,7 @@ const handleImgErr = (e) => {
 .add-feature-btn {
   background: transparent;
   border: none;
-  color: #38bdf8;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 600;
   cursor: pointer;
@@ -551,7 +551,7 @@ const handleImgErr = (e) => {
 .feat-num {
   font-size: 12px;
   font-weight: 700;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   width: 20px;
   text-align: center;
 }
@@ -559,7 +559,7 @@ const handleImgErr = (e) => {
 .del-feat-btn {
   background: transparent;
   border: none;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   cursor: pointer;
   padding: 4px 8px;
   border-radius: 4px;
@@ -569,15 +569,15 @@ const handleImgErr = (e) => {
 
 .del-feat-btn:hover {
   background: rgba(239, 68, 68, 0.15);
-  color: #ef4444;
+  color: var(--color-danger);
 }
 
 .no-features-tip {
   font-size: 12px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
   padding: 10px 0;
   text-align: center;
-  border: 1px dashed var(--surface-border, #334155);
+  border: 1px dashed var(--surface-border, var(--color-border));
   border-radius: 8px;
 }
 
@@ -585,7 +585,7 @@ const handleImgErr = (e) => {
 .sheet-footer {
   margin-top: 12px;
   padding-top: 16px;
-  border-top: 1px solid var(--surface-border, #1e293b);
+  border-top: 1px solid var(--surface-border, var(--color-border));
   display: flex;
   justify-content: flex-end;
   gap: 12px;
@@ -593,8 +593,8 @@ const handleImgErr = (e) => {
 
 .btn-cancel {
   background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--surface-border, #334155);
-  color: var(--text-main, #f8fafc);
+  border: 1px solid var(--surface-border, var(--color-border));
+  color: var(--text-main, var(--bg));
   padding: 8px 18px;
   border-radius: 7px;
   font-size: 13px;
@@ -607,8 +607,8 @@ const handleImgErr = (e) => {
 }
 
 .btn-submit {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary);
+  color: var(--color-on-primary);
   border: none;
   padding: 8px 22px;
   border-radius: 7px;
@@ -619,7 +619,7 @@ const handleImgErr = (e) => {
 }
 
 .btn-submit:hover {
-  background: #1d4ed8;
+  background: var(--text-muted);
   box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
 }
 
@@ -627,7 +627,7 @@ const handleImgErr = (e) => {
   width: 12px;
   height: 12px;
   border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border-top-color: var(--surface-border);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
   display: inline-block;

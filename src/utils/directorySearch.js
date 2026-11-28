@@ -130,6 +130,8 @@ const matchesPinyinFallback = (entry, term) => {
   if (matchesPinyin(item.description, q)) return '简介拼音'
   if (Array.isArray(item.features) && item.features.some((f) => matchesPinyin(f, q))) return '特性拼音'
   if (Array.isArray(item.capabilities) && item.capabilities.some((c) => matchesPinyin(c, q))) return '能力拼音'
+  if (Array.isArray(item.topics) && item.topics.some((t) => matchesPinyin(t, q))) return '标签拼音'
+  if (matchesPinyin(item.searchText, q)) return '关键词拼音'
   return ''
 }
 

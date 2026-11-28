@@ -244,8 +244,8 @@ onBeforeUnmount(() => {
 }
 
 .cmd-palette-dialog {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface, var(--surface-border));
+  border: 1px solid var(--surface-border, var(--color-border));
   border-radius: 14px;
   width: 100%;
   max-width: 640px;
@@ -260,11 +260,11 @@ onBeforeUnmount(() => {
   align-items: center;
   gap: 12px;
   padding: 16px 20px;
-  border-bottom: 1px solid var(--surface-border, #334155);
+  border-bottom: 1px solid var(--surface-border, var(--color-border));
 }
 
 .cmd-icon {
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   flex-shrink: 0;
 }
 
@@ -272,13 +272,13 @@ onBeforeUnmount(() => {
   flex: 1;
   background: transparent;
   border: none;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
   font-size: 15px;
   outline: none;
 }
 
 .cmd-search-bar input::placeholder {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cmd-esc-badge {
@@ -287,7 +287,7 @@ onBeforeUnmount(() => {
   padding: 2px 7px;
   border-radius: 5px;
   font-size: 11px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   cursor: pointer;
 }
 
@@ -306,7 +306,7 @@ onBeforeUnmount(() => {
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.5px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
   padding: 6px 12px;
 }
 
@@ -322,7 +322,7 @@ onBeforeUnmount(() => {
 
 .cmd-item.active, .cmd-item:hover {
   background: var(--tag-bg, rgba(59, 130, 246, 0.15));
-  color: var(--tag-text, #38bdf8);
+  color: var(--tag-text, var(--primary));
 }
 
 .cmd-item-icon {
@@ -338,7 +338,7 @@ onBeforeUnmount(() => {
   height: 24px;
   border-radius: 6px;
   object-fit: cover;
-  background: var(--surface, #0f172a);
+  background: var(--surface, var(--text-muted));
   border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.1));
 }
 
@@ -359,12 +359,12 @@ onBeforeUnmount(() => {
 .cmd-item-name {
   font-size: 14px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main, var(--bg));
 }
 
 .cmd-repo-tag {
   font-size: 11px;
-  color: var(--tag-text, #38bdf8);
+  color: var(--tag-text, var(--primary));
   background: var(--tag-bg, rgba(59, 130, 246, 0.1));
   padding: 1px 6px;
   border-radius: 4px;
@@ -372,7 +372,7 @@ onBeforeUnmount(() => {
 
 .cmd-item-desc {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .truncate {
@@ -385,11 +385,11 @@ onBeforeUnmount(() => {
   text-align: center;
   padding: 32px 16px;
   font-size: 14px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cmd-footer {
-  border-top: 1px solid var(--surface-border, #334155);
+  border-top: 1px solid var(--surface-border, var(--color-border));
   padding: 10px 16px;
   background: var(--surface-subtle, rgba(0, 0, 0, 0.15));
 }
@@ -398,7 +398,7 @@ onBeforeUnmount(() => {
   display: flex;
   gap: 16px;
   font-size: 11px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted, var(--color-text-meta));
 }
 
 .cmd-keys-tip kbd {
