@@ -1362,6 +1362,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "prokbot-plus",
+          "name": "ProkBot Plus",
+          "url": "https://github.com/ferretgeek/prokbot-plus",
+          "description": "Grok Bot 开源自托管增强版，通过 Docker 将服务端私有部署在自有服务器并自由选择模型，兼容 Windows、macOS、Linux、iOS、Android 与网页版。",
+          "icon": "https://github.com/ferretgeek.png?size=128",
+          "githubRepo": "ferretgeek/prokbot-plus",
+          "tag": "Bot",
+          "features": [
+            "自托管服务端与隐私隔离：通过 Docker Compose 将 Host 与 Bot 执行环境部署在自有 Linux 服务器，关闭遥测与自动更新",
+            "多模型与协议路由：兼容 Anthropic Messages、OpenAI Responses 与 OpenAI Chat 接口，支持按 Bot 指定主模型与备用模型",
+            "全平台多端客户端覆盖：提供 Windows/Linux 桌面补丁、macOS/iOS 适配、自研 Android 外壳与响应式网页端，配对码一键接入",
+            "完整任务能力与一键运维：保留联网搜索、生图、记忆、定时任务与桌面命令执行审批，提供 doctor/init/up 一体化部署工具"
+          ]
+        },
+        {
           "id": "mobius",
           "name": "Mobius",
           "url": "https://mobius.nutshellai.cn/",
@@ -1431,6 +1446,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "rokbot",
+          "name": "RokBot",
+          "url": "https://rokbot.cosfoc.com",
+          "description": "基于 ProkBot 衍生的私有 AI 助手自托管方案，内置 6 场景模型路由、本地画布、原生六端客户端与 Docker 预构建镜像一键部署。",
+          "icon": "https://raw.githubusercontent.com/hongfaqiu/rokbot/main/assets/logo/rokbot-icon-128.png",
+          "githubRepo": "hongfaqiu/rokbot",
+          "tag": "Bot",
+          "features": [
+            "场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型",
+            "全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新",
+            "本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出",
+            "远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚"
+          ]
+        },
+        {
           "id": "touchai",
           "name": "TouchAI",
           "url": "https://Touch-AI.org",
@@ -1456,6 +1486,21 @@ export const mockData = {
             "9+ 主流 IM 渠道 Bot 接入：无缝打通飞书、微信、企业微信、钉钉、Telegram 等即时聊天工具",
             "聊天即任务交接：在 IM 群聊或私聊中发送需求，结果直接回传当前会话，桌面与 Web 端同步开辟独立卡片",
             "自托管与跨平台运行：支持 Linux、macOS 与 Windows，提供 npm CLI 与开源服务端"
+          ]
+        },
+        {
+          "id": "firespoonyz-pibot",
+          "name": "PiBot",
+          "url": "https://github.com/FireSpoonYZ/PiBot",
+          "description": "基于 Pi 内核的开源多端自托管 AI 助手与 Agent 协同平台，采用「中心管控 + 设备本地执行」架构，覆盖 Windows、Linux、macOS 与 Android。",
+          "icon": "https://raw.githubusercontent.com/FireSpoonYZ/PiBot/master/assets/icon.png",
+          "githubRepo": "FireSpoonYZ/PiBot",
+          "tag": "Bot",
+          "features": [
+            "中心管控与本地隐私执行：Docker 自托管 Center 统一管控模型与权限，Bot 工具和会话保留在本地设备真实工作目录运行",
+            "跨机 Bot 看板与群聊协同：桌面与移动端共享实时状态看板，支持跨设备 Room 群聊协作、Webhook 与自动 Skill 学习建议",
+            "Shower 虚拟屏图形控制：支持在 Windows 桌面、Linux Xvnc 与 Android Shizuku 虚拟屏中执行独立 GUI 自动化任务",
+            "全平台后台常驻体验：提供 Tauri 桌面及 Android 客户端，依托 systemd / LaunchAgent / 前台服务实现关窗不中断执行"
           ]
         },
         {

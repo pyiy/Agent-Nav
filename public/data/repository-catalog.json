@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T00:32:40.790Z",
-  "repositoryCount": 230,
-  "successfulCount": 228,
+  "generatedAt": "2026-11-28T03:09:49.325Z",
+  "repositoryCount": 233,
+  "successfulCount": 231,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -4234,6 +4234,85 @@
       "sourcePushedAt": "2026-11-22T19:38:17Z",
       "contentSource": "github-readme"
     },
+    "ferretgeek/prokbot-plus": {
+      "repository": "ferretgeek/prokbot-plus",
+      "htmlUrl": "https://github.com/ferretgeek/prokbot-plus",
+      "homepage": "",
+      "pushedAt": "2026-11-27T17:46:17Z",
+      "fetchedAt": "2026-11-28T03:09:49.325Z",
+      "stars": 159,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "anthropic",
+        "arm64",
+        "claude",
+        "computer-use",
+        "docker",
+        "grok",
+        "grok-bot",
+        "ios",
+        "linux",
+        "llm",
+        "macos",
+        "openai",
+        "self-hosted",
+        "selfhosted",
+        "web-client",
+        "windows",
+        "xai"
+      ],
+      "latestRelease": {
+        "tagName": "v1.19.1",
+        "name": "ProkBot Plus 1.19.1",
+        "publishedAt": "2026-11-27T17:46:18Z",
+        "htmlUrl": "https://github.com/ferretgeek/prokbot-plus/releases/tag/v1.19.1"
+      },
+      "shortDescription": "Grok Bot 开源自托管增强版，通过 Docker 将服务端私有部署在自有服务器并自由选择模型，兼容 Windows、macOS、Linux、iOS、Android 与网页版。",
+      "detailedDescription": "ProkBot Plus 专注于Grok Bot 开源自托管增强版，通过 Docker 将服务端私有部署在自有服务器并自由选择模型，兼容 Windows、macOS、Linux、iOS、Android 与网页版。 在核心能力方面，系统提供自托管服务端与隐私隔离：通过 Docker Compose 将 Host 与 Bot 执行环境部署在自有 Linux 服务器，关闭遥测与自动更新与多模型与协议路由：兼容 Anthropic Messages、OpenAI Responses 与 OpenAI Chat 接口，支持按 Bot 指定主模型与备用模型。 在部署与运行体验上，还涵盖全平台多端客户端覆盖：提供 Windows/Linux 桌面补丁、macOS/iOS 适配、自研 Android 外壳与响应式网页端，配对码一键接入及完整任务能力与一键运维：保留联网搜索、生图、记忆、定时任务与桌面命令执行审批，提供 doctor/init/up 一体化部署工具，便于快速投入个人与团队日常工作流。",
+      "features": [
+        "自托管服务端与隐私隔离：通过 Docker Compose 将 Host 与 Bot 执行环境部署在自有 Linux 服务器，关闭遥测与自动更新",
+        "多模型与协议路由：兼容 Anthropic Messages、OpenAI Responses 与 OpenAI Chat 接口，支持按 Bot 指定主模型与备用模型",
+        "全平台多端客户端覆盖：提供 Windows/Linux 桌面补丁、macOS/iOS 适配、自研 Android 外壳与响应式网页端，配对码一键接入",
+        "完整任务能力与一键运维：保留联网搜索、生图、记忆、定时任务与桌面命令执行审批，提供 doctor/init/up 一体化部署工具"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：在自己的服务器上运行 Grok Bot，用自己选的模型；支持 Windows、Android、网页版等客户端（非官方）。Self-host Grok Bot with the models you choose (unofficial).",
+          "GitHub Topics：windows"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：macOS ARM64 1.3.0 1.3.0（已在 Apple 芯片 Mac 上实测 1.3.0 可用）"
+        ],
+        "android": [
+          "GitHub 描述：在自己的服务器上运行 Grok Bot，用自己选的模型；支持 Windows、Android、网页版等客户端（非官方）。Self-host Grok Bot with the models you choose (unofficial).",
+          "GitHub Topics：android"
+        ],
+        "ios": [
+          "GitHub Topics：ios",
+          "README：iOS 1.28.0 1.28.0（构建 29649；已在 iPhone 上实测 1.28.0 可用）"
+        ],
+        "web": [
+          "GitHub 描述：在自己的服务器上运行 Grok Bot，用自己选的模型；支持 Windows、Android、网页版等客户端（非官方）。Self-host Grok Bot with the models you choose (unofficial).",
+          "GitHub Topics：web-client"
+        ]
+      },
+      "sourcePushedAt": "2026-11-27T17:46:17Z",
+      "contentSource": "github-readme"
+    },
     "finchtoys/finch-releases": {
       "repository": "finchtoys/finch-releases",
       "htmlUrl": "https://github.com/finchtoys/finch-releases",
@@ -4283,6 +4362,56 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T12:47:59Z",
+      "contentSource": "github-readme"
+    },
+    "FireSpoonYZ/PiBot": {
+      "repository": "FireSpoonYZ/PiBot",
+      "htmlUrl": "https://github.com/FireSpoonYZ/PiBot",
+      "homepage": "",
+      "pushedAt": "2026-11-28T01:24:24Z",
+      "fetchedAt": "2026-11-28T03:09:49.325Z",
+      "stars": 52,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.0.33",
+        "name": "PiBot v0.0.33",
+        "publishedAt": "2026-11-27T11:06:57Z",
+        "htmlUrl": "https://github.com/FireSpoonYZ/PiBot/releases/tag/v0.0.33"
+      },
+      "shortDescription": "基于 Pi 内核的开源多端自托管 AI 助手与 Agent 协同平台，采用「中心管控 + 设备本地执行」架构，覆盖 Windows、Linux、macOS 与 Android。",
+      "detailedDescription": "PiBot 专注于基于 Pi 内核的开源多端自托管 AI 助手与 Agent 协同平台，采用「中心管控 + 设备本地执行」架构，覆盖 Windows、Linux、macOS 与 Android。 在核心能力方面，系统提供中心管控与本地隐私执行：Docker 自托管 Center 统一管控模型与权限，Bot 工具和会话保留在本地设备真实工作目录运行与跨机 Bot 看板与群聊协同：桌面与移动端共享实时状态看板，支持跨设备 Room 群聊协作、Webhook 与自动 Skill 学习建议。 在部署与运行体验上，还涵盖Shower 虚拟屏图形控制：支持在 Windows 桌面、Linux Xvnc 与 Android Shizuku 虚拟屏中执行独立 GUI 自动化任务及全平台后台常驻体验：提供 Tauri 桌面及 Android 客户端，依托 systemd / LaunchAgent / 前台服务实现关窗不中断执行，便于快速投入个人与团队日常工作流。",
+      "features": [
+        "中心管控与本地隐私执行：Docker 自托管 Center 统一管控模型与权限，Bot 工具和会话保留在本地设备真实工作目录运行",
+        "跨机 Bot 看板与群聊协同：桌面与移动端共享实时状态看板，支持跨设备 Room 群聊协作、Webhook 与自动 Skill 学习建议",
+        "Shower 虚拟屏图形控制：支持在 Windows 桌面、Linux Xvnc 与 Android Shizuku 虚拟屏中执行独立 GUI 自动化任务",
+        "全平台后台常驻体验：提供 Tauri 桌面及 Android 客户端，依托 systemd / LaunchAgent / 前台服务实现关窗不中断执行"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：Self-hosted multi-device AI assistant powered by Pi, with Windows, Linux and Android clients.",
+          "README：自托管的多端 AI 助手与 Agent 协同平台（Windows · Linux · macOS · Android）"
+        ],
+        "macos": [
+          "README：自托管的多端 AI 助手与 Agent 协同平台（Windows · Linux · macOS · Android）",
+          "README：- 多端节点（Host & Client） 运行在 Windows、Linux、macOS（Apple Silicon）与 Android 设备上。工具在 Bot 所在设备执行，工作目录与会话主存储也在该设备。客户端通过中心的 Relay 与远端 Host 协作，Bot 学习会将会话快照传给中心处理。"
+        ],
+        "android": [
+          "GitHub 描述：Self-hosted multi-device AI assistant powered by Pi, with Windows, Linux and Android clients.",
+          "README：- 多端节点（Host & Client） 运行在 Windows、Linux、macOS（Apple Silicon）与 Android 设备上。工具在 Bot 所在设备执行，工作目录与会话主存储也在该设备。客户端通过中心的 Relay 与远端 Host 协作，Bot 学习会将会话快照传给中心处理。"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-28T01:24:24Z",
       "contentSource": "github-readme"
     },
     "freestylefly/wesight": {
@@ -4905,6 +5034,78 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T15:35:16Z",
+      "contentSource": "github-readme"
+    },
+    "hongfaqiu/rokbot": {
+      "repository": "hongfaqiu/rokbot",
+      "htmlUrl": "https://github.com/hongfaqiu/rokbot",
+      "homepage": "https://rokbot.cosfoc.com",
+      "pushedAt": "2026-11-28T01:24:51Z",
+      "fetchedAt": "2026-11-28T03:09:49.325Z",
+      "stars": 75,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "docker",
+        "electron",
+        "grokbot",
+        "ios",
+        "macos",
+        "react-native",
+        "rokbot",
+        "self-hosted",
+        "typescript",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v2026.11.28",
+        "name": "RokBot 2026-11-28 更新说明",
+        "publishedAt": "2026-11-27T16:34:45Z",
+        "htmlUrl": "https://github.com/hongfaqiu/rokbot/releases/tag/v2026.11.28"
+      },
+      "shortDescription": "基于 ProkBot 衍生的私有 AI 助手自托管方案，内置 6 场景模型路由、本地画布、原生六端客户端与 Docker 预构建镜像一键部署。",
+      "detailedDescription": "RokBot 专注于基于 ProkBot 衍生的私有 AI 助手自托管方案，内置 6 场景模型路由、本地画布、原生六端客户端与 Docker 预构建镜像一键部署。 在核心能力方面，系统提供场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型与全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新。 在部署与运行体验上，还涵盖本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出及远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚，便于快速投入个人与团队日常工作流。",
+      "features": [
+        "场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型",
+        "全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新",
+        "本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出",
+        "远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：RokBot：Grok Bot 私有部署方案。自托管 Host，配套安卓、iOS、macOS、Windows 与网页客户端，支持自选模型、云电脑、定时任务和 Webhook。",
+          "GitHub Topics：windows"
+        ],
+        "macos": [
+          "GitHub 描述：RokBot：Grok Bot 私有部署方案。自托管 Host，配套安卓、iOS、macOS、Windows 与网页客户端，支持自选模型、云电脑、定时任务和 Webhook。",
+          "GitHub Topics：macos"
+        ],
+        "android": [
+          "GitHub Topics：android",
+          "Release：android-patch-report.patch.json"
+        ],
+        "ios": [
+          "GitHub 描述：RokBot：Grok Bot 私有部署方案。自托管 Host，配套安卓、iOS、macOS、Windows 与网页客户端，支持自选模型、云电脑、定时任务和 Webhook。",
+          "GitHub Topics：ios"
+        ],
+        "web": [
+          "GitHub 描述：RokBot：Grok Bot 私有部署方案。自托管 Host，配套安卓、iOS、macOS、Windows 与网页客户端，支持自选模型、云电脑、定时任务和 Webhook。",
+          "README：客户端 官方各端 macOS、iOS 新增 Windows 与网页版 六端，新增 Linux 与原生安卓"
+        ]
+      },
+      "sourcePushedAt": "2026-11-28T01:24:51Z",
       "contentSource": "github-readme"
     },
     "hongfeiyucode/deepseek-harness-desktop": {
