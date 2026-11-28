@@ -2883,7 +2883,7 @@ export const mockData = {
         },
         {
           "id": "ai-paper",
-          "name": "AI Paper",
+          "name": "纸研社 (AI_paper)",
           "url": "https://github.com/Abnerla/AI_paper",
           "description": "【突出学术写作辅助工具】一站式 AI 学术论文写作辅助工具，支持从开题定题到初稿生成全过程，涵盖降 AIGC 痕迹、查重降重、行文润色与学术纠错。",
           "icon": "https://github.com/Abnerla.png?size=128",
