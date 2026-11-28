@@ -5,10 +5,11 @@
       <button
         type="button"
         class="mobile-menu-btn"
+        aria-label="展开侧边菜单"
         @click="$emit('toggle-mobile-sidebar')"
         title="展开菜单"
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="6" x2="21" y2="6"></line>
           <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -16,7 +17,7 @@
       </button>
 
       <!-- Breadcrumbs -->
-      <nav class="breadcrumb-nav">
+      <nav class="breadcrumb-nav" aria-label="面包屑导航">
         <span class="bc-item bc-root">管理控制台</span>
         <span class="bc-sep">/</span>
         <span class="bc-item bc-current">{{ tabTitle }}</span>
@@ -30,7 +31,7 @@
         class="cmd-trigger-btn"
         @click="$emit('open-palette')"
       >
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
@@ -54,7 +55,7 @@
         @click="$emit('save-github')"
         title="将当前全量修改直接提交至 GitHub 仓库"
       >
-        <svg v-if="!isSaving" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg v-if="!isSaving" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
           <polyline points="17 21 17 13 7 13 7 21"></polyline>
           <polyline points="7 3 7 8 15 8"></polyline>
@@ -68,6 +69,7 @@
         type="button"
         class="icon-action-btn"
         @click="themeStore.toggleTheme"
+        :aria-label="themeStore.isDarkMode ? '切换到浅色模式' : '切换到深色模式'"
         :title="themeStore.isDarkMode ? '切换到浅色模式' : '切换到深色模式'"
       >
         <span v-if="themeStore.isDarkMode">☀️</span>
@@ -78,6 +80,7 @@
       <router-link
         to="/"
         class="icon-action-btn"
+        aria-label="返回导航前台"
         title="返回导航前台"
       >
         <span>🏠</span>
@@ -113,8 +116,8 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 <style scoped>
 .shadcn-header {
   height: 60px;
-  background: var(--surface, #0f172a);
-  border-bottom: 1px solid var(--surface-border, #1e293b);
+  background: var(--surface);
+  border-bottom: 1px solid var(--surface-border);
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -135,7 +138,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   display: none;
   background: transparent;
   border: none;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   cursor: pointer;
   padding: 6px;
   border-radius: 6px;
@@ -155,16 +158,16 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .bc-root {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
   font-weight: 500;
 }
 
 .bc-sep {
-  color: var(--surface-border, #334155);
+  color: var(--surface-border);
 }
 
 .bc-current {
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   font-weight: 600;
 }
 
@@ -186,20 +189,20 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   display: flex;
   align-items: center;
   gap: 10px;
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.04));
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
   border-radius: 8px;
   padding: 7px 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   font-size: 12.5px;
   cursor: pointer;
   transition: all 0.15s;
 }
 
 .cmd-trigger-btn:hover {
-  border-color: var(--primary, #38bdf8);
-  background: var(--surface-hover, rgba(255, 255, 255, 0.07));
-  color: var(--text-main, #f8fafc);
+  border-color: var(--primary);
+  background: var(--surface-hover);
+  color: var(--text-main);
 }
 
 .cmd-text {
@@ -208,13 +211,13 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .cmd-shortcut {
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.08));
-  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.15));
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
   border-radius: 4px;
   padding: 1px 6px;
   font-size: 10px;
   font-family: inherit;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 /* Header Right Actions */
@@ -229,11 +232,11 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   align-items: center;
   gap: 6px;
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.03));
-  border: 1px solid var(--surface-border, #1e293b);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
 }
 
 @media (max-width: 900px) {
@@ -246,16 +249,15 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   width: 7px;
   height: 7px;
   border-radius: 50%;
-  background: #10b981;
-  box-shadow: 0 0 8px #10b981;
+  background: var(--color-success);
 }
 
 .save-gh-btn {
   display: flex;
   align-items: center;
   gap: 6px;
-  background: var(--primary, #2563eb);
-  color: #fff;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 7px;
   padding: 6px 14px;
@@ -266,8 +268,8 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 }
 
 .save-gh-btn:hover:not(:disabled) {
-  background: var(--primary-hover, #1d4ed8);
-  box-shadow: 0 0 12px rgba(37, 99, 235, 0.4);
+  background: var(--primary-fill-hover);
+  box-shadow: var(--glow-primary);
 }
 
 .save-gh-btn:disabled {
@@ -280,27 +282,27 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
   height: 32px;
   border-radius: 7px;
   background: transparent;
-  border: 1px solid var(--surface-border, #334155);
+  border: 1px solid var(--surface-border);
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 14px;
   cursor: pointer;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   text-decoration: none;
   transition: all 0.15s;
 }
 
 .icon-action-btn:hover {
-  background: var(--surface-hover, rgba(255, 255, 255, 0.08));
-  border-color: var(--primary, #38bdf8);
+  background: var(--surface-hover);
+  border-color: var(--primary);
 }
 
 .spin-loader {
   width: 12px;
   height: 12px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border: 2px solid var(--border-subtle);
+  border-top-color: var(--color-on-primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }

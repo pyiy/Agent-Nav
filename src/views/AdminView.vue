@@ -15,7 +15,7 @@
           <div class="form-group">
             <div class="label-row">
               <label for="password">管理密钥 (Password)</label>
-              <span class="hint-tag">本地默认: admin</span>
+              <span v-if="isDevMode" class="hint-tag">本地默认: admin</span>
             </div>
             <div class="input-password-wrap">
               <input
@@ -30,6 +30,8 @@
                 type="button"
                 class="toggle-eye-btn"
                 @click="showPassword = !showPassword"
+                :aria-label="showPassword ? '隐藏管理密钥' : '显示管理密钥'"
+                :aria-pressed="String(showPassword)"
                 title="切换密码可见性"
               >
                 {{ showPassword ? '👁️' : '🔒' }}
@@ -43,7 +45,7 @@
           </button>
         </form>
 
-        <div v-if="loginError" class="login-error-alert">
+        <div v-if="loginError" class="login-error-alert" role="alert">
           <span>⚠️ {{ loginError }}</span>
         </div>
 
@@ -78,12 +80,23 @@
 
         <!-- 主内容视口 -->
         <main class="admin-view-content">
+          <!-- 冲突提醒横幅 -->
+          <div v-if="conflictDetected" class="conflict-banner" role="alert">
+            <div class="conflict-text">
+              <strong>⚠️ 检测到远端保存冲突 (409)</strong>
+              <span>远端导航数据在您编辑期间已被更新。请先刷新远端最新基线再重新应用修改，避免静默覆盖。</span>
+            </div>
+            <button type="button" class="conflict-refresh-btn" @click="reloadRemoteBaseline">
+              🔄 刷新远端基线
+            </button>
+          </div>
+
           <!-- 加载中遮罩 -->
           <div v-if="loading" class="loading-state-overlay">
             <div class="loading-box">
               <div class="spin-big"></div>
               <p>正在读取全站智能体数据与云端配置...</p>
-              <button @click="skipLoading" class="btn-skip">跳过加载</button>
+              <button type="button" @click="skipLoading" class="btn-skip">跳过加载</button>
             </div>
           </div>
 
@@ -186,13 +199,20 @@ import SiteManager from '../components/admin/SiteManager.vue'
 import SystemSettings from '../components/admin/SystemSettings.vue'
 import CustomDialog from '../components/admin/CustomDialog.vue'
 
-import { useGitHubAPI, setAuthToken, clearAuthToken } from '../apis/useGitHubAPI.js'
+import {
+  useGitHubAPI,
+  loginAdmin,
+  logoutAdmin,
+  checkAdminSession,
+  clearAuthToken,
+} from '../apis/useGitHubAPI.js'
 import { useThemeStore } from '@/stores/theme.js'
 import { mockData } from '../mock/navigation_data.js'
 
 const router = useRouter()
 const themeStore = useThemeStore()
-const { saveCategoriesToGitHub } = useGitHubAPI()
+const { loadCategoriesFromGitHub, saveCategoriesToGitHub } = useGitHubAPI()
+const isDevMode = import.meta.env.DEV
 
 // 认证状态
 const isAuthenticated = ref(false)
@@ -207,6 +227,9 @@ const activeTab = ref('dashboard')
 const categories = ref([])
 const catalogData = ref({ repositories: {} })
 const navTitle = ref('AI Agent 导航')
+const baselineSha = ref('')
+const baselineSnapshot = ref(null)
+const conflictDetected = ref(false)
 const selectedCategoryId = ref('')
 const siteManagerRef = ref(null)
 
@@ -238,26 +261,26 @@ const closeDialog = () => {
   dialogVisible.value = false
 }
 
-// 登录验证
+const handleUnauthorizedError = (error) => {
+  if (error?.status === 401 || (error?.message && (error.message.includes('认证失败') || error.message.includes('401') || error.message.includes('重新登录')))) {
+    clearAuthToken()
+    isAuthenticated.value = false
+    baselineSha.value = ''
+    loginError.value = '认证凭证已过期或无效，请重新登录'
+    return true
+  }
+  return false
+}
+
+// 登录验证（服务端下发 HttpOnly Cookie）
 const handleLogin = async () => {
   loading.value = true
   loginError.value = ''
 
   try {
-    const response = await fetch('/api/verify', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ password: loginPassword.value }),
-    })
-
-    const result = await response.json()
-
-    if (!result.success) {
-      throw new Error(result.error || '密钥错误或验证服务不可用')
-    }
-
-    setAuthToken(result.token)
+    await loginAdmin(loginPassword.value)
     isAuthenticated.value = true
+    loginPassword.value = ''
     await loadInitialData()
   } catch (error) {
     loginError.value = error.message || '密码错误或验证失败'
@@ -266,22 +289,42 @@ const handleLogin = async () => {
   }
 }
 
-// 退出登录
-const logout = () => {
+// 退出登录（服务端注销撤销并清除 Cookie）
+const logout = async () => {
+  await logoutAdmin()
   isAuthenticated.value = false
-  clearAuthToken()
+  baselineSha.value = ''
+  baselineSnapshot.value = null
+  conflictDetected.value = false
   loginPassword.value = ''
   router.push('/')
 }
 
-// 加载初始数据
+// 加载初始基线数据（优先加载远端最新快照及 SHA）
 const loadInitialData = async () => {
   loading.value = true
+  conflictDetected.value = false
   try {
-    categories.value = JSON.parse(JSON.stringify(mockData.categories || []))
-    navTitle.value = mockData.title || 'AI Agent 导航'
+    try {
+      const remoteData = await loadCategoriesFromGitHub()
+      const snapshot = { ...remoteData }
+      delete snapshot._fileSha
+      delete snapshot._dataSource
+      baselineSha.value = remoteData._fileSha || ''
+      baselineSnapshot.value = JSON.parse(JSON.stringify(snapshot))
+      categories.value = JSON.parse(JSON.stringify(remoteData.categories || []))
+      navTitle.value = remoteData.title || 'AI Agent 导航'
+    } catch (remoteErr) {
+      if (handleUnauthorizedError(remoteErr)) {
+        return
+      }
+      console.warn('远端基线加载失败，使用本地构建快照初始化视图:', remoteErr.message)
+      baselineSha.value = ''
+      baselineSnapshot.value = null
+      categories.value = JSON.parse(JSON.stringify(mockData.categories || []))
+      navTitle.value = mockData.title || 'AI Agent 导航'
+    }
 
-    // 尝试拉取 catalog 元数据
     const catalogRes = await fetch('/data/repository-catalog.json')
     if (catalogRes.ok) {
       catalogData.value = await catalogRes.json()
@@ -290,6 +333,13 @@ const loadInitialData = async () => {
     console.error('加载控制台数据失败:', err)
   } finally {
     loading.value = false
+  }
+}
+
+const reloadRemoteBaseline = async () => {
+  await loadInitialData()
+  if (baselineSha.value) {
+    showDialog('success', '基线已刷新', '已同步远端最新导航数据与版本 SHA，请核对后重新编辑并提交。')
   }
 }
 
@@ -341,7 +391,6 @@ const handleSheetSave = (siteData) => {
     targetCat.sites[existingIdx] = { ...targetCat.sites[existingIdx], ...siteData }
     showDialog('success', '修改成功', `已更新 Agent「${siteData.name}」并同步至内存，点击“提交 GitHub”即可固化。`)
   } else {
-    // 检查其他分类是否有旧的并移除（转移分类场景）
     categories.value.forEach(c => {
       if (c.id !== siteData.categoryId && Array.isArray(c.sites)) {
         c.sites = c.sites.filter(s => s.id !== siteData.id)
@@ -352,23 +401,41 @@ const handleSheetSave = (siteData) => {
   }
 }
 
-// 保存提交到 GitHub
+// 保存提交到 GitHub（携带基线 SHA 校验，拒绝静默覆盖）
 const saveToGitHub = async () => {
   saving.value = true
+  conflictDetected.value = false
   try {
+    const baseData = baselineSnapshot.value || mockData
     const dataToSave = {
-      ...mockData,
+      ...baseData,
       title: navTitle.value,
       categories: categories.value,
     }
-    await saveCategoriesToGitHub(dataToSave)
+    const result = await saveCategoriesToGitHub(dataToSave, { baselineSha: baselineSha.value })
+    if (result?.content?.sha) {
+      baselineSha.value = result.content.sha
+    } else {
+      const refreshed = await loadCategoriesFromGitHub().catch(() => null)
+      if (refreshed?._fileSha) baselineSha.value = refreshed._fileSha
+    }
+    baselineSnapshot.value = JSON.parse(JSON.stringify(dataToSave))
     showDialog('success', '保存成功', '全站分类与 Agent 数据已通过 GitHub API 同步提交！')
   } catch (error) {
-    if (error.message && (error.message.includes('认证失败') || error.message.includes('401') || error.message.includes('重新登录'))) {
-      clearAuthToken()
-      isAuthenticated.value = false
-      loginError.value = '认证凭证已过期或无效，请重新登录'
+    if (handleUnauthorizedError(error)) {
       showDialog('error', '认证失效', '管理员身份验证已过期，请重新输入管理员密钥登录。')
+    } else if (error?.status === 409 || error?.code === 'CONFLICT') {
+      conflictDetected.value = true
+      showDialog(
+        'error',
+        '保存冲突 (409)',
+        error.message || '远端数据在您编辑期间已被其他会话或自动同步更新。',
+        [
+          '• 为防止静默覆盖远端更新，本次提交已被拦截',
+          '• 建议先前往「系统设置」导出当前 JSON 备份',
+          '• 然后点击页面上方「刷新远端基线」拉取最新版本再合并保存',
+        ],
+      )
     } else {
       showDialog('error', '保存失败', error.message || 'GitHub 保存失败，请检查服务端配置与权限。')
     }
@@ -377,12 +444,11 @@ const saveToGitHub = async () => {
   }
 }
 
-onMounted(() => {
-  // 如果本地有已有 admin_token，尝试静默登录
-  const token = localStorage.getItem('admin_token')
-  if (token) {
+onMounted(async () => {
+  const session = await checkAdminSession()
+  if (session.authenticated) {
     isAuthenticated.value = true
-    loadInitialData()
+    await loadInitialData()
   }
 })
 </script>
@@ -396,6 +462,8 @@ onMounted(() => {
   --text-muted: #64748b;
   --primary: #2563eb;
   --primary-hover: #1d4ed8;
+  --primary-fill: #2563eb;
+  --primary-fill-hover: #1d4ed8;
   --surface-subtle: #f1f5f9;
   --surface-hover: rgba(0, 0, 0, 0.04);
   --border-subtle: #e2e8f0;
@@ -406,9 +474,61 @@ onMounted(() => {
   --stat-box-bg: #f8fafc;
   --chip-bg: #f1f5f9;
 
+  --color-background: #ffffff;
+  --color-background-soft: #f8fafc;
+  --color-background-mute: #f1f5f9;
+  --color-border: #e2e8f0;
+  --color-heading: #0f172a;
+  --color-text: #0f172a;
+  --color-text-body: #334155;
+  --color-text-meta: #64748b;
+  --color-text-subtle: #64748b;
+  --color-accent: #2563eb;
+  --color-accent-fill: #2563eb;
+
+  --color-success: #059669;
+  --color-success-hover: #047857;
+  --color-success-bg: rgba(5, 150, 105, 0.12);
+  --color-success-border: rgba(5, 150, 105, 0.28);
+  --color-warning: #d97706;
+  --color-warning-hover: #b45309;
+  --color-warning-bg: rgba(217, 119, 6, 0.12);
+  --color-warning-border: rgba(217, 119, 6, 0.28);
+  --color-danger: #dc2626;
+  --color-danger-hover: #b91c1c;
+  --color-danger-bg: rgba(220, 38, 38, 0.1);
+  --color-danger-border: rgba(220, 38, 38, 0.26);
+  --color-info: #2563eb;
+  --color-info-bg: rgba(37, 99, 235, 0.1);
+  --color-info-border: rgba(37, 99, 235, 0.26);
+  --color-accent-indigo: #4f46e5;
+  --color-purple-bg: rgba(139, 92, 246, 0.1);
+  --color-purple-border: rgba(139, 92, 246, 0.28);
+  --color-pink: #db2777;
+  --color-pink-bg: rgba(236, 72, 153, 0.1);
+  --color-pink-border: rgba(236, 72, 153, 0.28);
+  --color-neutral-btn: #64748b;
+  --color-neutral-btn-hover: #475569;
+  --color-disabled-bg: #cbd5e1;
+  --color-on-primary: #ffffff;
+  --shadow-card: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-elevated: 0 20px 40px rgba(15, 23, 42, 0.12);
+  --overlay-backdrop: rgba(15, 23, 42, 0.45);
+  --focus-ring: rgba(37, 99, 235, 0.2);
+  --banner-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(99, 102, 241, 0.06) 100%);
+  --trigger-gradient: linear-gradient(135deg, #4f46e5, #2563eb);
+  --bar-gradient: linear-gradient(90deg, #2563eb, #6366f1);
+  --glow-primary: 0 4px 14px rgba(37, 99, 235, 0.28);
+  --rank-1-bg: #fbbf24;
+  --rank-1-text: #78350f;
+  --rank-2-bg: #94a3b8;
+  --rank-2-text: #1e293b;
+  --rank-3-bg: #b45309;
+  --rank-3-text: #fef3c7;
+
   min-height: 100vh;
-  background: var(--bg, #0b0f19);
-  color: var(--text-main, #f8fafc);
+  background: var(--bg);
+  color: var(--text-main);
   font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
@@ -422,6 +542,8 @@ onMounted(() => {
   --text-muted: #94a3b8;
   --primary: #38bdf8;
   --primary-hover: #0284c7;
+  --primary-fill: #2563eb;
+  --primary-fill-hover: #1d4ed8;
   --surface-subtle: rgba(255, 255, 255, 0.03);
   --surface-hover: rgba(255, 255, 255, 0.06);
   --border-subtle: rgba(255, 255, 255, 0.08);
@@ -431,6 +553,52 @@ onMounted(() => {
   --tag-text: #38bdf8;
   --stat-box-bg: rgba(255, 255, 255, 0.02);
   --chip-bg: rgba(255, 255, 255, 0.05);
+
+  --color-background: #111827;
+  --color-background-soft: #1e293b;
+  --color-background-mute: rgba(255, 255, 255, 0.06);
+  --color-border: #1f293d;
+  --color-heading: #f8fafc;
+  --color-text: #e2e8f0;
+  --color-text-body: #cbd5e1;
+  --color-text-meta: #94a3b8;
+  --color-text-subtle: #94a3b8;
+  --color-accent: #38bdf8;
+  --color-accent-fill: #2563eb;
+
+  --color-success: #34d399;
+  --color-success-hover: #10b981;
+  --color-success-bg: rgba(16, 185, 129, 0.15);
+  --color-success-border: rgba(16, 185, 129, 0.3);
+  --color-warning: #fbbf24;
+  --color-warning-hover: #f59e0b;
+  --color-warning-bg: rgba(251, 191, 36, 0.15);
+  --color-warning-border: rgba(251, 191, 36, 0.3);
+  --color-danger: #f87171;
+  --color-danger-hover: #ef4444;
+  --color-danger-bg: rgba(239, 68, 68, 0.15);
+  --color-danger-border: rgba(239, 68, 68, 0.3);
+  --color-info: #60a5fa;
+  --color-info-bg: rgba(59, 130, 246, 0.15);
+  --color-info-border: rgba(59, 130, 246, 0.3);
+  --color-accent-indigo: #818cf8;
+  --color-purple-bg: rgba(139, 92, 246, 0.15);
+  --color-purple-border: rgba(139, 92, 246, 0.3);
+  --color-pink: #f472b6;
+  --color-pink-bg: rgba(236, 72, 153, 0.15);
+  --color-pink-border: rgba(236, 72, 153, 0.3);
+  --color-neutral-btn: rgba(255, 255, 255, 0.1);
+  --color-neutral-btn-hover: rgba(255, 255, 255, 0.16);
+  --color-disabled-bg: rgba(255, 255, 255, 0.12);
+  --color-on-primary: #ffffff;
+  --shadow-card: 0 2px 8px rgba(0, 0, 0, 0.25);
+  --shadow-elevated: 0 20px 40px rgba(0, 0, 0, 0.45);
+  --overlay-backdrop: rgba(0, 0, 0, 0.65);
+  --focus-ring: rgba(56, 189, 248, 0.2);
+  --banner-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.14) 0%, rgba(99, 102, 241, 0.1) 100%);
+  --trigger-gradient: linear-gradient(135deg, #4f46e5, #3b82f6);
+  --bar-gradient: linear-gradient(90deg, #3b82f6, #6366f1);
+  --glow-primary: 0 4px 14px rgba(37, 99, 235, 0.35);
 }
 
 /* 1. Login Wrapper */
@@ -440,17 +608,17 @@ onMounted(() => {
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background: radial-gradient(circle at 50% 20%, rgba(37, 99, 235, 0.12) 0%, transparent 60%), var(--bg, #0b0f19);
+  background: radial-gradient(circle at 50% 20%, var(--tag-bg) 0%, transparent 60%), var(--bg);
 }
 
 .login-card {
   width: 100%;
   max-width: 420px;
-  background: var(--surface, #111827);
-  border: 1px solid var(--surface-border, #1f293d);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 16px;
   padding: 36px 32px;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08), 0 0 0 1px var(--surface-border, rgba(255, 255, 255, 0.05));
+  box-shadow: var(--shadow-elevated);
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -468,8 +636,8 @@ onMounted(() => {
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: rgba(59, 130, 246, 0.15);
-  border: 1px solid rgba(59, 130, 246, 0.3);
+  background: var(--color-info-bg);
+  border: 1px solid var(--color-info-border);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -481,12 +649,12 @@ onMounted(() => {
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -0.5px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .login-desc {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   line-height: 1.4;
 }
 
@@ -508,13 +676,13 @@ onMounted(() => {
   align-items: center;
   font-size: 12.5px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .hint-tag {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.05));
+  color: var(--text-muted);
+  background: var(--surface-subtle);
   padding: 1px 6px;
   border-radius: 4px;
 }
@@ -527,20 +695,20 @@ onMounted(() => {
 
 .form-input {
   width: 100%;
-  background: var(--input-bg, #ffffff);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--input-bg);
+  border: 1px solid var(--surface-border);
   border-radius: 8px;
   padding: 10px 42px 10px 14px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   font-size: 14px;
   outline: none;
   transition: all 0.15s;
 }
 
 .form-input:focus {
-  border-color: var(--primary, #38bdf8);
-  background: var(--input-bg, rgba(255, 255, 255, 0.07));
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+  border-color: var(--primary);
+  background: var(--input-bg);
+  box-shadow: 0 0 0 2px var(--focus-ring);
 }
 
 .toggle-eye-btn {
@@ -552,7 +720,7 @@ onMounted(() => {
   font-size: 14px;
   padding: 4px;
   opacity: 0.7;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   transition: opacity 0.15s;
 }
 
@@ -561,8 +729,8 @@ onMounted(() => {
 }
 
 .submit-login-btn {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
   padding: 11px;
@@ -573,13 +741,12 @@ onMounted(() => {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  box-shadow: var(--glow-primary);
   transition: all 0.15s;
 }
 
 .submit-login-btn:hover:not(:disabled) {
-  background: #1d4ed8;
-  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.5);
+  background: var(--primary-fill-hover);
 }
 
 .submit-login-btn:disabled {
@@ -589,9 +756,9 @@ onMounted(() => {
 
 .login-error-alert {
   padding: 10px 14px;
-  background: rgba(239, 68, 68, 0.15);
-  border: 1px solid rgba(239, 68, 68, 0.3);
-  color: #f87171;
+  background: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: var(--color-danger);
   border-radius: 8px;
   font-size: 13px;
   text-align: center;
@@ -604,13 +771,13 @@ onMounted(() => {
 
 .back-link {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   text-decoration: none;
   transition: color 0.15s;
 }
 
 .back-link:hover {
-  color: #38bdf8;
+  color: var(--primary);
   text-decoration: underline;
 }
 
@@ -625,7 +792,7 @@ onMounted(() => {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  background: var(--bg, #0b0f19);
+  background: var(--bg);
 }
 
 .admin-view-content {
@@ -635,6 +802,42 @@ onMounted(() => {
   width: 100%;
   margin: 0 auto;
   position: relative;
+}
+
+.conflict-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  background: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  color: var(--color-danger);
+}
+
+.conflict-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 13px;
+}
+
+.conflict-refresh-btn {
+  flex-shrink: 0;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--color-danger-border);
+  background: var(--surface);
+  color: var(--color-danger);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.conflict-refresh-btn:hover {
+  background: var(--surface-hover);
 }
 
 .tab-pane {
@@ -650,7 +853,7 @@ onMounted(() => {
 .loading-state-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(11, 15, 25, 0.7);
+  background: var(--overlay-backdrop);
   backdrop-filter: blur(4px);
   z-index: 50;
   display: flex;
@@ -659,8 +862,8 @@ onMounted(() => {
 }
 
 .loading-box {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 12px;
   padding: 24px 32px;
   display: flex;
@@ -668,22 +871,23 @@ onMounted(() => {
   align-items: center;
   gap: 12px;
   font-size: 13.5px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
+  box-shadow: var(--shadow-elevated);
 }
 
 .spin-big {
   width: 32px;
   height: 32px;
-  border: 3px solid rgba(255, 255, 255, 0.1);
-  border-top-color: #38bdf8;
+  border: 3px solid var(--border-subtle);
+  border-top-color: var(--primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
 
 .btn-skip {
   background: transparent;
-  border: 1px solid var(--surface-border, #334155);
-  color: var(--text-muted, #94a3b8);
+  border: 1px solid var(--surface-border);
+  color: var(--text-muted);
   padding: 4px 12px;
   border-radius: 6px;
   font-size: 12px;
@@ -693,8 +897,8 @@ onMounted(() => {
 .spin-circle {
   width: 14px;
   height: 14px;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  border-top-color: #fff;
+  border: 2px solid var(--border-subtle);
+  border-top-color: var(--color-on-primary);
   border-radius: 50%;
   animation: spin 0.8s linear infinite;
 }
@@ -715,13 +919,13 @@ onMounted(() => {
   justify-content: space-between;
   align-items: center;
   padding-bottom: 16px;
-  border-bottom: 1px solid var(--surface-border, #1e293b);
+  border-bottom: 1px solid var(--surface-border);
 }
 
 :deep(.manager-header h2), :deep(.settings-header h2) {
   font-size: 18px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   letter-spacing: -0.3px;
 }
 
@@ -732,9 +936,9 @@ onMounted(() => {
 }
 
 :deep(.category-filter), :deep(.form-select), :deep(.form-input), :deep(.title-input) {
-  background: var(--input-bg, #ffffff) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
-  color: var(--text-main, #f8fafc) !important;
+  background: var(--input-bg) !important;
+  border: 1px solid var(--surface-border) !important;
+  color: var(--text-main) !important;
   border-radius: 8px !important;
   padding: 8px 12px !important;
   font-size: 13px !important;
@@ -752,19 +956,19 @@ onMounted(() => {
 }
 
 :deep(.add-btn) {
-  background: #2563eb !important;
-  color: #fff !important;
+  background: var(--primary-fill) !important;
+  color: var(--color-on-primary) !important;
 }
 :deep(.add-btn:hover) {
-  background: #1d4ed8 !important;
+  background: var(--primary-fill-hover) !important;
 }
 
 :deep(.save-btn), :deep(.save-title-btn) {
-  background: #059669 !important;
-  color: #fff !important;
+  background: var(--color-success) !important;
+  color: var(--color-on-primary) !important;
 }
-:deep(.save-btn:hover) {
-  background: #047857 !important;
+:deep(.save-btn:hover), :deep(.save-title-btn:hover) {
+  background: var(--color-success-hover) !important;
 }
 
 /* Stats bar */
@@ -776,70 +980,70 @@ onMounted(() => {
 }
 
 :deep(.stat-item) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface) !important;
+  border: 1px solid var(--surface-border) !important;
   border-radius: 10px !important;
   padding: 14px !important;
 }
 
 :deep(.stat-number) {
-  color: var(--primary, #38bdf8) !important;
+  color: var(--primary) !important;
   font-size: 22px !important;
   font-weight: 700 !important;
 }
 
 :deep(.stat-label) {
-  color: var(--text-muted, #94a3b8) !important;
+  color: var(--text-muted) !important;
   font-size: 12px !important;
 }
 
 :deep(.stat-info), :deep(.drag-tip) {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.08)) !important;
-  border: 1px solid var(--border-subtle, rgba(59, 130, 246, 0.25)) !important;
+  background: var(--tag-bg) !important;
+  border: 1px solid var(--border-subtle) !important;
   border-radius: 8px !important;
-  color: var(--primary, #60a5fa) !important;
+  color: var(--primary) !important;
   padding: 12px 16px !important;
   font-size: 12.5px !important;
 }
 
 /* Site & Category Card items */
 :deep(.site-item), :deep(.category-item) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface) !important;
+  border: 1px solid var(--surface-border) !important;
   border-radius: 12px !important;
   padding: 16px !important;
   transition: all 0.2s ease !important;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06) !important;
+  box-shadow: var(--shadow-card) !important;
 }
 
 :deep(.site-item:hover), :deep(.category-item:hover) {
-  border-color: var(--primary, rgba(56, 189, 248, 0.4)) !important;
+  border-color: var(--primary) !important;
   transform: translateY(-1px) !important;
 }
 
 :deep(.site-details h3), :deep(.category-details h3) {
-  color: var(--text-main, #f8fafc) !important;
+  color: var(--text-main) !important;
   font-size: 15px !important;
   font-weight: 600 !important;
 }
 
 :deep(.site-description), :deep(.category-details p) {
-  color: var(--text-muted, #94a3b8) !important;
+  color: var(--text-muted) !important;
   font-size: 12.5px !important;
 }
 
 :deep(.site-category) {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.15)) !important;
-  color: var(--tag-text, #60a5fa) !important;
+  background: var(--tag-bg) !important;
+  color: var(--tag-text) !important;
   border-radius: 4px !important;
   font-size: 11px !important;
   padding: 2px 8px !important;
 }
 
 :deep(.edit-btn) {
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.06)) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
-  color: var(--text-main, #f8fafc) !important;
+  background: var(--surface-subtle) !important;
+  border: 1px solid var(--surface-border) !important;
+  color: var(--text-main) !important;
   border-radius: 6px !important;
   padding: 6px 12px !important;
   font-size: 12px !important;
@@ -847,14 +1051,14 @@ onMounted(() => {
 }
 
 :deep(.edit-btn:hover) {
-  background: var(--surface-hover, rgba(255, 255, 255, 0.1)) !important;
-  border-color: var(--primary, #38bdf8) !important;
+  background: var(--surface-hover) !important;
+  border-color: var(--primary) !important;
 }
 
 :deep(.delete-btn) {
-  background: rgba(239, 68, 68, 0.12) !important;
-  border: 1px solid rgba(239, 68, 68, 0.25) !important;
-  color: #f87171 !important;
+  background: var(--color-danger-bg) !important;
+  border: 1px solid var(--color-danger-border) !important;
+  color: var(--color-danger) !important;
   border-radius: 6px !important;
   padding: 6px 12px !important;
   font-size: 12px !important;
@@ -862,25 +1066,25 @@ onMounted(() => {
 }
 
 :deep(.delete-btn:hover) {
-  background: rgba(239, 68, 68, 0.2) !important;
+  background: var(--color-danger-border) !important;
 }
 
 :deep(.modal-content) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface) !important;
+  border: 1px solid var(--surface-border) !important;
   border-radius: 14px !important;
-  color: var(--text-main, #f8fafc) !important;
+  color: var(--text-main) !important;
 }
 
 :deep(.settings-section) {
-  background: var(--surface, #1e293b) !important;
-  border: 1px solid var(--surface-border, #334155) !important;
+  background: var(--surface) !important;
+  border: 1px solid var(--surface-border) !important;
   border-radius: 12px !important;
   padding: 20px !important;
 }
 
 :deep(.settings-section h3) {
-  color: var(--text-main, #f8fafc) !important;
+  color: var(--text-main) !important;
   font-size: 15px !important;
   font-weight: 600 !important;
 }

@@ -4,7 +4,7 @@
     <div class="dashboard-banner">
       <div class="banner-content">
         <h2>👋 欢迎来到 Agent-Nav 管理中枢</h2>
-        <p>集中管控全站 189+ 开源 AI Agent 智能体、8 大核心分类矩阵与自动化流水线</p>
+        <p>集中管控全站 {{ totalSites }} 款开源 AI Agent 智能体、{{ totalCategories }} 大核心分类矩阵与自动化流水线</p>
       </div>
       <div class="banner-actions">
         <button type="button" class="btn-primary" @click="$emit('quick-add-site')">
@@ -37,8 +37,8 @@
         </div>
         <div class="kpi-value">{{ totalCategories }}</div>
         <div class="kpi-footer">
-          <span class="kpi-pill">8 大垂直方向</span>
-          <span class="kpi-sub">头部/Pi/DSH/设计/写作</span>
+          <span class="kpi-pill">{{ totalCategories }} 大垂直方向</span>
+          <span class="kpi-sub">{{ categoryPreviewSummary }}</span>
         </div>
       </div>
 
@@ -59,7 +59,7 @@
           <span class="kpi-title">自动化同步状态</span>
           <span class="kpi-icon">⚡</span>
         </div>
-        <div class="kpi-value status-active">100% 就绪</div>
+        <div class="kpi-value status-active">{{ syncedRepoCount }}/{{ githubRepoCount || 0 }} 已同步</div>
         <div class="kpi-footer">
           <span class="status-live">● 每日 17:15 UTC</span>
           <span class="kpi-sub">GitHub Actions 定时巡检</span>
@@ -76,7 +76,7 @@
             <span>🏆 全站 Star 关注 TOP 10</span>
           </div>
           <button type="button" class="panel-link" @click="$emit('switch-tab', 'sites')">
-            查看全部 189 款 →
+            查看全部 {{ totalSites }} 款 →
           </button>
         </div>
 
@@ -84,8 +84,12 @@
           <div
             v-for="(site, index) in topSites"
             :key="site.id"
+            role="button"
+            tabindex="0"
             class="top-item"
             @click="$emit('edit-site', site)"
+            @keydown.enter.prevent="$emit('edit-site', site)"
+            @keydown.space.prevent="$emit('edit-site', site)"
           >
             <div class="rank-badge" :class="'rank-' + (index + 1)">
               {{ index + 1 }}
@@ -121,8 +125,12 @@
           <div
             v-for="cat in categoryStats"
             :key="cat.id"
+            role="button"
+            tabindex="0"
             class="cat-stat-row"
             @click="$emit('filter-category', cat.id)"
+            @keydown.enter.prevent="$emit('filter-category', cat.id)"
+            @keydown.space.prevent="$emit('filter-category', cat.id)"
           >
             <div class="cat-stat-meta">
               <div class="cat-name-box">
@@ -146,10 +154,10 @@
         <!-- Recent Updates Card inside panel -->
         <div class="recent-updates-box">
           <div class="recent-title">
-            <span>📅 最新一次大版本收录</span>
+            <span>📅 实时收录与同步摘要</span>
           </div>
           <p class="recent-summary">
-            已成功收录 <strong>OpenGhost</strong>（结果直画图表与流程图）与 <strong>Raven</strong>（自进化 Agent Harness），全站收录开源项目总数增至 <strong>189 款</strong>。
+            当前共管理 <strong>{{ totalCategories }} 个分类</strong>、<strong>{{ totalSites }} 款</strong>开源 AI Agent 与工具项目，已关联 <strong>{{ githubRepoCount }}</strong> 个 GitHub 仓库元数据<template v-if="latestSyncDate">（最近同步：{{ latestSyncDate }}）</template>。
           </p>
         </div>
       </div>
@@ -169,6 +177,11 @@ defineEmits(['quick-add-site', 'switch-tab', 'edit-site', 'filter-category'])
 
 const totalCategories = computed(() => props.categories.length)
 
+const categoryPreviewSummary = computed(() => {
+  const names = props.categories.slice(0, 3).map((c) => c.name).filter(Boolean)
+  return names.length ? names.join(' / ') : '多维智能体领域'
+})
+
 const allSites = computed(() => {
   return props.categories.flatMap(c => (c.sites || []).map(s => {
     const key = Object.keys(props.catalogData?.repositories || {}).find(
@@ -185,6 +198,15 @@ const allSites = computed(() => {
 })
 
 const totalSites = computed(() => allSites.value.length)
+
+const githubRepoCount = computed(() => allSites.value.filter((s) => Boolean(s.githubRepo)).length)
+
+const syncedRepoCount = computed(() => Object.keys(props.catalogData?.repositories || {}).length)
+
+const latestSyncDate = computed(() => {
+  const raw = props.catalogData?.generatedAt
+  return typeof raw === 'string' && raw.length >= 10 ? raw.slice(0, 10) : ''
+})
 
 const totalStars = computed(() => {
   return allSites.value.reduce((acc, curr) => acc + (curr.stars || 0), 0)
@@ -225,7 +247,8 @@ const formatStars = (num) => {
 }
 
 const handleImgErr = (e) => {
-  e.target.src = 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="%2364748b"><circle cx="12" cy="12" r="10"/></svg>'
+  e.target.src = '/logo.png'
+  e.target.onerror = null
 }
 </script>
 
@@ -238,8 +261,8 @@ const handleImgErr = (e) => {
 
 /* Banner */
 .dashboard-banner {
-  background: linear-gradient(135deg, rgba(37, 99, 235, 0.12) 0%, rgba(99, 102, 241, 0.08) 100%);
-  border: 1px solid rgba(59, 130, 246, 0.25);
+  background: var(--banner-bg);
+  border: 1px solid var(--color-info-border);
   border-radius: 14px;
   padding: 24px 28px;
   display: flex;
@@ -258,14 +281,14 @@ const handleImgErr = (e) => {
 .banner-content h2 {
   font-size: 20px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   letter-spacing: -0.3px;
   margin-bottom: 6px;
 }
 
 .banner-content p {
   font-size: 13px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 .banner-actions {
@@ -274,8 +297,8 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary {
-  background: #2563eb;
-  color: #fff;
+  background: var(--primary-fill);
+  color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
   padding: 8px 18px;
@@ -286,14 +309,14 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary:hover {
-  background: #1d4ed8;
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+  background: var(--primary-fill-hover);
+  box-shadow: var(--glow-primary);
 }
 
 .btn-outline {
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid var(--surface-border, #334155);
-  color: var(--text-main, #f8fafc);
+  background: var(--surface-subtle);
+  border: 1px solid var(--surface-border);
+  color: var(--text-main);
   border-radius: 8px;
   padding: 8px 16px;
   font-size: 13px;
@@ -303,8 +326,8 @@ const handleImgErr = (e) => {
 }
 
 .btn-outline:hover {
-  background: rgba(255, 255, 255, 0.09);
-  border-color: var(--primary, #38bdf8);
+  background: var(--surface-hover);
+  border-color: var(--primary);
 }
 
 /* KPI Grid */
@@ -323,8 +346,8 @@ const handleImgErr = (e) => {
 }
 
 .kpi-card {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 12px;
   padding: 20px;
   display: flex;
@@ -333,9 +356,9 @@ const handleImgErr = (e) => {
 }
 
 .kpi-card:hover {
-  border-color: rgba(59, 130, 246, 0.5);
+  border-color: var(--primary);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  box-shadow: var(--shadow-card);
 }
 
 .kpi-header {
@@ -348,7 +371,7 @@ const handleImgErr = (e) => {
 .kpi-title {
   font-size: 13px;
   font-weight: 500;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
 }
 
 .kpi-icon {
@@ -359,12 +382,13 @@ const handleImgErr = (e) => {
   font-size: 28px;
   font-weight: 800;
   letter-spacing: -0.5px;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   margin-bottom: 12px;
+  font-variant-numeric: tabular-nums;
 }
 
 .kpi-value.status-active {
-  color: #10b981;
+  color: var(--color-success);
 }
 
 .kpi-footer {
@@ -375,25 +399,25 @@ const handleImgErr = (e) => {
 }
 
 .trend-up {
-  color: #10b981;
+  color: var(--color-success);
   font-weight: 600;
 }
 
 .status-live {
-  color: #38bdf8;
+  color: var(--primary);
   font-weight: 600;
 }
 
 .kpi-pill {
-  background: rgba(99, 102, 241, 0.15);
-  color: #818cf8;
+  background: var(--color-purple-bg);
+  color: var(--color-accent-indigo);
   padding: 1px 6px;
   border-radius: 4px;
   font-weight: 600;
 }
 
 .kpi-sub {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
 }
 
 /* Two Columns */
@@ -410,8 +434,8 @@ const handleImgErr = (e) => {
 }
 
 .dash-panel {
-  background: var(--surface, #1e293b);
-  border: 1px solid var(--surface-border, #334155);
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
   border-radius: 14px;
   padding: 22px;
   display: flex;
@@ -428,13 +452,13 @@ const handleImgErr = (e) => {
 .panel-title {
   font-size: 16px;
   font-weight: 700;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .panel-link {
   background: transparent;
   border: none;
-  color: #38bdf8;
+  color: var(--primary);
   font-size: 12px;
   font-weight: 500;
   cursor: pointer;
@@ -457,15 +481,15 @@ const handleImgErr = (e) => {
   gap: 12px;
   padding: 10px 12px;
   border-radius: 8px;
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.02));
+  background: var(--surface-subtle);
   border: 1px solid transparent;
   cursor: pointer;
   transition: all 0.15s;
 }
 
 .top-item:hover {
-  background: var(--surface-hover, rgba(255, 255, 255, 0.05));
-  border-color: rgba(59, 130, 246, 0.3);
+  background: var(--surface-hover);
+  border-color: var(--color-info-border);
   transform: translateX(2px);
 }
 
@@ -478,22 +502,22 @@ const handleImgErr = (e) => {
   justify-content: center;
   font-size: 11px;
   font-weight: 700;
-  background: var(--surface-subtle, rgba(255, 255, 255, 0.07));
-  color: var(--text-muted, #94a3b8);
+  background: var(--surface-subtle);
+  color: var(--text-muted);
   flex-shrink: 0;
 }
 
-.rank-badge.rank-1 { background: #fbbf24; color: #78350f; }
-.rank-badge.rank-2 { background: #94a3b8; color: #1e293b; }
-.rank-badge.rank-3 { background: #b45309; color: #fef3c7; }
+.rank-badge.rank-1 { background: var(--rank-1-bg); color: var(--rank-1-text); }
+.rank-badge.rank-2 { background: var(--rank-2-bg); color: var(--rank-2-text); }
+.rank-badge.rank-3 { background: var(--rank-3-bg); color: var(--rank-3-text); }
 
 .top-avatar {
   width: 30px;
   height: 30px;
   border-radius: 6px;
   object-fit: cover;
-  background: #0f172a;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
   flex-shrink: 0;
 }
 
@@ -514,7 +538,7 @@ const handleImgErr = (e) => {
 .top-name {
   font-size: 13.5px;
   font-weight: 600;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -524,14 +548,14 @@ const handleImgErr = (e) => {
   font-size: 10px;
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(59, 130, 246, 0.12);
-  color: #60a5fa;
+  background: var(--tag-bg);
+  color: var(--tag-text);
   white-space: nowrap;
 }
 
 .top-repo {
   font-size: 11px;
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -543,8 +567,9 @@ const handleImgErr = (e) => {
   gap: 4px;
   font-size: 12.5px;
   font-weight: 600;
-  color: #fbbf24;
+  color: var(--color-warning);
   flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
 }
 
 /* Category breakdown */
@@ -565,7 +590,7 @@ const handleImgErr = (e) => {
 }
 
 .cat-stat-row:hover {
-  background: rgba(255, 255, 255, 0.03);
+  background: var(--surface-hover);
 }
 
 .cat-stat-meta {
@@ -580,7 +605,7 @@ const handleImgErr = (e) => {
   gap: 8px;
   font-size: 13px;
   font-weight: 500;
-  color: var(--text-main, #f8fafc);
+  color: var(--text-main);
 }
 
 .cat-numbers {
@@ -588,27 +613,28 @@ const handleImgErr = (e) => {
   align-items: center;
   gap: 8px;
   font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
 }
 
 .cat-count {
-  color: #38bdf8;
+  color: var(--primary);
   font-weight: 600;
 }
 
 .cat-pct {
-  color: var(--text-muted, #64748b);
+  color: var(--text-muted);
 }
 
 .cat-bar-track {
   height: 6px;
-  background: rgba(255, 255, 255, 0.06);
+  background: var(--surface-subtle);
   border-radius: 999px;
   overflow: hidden;
 }
 
 .cat-bar-fill {
   height: 100%;
-  background: linear-gradient(90deg, #3b82f6, #6366f1);
+  background: var(--bar-gradient);
   border-radius: 999px;
   transition: width 0.4s ease;
 }
@@ -616,21 +642,21 @@ const handleImgErr = (e) => {
 .recent-updates-box {
   margin-top: 20px;
   padding: 14px 16px;
-  background: rgba(0, 0, 0, 0.2);
-  border: 1px dashed var(--surface-border, #334155);
+  background: var(--surface-subtle);
+  border: 1px dashed var(--surface-border);
   border-radius: 10px;
 }
 
 .recent-title {
   font-size: 12px;
   font-weight: 600;
-  color: #818cf8;
+  color: var(--color-accent-indigo);
   margin-bottom: 6px;
 }
 
 .recent-summary {
   font-size: 12px;
-  color: var(--text-muted, #94a3b8);
+  color: var(--text-muted);
   line-height: 1.5;
 }
 </style>

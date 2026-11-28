@@ -4,6 +4,16 @@ on:
   schedule:
     - cron: '15 17 * * *'
   workflow_dispatch:
+    inputs:
+      repo:
+        description: 'Optional single repository (owner/repo) to sync'
+        required: false
+        default: ''
+      changed_only:
+        description: 'Skip README/release fetches when pushed_at is unchanged'
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -19,15 +29,22 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
 
       - name: Set up Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
         with:
           node-version: 22
 
       - name: Fetch GitHub metadata and generate Chinese catalog
-        run: npm run sync:repositories
+        run: |
+          if [ -n "${{ inputs.repo }}" ]; then
+            node scripts/sync-repository-catalog.mjs --repo "${{ inputs.repo }}" ${{ inputs.changed_only && '--changed-only' || '' }}
+          elif [ "${{ inputs.changed_only }}" = "true" ]; then
+            node scripts/sync-repository-catalog.mjs --changed-only
+          else
+            npm run sync:repositories
+          fi
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
