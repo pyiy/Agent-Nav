@@ -3409,6 +3409,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "inkcraft",
+          "name": "InkCraft 墨工",
+          "url": "https://inkcraft.cc/",
+          "description": "面向长篇小说的本地优先 Windows AI 写作工作台，融合通用 Agent 主循环与 /write、/review、/humanize 三段式写作工作流。",
+          "icon": "https://inkcraft.cc/favicon.svg",
+          "features": [
+            "体裁化长篇写作工作流 (/write)：按章节范围自动完成细纲到正文候选，匹配 13 类网文体裁文风且支持随时暂停干预",
+            "事实审查与去 AI 味 (/review · /humanize)：围绕连续性与设定逐段审查并定位原文，逐条提供降 AI 腔润色建议由作者掌控",
+            "通用 Agent 主循环与受控写入：跨轮保留本地设定、人物与伏笔上下文，落笔前先审批确认并支持回收站恢复及安全撤销",
+            "本地优先与免登录多模型接入：支持 Ollama/vLLM 本地模型及 BYOK 自有密钥，邮箱登录即可获赠每日 100 万免费官方模型额度"
+          ]
+        },
+        {
           "id": "poke",
           "name": "Poke",
           "url": "https://poke.com/",
