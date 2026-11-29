@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T05:43:33.883Z",
-  "repositoryCount": 254,
-  "successfulCount": 252,
+  "generatedAt": "2026-11-29T05:55:58.503Z",
+  "repositoryCount": 255,
+  "successfulCount": 253,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -4918,6 +4918,59 @@
         "web": []
       },
       "sourcePushedAt": "2026-10-03T13:26:06Z",
+      "contentSource": "github-readme"
+    },
+    "GanyuanRan/Autoloom": {
+      "repository": "GanyuanRan/Autoloom",
+      "htmlUrl": "https://github.com/GanyuanRan/Autoloom",
+      "homepage": "https://autoloom.codes/",
+      "pushedAt": "2026-11-27T15:23:53Z",
+      "fetchedAt": "2026-11-29T05:55:58.503Z",
+      "stars": 405,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "aegis",
+        "agentic-coding",
+        "ai-agent",
+        "ai-coding",
+        "coding-agent",
+        "deepseek-harness",
+        "desktop-app",
+        "developer-tools",
+        "engineering-governance",
+        "software-development"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.4",
+        "name": "Autoloom 0.1.4",
+        "publishedAt": "2026-11-27T15:21:57Z",
+        "htmlUrl": "https://github.com/GanyuanRan/Autoloom/releases/tag/v0.1.4"
+      },
+      "shortDescription": "面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。",
+      "detailedDescription": "Autoloom 专注于面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。 在核心治理能力上，系统提供Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核与透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置。 在开发环境与扩展协同方面，还涵盖本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务及Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商，让自动化软件开发保持可核对、低熵与稳定交付。",
+      "features": [
+        "Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核",
+        "透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置",
+        "本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务",
+        "Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Autoloom-0.1.4-win-x64.exe",
+          "README：当前提供 Windows x64 安装包下载"
+        ],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-27T15:23:53Z",
       "contentSource": "github-readme"
     },
     "GCWing/OpenBitFun": {

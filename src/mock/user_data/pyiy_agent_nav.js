@@ -1254,6 +1254,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "autoloom",
+          "name": "Autoloom",
+          "url": "https://autoloom.codes/",
+          "description": "面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。",
+          "icon": "https://raw.githubusercontent.com/GanyuanRan/Autoloom/main/assets/autoloom-logo.png",
+          "githubRepo": "GanyuanRan/Autoloom",
+          "features": [
+            "Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核",
+            "透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置",
+            "本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务",
+            "Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商"
+          ]
+        },
+        {
           "id": "lorca",
           "name": "Lorca",
           "url": "https://lorca.app",
