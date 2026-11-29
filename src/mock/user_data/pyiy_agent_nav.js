@@ -1379,6 +1379,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "togospace",
+          "name": "TogoSpace (Togobot)",
+          "url": "https://github.com/alexazhou/TogoSpace",
+          "description": "多智能体团队协同平台 Togobot (TogoSpace)，让 AI 组成可分工、开会、派任务、互相验收并自主推进的研发与创意团队。",
+          "icon": "https://github.com/alexazhou.png?size=128",
+          "githubRepo": "alexazhou/TogoSpace",
+          "tag": "Bot",
+          "features": [
+            "真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板",
+            "结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转",
+            "长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩",
+            "人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署"
+          ]
+        },
+        {
           "id": "botark",
           "name": "BotArk",
           "url": "https://qybaihe.github.io/botark/",
@@ -1489,6 +1504,20 @@ export const mockData = {
             "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
             "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
             "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
+          ]
+        },
+        {
+          "id": "aivory",
+          "name": "Aivory",
+          "url": "https://docs.aivorygo.com",
+          "description": "自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。",
+          "icon": "https://github.com/hjxwz123.png?size=128",
+          "githubRepo": "hjxwz123/Aivory",
+          "features": [
+            "多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件",
+            "深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表",
+            "团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离",
+            "多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理"
           ]
         },
         {
@@ -1741,6 +1770,20 @@ export const mockData = {
             "桌面与 iPhone 跨端协同：基于 Go (MyGo) 桌面底座与 Expo iOS 应用，随时在手机与电脑间同步 Droid 任务",
             "多工作区与快速切换：支持在多个工程项目、会话分支与任务目标间无缝穿梭",
             "轻量极速与原生体验：借助 MyGo 纯 Go 桌面技术栈，实现毫秒级启动与极低资源开销"
+          ]
+        },
+        {
+          "id": "qunica",
+          "name": "Qunica",
+          "url": "https://qunica.cc/",
+          "description": "本地优先的多智能体群聊协作工作台，将人与内置/外部 ACP CLI 智能体放进同一项目房间规划、分工并就地交付代码。",
+          "icon": "https://github.com/sligter.png?size=128",
+          "githubRepo": "sligter/qunica",
+          "features": [
+            "四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度",
+            "外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据",
+            "共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批",
+            "全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式"
           ]
         },
         {
@@ -2069,6 +2112,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "zeno",
+          "name": "Zeno",
+          "url": "https://github.com/aletheics/zeno",
+          "description": "面向 pi 编程智能体的 Codex 风格桌面外壳（Zeno），将模型配置、包、会话和工具完全保留在原生 ~/.pi/agent 侧直接复用。",
+          "icon": "https://github.com/aletheics.png?size=128",
+          "githubRepo": "aletheics/zeno",
+          "features": [
+            "原生 pi 配置零迁移：直接读写本机 ~/.pi/agent 与 PI_CODING_AGENT_DIR 中的模型、API 密钥、工具与扩展包并恢复上次工作区",
+            "Codex 风格会话工作台：提供侧边栏、会话时间线、输入框以及支持热重载与隔离调试的开发模式（ZENO_ISOLATED）",
+            "内置安全隔离与浏览器预览：除 Electron 43 桌面壳外还提供独立浏览器时间线预览与落地页工作流",
+            "跨平台桌面打包与自动更新：发布 Windows NSIS、macOS（Apple Silicon/x64 DMG）与 Linux AppImage/deb 安装包并支持启动检查更新"
+          ]
+        },
+        {
           "id": "finch-agent",
           "name": "Finch Agent",
           "url": "https://www.finchwork.app",
@@ -2149,6 +2206,20 @@ export const mockData = {
             "按用户隔离会话、记忆与工作区",
             "在隔离 Linux 命名空间和 cgroup 中执行代码",
             "提供 Vue 对话界面、SSE 流式输出与可分享产物"
+          ]
+        },
+        {
+          "id": "marshall-pi-agent-desktop",
+          "name": "Pi Desktop (Marshall)",
+          "url": "https://github.com/MarshallEriksen-Neura/pi-agent-desktop",
+          "description": "为 pi 编程智能体打造的 iOS 毛玻璃风格桌面端，通过 Rust 桥接真实 pi --mode rpc 进程，集会话恢复、终端与 SQLite 离线历史于一体。",
+          "icon": "https://github.com/MarshallEriksen-Neura.png?size=128",
+          "githubRepo": "MarshallEriksen-Neura/pi-agent-desktop",
+          "features": [
+            "真实 pi --mode rpc 桥接：Rust 端通过 JSONL 双向管道原生驱动 pi CLI，对话、内置 xterm 终端与 CodeMirror 6 编辑器共享上下文",
+            "离线优先与多目标执行：基于 SQLite 持久化离线聊天记录，支持 SSH 远程工作区目标执行与控制",
+            "审阅式 Git 工作流：Repository Inspector 严格分离 Fetch 与集成，支持不可变快照下的仅快进、Merge 与线性 Rebase",
+            "全端桌面与移动端支持：提供 Windows、macOS、Linux 安装包与 Android APK，并集成签名校验自动更新"
           ]
         },
         {
@@ -2942,6 +3013,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "scriverse",
+          "name": "叙界 Scriverse",
+          "url": "https://scriverse.top/",
+          "description": "面向长篇小说创作的本地 AI 工作台（叙界），将正文编辑、世界设定、组织时间线、伏笔与 3D 人物关系集中在同一项目工程。",
+          "icon": "https://github.com/musnows.png?size=128",
+          "githubRepo": "musnows/scriverse",
+          "features": [
+            "大体量分卷与正文管理：支持章节树、自动保存、历史版本、行号引用、TXT/DOCX 导入及不含密钥的安全导出",
+            "完备设定与伏笔体系：整合世界设定库、多组织隶属、多轨看板时间线、3D 银河人物关系图与大纲伏笔回收提醒",
+            "智能创作与结构化任务：支持流式对话引用章节上下文，并内置结构分析、角色抽取、时间线及一致性检查任务",
+            "双协议多端运行：兼容 OpenAI 与 Anthropic 接口，支持 Node.js、Docker 部署与 @musnows/scriverse CLI 远程连接"
+          ]
+        },
+        {
           "id": "author",
           "name": "Author",
           "url": "https://github.com/YuanShiJiLoong/author",
@@ -3191,6 +3276,20 @@ export const mockData = {
             "企业级业务知识融入：支持团队将专有工程规范、研发流程与业务架构注入专属 Harness",
             "主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits",
             "可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析"
+          ]
+        },
+        {
+          "id": "deepseek-harness-uncensored",
+          "name": "DeepSeek Harness Uncensored (DSHU)",
+          "url": "https://github.com/Water-Run/deepseek-harness-uncensored",
+          "description": "基于 DeepSeek Harness 打造的桌面智能体工作台（DSHU），内置开箱即用的破甲提示词与四种按需加载模式的专属工作手册。",
+          "icon": "https://github.com/Water-Run.png?size=128",
+          "githubRepo": "Water-Run/deepseek-harness-uncensored",
+          "features": [
+            "四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册",
+            "旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率",
+            "跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制",
+            "全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册"
           ]
         },
         {

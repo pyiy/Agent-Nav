@@ -2,8 +2,8 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-29T00:43:06.964Z
-> 收录规模: 9 个分类，共 259 款精选开源 Agent 与工具
+> 生成时间: 2026-11-29T05:43:46.538Z
+> 收录规模: 9 个分类，共 266 款精选开源 Agent 与工具
 
 ---
 
@@ -162,7 +162,7 @@
 
 ---
 
-## 分类：Agent (122 款)
+## 分类：Agent (125 款)
 通用 Agent 分类汇聚了开源社区覆盖面最广的编程辅助、自主搜索与办公自动化全流程智能体平台。各个项目提供了标准化的 ReAct 推理循环、动态工具调用与短期反思纠错机制，广泛支持主流商业与本地私有化大模型。是二次开发自研智能体与企业内部业务赋能的基础中枢引擎。
 
 ### Agency Agents (170628 Stars) [Shell]
@@ -1093,6 +1093,15 @@
   * 精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图
   * 全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端
 
+### TogoSpace (Togobot) (212 Stars) [Python]
+- 官网/主页: https://github.com/alexazhou/TogoSpace
+- 简介: TogoSpace (Togobot) 专注于多智能体团队协同平台 Togobot (TogoSpace)，让 AI 组成可分工、开会、派任务、互相验收并自主推进的研发与创意团队。 在核心能力方面，系统提供真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板与结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转。 在扩展与运行体验方面，还涵盖长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩及人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署。 兼容 OpenAI 与 Anthropic 多种协议及本地与云端模型接入，满足研发团队或个人打造自动化 AI 协同网络需求。
+- 主要特性:
+  * 真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板
+  * 结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转
+  * 长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩
+  * 人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署
+
 ### BotArk (203 Stars) [TypeScript]
 - 官网/主页: https://qybaihe.github.io/botark/
 - GitHub: https://github.com/qybaihe/botark
@@ -1173,6 +1182,16 @@
   * 多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由
   * 多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署
   * 支持多 Agent 并行协作与任务编排
+
+### Aivory (118 Stars) [Go]
+- 官网/主页: https://docs.aivorygo.com
+- GitHub: https://github.com/hjxwz123/Aivory
+- 简介: Aivory 专注于自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。 在核心能力方面，系统提供多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件与深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表。 在扩展与运行体验方面，还涵盖团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离及多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理。 面向个人服务器与团队私有部署场景，提供持久化 Python 沙箱执行环境、渠道管理、额度控制与全量备份能力。
+- 主要特性:
+  * 多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件
+  * 深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表
+  * 团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离
+  * 多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理
 
 ### WorkWit (111 Stars) [Python]
 - 官网/主页: https://github.com/crane-in-clear-sky/WorkWit-AI-Agent
@@ -1362,6 +1381,16 @@
   * 轻量极速与原生体验：借助 MyGo 纯 Go 桌面技术栈，实现毫秒级启动与极低资源开销
   * 提供桌面应用体验
 
+### Qunica (15 Stars) [Rust]
+- 官网/主页: https://qunica.cc/
+- GitHub: https://github.com/sligter/qunica
+- 简介: Qunica 专注于本地优先的多智能体群聊协作工作台，将人与内置/外部 ACP CLI 智能体放进同一项目房间规划、分工并就地交付代码。 在核心能力方面，系统提供四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度与外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据。 在扩展与运行体验方面，还涵盖共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批及全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式。 提供文件就地读写、Git 差异管理、有界与主持人调度及受守卫 Shell 审批机制，适合全栈本地团队协作。
+- 主要特性:
+  * 四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度
+  * 外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据
+  * 共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批
+  * 全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式
+
 ### Hyla (9 Stars) [Go]
 - 官网/主页: https://hyla.rpcx.io
 - GitHub: https://github.com/smallnest/hyla
@@ -1467,7 +1496,7 @@
 
 ---
 
-## 分类：Pi类Agent (23 款)
+## 分类：Pi类Agent (25 款)
 Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器与边缘物联网芯片上的轻量化自主代理部署。针对低算力、受限内存与离线弱网环境进行了高度指令精简与模型量化，实现低延迟本地自主控制与传感器联动。为家庭自动化、边缘机器视觉与便携式自主机器人系统提供低功耗的智能大脑。
 
 ### Ekko Studio (原 Hermes Studio) (11833 Stars) [TypeScript]
@@ -1607,6 +1636,15 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 深度集成 Pi Coding Agent 协议与运行环境
   * 提供桌面应用体验
 
+### Zeno (87 Stars) [TypeScript]
+- 官网/主页: https://github.com/aletheics/zeno
+- 简介: Zeno 专注于面向 pi 编程智能体的 Codex 风格桌面外壳（Zeno），将模型配置、包、会话和工具完全保留在原生 ~/.pi/agent 侧直接复用。 在核心能力方面，系统提供原生 pi 配置零迁移：直接读写本机 ~/.pi/agent 与 PI_CODING_AGENT_DIR 中的模型、API 密钥、工具与扩展包并恢复上次工作区与Codex 风格会话工作台：提供侧边栏、会话时间线、输入框以及支持热重载与隔离调试的开发模式（ZENO_ISOLATED）。 在扩展与运行体验方面，还涵盖内置安全隔离与浏览器预览：除 Electron 43 桌面壳外还提供独立浏览器时间线预览与落地页工作流及跨平台桌面打包与自动更新：发布 Windows NSIS、macOS（Apple Silicon/x64 DMG）与 Linux AppImage/deb 安装包并支持启动检查更新。 直接沿用用户原生 pi CLI 会话与扩展包设置，以现代 Codex 风格桌面界面简化多项目日常编码与扩展管理。
+- 主要特性:
+  * 原生 pi 配置零迁移：直接读写本机 ~/.pi/agent 与 PI_CODING_AGENT_DIR 中的模型、API 密钥、工具与扩展包并恢复上次工作区
+  * Codex 风格会话工作台：提供侧边栏、会话时间线、输入框以及支持热重载与隔离调试的开发模式（ZENO_ISOLATED）
+  * 内置安全隔离与浏览器预览：除 Electron 43 桌面壳外还提供独立浏览器时间线预览与落地页工作流
+  * 跨平台桌面打包与自动更新：发布 Windows NSIS、macOS（Apple Silicon/x64 DMG）与 Linux AppImage/deb 安装包并支持启动检查更新
+
 ### Finch Agent (86 Stars) [TypeScript]
 - 官网/主页: https://www.finchwork.app
 - GitHub: https://github.com/finchtoys/finch-releases
@@ -1666,6 +1704,15 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供 Vue 对话界面、SSE 流式输出与可分享产物
   * 采用本地优先设计并保留用户数据控制权
   * 支持多模型接入与自定义模型路由
+
+### Pi Desktop (Marshall) (24 Stars) [TypeScript]
+- 官网/主页: https://github.com/MarshallEriksen-Neura/pi-agent-desktop
+- 简介: Pi Desktop (Marshall) 专注于为 pi 编程智能体打造的 iOS 毛玻璃风格桌面端，通过 Rust 桥接真实 pi --mode rpc 进程，集会话恢复、终端与 SQLite 离线历史于一体。 在核心能力方面，系统提供真实 pi --mode rpc 桥接：Rust 端通过 JSONL 双向管道原生驱动 pi CLI，对话、内置 xterm 终端与 CodeMirror 6 编辑器共享上下文与离线优先与多目标执行：基于 SQLite 持久化离线聊天记录，支持 SSH 远程工作区目标执行与控制。 在扩展与运行体验方面，还涵盖审阅式 Git 工作流：Repository Inspector 严格分离 Fetch 与集成，支持不可变快照下的仅快进、Merge 与线性 Rebase及全端桌面与移动端支持：提供 Windows、macOS、Linux 安装包与 Android APK，并集成签名校验自动更新。 通过 Tauri v2 与 Rust 原生桥接保障本地离线稳定运行，同时提供远程 SSH 执行目标与精准编辑行计数反馈。
+- 主要特性:
+  * 真实 pi --mode rpc 桥接：Rust 端通过 JSONL 双向管道原生驱动 pi CLI，对话、内置 xterm 终端与 CodeMirror 6 编辑器共享上下文
+  * 离线优先与多目标执行：基于 SQLite 持久化离线聊天记录，支持 SSH 远程工作区目标执行与控制
+  * 审阅式 Git 工作流：Repository Inspector 严格分离 Fetch 与集成，支持不可变快照下的仅快进、Merge 与线性 Rebase
+  * 全端桌面与移动端支持：提供 Windows、macOS、Linux 安装包与 Android APK，并集成签名校验自动更新
 
 ### 北辰 Pi 桌面端 (16 Stars) [TypeScript]
 - 官网/主页: https://github.com/opopile/beichen-pi-desktop
@@ -2118,7 +2165,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 
 ---
 
-## 分类：写作/笔记类Agent (24 款)
+## 分类：写作/笔记类Agent (25 款)
 写作与笔记类 Agent 专区致力于构建下一代知识管理系统、个人第二大脑与长篇文档自动化协同起草引擎。智能体深度结合本地 Markdown 文件库、网页深度剪藏与高维向量检索，实现从碎片灵感捕捉到结构化万字长文的一键成型。帮助研究员、学者与创意创作者构筑无缝连接的沉浸式知识工作流。
 
 ### Open Notebook (42279 Stars) [TypeScript]
@@ -2275,6 +2322,16 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 格式规范与学术标准化：支持常见学术期刊与毕业论文的标准格式自动校验与段落结构优化
   * 可通过 MCP、插件或技能扩展能力
 
+### 叙界 Scriverse (231 Stars) [TypeScript]
+- 官网/主页: https://scriverse.top/
+- GitHub: https://github.com/musnows/scriverse
+- 简介: 叙界 Scriverse 专注于面向长篇小说创作的本地 AI 工作台（叙界），将正文编辑、世界设定、组织时间线、伏笔与 3D 人物关系集中在同一项目工程。 在核心能力方面，系统提供大体量分卷与正文管理：支持章节树、自动保存、历史版本、行号引用、TXT/DOCX 导入及不含密钥的安全导出与完备设定与伏笔体系：整合世界设定库、多组织隶属、多轨看板时间线、3D 银河人物关系图与大纲伏笔回收提醒。 在扩展与运行体验方面，还涵盖智能创作与结构化任务：支持流式对话引用章节上下文，并内置结构分析、角色抽取、时间线及一致性检查任务及双协议多端运行：兼容 OpenAI 与 Anthropic 接口，支持 Node.js、Docker 部署与 @musnows/scriverse CLI 远程连接。 专为长篇设定密集型小说工程设计，提供章节历史追踪、加密密钥存储及 @musnows/scriverse CLI 协同管理。
+- 主要特性:
+  * 大体量分卷与正文管理：支持章节树、自动保存、历史版本、行号引用、TXT/DOCX 导入及不含密钥的安全导出
+  * 完备设定与伏笔体系：整合世界设定库、多组织隶属、多轨看板时间线、3D 银河人物关系图与大纲伏笔回收提醒
+  * 智能创作与结构化任务：支持流式对话引用章节上下文，并内置结构分析、角色抽取、时间线及一致性检查任务
+  * 双协议多端运行：兼容 OpenAI 与 Anthropic 接口，支持 Node.js、Docker 部署与 @musnows/scriverse CLI 远程连接
+
 ### Author (224 Stars) [JavaScript]
 - 官网/主页: https://github.com/YuanShiJiLoong/author
 - 简介: Author 是一套为小说家与编剧设计的 AI 辅助写作平台。 在核心能力方面，系统能够高效支持组织角色、剧情与创作素材与辅助小说和剧本的规划与成稿，并针对在长篇项目中管理章节和上下文进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
@@ -2367,7 +2424,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 
 ---
 
-## 分类：DSH/Harness (19 款)
+## 分类：DSH/Harness (20 款)
 DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测、任务沙箱安全隔离与多子智能体路由调度的核心基建平台。为开发者提供具备确定性、可严谨复现的自动化评测场景与故障归因分析，是生产级智能体上线前不可或缺的安全防护网。有效隔离外部不可信代码运行风险并精准量化自主决策完成率。
 
 ### DSH Next (Anywhere Labs) (36965 Stars) [TypeScript]
@@ -2464,6 +2521,15 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits
   * 可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析
   * 支持移动端访问与跨设备协同
+
+### DeepSeek Harness Uncensored (DSHU) (378 Stars) [TypeScript]
+- 官网/主页: https://github.com/Water-Run/deepseek-harness-uncensored
+- 简介: DeepSeek Harness Uncensored (DSHU) 专注于基于 DeepSeek Harness 打造的桌面智能体工作台（DSHU），内置开箱即用的破甲提示词与四种按需加载模式的专属工作手册。 在核心能力方面，系统提供四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册与旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率。 在扩展与运行体验方面，还涵盖跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制及全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册。 在 DeepSeek Harness 基础上强化长任务旁问、随问、输入预测、余额监控及独立网络代理等实用桌面增强能力。
+- 主要特性:
+  * 四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册
+  * 旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率
+  * 跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制
+  * 全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册
 
 ### DSCode (370 Stars) [TypeScript]
 - 官网/主页: https://dscode.ai

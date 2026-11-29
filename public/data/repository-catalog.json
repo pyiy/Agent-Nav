@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-28T08:14:59.472Z",
-  "repositoryCount": 248,
-  "successfulCount": 246,
+  "generatedAt": "2026-11-29T05:43:33.883Z",
+  "repositoryCount": 254,
+  "successfulCount": 252,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -733,6 +733,102 @@
         "web": []
       },
       "sourcePushedAt": "2026-09-09T00:58:26Z",
+      "contentSource": "github-readme"
+    },
+    "aletheics/zeno": {
+      "repository": "aletheics/zeno",
+      "htmlUrl": "https://github.com/aletheics/zeno",
+      "homepage": "",
+      "pushedAt": "2026-10-02T08:31:07Z",
+      "fetchedAt": "2026-11-29T05:43:33.883Z",
+      "stars": 87,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "pi",
+        "pi-desktop"
+      ],
+      "latestRelease": {
+        "tagName": "v0.2.0",
+        "name": "v0.2.0",
+        "publishedAt": "2026-10-02T08:40:23Z",
+        "htmlUrl": "https://github.com/aletheics/zeno/releases/tag/v0.2.0"
+      },
+      "shortDescription": "面向 pi 编程智能体的 Codex 风格桌面外壳（Zeno），将模型配置、包、会话和工具完全保留在原生 ~/.pi/agent 侧直接复用。",
+      "detailedDescription": "Zeno 专注于面向 pi 编程智能体的 Codex 风格桌面外壳（Zeno），将模型配置、包、会话和工具完全保留在原生 ~/.pi/agent 侧直接复用。 在核心能力方面，系统提供原生 pi 配置零迁移：直接读写本机 ~/.pi/agent 与 PI_CODING_AGENT_DIR 中的模型、API 密钥、工具与扩展包并恢复上次工作区与Codex 风格会话工作台：提供侧边栏、会话时间线、输入框以及支持热重载与隔离调试的开发模式（ZENO_ISOLATED）。 在扩展与运行体验方面，还涵盖内置安全隔离与浏览器预览：除 Electron 43 桌面壳外还提供独立浏览器时间线预览与落地页工作流及跨平台桌面打包与自动更新：发布 Windows NSIS、macOS（Apple Silicon/x64 DMG）与 Linux AppImage/deb 安装包并支持启动检查更新。 直接沿用用户原生 pi CLI 会话与扩展包设置，以现代 Codex 风格桌面界面简化多项目日常编码与扩展管理。",
+      "features": [
+        "原生 pi 配置零迁移：直接读写本机 ~/.pi/agent 与 PI_CODING_AGENT_DIR 中的模型、API 密钥、工具与扩展包并恢复上次工作区",
+        "Codex 风格会话工作台：提供侧边栏、会话时间线、输入框以及支持热重载与隔离调试的开发模式（ZENO_ISOLATED）",
+        "内置安全隔离与浏览器预览：除 Electron 43 桌面壳外还提供独立浏览器时间线预览与落地页工作流",
+        "跨平台桌面打包与自动更新：发布 Windows NSIS、macOS（Apple Silicon/x64 DMG）与 Linux AppImage/deb 安装包并支持启动检查更新"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Zeno-0.2.0-win-x64.exe"
+        ],
+        "macos": [
+          "Release：Zeno-0.2.0-mac-arm64.dmg",
+          "Release：Zeno-0.2.0-mac-x64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-10-02T08:31:07Z",
+      "contentSource": "github-readme"
+    },
+    "alexazhou/TogoSpace": {
+      "repository": "alexazhou/TogoSpace",
+      "htmlUrl": "https://github.com/alexazhou/TogoSpace",
+      "homepage": "",
+      "pushedAt": "2026-11-29T05:00:58Z",
+      "fetchedAt": "2026-11-29T05:43:33.883Z",
+      "stars": 212,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.6.1",
+        "name": "Togobot v0.6.1",
+        "publishedAt": "2026-11-28T05:25:03Z",
+        "htmlUrl": "https://github.com/alexazhou/TogoSpace/releases/tag/v0.6.1"
+      },
+      "shortDescription": "多智能体团队协同平台 Togobot (TogoSpace)，让 AI 组成可分工、开会、派任务、互相验收并自主推进的研发与创意团队。",
+      "detailedDescription": "TogoSpace (Togobot) 专注于多智能体团队协同平台 Togobot (TogoSpace)，让 AI 组成可分工、开会、派任务、互相验收并自主推进的研发与创意团队。 在核心能力方面，系统提供真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板与结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转。 在扩展与运行体验方面，还涵盖长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩及人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署。 兼容 OpenAI 与 Anthropic 多种协议及本地与云端模型接入，满足研发团队或个人打造自动化 AI 协同网络需求。",
+      "features": [
+        "真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板",
+        "结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转",
+        "长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩",
+        "人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Togobot_0.6.1_x64-setup.exe"
+        ],
+        "macos": [
+          "Release：Togobot_0.6.1_arm64.dmg",
+          "Release：Togobot_0.6.1_x86_64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：支持 Docker 部署与 Web 控制台（Vue 3）访问"
+        ]
+      },
+      "sourcePushedAt": "2026-11-29T05:00:58Z",
       "contentSource": "github-readme"
     },
     "alfredxw/denova": {
@@ -5245,6 +5341,62 @@
       "sourcePushedAt": "2026-11-27T16:17:16Z",
       "contentSource": "github-readme"
     },
+    "hjxwz123/Aivory": {
+      "repository": "hjxwz123/Aivory",
+      "htmlUrl": "https://github.com/hjxwz123/Aivory",
+      "homepage": "https://docs.aivorygo.com",
+      "pushedAt": "2026-11-24T02:31:17Z",
+      "fetchedAt": "2026-11-29T05:43:33.883Z",
+      "stars": 118,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [
+        "ai-chat",
+        "llm",
+        "python-sandbox",
+        "rag",
+        "react",
+        "self-hosted",
+        "tool-calling"
+      ],
+      "latestRelease": {
+        "tagName": "v2.5.2",
+        "name": "v2.5.2",
+        "publishedAt": "2026-11-12T02:48:21Z",
+        "htmlUrl": "https://github.com/hjxwz123/Aivory/releases/tag/v2.5.2"
+      },
+      "shortDescription": "自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。",
+      "detailedDescription": "Aivory 专注于自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。 在核心能力方面，系统提供多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件与深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表。 在扩展与运行体验方面，还涵盖团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离及多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理。 面向个人服务器与团队私有部署场景，提供持久化 Python 沙箱执行环境、渠道管理、额度控制与全量备份能力。",
+      "features": [
+        "多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件",
+        "深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表",
+        "团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离",
+        "多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Aivory-2.5.2-win-x64.exe"
+        ],
+        "macos": [
+          "Release：Aivory-2.5.2-mac-arm64.dmg",
+          "Release：Aivory-2.5.2-mac-x64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：支持 Docker 完整版与个人版 Web 服务自部署"
+        ]
+      },
+      "sourcePushedAt": "2026-11-24T02:31:17Z",
+      "contentSource": "github-readme"
+    },
     "HKUDS/AgentSpace": {
       "repository": "HKUDS/AgentSpace",
       "htmlUrl": "https://github.com/HKUDS/AgentSpace",
@@ -7499,6 +7651,67 @@
       "sourcePushedAt": "2026-11-25T13:43:51Z",
       "contentSource": "github-readme"
     },
+    "MarshallEriksen-Neura/pi-agent-desktop": {
+      "repository": "MarshallEriksen-Neura/pi-agent-desktop",
+      "htmlUrl": "https://github.com/MarshallEriksen-Neura/pi-agent-desktop",
+      "homepage": "",
+      "pushedAt": "2026-11-26T02:49:46Z",
+      "fetchedAt": "2026-11-29T05:43:33.883Z",
+      "stars": 24,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-coding",
+        "coding-agent",
+        "desktop-app",
+        "pi-coding-agent",
+        "remote-control",
+        "rust",
+        "session-management",
+        "sqlite",
+        "ssh",
+        "tauri",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v0.18.2",
+        "name": "v0.18.2",
+        "publishedAt": "2026-11-26T03:00:46Z",
+        "htmlUrl": "https://github.com/MarshallEriksen-Neura/pi-agent-desktop/releases/tag/v0.18.2"
+      },
+      "shortDescription": "为 pi 编程智能体打造的 iOS 毛玻璃风格桌面端，通过 Rust 桥接真实 pi --mode rpc 进程，集会话恢复、终端与 SQLite 离线历史于一体。",
+      "detailedDescription": "Pi Desktop (Marshall) 专注于为 pi 编程智能体打造的 iOS 毛玻璃风格桌面端，通过 Rust 桥接真实 pi --mode rpc 进程，集会话恢复、终端与 SQLite 离线历史于一体。 在核心能力方面，系统提供真实 pi --mode rpc 桥接：Rust 端通过 JSONL 双向管道原生驱动 pi CLI，对话、内置 xterm 终端与 CodeMirror 6 编辑器共享上下文与离线优先与多目标执行：基于 SQLite 持久化离线聊天记录，支持 SSH 远程工作区目标执行与控制。 在扩展与运行体验方面，还涵盖审阅式 Git 工作流：Repository Inspector 严格分离 Fetch 与集成，支持不可变快照下的仅快进、Merge 与线性 Rebase及全端桌面与移动端支持：提供 Windows、macOS、Linux 安装包与 Android APK，并集成签名校验自动更新。 通过 Tauri v2 与 Rust 原生桥接保障本地离线稳定运行，同时提供远程 SSH 执行目标与精准编辑行计数反馈。",
+      "features": [
+        "真实 pi --mode rpc 桥接：Rust 端通过 JSONL 双向管道原生驱动 pi CLI，对话、内置 xterm 终端与 CodeMirror 6 编辑器共享上下文",
+        "离线优先与多目标执行：基于 SQLite 持久化离线聊天记录，支持 SSH 远程工作区目标执行与控制",
+        "审阅式 Git 工作流：Repository Inspector 严格分离 Fetch 与集成，支持不可变快照下的仅快进、Merge 与线性 Rebase",
+        "全端桌面与移动端支持：提供 Windows、macOS、Linux 安装包与 Android APK，并集成签名校验自动更新"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Pi_0.18.2_x64-setup.exe",
+          "Release：Pi_0.18.2_x64_en-US.msi"
+        ],
+        "macos": [
+          "Release：Pi_0.18.2_aarch64.dmg",
+          "Release：Pi_0.18.2_x64.dmg"
+        ],
+        "android": [
+          "Release：app-release.apk"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-26T02:49:46Z",
+      "contentSource": "github-readme"
+    },
     "MayDay-wpf/snow-app": {
       "repository": "MayDay-wpf/snow-app",
       "htmlUrl": "https://github.com/MayDay-wpf/snow-app",
@@ -8074,6 +8287,52 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T07:25:36Z",
+      "contentSource": "github-readme"
+    },
+    "musnows/scriverse": {
+      "repository": "musnows/scriverse",
+      "htmlUrl": "https://github.com/musnows/scriverse",
+      "homepage": "https://scriverse.top",
+      "pushedAt": "2026-10-17T00:57:34Z",
+      "fetchedAt": "2026-11-29T05:43:33.883Z",
+      "stars": 231,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "chinese",
+        "novel",
+        "novel-writing"
+      ],
+      "latestRelease": {
+        "tagName": "v1.2.2",
+        "name": "v1.2.2",
+        "publishedAt": "2026-10-17T00:28:44Z",
+        "htmlUrl": "https://github.com/musnows/scriverse/releases/tag/v1.2.2"
+      },
+      "shortDescription": "面向长篇小说创作的本地 AI 工作台（叙界），将正文编辑、世界设定、组织时间线、伏笔与 3D 人物关系集中在同一项目工程。",
+      "detailedDescription": "叙界 Scriverse 专注于面向长篇小说创作的本地 AI 工作台（叙界），将正文编辑、世界设定、组织时间线、伏笔与 3D 人物关系集中在同一项目工程。 在核心能力方面，系统提供大体量分卷与正文管理：支持章节树、自动保存、历史版本、行号引用、TXT/DOCX 导入及不含密钥的安全导出与完备设定与伏笔体系：整合世界设定库、多组织隶属、多轨看板时间线、3D 银河人物关系图与大纲伏笔回收提醒。 在扩展与运行体验方面，还涵盖智能创作与结构化任务：支持流式对话引用章节上下文，并内置结构分析、角色抽取、时间线及一致性检查任务及双协议多端运行：兼容 OpenAI 与 Anthropic 接口，支持 Node.js、Docker 部署与 @musnows/scriverse CLI 远程连接。 专为长篇设定密集型小说工程设计，提供章节历史追踪、加密密钥存储及 @musnows/scriverse CLI 协同管理。",
+      "features": [
+        "大体量分卷与正文管理：支持章节树、自动保存、历史版本、行号引用、TXT/DOCX 导入及不含密钥的安全导出",
+        "完备设定与伏笔体系：整合世界设定库、多组织隶属、多轨看板时间线、3D 银河人物关系图与大纲伏笔回收提醒",
+        "智能创作与结构化任务：支持流式对话引用章节上下文，并内置结构分析、角色抽取、时间线及一致性检查任务",
+        "双协议多端运行：兼容 OpenAI 与 Anthropic 接口，支持 Node.js、Docker 部署与 @musnows/scriverse CLI 远程连接"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：基于 Node.js + Express 5 + SQLite 的本地/Docker Web 创作工作台（https://scriverse.top/）"
+        ]
+      },
+      "sourcePushedAt": "2026-10-17T00:57:34Z",
       "contentSource": "github-readme"
     },
     "Narcooo/inkos": {
@@ -10903,6 +11162,62 @@
       "sourcePushedAt": "2026-11-27T07:06:35Z",
       "contentSource": "github-readme"
     },
+    "sligter/qunica": {
+      "repository": "sligter/qunica",
+      "htmlUrl": "https://github.com/sligter/qunica",
+      "homepage": "qunica.cc",
+      "pushedAt": "2026-11-12T01:41:40Z",
+      "fetchedAt": "2026-11-29T05:43:33.883Z",
+      "stars": 15,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "agent",
+        "collaboration",
+        "harness",
+        "muti-agent",
+        "team-agents"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.9",
+        "name": "Qunica v0.1.9",
+        "publishedAt": "2026-11-12T01:59:32Z",
+        "htmlUrl": "https://github.com/sligter/qunica/releases/tag/v0.1.9"
+      },
+      "shortDescription": "本地优先的多智能体群聊协作工作台，将人与内置/外部 ACP CLI 智能体放进同一项目房间规划、分工并就地交付代码。",
+      "detailedDescription": "Qunica 专注于本地优先的多智能体群聊协作工作台，将人与内置/外部 ACP CLI 智能体放进同一项目房间规划、分工并就地交付代码。 在核心能力方面，系统提供四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度与外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据。 在扩展与运行体验方面，还涵盖共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批及全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式。 提供文件就地读写、Git 差异管理、有界与主持人调度及受守卫 Shell 审批机制，适合全栈本地团队协作。",
+      "features": [
+        "四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度",
+        "外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据",
+        "共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批",
+        "全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：qunica_0.1.9_x64-setup.exe",
+          "Release：qunica_0.1.9_arm64-setup.exe"
+        ],
+        "macos": [
+          "Release：qunica_0.1.9_x64.dmg",
+          "Release：qunica_0.1.9_aarch64.dmg"
+        ],
+        "android": [
+          "Release：qunica_0.1.9_android-arm64-release.apk"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-12T01:41:40Z",
+      "contentSource": "github-readme"
+    },
     "smallnest/hyla": {
       "repository": "smallnest/hyla",
       "htmlUrl": "https://github.com/smallnest/hyla",
@@ -13174,6 +13489,52 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T08:05:04Z",
+      "contentSource": "github-readme"
+    },
+    "Water-Run/deepseek-harness-uncensored": {
+      "repository": "Water-Run/deepseek-harness-uncensored",
+      "htmlUrl": "https://github.com/Water-Run/deepseek-harness-uncensored",
+      "homepage": "",
+      "pushedAt": "2026-11-28T14:42:39Z",
+      "fetchedAt": "2026-11-29T05:43:33.883Z",
+      "stars": 378,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "deepseek-harness"
+      ],
+      "latestRelease": {
+        "tagName": "v2026.11.28.0",
+        "name": "DSHU 2026.11.28.0",
+        "publishedAt": "2026-11-27T23:55:34Z",
+        "htmlUrl": "https://github.com/Water-Run/deepseek-harness-uncensored/releases/tag/v2026.11.28.0"
+      },
+      "shortDescription": "基于 DeepSeek Harness 打造的桌面智能体工作台（DSHU），内置开箱即用的破甲提示词与四种按需加载模式的专属工作手册。",
+      "detailedDescription": "DeepSeek Harness Uncensored (DSHU) 专注于基于 DeepSeek Harness 打造的桌面智能体工作台（DSHU），内置开箱即用的破甲提示词与四种按需加载模式的专属工作手册。 在核心能力方面，系统提供四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册与旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率。 在扩展与运行体验方面，还涵盖跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制及全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册。 在 DeepSeek Harness 基础上强化长任务旁问、随问、输入预测、余额监控及独立网络代理等实用桌面增强能力。",
+      "features": [
+        "四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册",
+        "旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率",
+        "跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制",
+        "全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：deepseek-harness-uncensored-2026.11.28.0-win-x64-unsigned.exe"
+        ],
+        "macos": [
+          "Release：deepseek-harness-uncensored-2026.11.28.0-mac-arm64-unsigned.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-28T14:42:39Z",
       "contentSource": "github-readme"
     },
     "wey-gu/ducter": {
