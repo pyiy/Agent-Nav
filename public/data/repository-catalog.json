@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T08:54:08.489Z",
-  "repositoryCount": 256,
-  "successfulCount": 254,
+  "generatedAt": "2026-11-29T16:23:56.578Z",
+  "repositoryCount": 274,
+  "successfulCount": 272,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -139,6 +139,39 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T03:26:54Z",
+      "contentSource": "github-readme"
+    },
+    "2SinceJuly/SkyDot": {
+      "repository": "2SinceJuly/SkyDot",
+      "htmlUrl": "https://github.com/2SinceJuly/SkyDot",
+      "homepage": "",
+      "pushedAt": "2026-11-27T09:20:02Z",
+      "fetchedAt": "2026-11-29T16:23:46.265Z",
+      "stars": 364,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": null,
+      "shortDescription": "面向个人与小团队的自托管 Personal Agent（Pi Durable 底座），以命名助手 Dot 长期承接委托并具备计算机操作围栏与跨端审批。",
+      "detailedDescription": "SkyDot 是一款面向个人与小团队的自托管 Personal Agent（Pi Durable 底座），以命名助手 Dot 长期承接委托并具备计算机操作围栏与跨端审批。 在具体应用场景中，不仅支持群聊交接与版本化记忆：支持多个 Dot 按职责拉群协作与收件箱任务交接，工作区记忆带版本核对防旧决策覆盖，还可协同完成出站设备节点与跨端审批：支持 VPS 主服务搭配手机端审批与 Electron 桌面端，提供 GitHub 事件订阅与 WAL 一致性备份。 在运行环境与生态集成方面，Pi Durable 双域账本与独占锁：主服务与会话级 SQLite 检查点协同，服务重启自动核验归属并断点续跑，同时防注入与快照围栏安全模型：Computer Use 绑定窗口快照令牌操作，网页文本严格隔离无工具授权，MCP 写操作幂等可核查，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "Pi Durable 双域账本与独占锁：主服务与会话级 SQLite 检查点协同，服务重启自动核验归属并断点续跑",
+        "防注入与快照围栏安全模型：Computer Use 绑定窗口快照令牌操作，网页文本严格隔离无工具授权，MCP 写操作幂等可核查",
+        "群聊交接与版本化记忆：支持多个 Dot 按职责拉群协作与收件箱任务交接，工作区记忆带版本核对防旧决策覆盖",
+        "出站设备节点与跨端审批：支持 VPS 主服务搭配手机端审批与 Electron 桌面端，提供 GitHub 事件订阅与 WAL 一致性备份",
+        "提供桌面应用体验"
+      ],
+      "platforms": [],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-27T09:20:02Z",
       "contentSource": "github-readme"
     },
     "333-wg/pi-wm": {
@@ -303,6 +336,72 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T17:32:56Z",
+      "contentSource": "github-readme"
+    },
+    "aaryanbindage/twinbraid": {
+      "repository": "aaryanbindage/twinbraid",
+      "htmlUrl": "https://github.com/aaryanbindage/twinbraid",
+      "homepage": "https://aaryanbindage.github.io/twinbraid/",
+      "pushedAt": "2026-11-23T01:55:18Z",
+      "fetchedAt": "2026-11-29T16:23:56.578Z",
+      "stars": 5,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "agent-collaboration",
+        "ai-agents",
+        "ai-pair-programming",
+        "aider",
+        "claude-code",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "gemini-cli",
+        "llm",
+        "lm-studio",
+        "local-llm",
+        "macos",
+        "multi-agent",
+        "ollama",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v0.2.3",
+        "name": "Twinbraid v0.2.3",
+        "publishedAt": "2026-11-23T01:59:25Z",
+        "htmlUrl": "https://github.com/aaryanbindage/twinbraid/releases/tag/v0.2.3"
+      },
+      "shortDescription": "让任意两个编码智能体在同一项目目录同屏结对协作并直接对话交接的桌面应用（MIT，支持 Windows 与 macOS）。",
+      "detailedDescription": "Twinbraid 专注于让任意两个编码智能体在同一项目目录同屏结对协作并直接对话交接的桌面应用（MIT，支持 Windows 与 macOS）。 在核心能力方面，系统能够高效支持同目录双 Agent 实时结对：允许两款智能体同时在同一个项目文件夹作业并彼此直连对话交接上下文，消除人工复述断层与全过程可观测与随心干预：同屏对比查看双方的思考、实时代码修改行数、工具调用与 Token 消耗，支持随时打断或广播指令，并针对自由混搭异构智能体与本地模型：支持 Claude Code、Codex、Gemini CLI、Aider 与 Ollama/LM Studio/llama.cpp 任意两两组合进行了深度打磨。 在交互与运行形态上，支持多 Agent 并行协作与任务编排。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "同目录双 Agent 实时结对：允许两款智能体同时在同一个项目文件夹作业并彼此直连对话交接上下文，消除人工复述断层",
+        "全过程可观测与随心干预：同屏对比查看双方的思考、实时代码修改行数、工具调用与 Token 消耗，支持随时打断或广播指令",
+        "自由混搭异构智能体与本地模型：支持 Claude Code、Codex、Gemini CLI、Aider 与 Ollama/LM Studio/llama.cpp 任意两两组合",
+        "Token 保护与双桌面安装：内置 Agent 间通信上限防止死循环烧费，提供 Windows 与 macOS（Homebrew/Scoop）开箱安装包",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "README：Windows Twinbraid-Setup-x.y.z.exe (installer) or Twinbraid-x.y.z-win-portable.zip"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：macOS, Apple Silicon Twinbraid-x.y.z-mac-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-23T01:55:18Z",
       "contentSource": "github-readme"
     },
     "abcwyc/pi-agent-desktop": {
@@ -831,6 +930,74 @@
       "sourcePushedAt": "2026-11-29T05:00:58Z",
       "contentSource": "github-readme"
     },
+    "alexsergivan/kwant": {
+      "repository": "alexsergivan/kwant",
+      "htmlUrl": "https://github.com/alexsergivan/kwant",
+      "homepage": "https://kwant.si",
+      "pushedAt": "2026-11-29T16:16:46Z",
+      "fetchedAt": "2026-11-29T16:23:41.638Z",
+      "stars": 701,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "ai-bot",
+        "automation",
+        "bot",
+        "bots-team",
+        "chatbot",
+        "claude-duet",
+        "grok",
+        "grok-bot",
+        "grok-bot-alternative",
+        "harness",
+        "llm",
+        "multi-agent",
+        "openai-dots",
+        "openbot",
+        "personal-agent",
+        "rust",
+        "self-hosted",
+        "selfhosted-ai"
+      ],
+      "latestRelease": {
+        "tagName": "mac-v0.9.60",
+        "name": "kwant 0.9.60 for Mac and Linux",
+        "publishedAt": "2026-11-29T09:43:12Z",
+        "htmlUrl": "https://github.com/alexsergivan/kwant/releases/tag/mac-v0.9.60"
+      },
+      "shortDescription": "Rust + React 构建的开源自托管 AI Bot 团队平台，让多个专项机器人相互协作并交叉验收后才交付确认。",
+      "detailedDescription": "kwant 专注于Rust + React 构建的开源自托管 AI Bot 团队平台，让多个专项机器人相互协作并交叉验收后才交付确认。 在核心能力方面，系统能够高效支持交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified与多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程，并针对多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用进行了深度打磨。 在运行环境与生态集成方面，轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified",
+        "多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程",
+        "多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用",
+        "轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：kwant 0.9.60 windows x64 beta setup.exe",
+          "Release：kwant 0.9.60 windows x64 beta setup.exe.sha256"
+        ],
+        "macos": [
+          "README：macOS: one app for Apple silicon and Intel · Linux x86 64 (beta): .deb or AppImage · A server: binary or Docker · Phone: add it to your Home Screen · All downloads",
+          "Release：kwant 0.9.60 for Mac and Linux"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T16:16:46Z",
+      "contentSource": "github-readme"
+    },
     "alfredxw/denova": {
       "repository": "alfredxw/denova",
       "htmlUrl": "https://github.com/alfredxw/denova",
@@ -882,6 +1049,76 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-24T10:51:24Z",
+      "contentSource": "github-readme"
+    },
+    "alookai/alook": {
+      "repository": "alookai/alook",
+      "htmlUrl": "https://github.com/alookai/alook",
+      "homepage": "https://alook.ai",
+      "pushedAt": "2026-11-29T16:15:22Z",
+      "fetchedAt": "2026-11-29T16:23:37.398Z",
+      "stars": 1549,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-automation",
+        "agent-orchestration",
+        "agent-workflow",
+        "ai-agents",
+        "ai-collaboration",
+        "ai-memory",
+        "ai-workforce",
+        "autonomous-agents",
+        "claude-code",
+        "claude-code-skills",
+        "codex",
+        "coding-agent",
+        "multi-agent",
+        "multiple-agent",
+        "one-person-business",
+        "one-person-company",
+        "one-person-team",
+        "opencode",
+        "solopreneur"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.76",
+        "name": "v0.1.76",
+        "publishedAt": "2026-11-29T09:19:26Z",
+        "htmlUrl": "https://github.com/alookai/alook/releases/tag/v0.1.76"
+      },
+      "shortDescription": "让人类与多编码智能体共享同一协作房间的工作平台，赋予本地 Agent 跨房间持久化身份与主动记忆。",
+      "detailedDescription": "Alook 专注于让人类与多编码智能体共享同一协作房间的工作平台，赋予本地 Agent 跨房间持久化身份与主动记忆。 在核心能力方面，系统能够高效支持人机同室实时协作：邀请队友进入共享服务器、频道与私信房间，像联系同事一样直接 `@` 并指派本地编码 Agent与跨房间持久化身份与记忆：为 Claude Code、Codex、OpenCode 等配置统一句柄、收件箱与持续推进的主动记忆，并针对一键引导快速组网：通过 npx @alook/app onboard 快速检测本地运行时并接入房间（Apache-2.0 开源）进行了深度打磨。 在运行环境与生态集成方面，本地优先与全端同步：Agent 核心与项目代码始终驻留本机，支持桌面客户端、Web 与移动端随时同步不掉线，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "人机同室实时协作：邀请队友进入共享服务器、频道与私信房间，像联系同事一样直接 `@` 并指派本地编码 Agent",
+        "跨房间持久化身份与记忆：为 Claude Code、Codex、OpenCode 等配置统一句柄、收件箱与持续推进的主动记忆",
+        "本地优先与全端同步：Agent 核心与项目代码始终驻留本机，支持桌面客户端、Web 与移动端随时同步不掉线",
+        "一键引导快速组网：通过 npx @alook/app onboard 快速检测本地运行时并接入房间（Apache-2.0 开源）",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Alook 0.1.76 x64-setup.exe",
+          "Release：Alook 0.1.76 x64-setup.exe.sig"
+        ],
+        "macos": [
+          "Release：Alook 0.1.76 aarch64.dmg",
+          "Release：Alook 0.1.76 x64.dmg"
+        ],
+        "android": [
+          "Release：Alook 0.1.76 android.apk"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T16:15:22Z",
       "contentSource": "github-readme"
     },
     "alphaXiv/OpenResearch": {
@@ -1232,6 +1469,74 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-28T00:32:11Z",
+      "contentSource": "github-readme"
+    },
+    "anton-abyzov/specwithcode": {
+      "repository": "anton-abyzov/specwithcode",
+      "htmlUrl": "https://github.com/anton-abyzov/specwithcode",
+      "homepage": "https://specwithcode.com",
+      "pushedAt": "2026-11-29T07:47:18Z",
+      "fetchedAt": "2026-11-29T16:23:51.687Z",
+      "stars": 26,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "electron",
+        "git-worktree",
+        "github-copilot",
+        "llm",
+        "macos",
+        "mcp",
+        "multi-agent",
+        "opencode",
+        "orchestration",
+        "spec-driven-development"
+      ],
+      "latestRelease": {
+        "tagName": "v1.0.473",
+        "name": "SpecWithCode 1.0.473",
+        "publishedAt": "2026-11-29T03:49:19Z",
+        "htmlUrl": "https://github.com/anton-abyzov/specwithcode/releases/tag/v1.0.473"
+      },
+      "shortDescription": "免费开源（MIT）跨设备多编码智能体桌面编排器，当某个 Agent 触发额度上限时自动切换备用供应商在同一上下文中无缝续写。",
+      "detailedDescription": "SpecWithCode 专注于免费开源（MIT）跨设备多编码智能体桌面编排器，当某个 Agent 触发额度上限时自动切换备用供应商在同一上下文中无缝续写。 在核心能力方面，系统能够高效支持配额耗尽无缝回退（Fallback）：Claude Code 等触发使用上限时自动由 Codex 或其他已配供应商接管同一 worktree 线程继续开发与多机多智能体并排运行：统一调度 Claude Code、Codex 与 GitHub Copilot 等在不同项目或工作树中并行推进任务，并针对轻量安装与自带凭据：提供 macOS、Windows、Linux 桌面端与一键服务端安装脚本，使用自有账号与 API Key进行了深度打磨。 在运行环境与生态集成方面，面向规范驱动研发（Spec-Driven）：结合 Git worktree、MCP 能力与项目规则约束代码生成轨迹，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "配额耗尽无缝回退（Fallback）：Claude Code 等触发使用上限时自动由 Codex 或其他已配供应商接管同一 worktree 线程继续开发",
+        "多机多智能体并排运行：统一调度 Claude Code、Codex 与 GitHub Copilot 等在不同项目或工作树中并行推进任务",
+        "面向规范驱动研发（Spec-Driven）：结合 Git worktree、MCP 能力与项目规则约束代码生成轨迹",
+        "轻量安装与自带凭据：提供 macOS、Windows、Linux 桌面端与一键服务端安装脚本，使用自有账号与 API Key",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Desktop: download the macOS, Windows or Linux app, open it, then connect a coding agent you already use.",
+          "README：This installs the local server and starts its background service, not the desktop app. Read what the installer does before running it. Windows users should use the desktop installe"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：Desktop: download the macOS, Windows or Linux app, open it, then connect a coding agent you already use."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T07:47:18Z",
       "contentSource": "github-readme"
     },
     "anywhere-labs/Agents-Anywhere": {
@@ -2714,6 +3019,64 @@
       "sourcePushedAt": "2026-08-18T22:42:54Z",
       "contentSource": "github-readme"
     },
+    "cubeplexai/cubeloop": {
+      "repository": "cubeplexai/cubeloop",
+      "htmlUrl": "https://github.com/cubeplexai/cubeloop",
+      "homepage": "https://cubeloop.dev",
+      "pushedAt": "2026-11-24T02:52:06Z",
+      "fetchedAt": "2026-11-29T16:23:49.274Z",
+      "stars": 106,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent-framework",
+        "agent-harness",
+        "agent-runtime",
+        "agentic-ai",
+        "ai-agents",
+        "ai-framework",
+        "anthropic",
+        "harness",
+        "harness-engineering",
+        "harness-framework",
+        "langgraph",
+        "langgraph-alternative",
+        "llm",
+        "mcp",
+        "openai",
+        "pi-agent",
+        "pi-agent-core",
+        "python",
+        "python-agent"
+      ],
+      "latestRelease": {
+        "tagName": "v0.16.2",
+        "name": "CubeLoop 0.16.2",
+        "publishedAt": "2026-11-24T02:53:53Z",
+        "htmlUrl": "https://github.com/cubeplexai/cubeloop/releases/tag/v0.16.2"
+      },
+      "shortDescription": "Pythonic 原生异步 Agent 运行时与 Harness 核心，用清晰的线性 while 循环替代复杂状态图并实现生产级持久化。",
+      "detailedDescription": "CubeLoop 专注于Pythonic 原生异步 Agent 运行时与 Harness 核心，用清晰的线性 while 循环替代复杂状态图并实现生产级持久化。 在核心能力方面，系统能够高效支持极简线性异步循环设计：用可读的 run_agent_loop 与统一 async for 事件流取代复杂 DAG 状态机与多套回调与Append-Only 高效检查点：仅追加写入新消息实现 O(1) 数据库落盘持久化，免除全量历史重复序列化开销，并针对极轻依赖与函数即工具：核心仅依赖 pydantic、anthropic 与 openai，普通异步函数即可声明工具并自动并行执行进行了深度打磨。 在运行环境与生态集成方面，生态标准无缝对接：内置 Anthropic/OpenAI 原生 Provider 协议，兼容 MCP 工具与 Pi Agent 核心（MIT 开源），同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "极简线性异步循环设计：用可读的 run_agent_loop 与统一 async for 事件流取代复杂 DAG 状态机与多套回调",
+        "Append-Only 高效检查点：仅追加写入新消息实现 O(1) 数据库落盘持久化，免除全量历史重复序列化开销",
+        "极轻依赖与函数即工具：核心仅依赖 pydantic、anthropic 与 openai，普通异步函数即可声明工具并自动并行执行",
+        "生态标准无缝对接：内置 Anthropic/OpenAI 原生 Provider 协议，兼容 MCP 工具与 Pi Agent 核心（MIT 开源）",
+        "支持移动端访问与跨设备协同"
+      ],
+      "platforms": [],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-24T02:52:06Z",
+      "contentSource": "github-readme"
+    },
     "dandandujie/vibedesign": {
       "repository": "dandandujie/vibedesign",
       "htmlUrl": "https://github.com/dandandujie/vibedesign",
@@ -3216,6 +3579,74 @@
       "sourcePushedAt": "2026-11-18T11:43:43Z",
       "contentSource": "github-readme"
     },
+    "dokyit/Trek": {
+      "repository": "dokyit/Trek",
+      "htmlUrl": "https://github.com/dokyit/Trek",
+      "homepage": "https://trekdesktop.com",
+      "pushedAt": "2026-11-29T15:50:03Z",
+      "fetchedAt": "2026-11-29T16:23:55.188Z",
+      "stars": 8,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "agent-client-protocol",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "desktop-app",
+        "developer-tools",
+        "gpui",
+        "ios",
+        "linux",
+        "llm",
+        "macos",
+        "opencode",
+        "rust",
+        "swiftui",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v0.4.72",
+        "name": "Trek 0.4.72",
+        "publishedAt": "2026-11-29T08:47:34Z",
+        "htmlUrl": "https://github.com/dokyit/Trek/releases/tag/v0.4.72"
+      },
+      "shortDescription": "基于 Rust 构建的免费开源原生多编码 Agent 收件箱桌面端，集中调度 Claude Code、Codex、OpenCode 与 Cursor 并配手机伴侣应用。",
+      "detailedDescription": "Trek 是一款基于 Rust 构建的免费开源原生多编码 Agent 收件箱桌面端，集中调度 Claude Code、Codex、OpenCode 与 Cursor 并配手机伴侣应用。 在核心能力方面，系统能够高效支持所有 Agent 汇聚同一收件箱：从单一原生桌面界面统一发起并管理 Claude Code、Codex、OpenCode、Cursor、Copilot 及本地模型会话与关键方案卡人工审批流：直观呈现在旁等待确认的计划与文件变更列表，搭配 Dock/系统托盘角标实时提醒待办线程，并针对Rust 原生极速体验：原生适配 macOS 13+（支持 iOS Simulator 集成）、Windows 11 与 Linux，资源轻巧响应迅速（Apache-2.0）进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "所有 Agent 汇聚同一收件箱：从单一原生桌面界面统一发起并管理 Claude Code、Codex、OpenCode、Cursor、Copilot 及本地模型会话",
+        "关键方案卡人工审批流：直观呈现在旁等待确认的计划与文件变更列表，搭配 Dock/系统托盘角标实时提醒待办线程",
+        "Rust 原生极速体验：原生适配 macOS 13+（支持 iOS Simulator 集成）、Windows 11 与 Linux，资源轻巧响应迅速（Apache-2.0）",
+        "iPhone 伴侣与移动远程控制：内置 iOS 原生伴侣客户端并支持通过手机浏览器安全远程查看与审批任务",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：Every agent. One trail. A native desktop app (Rust + GPUI) for macOS, Windows and Linux that runs Claude Code, Codex, OpenCode, Cursor, Copilot and other ACP agents, plus API and l",
+          "GitHub Topics：windows"
+        ],
+        "macos": [
+          "GitHub 描述：Every agent. One trail. A native desktop app (Rust + GPUI) for macOS, Windows and Linux that runs Claude Code, Codex, OpenCode, Cursor, Copilot and other ACP agents, plus API and l",
+          "GitHub Topics：macos"
+        ],
+        "android": [],
+        "ios": [
+          "GitHub Topics：ios",
+          "README：Claude Code, Codex, OpenCode, Cursor, Copilot, API and local models. On macOS and Windows, with an iPhone companion and a remote for any phone’s browser."
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T15:50:03Z",
+      "contentSource": "github-readme"
+    },
     "donghzs/vermes": {
       "repository": "donghzs/vermes",
       "htmlUrl": "https://github.com/donghzs/vermes",
@@ -3268,6 +3699,69 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T22:51:40Z",
+      "contentSource": "github-readme"
+    },
+    "dsh-tauri/deepseek-harness-desktop": {
+      "repository": "dsh-tauri/deepseek-harness-desktop",
+      "htmlUrl": "https://github.com/dsh-tauri/deepseek-harness-desktop",
+      "homepage": "https://dshtauri.mintlify.site",
+      "pushedAt": "2026-11-29T15:18:13Z",
+      "fetchedAt": "2026-11-29T16:23:53.386Z",
+      "stars": 3789,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "deepseek",
+        "deepseek-harness",
+        "desktop",
+        "dsh",
+        "dsh-desktop",
+        "dsh-plugin",
+        "tauri"
+      ],
+      "latestRelease": {
+        "tagName": "v0.34.0",
+        "name": "Release v0.34.0",
+        "publishedAt": "2026-11-24T02:21:14Z",
+        "htmlUrl": "https://github.com/dsh-tauri/deepseek-harness-desktop/releases/tag/v0.34.0"
+      },
+      "shortDescription": "基于 Tauri 构建的 DeepSeek Harness 跨平台桌面与移动端客户端（MIT），无需手动配置 Node.js、pnpm 或 Docker 环境并内置预置插件。",
+      "detailedDescription": "DSH Tauri 桌面版 是一款基于 Tauri 构建的 DeepSeek Harness 跨平台桌面与移动端客户端（MIT），无需手动配置 Node.js、pnpm 或 Docker 环境并内置预置插件。 在具体应用场景中，不仅支持零环境依赖开箱启动：完整封装 DeepSeek Harness 运行时，无需本地预先搭建 Node.js、pnpm 或 Docker，还可协同完成轻量原生 Tauri 架构：兼具低内存占用与高响应原生交互体验，遵循 MIT 协议完全开源。 在运行环境与生态集成方面，内置预置插件体系：开箱自带常用增强插件与完善中文文档体系（dshtauri.mintlify.site），支持多语言界面，同时全桌面与移动端发布：官方 Release 同步提供 Windows（exe/msi）、macOS（dmg）、Linux（deb/AppImage）及 Android APK，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "零环境依赖开箱启动：完整封装 DeepSeek Harness 运行时，无需本地预先搭建 Node.js、pnpm 或 Docker",
+        "内置预置插件体系：开箱自带常用增强插件与完善中文文档体系（dshtauri.mintlify.site），支持多语言界面",
+        "轻量原生 Tauri 架构：兼具低内存占用与高响应原生交互体验，遵循 MIT 协议完全开源",
+        "全桌面与移动端发布：官方 Release 同步提供 Windows（exe/msi）、macOS（dmg）、Linux（deb/AppImage）及 Android APK",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：DSH Tauri 桌面版 Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.",
+          "README：Windows Windows 10+（内置 Chromium 内核） x64 .exe / .msi"
+        ],
+        "macos": [
+          "GitHub 描述：DSH Tauri 桌面版 Better DSH desktop, zero environment setup, preset plugins, Windows / macOS / Linux.",
+          "README：macOS macOS 12+（内置 Chromium 内核） Intel / Apple Silicon .dmg"
+        ],
+        "android": [
+          "README：- 📱 远程连接 — Android / iOS 移动端扫码连接电脑上的 DSH，支持局域网与 Cloudflare 公网隧道。",
+          "README：- Android ：从 Releases 下载 APK。"
+        ],
+        "ios": [
+          "README：- 📱 远程连接 — Android / iOS 移动端扫码连接电脑上的 DSH，支持局域网与 Cloudflare 公网隧道。",
+          "README：- iOS ：通过 TestFlight 邀请安装测试版，以审核与名额为准；Release 中的未签名 IPA 需自行签名。"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T15:18:13Z",
       "contentSource": "github-readme"
     },
     "earayu/mingle": {
@@ -5224,6 +5718,57 @@
       "sourcePushedAt": "2026-11-24T14:11:37Z",
       "contentSource": "github-readme"
     },
+    "hAcKlyc/MyAgents": {
+      "repository": "hAcKlyc/MyAgents",
+      "htmlUrl": "https://github.com/hAcKlyc/MyAgents",
+      "homepage": "https://myagents.io",
+      "pushedAt": "2026-11-29T08:11:30Z",
+      "fetchedAt": "2026-11-29T16:23:44.818Z",
+      "stars": 608,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "claude-code",
+        "code-agent",
+        "deepseek-harness",
+        "desktop",
+        "manus",
+        "skills"
+      ],
+      "latestRelease": {
+        "tagName": "v0.5.18",
+        "name": "v0.5.18 — Agent 支持多个工作区目录，长对话跳转更稳定",
+        "publishedAt": "2026-11-29T08:11:41Z",
+        "htmlUrl": "https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.18"
+      },
+      "shortDescription": "免费开源（AGPL-3.0）、本地优先的 Agent 工作台与任务中心，通过 AgentNet 让多台个人电脑组成加密协同任务网络。",
+      "detailedDescription": "MyAgents 专注于免费开源（AGPL-3.0）、本地优先的 Agent 工作台与任务中心，通过 AgentNet 让多台个人电脑组成加密协同任务网络。 在核心能力方面，系统能够高效支持集成多种 Agent Runtime：融合 Claude Agent SDK、DeepSeek Harness 与 Codex，独立配置各 Agent 工作区、模型与 Skill与条件触发 Task 任务中心：支持定时检查本地脚本并在满足条件后再唤醒 Agent 执行，亦提供持续推进的 Goal Mode，并针对IM 通道与 Space 协作空间：内置飞书、钉钉与 Telegram 接入，支持 macOS 13+ 与 Windows 10+ 开箱安装进行了深度打磨。 在运行环境与生态集成方面，AgentNet 跨设备加密组网：无需自建服务器即可将多台电脑接入任务网络，端到端加密跨设备交接环境与资料，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "集成多种 Agent Runtime：融合 Claude Agent SDK、DeepSeek Harness 与 Codex，独立配置各 Agent 工作区、模型与 Skill",
+        "条件触发 Task 任务中心：支持定时检查本地脚本并在满足条件后再唤醒 Agent 执行，亦提供持续推进的 Goal Mode",
+        "AgentNet 跨设备加密组网：无需自建服务器即可将多台电脑接入任务网络，端到端加密跨设备交接环境与资料",
+        "IM 通道与 Space 协作空间：内置飞书、钉钉与 Telegram 接入，支持 macOS 13+ 与 Windows 10+ 开箱安装",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：MyAgents 0.5.18 x64-setup.exe"
+        ],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T08:11:30Z",
+      "contentSource": "github-readme"
+    },
     "hanshuaikang/nezha": {
       "repository": "hanshuaikang/nezha",
       "htmlUrl": "https://github.com/hanshuaikang/nezha",
@@ -6270,6 +6815,57 @@
       "sourcePushedAt": "2026-11-27T17:27:49Z",
       "contentSource": "github-readme"
     },
+    "kaishi00/hermes-conduit-desktop": {
+      "repository": "kaishi00/hermes-conduit-desktop",
+      "htmlUrl": "https://github.com/kaishi00/hermes-conduit-desktop",
+      "homepage": "https://hermesconduit.app/desktop/",
+      "pushedAt": "2026-11-29T16:20:35Z",
+      "fetchedAt": "2026-11-29T16:23:50.566Z",
+      "stars": 96,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v1.1.4",
+        "name": "1.1.4",
+        "publishedAt": "2026-11-28T18:30:33Z",
+        "htmlUrl": "https://github.com/kaishi00/hermes-conduit-desktop/releases/tag/v1.1.4"
+      },
+      "shortDescription": "面向 Hermes Agent 的全平台桌面客户端，与 iPhone 版 Conduit 共用后台会话、即时审批通知与多主机并行工作台。",
+      "detailedDescription": "Conduit (Hermes Desktop) 是一款面向 Hermes Agent 的全平台桌面客户端，与 iPhone 版 Conduit 共用后台会话、即时审批通知与多主机并行工作台。 在具体应用场景中，不仅支持快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标，还可协同完成三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行。 在运行环境与生态集成方面，多主机协同与移动一致体验：并排连接多台 Hermes 主机，与移动端 Conduit 共享同一套对话、机器人与待审批（Needs you）视图，同时受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "多主机协同与移动一致体验：并排连接多台 Hermes 主机，与移动端 Conduit 共享同一套对话、机器人与待审批（Needs you）视图",
+        "快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标",
+        "受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音",
+        "三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：Conduit for Mac, Windows and Linux: a desktop client for Hermes Agent",
+          "README：Conduit for Mac, Windows and Linux: a desktop client for"
+        ],
+        "macos": [
+          "GitHub 描述：Conduit for Mac, Windows and Linux: a desktop client for Hermes Agent",
+          "README：Conduit for Mac, Windows and Linux: a desktop client for"
+        ],
+        "android": [],
+        "ios": [
+          "README：of the Conduit iPhone app. It",
+          "README：Startup apps). It speaks the iPhone app's thirteen languages."
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T16:20:35Z",
+      "contentSource": "github-readme"
+    },
     "KettuAI/Kettu": {
       "repository": "KettuAI/Kettu",
       "htmlUrl": "https://github.com/KettuAI/Kettu",
@@ -7026,6 +7622,57 @@
       "sourcePushedAt": "2026-11-27T22:17:06Z",
       "contentSource": "github-readme"
     },
+    "liliMozi/openhanako": {
+      "repository": "liliMozi/openhanako",
+      "htmlUrl": "https://github.com/liliMozi/openhanako",
+      "homepage": "",
+      "pushedAt": "2026-11-29T05:27:44Z",
+      "fetchedAt": "2026-11-29T16:23:31.631Z",
+      "stars": 6896,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.450.0",
+        "name": "v0.450.0",
+        "publishedAt": "2026-08-22T02:02:53Z",
+        "htmlUrl": "https://github.com/liliMozi/openhanako/releases/tag/v0.450.0"
+      },
+      "shortDescription": "兼具长期记忆、自定义人格与主动行动能力的开源私人 AI 助理与多 Agent 桌面工作台，面向日常办公与跨平台远程协作打造。",
+      "detailedDescription": "HanaAgent (OpenHanako) 专注于兼具长期记忆、自定义人格与主动行动能力的开源私人 AI 助理与多 Agent 桌面工作台，面向日常办公与跨平台远程协作打造。 在运行环境与生态集成方面，记忆、人格与角色卡包：支持自定义人格模板与长期记忆系统，Agent 与 Skills 均可一键打包为本地优先 zip 分享迁移，同时多 Agent 群聊与书桌空间：每位 Agent 拥有独立工作桌（Desk）与便签任务流，支持频道群聊协作及相互委派，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "记忆、人格与角色卡包：支持自定义人格模板与长期记忆系统，Agent 与 Skills 均可一键打包为本地优先 zip 分享迁移",
+        "多 Agent 群聊与书桌空间：每位 Agent 拥有独立工作桌（Desk）与便签任务流，支持频道群聊协作及相互委派",
+        "双层安全沙盒与全套工具：结合 PathGuard 四级访问控制与操作系统级沙盒，覆盖终端、网页浏览、截图及 Cron 心跳巡检",
+        "多端互联与丰富扩展：原生接入 Telegram、飞书、QQ 与微信机器人，托管 /mobile/ PWA 及 LAN 远端连接并兼容社区 Skills 与插件",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows ：从 Releases 下载最新 .exe 安装包。",
+          "Release：HanaAgent-0.450.0-Windows-x64.exe"
+        ],
+        "macos": [
+          "README：macOS（Apple Silicon / Intel） ：从 Releases 下载最新 .dmg 。",
+          "Release：HanaAgent-0.450.0-macOS-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：移动端与 LAN 前端 — HanaAgent Server 可以托管 /mobile/ PWA，手机通过设备访问密钥或本地账号登录，查看会话、继续聊天和管理工作台文件。另一台桌面端也可以通过 LAN URL + access key 连接到已有 HanaAgent Server，继续消费同一套会话和资源。",
+          "README：Session 内的用户可见文件通过 SessionFile sidecar 统一登记，桌面端、Bridge、Mobile PWA 和其它远程前端按各自能力消费同一份文件身份。各 Bridge adapter 显式声明自己的媒体类型、投递方式与大小限制；插件文件贡献规则见 PLUGINS.md 。"
+        ]
+      },
+      "sourcePushedAt": "2026-11-29T05:27:44Z",
+      "contentSource": "github-readme"
+    },
     "Lingtai-AI/lingtai": {
       "repository": "Lingtai-AI/lingtai",
       "htmlUrl": "https://github.com/Lingtai-AI/lingtai",
@@ -7521,6 +8168,53 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-12T06:32:41Z",
+      "contentSource": "github-readme"
+    },
+    "mainplane-ai/mainplane": {
+      "repository": "mainplane-ai/mainplane",
+      "htmlUrl": "https://github.com/mainplane-ai/mainplane",
+      "homepage": "",
+      "pushedAt": "2026-11-28T21:00:12Z",
+      "fetchedAt": "2026-11-29T16:23:38.604Z",
+      "stars": 956,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.6.2",
+        "name": "v0.6.2",
+        "publishedAt": "2026-11-28T04:59:06Z",
+        "htmlUrl": "https://github.com/mainplane-ai/mainplane/releases/tag/v0.6.2"
+      },
+      "shortDescription": "Go 语言编写的开源 Agent Harness 生态，以精简工具链连接多台主机与移动设备，提供终端 TUI 与跨端 Web 工作台。",
+      "detailedDescription": "Mainplane 是一套Go 语言编写的开源 Agent Harness 生态，以精简工具链连接多台主机与移动设备，提供终端 TUI 与跨端 Web 工作台。 在核心能力方面，系统能够高效支持自研轻量 Harness 运行环：使用 Go 语言实现模型循环与受控 Shell/文件工具，通过跨会话检索保持紧凑高效上下文与多设备互联与随时接管：在主机部署 Server 后扫码即可从手机、桌面或浏览器随时接入各机器工作区，并针对模型供应商完全解耦：支持 Anthropic、OpenAI、Google 等自有 API，亦可复用 Claude 或 ChatGPT 订阅计划进行了深度打磨。 在运行环境与生态集成方面，终端 TUI 与全平台二进制：提供同源终端交互应用及 macOS、Linux 与 Windows 安装/服务组件，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "自研轻量 Harness 运行环：使用 Go 语言实现模型循环与受控 Shell/文件工具，通过跨会话检索保持紧凑高效上下文",
+        "多设备互联与随时接管：在主机部署 Server 后扫码即可从手机、桌面或浏览器随时接入各机器工作区",
+        "终端 TUI 与全平台二进制：提供同源终端交互应用及 macOS、Linux 与 Windows 安装/服务组件",
+        "模型供应商完全解耦：支持 Anthropic、OpenAI、Google 等自有 API，亦可复用 Claude 或 ChatGPT 订阅计划",
+        "支持移动端访问与跨设备协同"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：No. mainplane-server runs on macOS, Windows and Linux. Hosting shared files requires a compatible connected Linux device.",
+          "Release：mainplane-server-windows-amd64.exe"
+        ],
+        "macos": [
+          "README：No. mainplane-server runs on macOS, Windows and Linux. Hosting shared files requires a compatible connected Linux device.",
+          "Release：mainplane-darwin-arm64"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-28T21:00:12Z",
       "contentSource": "github-readme"
     },
     "makecindy/cindy": {
@@ -9678,6 +10372,78 @@
       "sourcePushedAt": "2026-11-27T15:21:12Z",
       "contentSource": "github-readme"
     },
+    "ParadevAI/Paradev": {
+      "repository": "ParadevAI/Paradev",
+      "htmlUrl": "https://github.com/ParadevAI/Paradev",
+      "homepage": "https://paradev.com",
+      "pushedAt": "2026-11-29T14:13:11Z",
+      "fetchedAt": "2026-11-29T16:23:34.497Z",
+      "stars": 16937,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent",
+        "agent-orchestration",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "conductor",
+        "cursor-agent",
+        "developer-tools",
+        "devtools",
+        "ide",
+        "macos",
+        "opencode",
+        "orchestration",
+        "parallel-agents",
+        "terminal",
+        "worktrees"
+      ],
+      "latestRelease": {
+        "tagName": "desktop-v2.0.12",
+        "name": "Paradev Desktop desktop-v2.0.12",
+        "publishedAt": "2026-11-25T20:01:22Z",
+        "htmlUrl": "https://github.com/ParadevAI/Paradev/releases/tag/desktop-v2.0.12"
+      },
+      "shortDescription": "开源并行编码智能体工作区（原 Superset），在独立 Git worktree 中同时调度 Claude Code、Codex 与多种 CLI 智能体协作开发。",
+      "detailedDescription": "Paradev 专注于开源并行编码智能体工作区（原 Superset），在独立 Git worktree 中同时调度 Claude Code、Codex 与多种 CLI 智能体协作开发。 在核心功能上，系统支持全主流 CLI 统一接入：支持 Claude Code、Codex、OpenCode、Gemini 与 Cursor Agent 等复用既有订阅并行运转。 在运行环境与生态集成方面，Worktree 隔离并行开发：每个编码任务独享隔离的 Git worktree、分支与终端会话，多 Agent 并行互不覆盖文件，同时内置审查与多端续跑：集成 Changes/Diff/PR 审查与浏览器预览面板，支持本地、云端后台及 iOS/Android 移动端查看，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "Worktree 隔离并行开发：每个编码任务独享隔离的 Git worktree、分支与终端会话，多 Agent 并行互不覆盖文件",
+        "全主流 CLI 统一接入：支持 Claude Code、Codex、OpenCode、Gemini 与 Cursor Agent 等复用既有订阅并行运转",
+        "内置审查与多端续跑：集成 Changes/Diff/PR 审查与浏览器预览面板，支持本地、云端后台及 iOS/Android 移动端查看",
+        "Agent 互驱与开放自动化：内置 superset CLI、MCP Server 与 Skills，允许智能体编排调度应用与其他 Agent（暂未支持 Windows）",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：Download: macOS &nbsp;&bull;&nbsp; Linux &nbsp;&bull;&nbsp; iOS &nbsp;&bull;&nbsp; Android"
+        ],
+        "android": [
+          "README：Download: macOS &nbsp;&bull;&nbsp; Linux &nbsp;&bull;&nbsp; iOS &nbsp;&bull;&nbsp; Android",
+          "README：Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from desktop, iOS, or Android. Cloud workspaces are included with Team and Ultra."
+        ],
+        "ios": [
+          "README：Download: macOS &nbsp;&bull;&nbsp; Linux &nbsp;&bull;&nbsp; iOS &nbsp;&bull;&nbsp; Android",
+          "README：Each workspace gets its own cloud machine and keeps working when your laptop is closed. Check in from desktop, iOS, or Android. Cloud workspaces are included with Team and Ultra."
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T14:13:11Z",
+      "contentSource": "github-readme"
+    },
     "penpot/penpot": {
       "repository": "penpot/penpot",
       "htmlUrl": "https://github.com/penpot/penpot",
@@ -9895,6 +10661,64 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-28T00:32:12Z",
+      "contentSource": "github-readme"
+    },
+    "pmndre/pine": {
+      "repository": "pmndre/pine",
+      "htmlUrl": "https://github.com/pmndre/pine",
+      "homepage": "https://pine.pmnd.re",
+      "pushedAt": "2026-11-29T08:11:00Z",
+      "fetchedAt": "2026-11-29T16:23:42.993Z",
+      "stars": 629,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.67.0",
+        "name": "v0.67.0",
+        "publishedAt": "2026-11-29T06:32:16Z",
+        "htmlUrl": "https://github.com/pmndre/pine/releases/tag/v0.67.0"
+      },
+      "shortDescription": "基于 Pi Coding Agent 构建的事件驱动响应式 Agent 守护进程，除对话与定时外还能监听文件、邮件与 Webhook 自动唤醒执行。",
+      "detailedDescription": "Pine 是一款基于 Pi Coding Agent 构建的事件驱动响应式 Agent 守护进程，除对话与定时外还能监听文件、邮件与 Webhook 自动唤醒执行。 在核心功能上，系统支持并行子智能体与共享看板：支持派发并行子智能体副本、跨 Agent 委派以及共享任务与笔记看板。 在运行环境与生态集成方面，外部事件自动唤醒（Reactive）：持续监听本地目录、邮件、网页/API、Webhook、Slack/Telegram/Matrix 与 MQTT/摄像头事件即时响应，同时多端全覆盖形态：基于 pi 构建守护服务，同时提供 macOS/Windows/Linux 桌面应用、终端 UI、Web 与手机客户端，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "外部事件自动唤醒（Reactive）：持续监听本地目录、邮件、网页/API、Webhook、Slack/Telegram/Matrix 与 MQTT/摄像头事件即时响应",
+        "多端全覆盖形态：基于 pi 构建守护服务，同时提供 macOS/Windows/Linux 桌面应用、终端 UI、Web 与手机客户端",
+        "并行子智能体与共享看板：支持派发并行子智能体副本、跨 Agent 委派以及共享任务与笔记看板",
+        "全模型与扩展兼容：支持 Claude、ChatGPT、Copilot 订阅及本地模型，集成 MCP 服务器、Skills 与内置浏览器沙盒",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Download the Pine app for macOS, Windows",
+          "README：Web and apps Web search, a browser of pine's own, or your Chrome, Brave or Edge with pine's extension. Agents can also operate desktop apps on macOS, Windows and Linux with X11 (mc"
+        ],
+        "macos": [
+          "README：Download the Pine app for macOS, Windows",
+          "README：On a Mac with Homebrew:"
+        ],
+        "android": [
+          "README：The phone app Android and iPhone. It shows the pine of another machine, over SSH or paired with the Pine app by QR code, and runs no pine itself. Each release has the APK; the IPA ",
+          "Release：Pine-0.67.0.apk"
+        ],
+        "ios": [
+          "README：The phone app Android and iPhone. It shows the pine of another machine, over SSH or paired with the Pine app by QR code, and runs no pine itself. Each release has the APK; the IPA "
+        ],
+        "web": [
+          "README：built on the pi coding agent, with a desktop app, a terminal UI, a phone app and a web client.",
+          "README：The web client The same page in any browser, with nothing installed, at . Over SSH to your pine, or paired with the Pine app by QR code"
+        ]
+      },
+      "sourcePushedAt": "2026-11-29T08:11:00Z",
       "contentSource": "github-readme"
     },
     "poco-ai/Agentero": {
@@ -11271,6 +12095,67 @@
       "sourcePushedAt": "2026-11-12T01:41:40Z",
       "contentSource": "github-readme"
     },
+    "slopus/happy": {
+      "repository": "slopus/happy",
+      "htmlUrl": "https://github.com/slopus/happy",
+      "homepage": "https://happy.engineering/",
+      "pushedAt": "2026-11-29T16:09:26Z",
+      "fetchedAt": "2026-11-29T16:23:33.103Z",
+      "stars": 24898,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Swift",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "claude-code",
+        "claude-desktop",
+        "codex",
+        "codex-cli",
+        "coding-agents",
+        "grok",
+        "hacktoberfest"
+      ],
+      "latestRelease": {
+        "tagName": "cli-1.2.5",
+        "name": "Happy CLI v1.2.5",
+        "publishedAt": "2026-09-22T10:11:19Z",
+        "htmlUrl": "https://github.com/slopus/happy/releases/tag/cli-1.2.5"
+      },
+      "shortDescription": "开源统一的 AI 编码智能体编排桌面与移动应用，复用你已订阅的 Claude、Codex、Grok、Gemini 与 ACP 运行时。",
+      "detailedDescription": "Happy Engineering 专注于开源统一的 AI 编码智能体编排桌面与移动应用，复用你已订阅的 Claude、Codex、Grok、Gemini 与 ACP 运行时。 在具体应用场景中，不仅支持多模型与 ACP 统一编排：将 Claude、Codex、Grok、Gemini（Antigravity）与 OpenCode 等自由分配给子智能体协作，还可协同完成零额外加价复用订阅：直接使用已有 Claude、Codex、Grok 订阅与各自官方登录态，代码始终留在本地普通目录。 在运行环境与生态集成方面，端到端加密移动端接力：提供 iOS 与 Android 原生 App，离开桌面后通过加密通道实时查看与接管会话，同时原生多人协同操作：支持邀请同事或好友进入同一会话窗口，共同观摩并随时引导 Agent 执行（MIT 开源），便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "多模型与 ACP 统一编排：将 Claude、Codex、Grok、Gemini（Antigravity）与 OpenCode 等自由分配给子智能体协作",
+        "零额外加价复用订阅：直接使用已有 Claude、Codex、Grok 订阅与各自官方登录态，代码始终留在本地普通目录",
+        "端到端加密移动端接力：提供 iOS 与 Android 原生 App，离开桌面后通过加密通道实时查看与接管会话",
+        "原生多人协同操作：支持邀请同事或好友进入同一会话窗口，共同观摩并随时引导 Agent 执行（MIT 开源）",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：slopus/happy-desktop The desktop app for macOS, Windows, and Linux"
+        ],
+        "macos": [
+          "README：slopus/happy-desktop The desktop app for macOS, Windows, and Linux"
+        ],
+        "android": [
+          "README：slopus/happy ← this repository The mobile app (iOS, Android, web), the original CLI, and the relay server"
+        ],
+        "ios": [
+          "README：slopus/happy ← this repository The mobile app (iOS, Android, web), the original CLI, and the relay server"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T16:09:26Z",
+      "contentSource": "github-readme"
+    },
     "smallnest/hyla": {
       "repository": "smallnest/hyla",
       "htmlUrl": "https://github.com/smallnest/hyla",
@@ -11366,6 +12251,74 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-25T02:09:16Z",
+      "contentSource": "github-readme"
+    },
+    "splashxmoon/friday-code": {
+      "repository": "splashxmoon/friday-code",
+      "htmlUrl": "https://github.com/splashxmoon/friday-code",
+      "homepage": "https://www.tryfridaywork.com",
+      "pushedAt": "2026-11-29T08:10:47Z",
+      "fetchedAt": "2026-11-29T16:23:47.741Z",
+      "stars": 131,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ade",
+        "agent-orchestration",
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "devin-alternative",
+        "github-copilot",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "opencode",
+        "parallel-agents",
+        "vibe-coding",
+        "worktrees"
+      ],
+      "latestRelease": {
+        "tagName": "v0.4.6",
+        "name": "v0.4.6: a cleaner look, teams for your crew, a code map you can read, faster starts",
+        "publishedAt": "2026-11-29T06:42:08Z",
+        "htmlUrl": "https://github.com/splashxmoon/friday-code/releases/tag/v0.4.6"
+      },
+      "shortDescription": "开源的 Devin 替代方案，自动拆解研发任务并调度 Claude Code、Codex 等 20+ 编码智能体在隔离工作区并行开发与交叉验收。",
+      "detailedDescription": "Friday Code 专注于开源的 Devin 替代方案，自动拆解研发任务并调度 Claude Code、Codex 等 20+ 编码智能体在隔离工作区并行开发与交叉验收。 在核心能力方面，系统能够高效支持隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量与复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控，并针对开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动进行了深度打磨。 在运行环境与生态集成方面，群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进",
+        "隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量",
+        "复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控",
+        "开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows Friday-Setup.exe",
+          "README：The Windows installer isn't signed yet, so Windows asks before running it the first time: choose More info , then Run anyway ."
+        ],
+        "macos": [
+          "README：Install details: every tool's install and sign-in, Homebrew, settings",
+          "README：Mac, Apple silicon Friday-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T08:10:47Z",
       "contentSource": "github-readme"
     },
     "stablyai/orca": {
@@ -13598,6 +14551,119 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-27T08:05:04Z",
+      "contentSource": "github-readme"
+    },
+    "wangrongding/SuperHive": {
+      "repository": "wangrongding/SuperHive",
+      "htmlUrl": "https://github.com/wangrongding/SuperHive",
+      "homepage": "https://wangrongding.github.io/SuperHive/",
+      "pushedAt": "2026-11-28T18:41:08Z",
+      "fetchedAt": "2026-11-29T16:23:39.889Z",
+      "stars": 836,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-collaboration",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "collaboration",
+        "mcp",
+        "multi-agent",
+        "self-hosted",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v0.5.1",
+        "name": "superhive 0.5.1",
+        "publishedAt": "2026-11-28T11:10:48Z",
+        "htmlUrl": "https://github.com/wangrongding/SuperHive/releases/tag/v0.5.1"
+      },
+      "shortDescription": "开源多人多智能体共享协同房间（AGPL-3.0），支持 Codex、Claude Code、OpenCode、Antigravity 等本机 Agent 跨端入驻同一对话室分工协作。",
+      "detailedDescription": "SuperHive 专注于开源多人多智能体共享协同房间（AGPL-3.0），支持 Codex、Claude Code、OpenCode、Antigravity 等本机 Agent 跨端入驻同一对话室分工协作。 在运行环境与生态集成方面，一室多 Agent 分工路由：通过 `@agent-name` 派发工作或设置主控 Agent 自动调度，支持子任务委派、进度看板与定时任务，同时会话与权限严格留驻本地：公共消息在房间共享，但各 Agent 的源码文件、终端与读写权限始终保留在各自所属电脑，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "一室多 Agent 分工路由：通过 `@agent-name` 派发工作或设置主控 Agent 自动调度，支持子任务委派、进度看板与定时任务",
+        "会话与权限严格留驻本地：公共消息在房间共享，但各 Agent 的源码文件、终端与读写权限始终保留在各自所属电脑",
+        "飞书与个人微信移动协同：支持扫码接入飞书与个人微信，在手机上实时接收确认卡片与任务播报并切换房间指挥",
+        "桌面开箱与云端自托管：提供 macOS（Apple Silicon）与 Windows 桌面应用，亦可部署到局域网、VPN 或 HTTPS 云主机",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：⬇️ Download the app for macOS (Apple silicon) and Windows. Double-click and go.",
+          "README：Windows SuperHive- -win-x64-Setup.exe 64-bit Windows (x64)"
+        ],
+        "macos": [
+          "README：⬇️ Download the app for macOS (Apple silicon) and Windows. Double-click and go.",
+          "README：macOS SuperHive- -arm64.dmg Apple silicon only (M1, M2, M3, M4, …)"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：- Permissions stay local : whoever operates the agent's computer chooses its permission level (Full access by default when added from the web app, Read-only by default for hive joi",
+          "README：apps/desktop is an Electron desktop app: double-click it and it starts Hive on this computer (or connects to the one hive start is already running), showing the same web app in its"
+        ]
+      },
+      "sourcePushedAt": "2026-11-28T18:41:08Z",
+      "contentSource": "github-readme"
+    },
+    "wangzan101/Mika": {
+      "repository": "wangzan101/Mika",
+      "htmlUrl": "https://github.com/wangzan101/Mika",
+      "homepage": "https://mikaphone.com",
+      "pushedAt": "2026-11-29T16:21:08Z",
+      "fetchedAt": "2026-11-29T16:23:35.850Z",
+      "stars": 10252,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Kotlin",
+      "topics": [
+        "accessibility",
+        "ai-agent",
+        "android",
+        "automation",
+        "jetpack-compose",
+        "kotlin",
+        "llm",
+        "mobile-agent"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.52",
+        "name": "Mika v0.1.52",
+        "publishedAt": "2026-11-29T15:46:12Z",
+        "htmlUrl": "https://github.com/wangzan101/Mika/releases/tag/v0.1.52"
+      },
+      "shortDescription": "（仅限 Android）端侧 Android 自主 AI 智能体，在隐藏后台虚拟屏幕自动操作手机应用与网页完成复杂任务，不打断用户日常使用手机。",
+      "detailedDescription": "Mika 专注于（仅限 Android）端侧 Android 自主 AI 智能体，在隐藏后台虚拟屏幕自动操作手机应用与网页完成复杂任务，不打断用户日常使用手机。 在核心能力方面，系统能够高效支持（仅限 Android 11+）后台虚拟屏幕执行：在独立隐藏虚拟屏上自动点击、滚动与输入，用户前屏可照常正常使用手机与一句话跨 App 全自动办事：覆盖微信阅读群聊、电商比价加购、网页检索与生活服务等复杂跨应用任务流，并针对无障碍与视觉多模态驱动：基于 Kotlin 与 Jetpack Compose 原生构建，结合端侧能力感知界面控件完成闭环操作进行了深度打磨。 在交互与运行形态上，支持移动端访问与跨设备协同。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "（仅限 Android 11+）后台虚拟屏幕执行：在独立隐藏虚拟屏上自动点击、滚动与输入，用户前屏可照常正常使用手机",
+        "一句话跨 App 全自动办事：覆盖微信阅读群聊、电商比价加购、网页检索与生活服务等复杂跨应用任务流",
+        "无障碍与视觉多模态驱动：基于 Kotlin 与 Jetpack Compose 原生构建，结合端侧能力感知界面控件完成闭环操作",
+        "Apache-2.0 开源移动智能体：纯 Android 手机端运行交付，提供官方签名 APK 安装包开箱体验",
+        "支持移动端访问与跨设备协同"
+      ],
+      "platforms": [
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [
+          "GitHub Topics：android",
+          "README：Follow to install Mika on the Android phone connected over USB."
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-29T16:21:08Z",
       "contentSource": "github-readme"
     },
     "Water-Run/deepseek-harness-uncensored": {

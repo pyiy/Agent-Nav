@@ -320,6 +320,8 @@ const verifiedUnsupportedPlatforms = {
   'lencx/minke': ['android', 'ios'],
   'different-ai/openwork': ['web'],
   'msitarzewski/agency-agents': ['android', 'ios'],
+  'wangzan101/mika': ['windows', 'macos', 'ios', 'web'],
+  'paradevai/paradev': ['windows'],
 }
 
 const cleanEvidence = (value) => value
