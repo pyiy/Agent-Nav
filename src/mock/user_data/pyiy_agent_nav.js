@@ -2071,6 +2071,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "pi-pocket",
+          "name": "Pi Pocket",
+          "url": "https://tannermidd.github.io/pi-pocket/",
+          "description": "基于 Pi Durable 构建的移动优先、多人协作且可断点续跑的 Pi 编码智能体 Web 与桌面工作台，支持本地电脑启动会话并在手机端随时审阅 Diff 与协同指挥。",
+          "icon": "https://raw.githubusercontent.com/TannerMidd/pi-pocket/main/web/icon-192.png",
+          "githubRepo": "TannerMidd/pi-pocket",
+          "features": [
+            "Pi Durable 持久化续跑与定时跟进：服务重启后自动恢复运行上下文，并支持预约巡检与 Pull Request 状态持续追踪",
+            "移动优先与多人实时协同：电脑本地运行代码会话，支持手机端审阅 Diff、排队发送跟进指令及邀请协作者同步围观或接管引导",
+            "IM Relay 双向桥接与多会话 PiP：支持接入 Discord、Slack、Telegram 与 Matrix 对话触发任务，并通过画中画（PiP）并行盯看多个会话",
+            "Agent Teams 编排与内置沙盒工具：支持子智能体/团队协同回传、内置 Chromium 浏览器操作与产物预览，并可分叉至独立 Git worktree 试验",
+            "全端运行形态与远程访问：支持 npm/npx、Windows/macOS 桌面安装包、Termux（Android）、Docker/Nix 及 LAN、Tailscale 与 Cloudflare 安全远程连接"
+          ]
+        },
+        {
           "id": "pi-app",
           "name": "Pi App",
           "url": "https://github.com/justhil/pi-app",

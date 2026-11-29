@@ -2,8 +2,8 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-29T05:56:02.564Z
-> 收录规模: 9 个分类，共 267 款精选开源 Agent 与工具
+> 生成时间: 2026-11-29T08:54:51.459Z
+> 收录规模: 9 个分类，共 268 款精选开源 Agent 与工具
 
 ---
 
@@ -1506,7 +1506,7 @@
 
 ---
 
-## 分类：Pi类Agent (25 款)
+## 分类：Pi类Agent (26 款)
 Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器与边缘物联网芯片上的轻量化自主代理部署。针对低算力、受限内存与离线弱网环境进行了高度指令精简与模型量化，实现低延迟本地自主控制与传感器联动。为家庭自动化、边缘机器视觉与便携式自主机器人系统提供低功耗的智能大脑。
 
 ### Ekko Studio (原 Hermes Studio) (11833 Stars) [TypeScript]
@@ -1603,6 +1603,17 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 多项目工作区、Git 状态可视化与内置终端集成
   * 图形化模型路由配置、插件扩展与参数管理
   * 基于 Electron + React 19 + TypeScript 构建的跨平台桌面应用
+
+### Pi Pocket (913 Stars) [TypeScript]
+- 官网/主页: https://tannermidd.github.io/pi-pocket/
+- GitHub: https://github.com/TannerMidd/pi-pocket
+- 简介: Pi Pocket 是一款基于 Pi Durable 构建的移动优先、多人协作且可断点续跑的 Pi 编码智能体 Web 与桌面工作台，支持本地电脑启动会话并在手机端随时审阅 Diff 与协同指挥。 在核心能力方面，系统能够高效支持Pi Durable 持久化续跑与定时跟进：服务重启后自动恢复运行上下文，并支持预约巡检与 Pull Request 状态持续追踪与IM Relay 双向桥接与多会话 PiP：支持接入 Discord、Slack、Telegram 与 Matrix 对话触发任务，并通过画中画（PiP）并行盯看多个会话，并针对全端运行形态与远程访问：支持 npm/npx、Windows/macOS 桌面安装包、Termux（Android）、Docker/Nix 及 LAN、Tailscale 与 Cloudflare 安全远程连接进行了深度打磨。 在运行环境与生态集成方面，移动优先与多人实时协同：电脑本地运行代码会话，支持手机端审阅 Diff、排队发送跟进指令及邀请协作者同步围观或接管引导，同时Agent Teams 编排与内置沙盒工具：支持子智能体/团队协同回传、内置 Chromium 浏览器操作与产物预览，并可分叉至独立 Git worktree 试验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * Pi Durable 持久化续跑与定时跟进：服务重启后自动恢复运行上下文，并支持预约巡检与 Pull Request 状态持续追踪
+  * 移动优先与多人实时协同：电脑本地运行代码会话，支持手机端审阅 Diff、排队发送跟进指令及邀请协作者同步围观或接管引导
+  * IM Relay 双向桥接与多会话 PiP：支持接入 Discord、Slack、Telegram 与 Matrix 对话触发任务，并通过画中画（PiP）并行盯看多个会话
+  * Agent Teams 编排与内置沙盒工具：支持子智能体/团队协同回传、内置 Chromium 浏览器操作与产物预览，并可分叉至独立 Git worktree 试验
+  * 全端运行形态与远程访问：支持 npm/npx、Windows/macOS 桌面安装包、Termux（Android）、Docker/Nix 及 LAN、Tailscale 与 Cloudflare 安全远程连接
 
 ### Pi App (417 Stars) [TypeScript]
 - 官网/主页: https://github.com/justhil/pi-app

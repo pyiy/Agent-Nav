@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T05:55:58.503Z",
-  "repositoryCount": 255,
-  "successfulCount": 253,
+  "generatedAt": "2026-11-29T08:54:08.489Z",
+  "repositoryCount": 256,
+  "successfulCount": 254,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -11948,6 +11948,62 @@
         "web": []
       },
       "sourcePushedAt": "2026-02-25T01:17:49Z",
+      "contentSource": "github-readme"
+    },
+    "TannerMidd/pi-pocket": {
+      "repository": "TannerMidd/pi-pocket",
+      "htmlUrl": "https://github.com/TannerMidd/pi-pocket",
+      "homepage": "https://tannermidd.github.io/pi-pocket/",
+      "pushedAt": "2026-11-29T03:53:50Z",
+      "fetchedAt": "2026-11-29T08:54:08.489Z",
+      "stars": 913,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "coding-agent",
+        "mobile",
+        "multiplayer",
+        "omarchy",
+        "pi",
+        "pi-durable",
+        "pwa",
+        "self-hosted"
+      ],
+      "latestRelease": {
+        "tagName": "v0.31.0",
+        "name": "Pi Pocket 0.31.0: Pocket Surfaces, Gondolin sandboxes, Classifier Hub, Pi 1.7",
+        "publishedAt": "2026-11-29T03:55:52Z",
+        "htmlUrl": "https://github.com/TannerMidd/pi-pocket/releases/tag/v0.31.0"
+      },
+      "shortDescription": "基于 Pi Durable 构建的移动优先、多人协作且可断点续跑的 Pi 编码智能体 Web 与桌面工作台，支持本地电脑启动会话并在手机端随时审阅 Diff 与协同指挥。",
+      "detailedDescription": "Pi Pocket 是一款基于 Pi Durable 构建的移动优先、多人协作且可断点续跑的 Pi 编码智能体 Web 与桌面工作台，支持本地电脑启动会话并在手机端随时审阅 Diff 与协同指挥。 在核心能力方面，系统能够高效支持Pi Durable 持久化续跑与定时跟进：服务重启后自动恢复运行上下文，并支持预约巡检与 Pull Request 状态持续追踪与IM Relay 双向桥接与多会话 PiP：支持接入 Discord、Slack、Telegram 与 Matrix 对话触发任务，并通过画中画（PiP）并行盯看多个会话，并针对全端运行形态与远程访问：支持 npm/npx、Windows/macOS 桌面安装包、Termux（Android）、Docker/Nix 及 LAN、Tailscale 与 Cloudflare 安全远程连接进行了深度打磨。 在运行环境与生态集成方面，移动优先与多人实时协同：电脑本地运行代码会话，支持手机端审阅 Diff、排队发送跟进指令及邀请协作者同步围观或接管引导，同时Agent Teams 编排与内置沙盒工具：支持子智能体/团队协同回传、内置 Chromium 浏览器操作与产物预览，并可分叉至独立 Git worktree 试验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "Pi Durable 持久化续跑与定时跟进：服务重启后自动恢复运行上下文，并支持预约巡检与 Pull Request 状态持续追踪",
+        "移动优先与多人实时协同：电脑本地运行代码会话，支持手机端审阅 Diff、排队发送跟进指令及邀请协作者同步围观或接管引导",
+        "IM Relay 双向桥接与多会话 PiP：支持接入 Discord、Slack、Telegram 与 Matrix 对话触发任务，并通过画中画（PiP）并行盯看多个会话",
+        "Agent Teams 编排与内置沙盒工具：支持子智能体/团队协同回传、内置 Chromium 浏览器操作与产物预览，并可分叉至独立 Git worktree 试验",
+        "全端运行形态与远程访问：支持 npm/npx、Windows/macOS 桌面安装包、Termux（Android）、Docker/Nix 及 LAN、Tailscale 与 Cloudflare 安全远程连接"
+      ],
+      "platforms": [
+        "windows",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- Windows: Pi-Pocket-Setup- .exe . Install Git for Windows if you need Pi’s shell tools and don’t already have Bash.",
+          "Release：Pi-Pocket-Setup-0.31.0.exe"
+        ],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "GitHub Topics：pwa"
+        ]
+      },
+      "sourcePushedAt": "2026-11-29T03:53:50Z",
       "contentSource": "github-readme"
     },
     "techflag/workdsh": {
