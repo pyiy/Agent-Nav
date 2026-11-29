@@ -1,0 +1,11 @@
+schema: comet.native.children.v2
+children:
+  - name: edge-admin-security
+    depends_on: []
+    covers: [A4, A5, A6, A7, A8]
+  - name: frontend-design-search
+    depends_on: []
+    covers: [A1, A2, A3, A11, A12]
+  - name: seo-geo-discovery
+    depends_on: [edge-admin-security, frontend-design-search]
+    covers: [A9, A10]
