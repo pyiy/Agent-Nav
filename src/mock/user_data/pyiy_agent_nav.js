@@ -683,19 +683,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "kun",
-          "name": "Kun",
-          "url": "https://www.kun-agent.com",
-          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
-          "icon": "https://github.com/KunAgent.png?size=128",
-          "githubRepo": "KunAgent/Kun",
-          "features": [
-            "统一处理编码、写作、设计与研究任务",
-            "桌面 GUI 与 TUI 共用同一运行时",
-            "支持 MCP、多 Agent 和本地优先数据"
-          ]
-        },
-        {
           "id": "oh-my-hermes",
           "name": "oh-my-hermes",
           "url": "https://omher.app",
@@ -707,6 +694,19 @@ export const mockData = {
             "自适应多模型通道路由：每条工作通道按任务类别（ultrabrain、deep、quick 等）智能匹配模型与推理强度",
             "100+ 按需专家技能扩展：内置全栈工程、Rust、安全审计等专业技能库，路由器按需自动接入协同",
             "可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据"
+          ]
+        },
+        {
+          "id": "kun",
+          "name": "Kun",
+          "url": "https://www.kun-agent.com",
+          "description": "覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。",
+          "icon": "https://github.com/KunAgent.png?size=128",
+          "githubRepo": "KunAgent/Kun",
+          "features": [
+            "统一处理编码、写作、设计与研究任务",
+            "桌面 GUI 与 TUI 共用同一运行时",
+            "支持 MCP、多 Agent 和本地优先数据"
           ]
         },
         {
@@ -1313,19 +1313,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openteams",
-          "name": "OpenTeams",
-          "url": "https://openteams-lab.com",
-          "description": "用一支 AI Agent 团队共同规划、构建并交付项目。",
-          "icon": "https://github.com/openteams-lab.png?size=128",
-          "githubRepo": "openteams-lab/openteams",
-          "features": [
-            "把复杂目标拆分给多个专业 Agent",
-            "覆盖规划、编码与交付流程",
-            "兼容 Claude Code、Codex 与 OpenCode"
-          ]
-        },
-        {
           "id": "runner",
           "name": "Runner",
           "url": "https://github.com/yicheng47/runner",
@@ -1337,6 +1324,19 @@ export const mockData = {
             "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
             "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
             "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
+          ]
+        },
+        {
+          "id": "openteams",
+          "name": "OpenTeams",
+          "url": "https://openteams-lab.com",
+          "description": "用一支 AI Agent 团队共同规划、构建并交付项目。",
+          "icon": "https://github.com/openteams-lab.png?size=128",
+          "githubRepo": "openteams-lab/openteams",
+          "features": [
+            "把复杂目标拆分给多个专业 Agent",
+            "覆盖规划、编码与交付流程",
+            "兼容 Claude Code、Codex 与 OpenCode"
           ]
         },
         {
@@ -1423,6 +1423,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "kettu",
+          "name": "Kettu",
+          "url": "https://www.kettu.sh",
+          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
+          "icon": "https://raw.githubusercontent.com/KettuAI/Kettu/main/build/icon.png",
+          "githubRepo": "KettuAI/Kettu",
+          "features": [
+            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
+            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
+            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
+            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
+          ]
+        },
+        {
           "id": "lorca",
           "name": "Lorca",
           "url": "https://lorca.app",
@@ -1435,20 +1449,6 @@ export const mockData = {
             "机器人任务接力与编排：群聊中 Bot 可相互委派任务，自主协同达成目标",
             "端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密",
             "原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持"
-          ]
-        },
-        {
-          "id": "kettu",
-          "name": "Kettu",
-          "url": "https://www.kettu.sh",
-          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
-          "icon": "https://raw.githubusercontent.com/KettuAI/Kettu/main/build/icon.png",
-          "githubRepo": "KettuAI/Kettu",
-          "features": [
-            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
-            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
-            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
-            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
           ]
         },
         {
@@ -1677,20 +1677,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "mobius",
-          "name": "Mobius",
-          "url": "https://mobius.nutshellai.cn/",
-          "description": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
-          "icon": "https://github.com/mobius-system.png?size=128",
-          "githubRepo": "mobius-system/mobius",
-          "features": [
-            "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
-            "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
-            "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
-            "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
-          ]
-        },
-        {
           "id": "worldbase",
           "name": "WorldBase",
           "url": "https://worldbase.world",
@@ -1702,6 +1688,20 @@ export const mockData = {
             "API 自动验证与数据分析：智能体可自主调用运行中子项目的 API 检验修改效果，并直连查询本地 SQLite 数据库做分析",
             "进程托管与局域网直连：自动编排子项目进程启停与端口分配，内置 LAN Server 支持局域网直接访问所有自建项目",
             "Rust 同核驱动三端协同：Electron 桌面（Win/Mac/Linux）、Flutter 移动（Android/iOS）与 CLI 共用同一本地 Agent 核心，数据零出本机"
+          ]
+        },
+        {
+          "id": "mobius",
+          "name": "Mobius",
+          "url": "https://mobius.nutshellai.cn/",
+          "description": "首个自进化的开源 Agent OS，连接团队、AI 智能体、设备与算力，支持随使用自我改写与持续进化。",
+          "icon": "https://github.com/mobius-system.png?size=128",
+          "githubRepo": "mobius-system/mobius",
+          "features": [
+            "自进化操作系统：随日常使用自我重构与改写自身代码，具备全链路改动版本追溯",
+            "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
+            "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
+            "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
           ]
         },
         {
@@ -2351,6 +2351,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "prometheus",
+          "name": "Prometheus",
+          "url": "https://github.com/Mouseww/Prometheus",
+          "description": "开源可自托管的跨端 AI Agent 工作台，TUI、桌面、Web 与安卓共用同一会话，支持对话中途无缝切换 Pi、Claude Code、Codex 与 OpenCode。",
+          "icon": "https://github.com/Mouseww.png?size=128",
+          "githubRepo": "Mouseww/Prometheus",
+          "features": [
+            "会话内实时切换 Agent 运行时：对话中途可随时在 Pi、Claude Code、Codex、OpenCode 与 ACP 智能体间切换，上下文无损延续",
+            "四端统一会话续接：桌面端（Tauri 2）、Web 浏览器、TUI 终端与 Android 客户端共用一套服务端与协议，出门手机无缝续接",
+            "隐私面罩与先问再做防线：写文件与命令执行前弹窗完整确认，连接串与密钥等机密在出网前经 Veil 隐私面罩脱敏换化名",
+            "万物皆插件与自主目标推进：通过 definePlugin 扩展网关、知识库、MCP、Computer Use 与内置浏览器，支持 /goal 连续循环执行"
+          ]
+        },
+        {
           "id": "picove",
           "name": "PiCove",
           "url": "https://github.com/Skitre/PiCove",
@@ -2376,20 +2390,6 @@ export const mockData = {
             "读取授权的本地文件并跨会话记忆上下文",
             "通过 mini tools、Skills 与 MCP 扩展能力",
             "支持 13+ 云模型提供商及本地模型"
-          ]
-        },
-        {
-          "id": "prometheus",
-          "name": "Prometheus",
-          "url": "https://github.com/Mouseww/Prometheus",
-          "description": "开源可自托管的跨端 AI Agent 工作台，TUI、桌面、Web 与安卓共用同一会话，支持对话中途无缝切换 Pi、Claude Code、Codex 与 OpenCode。",
-          "icon": "https://github.com/Mouseww.png?size=128",
-          "githubRepo": "Mouseww/Prometheus",
-          "features": [
-            "会话内实时切换 Agent 运行时：对话中途可随时在 Pi、Claude Code、Codex、OpenCode 与 ACP 智能体间切换，上下文无损延续",
-            "四端统一会话续接：桌面端（Tauri 2）、Web 浏览器、TUI 终端与 Android 客户端共用一套服务端与协议，出门手机无缝续接",
-            "隐私面罩与先问再做防线：写文件与命令执行前弹窗完整确认，连接串与密钥等机密在出网前经 Veil 隐私面罩脱敏换化名",
-            "万物皆插件与自主目标推进：通过 definePlugin 扩展网关、知识库、MCP、Computer Use 与内置浏览器，支持 /goal 连续循环执行"
           ]
         },
         {
@@ -3015,19 +3015,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "personacli",
-          "name": "Persona",
-          "url": "https://jayamitkatariya.github.io/personacli/",
-          "description": "用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。",
-          "icon": "https://github.com/jayamitkatariya.png?size=128",
-          "githubRepo": "jayamitkatariya/personacli",
-          "features": [
-            "以普通 Markdown 文件保存笔记、任务与项目资料",
-            "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
-            "内置看板、语音输入及可供其他 Agent 使用的 MCP 服务"
-          ]
-        },
-        {
           "id": "trek",
           "name": "Trek",
           "url": "https://trekdesktop.com",
@@ -3039,6 +3026,19 @@ export const mockData = {
             "关键方案卡人工审批流：直观呈现在旁等待确认的计划与文件变更列表，搭配 Dock/系统托盘角标实时提醒待办线程",
             "Rust 原生极速体验：原生适配 macOS 13+（支持 iOS Simulator 集成）、Windows 11 与 Linux，资源轻巧响应迅速（Apache-2.0）",
             "iPhone 伴侣与移动远程控制：内置 iOS 原生伴侣客户端并支持通过手机浏览器安全远程查看与审批任务"
+          ]
+        },
+        {
+          "id": "personacli",
+          "name": "Persona",
+          "url": "https://jayamitkatariya.github.io/personacli/",
+          "description": "用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。",
+          "icon": "https://github.com/jayamitkatariya.png?size=128",
+          "githubRepo": "jayamitkatariya/personacli",
+          "features": [
+            "以普通 Markdown 文件保存笔记、任务与项目资料",
+            "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
+            "内置看板、语音输入及可供其他 Agent 使用的 MCP 服务"
           ]
         },
         {
