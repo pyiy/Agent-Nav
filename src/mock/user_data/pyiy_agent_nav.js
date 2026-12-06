@@ -1188,19 +1188,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aqbot",
-          "name": "AQBot",
-          "url": "https://app.aqbot.top",
-          "description": "融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。",
-          "icon": "https://github.com/AQBot-Desktop.png?size=128",
-          "githubRepo": "AQBot-Desktop/AQBot",
-          "features": [
-            "统一提供 AI 对话、Agent 与模型网关能力",
-            "采用 Rust 与 Tauri 构建轻量桌面体验",
-            "支持跨平台使用及 OpenClaw 生态"
-          ]
-        },
-        {
           "id": "antumi",
           "name": "Antumi",
           "url": "https://github.com/flyhero/antumi",
@@ -1212,6 +1199,19 @@ export const mockData = {
             "额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交",
             "委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话",
             "全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI"
+          ]
+        },
+        {
+          "id": "aqbot",
+          "name": "AQBot",
+          "url": "https://app.aqbot.top",
+          "description": "融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。",
+          "icon": "https://github.com/AQBot-Desktop.png?size=128",
+          "githubRepo": "AQBot-Desktop/AQBot",
+          "features": [
+            "统一提供 AI 对话、Agent 与模型网关能力",
+            "采用 Rust 与 Tauri 构建轻量桌面体验",
+            "支持跨平台使用及 OpenClaw 生态"
           ]
         },
         {
@@ -1299,6 +1299,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "open-vetta",
+          "name": "OpenVetta",
+          "url": "https://www.openvetta.com",
+          "description": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
+          "icon": "https://github.com/openvetta.png?size=128",
+          "githubRepo": "openvetta/open-vetta",
+          "features": [
+            "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
+            "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
+            "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
+            "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+          ]
+        },
+        {
           "id": "myagents",
           "name": "MyAgents",
           "url": "https://myagents.io",
@@ -1310,20 +1324,6 @@ export const mockData = {
             "条件触发 Task 任务中心：支持定时检查本地脚本并在满足条件后再唤醒 Agent 执行，亦提供持续推进的 Goal Mode",
             "AgentNet 跨设备加密组网：无需自建服务器即可将多台电脑接入任务网络，端到端加密跨设备交接环境与资料",
             "IM 通道与 Space 协作空间：内置飞书、钉钉与 Telegram 接入，支持 macOS 13+ 与 Windows 10+ 开箱安装"
-          ]
-        },
-        {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
-          "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -1340,17 +1340,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "open-vetta",
-          "name": "OpenVetta",
-          "url": "https://www.openvetta.com",
-          "description": "开源本地优先的编程与自主智能体工作台，支持自备模型密钥（BYOK）、MCP 协议、Skills 技能系统、自动化工作流与私有知识库。",
-          "icon": "https://github.com/openvetta.png?size=128",
-          "githubRepo": "openvetta/open-vetta",
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
           "features": [
-            "本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境",
-            "自带模型密钥接入（BYOK）：支持接入主流商业大模型与本地开源模型",
-            "扩展生态支持：原生支持 MCP 协议、Agent Skills 技能系统与自动化工作流",
-            "跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区"
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
           ]
         },
         {
@@ -1396,16 +1396,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "open-session",
-          "name": "Open Session",
-          "url": "https://opensession.com",
-          "description": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
-          "icon": "https://github.com/tellahq.png?size=128",
-          "githubRepo": "tellahq/opensession",
+          "id": "kettu",
+          "name": "Kettu",
+          "url": "https://www.kettu.sh",
+          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
+          "icon": "https://raw.githubusercontent.com/KettuAI/Kettu/main/build/icon.png",
+          "githubRepo": "KettuAI/Kettu",
           "features": [
-            "通过 Web 界面在独立 Git worktree 中管理编码会话",
-            "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
-            "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
+            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
+            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
+            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
+            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
           ]
         },
         {
@@ -1423,17 +1424,16 @@ export const mockData = {
           ]
         },
         {
-          "id": "kettu",
-          "name": "Kettu",
-          "url": "https://www.kettu.sh",
-          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
-          "icon": "https://raw.githubusercontent.com/KettuAI/Kettu/main/build/icon.png",
-          "githubRepo": "KettuAI/Kettu",
+          "id": "open-session",
+          "name": "Open Session",
+          "url": "https://opensession.com",
+          "description": "基于 Pi 引擎的自托管 Agent 基础设施，在 Git worktree 或隔离沙箱中运行编码会话。",
+          "icon": "https://github.com/tellahq.png?size=128",
+          "githubRepo": "tellahq/opensession",
           "features": [
-            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
-            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
-            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
-            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
+            "通过 Web 界面在独立 Git worktree 中管理编码会话",
+            "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
+            "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
           ]
         },
         {
@@ -1677,6 +1677,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "hermes-conduit-desktop",
+          "name": "Conduit (Hermes Desktop)",
+          "url": "https://hermesconduit.app/desktop/",
+          "description": "面向 Hermes Agent 的全平台桌面客户端，与 iPhone 版 Conduit 共用后台会话、即时审批通知与多主机并行工作台。",
+          "icon": "https://github.com/kaishi00.png?size=128",
+          "githubRepo": "kaishi00/hermes-conduit-desktop",
+          "features": [
+            "多主机协同与移动一致体验：并排连接多台 Hermes 主机，与移动端 Conduit 共享同一套对话、机器人与待审批（Needs you）视图",
+            "快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标",
+            "受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音",
+            "三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行"
+          ]
+        },
+        {
           "id": "worldbase",
           "name": "WorldBase",
           "url": "https://worldbase.world",
@@ -1702,20 +1716,6 @@ export const mockData = {
             "全域统一工作网络：一站式打通与连接团队成员、AI Agent、终端设备与本地/云端算力",
             "多智能体无缝协同：内置支持 Claude Code、Codex 等主流编码 Agent 与异构模型路由",
             "多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署"
-          ]
-        },
-        {
-          "id": "hermes-conduit-desktop",
-          "name": "Conduit (Hermes Desktop)",
-          "url": "https://hermesconduit.app/desktop/",
-          "description": "面向 Hermes Agent 的全平台桌面客户端，与 iPhone 版 Conduit 共用后台会话、即时审批通知与多主机并行工作台。",
-          "icon": "https://github.com/kaishi00.png?size=128",
-          "githubRepo": "kaishi00/hermes-conduit-desktop",
-          "features": [
-            "多主机协同与移动一致体验：并排连接多台 Hermes 主机，与移动端 Conduit 共享同一套对话、机器人与待审批（Needs you）视图",
-            "快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标",
-            "受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音",
-            "三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行"
           ]
         },
         {
@@ -2934,6 +2934,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "ship-studio",
+          "name": "Ship Studio",
+          "url": "https://www.ship.studio",
+          "description": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
+          "icon": "https://github.com/ship-studio.png?size=128",
+          "githubRepo": "ship-studio/ship-studio",
+          "features": [
+            "在同一窗口使用 Claude Code、Codex 或 OpenCode",
+            "提供实时预览、响应式断点与可视化元素编辑",
+            "集成 GitHub、分支、PR、快照及一键部署"
+          ]
+        },
+        {
           "id": "xiaoye-ai",
           "name": "Xiaoye AI",
           "url": "https://github.com/capybara-zy/xiaoye-ai",
@@ -2945,19 +2958,6 @@ export const mockData = {
             "异步视频生成工作流：支持 Seedance、Veo 3.1 等模型的文生视频与图生视频任务调度及状态轮询",
             "电商营销图与提示词工程：内置模板化商品图批量生成、DeepSeek 驱动的提示词改写与以图反推提示词工具",
             "社区广场与积分体系：内置作品展示广场支持点赞与 Remix 二创，并结合邮箱、OAuth 登录与任务积分流转管理"
-          ]
-        },
-        {
-          "id": "ship-studio",
-          "name": "Ship Studio",
-          "url": "https://www.ship.studio",
-          "description": "把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。",
-          "icon": "https://github.com/ship-studio.png?size=128",
-          "githubRepo": "ship-studio/ship-studio",
-          "features": [
-            "在同一窗口使用 Claude Code、Codex 或 OpenCode",
-            "提供实时预览、响应式断点与可视化元素编辑",
-            "集成 GitHub、分支、PR、快照及一键部署"
           ]
         },
         {
