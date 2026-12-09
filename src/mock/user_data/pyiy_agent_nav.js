@@ -1257,20 +1257,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aether",
-          "name": "Aether (扶摇)",
-          "url": "https://aether.baimoqilin.com",
-          "description": "面向移动端与桌面的轻量原生 AI 智能体工作台（Aether 扶摇），支持 Android、iOS 与 macOS，把 Codex 级编码助手带到多端设备。",
-          "icon": "https://github.com/Zhou-Shilin.png?size=128",
-          "githubRepo": "Zhou-Shilin/Aether",
-          "features": [
-            "多端原生轻量客户端：原生适配 Android、iOS 与 macOS，打造随身携带的 Codex 级智能体体验",
-            "代码与终端协同能力：支持移动端快速审阅 Diff、执行轻量脚本与远程工作区漫游",
-            "多模型自由配置：支持快速配置主流大模型 API 与本地私有端点，密钥安全存储",
-            "现代响应式体验：针对触屏与键盘输入深度优化，提供沉浸式多会话管理与快捷指令"
-          ]
-        },
-        {
           "id": "pine",
           "name": "Pine",
           "url": "https://pine.pmnd.re",
@@ -1282,6 +1268,20 @@ export const mockData = {
             "多端全覆盖形态：基于 pi 构建守护服务，同时提供 macOS/Windows/Linux 桌面应用、终端 UI、Web 与手机客户端",
             "并行子智能体与共享看板：支持派发并行子智能体副本、跨 Agent 委派以及共享任务与笔记看板",
             "全模型与扩展兼容：支持 Claude、ChatGPT、Copilot 订阅及本地模型，集成 MCP 服务器、Skills 与内置浏览器沙盒"
+          ]
+        },
+        {
+          "id": "aether",
+          "name": "Aether (扶摇)",
+          "url": "https://aether.baimoqilin.com",
+          "description": "面向移动端与桌面的轻量原生 AI 智能体工作台（Aether 扶摇），支持 Android、iOS 与 macOS，把 Codex 级编码助手带到多端设备。",
+          "icon": "https://github.com/Zhou-Shilin.png?size=128",
+          "githubRepo": "Zhou-Shilin/Aether",
+          "features": [
+            "多端原生轻量客户端：原生适配 Android、iOS 与 macOS，打造随身携带的 Codex 级智能体体验",
+            "代码与终端协同能力：支持移动端快速审阅 Diff、执行轻量脚本与远程工作区漫游",
+            "多模型自由配置：支持快速配置主流大模型 API 与本地私有端点，密钥安全存储",
+            "现代响应式体验：针对触屏与键盘输入深度优化，提供沉浸式多会话管理与快捷指令"
           ]
         },
         {
@@ -1368,6 +1368,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "tarobird",
+          "name": "TaroBird",
+          "url": "https://cloveric.github.io/tarobird-site/",
+          "description": "像即时通讯工具般易用的开源自托管 ADE（智能体开发环境），支持在桌面与手机随时指挥多台机器上的 Codex、Claude Code 与 Pi 等 CLI 智能体。",
+          "icon": "https://github.com/cloveric.png?size=128",
+          "githubRepo": "cloveric/tarobird",
+          "features": [
+            "IM 化全平台对话工作台：macOS、Windows、iOS、Android 与 Web 共享同一批 Bot 与对话，手机随时接续电脑终端任务",
+            "ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务",
+            "多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件",
+            "原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机"
+          ]
+        },
+        {
           "id": "diri",
           "name": "Diri",
           "url": "https://diri.sh",
@@ -1407,20 +1421,6 @@ export const mockData = {
             "透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置",
             "本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务",
             "Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商"
-          ]
-        },
-        {
-          "id": "tarobird",
-          "name": "TaroBird",
-          "url": "https://cloveric.github.io/tarobird-site/",
-          "description": "像即时通讯工具般易用的开源自托管 ADE（智能体开发环境），支持在桌面与手机随时指挥多台机器上的 Codex、Claude Code 与 Pi 等 CLI 智能体。",
-          "icon": "https://github.com/cloveric.png?size=128",
-          "githubRepo": "cloveric/tarobird",
-          "features": [
-            "IM 化全平台对话工作台：macOS、Windows、iOS、Android 与 Web 共享同一批 Bot 与对话，手机随时接续电脑终端任务",
-            "ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务",
-            "多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件",
-            "原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机"
           ]
         },
         {
@@ -1663,20 +1663,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "friday-code",
-          "name": "Friday Code",
-          "url": "https://www.tryfridaywork.com",
-          "description": "开源的 Devin 替代方案，自动拆解研发任务并调度 Claude Code、Codex 等 20+ 编码智能体在隔离工作区并行开发与交叉验收。",
-          "icon": "https://raw.githubusercontent.com/splashxmoon/friday-code/main/docs/assets/logo.svg",
-          "githubRepo": "splashxmoon/friday-code",
-          "features": [
-            "群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进",
-            "隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量",
-            "复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控",
-            "开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动"
-          ]
-        },
-        {
           "id": "hermes-conduit-desktop",
           "name": "Conduit (Hermes Desktop)",
           "url": "https://hermesconduit.app/desktop/",
@@ -1688,6 +1674,20 @@ export const mockData = {
             "快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标",
             "受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音",
             "三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行"
+          ]
+        },
+        {
+          "id": "friday-code",
+          "name": "Friday Code",
+          "url": "https://www.tryfridaywork.com",
+          "description": "开源的 Devin 替代方案，自动拆解研发任务并调度 Claude Code、Codex 等 20+ 编码智能体在隔离工作区并行开发与交叉验收。",
+          "icon": "https://raw.githubusercontent.com/splashxmoon/friday-code/main/docs/assets/logo.svg",
+          "githubRepo": "splashxmoon/friday-code",
+          "features": [
+            "群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进",
+            "隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量",
+            "复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控",
+            "开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动"
           ]
         },
         {
@@ -1873,20 +1873,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "hyla",
-          "name": "Hyla",
-          "url": "https://hyla.rpcx.io",
-          "description": "知名 Go 专家 smallnest 开源的跨平台原生 Coding Agent 终端（雨蛙 Hyla），支持在 macOS、Windows 和 Linux 上按项目分组管理 Claude Code、Codex、Pi、OpenCode 等会话。",
-          "icon": "https://github.com/smallnest.png?size=128",
-          "githubRepo": "smallnest/hyla",
-          "features": [
-            "专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅",
-            "项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器",
-            "跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态",
-            "跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置"
-          ]
-        },
-        {
           "id": "lumi",
           "name": "Lumi",
           "url": "https://letlumi.com",
@@ -1898,6 +1884,20 @@ export const mockData = {
             "复用已有 AI 订阅：深度接入 GitHub Copilot SDK、ChatGPT 订阅、商业 API 或本地 Ollama 模型",
             "代码、文档与网页全场景覆盖：端到端处理多类型工程文件并可在手机端无缝接续任务",
             "原生 MCP 工具协议扩展：支持 Model Context Protocol 插件，安全扩展外部工具"
+          ]
+        },
+        {
+          "id": "hyla",
+          "name": "Hyla",
+          "url": "https://hyla.rpcx.io",
+          "description": "知名 Go 专家 smallnest 开源的跨平台原生 Coding Agent 终端（雨蛙 Hyla），支持在 macOS、Windows 和 Linux 上按项目分组管理 Claude Code、Codex、Pi、OpenCode 等会话。",
+          "icon": "https://github.com/smallnest.png?size=128",
+          "githubRepo": "smallnest/hyla",
+          "features": [
+            "专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅",
+            "项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器",
+            "跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态",
+            "跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置"
           ]
         },
         {
