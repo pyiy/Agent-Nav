@@ -559,19 +559,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "cindy",
-          "name": "Cindy",
-          "url": "https://cindy.app",
-          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
-          "icon": "https://github.com/makecindy.png?size=128",
-          "githubRepo": "makecindy/cindy",
-          "features": [
-            "无需复杂配置即可开始执行任务",
-            "支持桌面与移动设备协同使用",
-            "兼容 Claude Code、Codex 等能力"
-          ]
-        },
-        {
           "id": "mika",
           "name": "Mika",
           "url": "https://mikaphone.com",
@@ -584,6 +571,19 @@ export const mockData = {
             "一句话跨 App 全自动办事：覆盖微信阅读群聊、电商比价加购、网页检索与生活服务等复杂跨应用任务流",
             "无障碍与视觉多模态驱动：基于 Kotlin 与 Jetpack Compose 原生构建，结合端侧能力感知界面控件完成闭环操作",
             "Apache-2.0 开源移动智能体：纯 Android 手机端运行交付，提供官方签名 APK 安装包开箱体验"
+          ]
+        },
+        {
+          "id": "cindy",
+          "name": "Cindy",
+          "url": "https://cindy.app",
+          "description": "开箱即用、覆盖桌面与移动端的开源个人 AI Agent。",
+          "icon": "https://github.com/makecindy.png?size=128",
+          "githubRepo": "makecindy/cindy",
+          "features": [
+            "无需复杂配置即可开始执行任务",
+            "支持桌面与移动设备协同使用",
+            "兼容 Claude Code、Codex 等能力"
           ]
         },
         {
@@ -1051,20 +1051,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "grok-app",
-          "name": "Grok App",
-          "url": "https://grok-app.com",
-          "description": "围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。",
-          "icon": "https://github.com/RongleCat.png?size=128",
-          "githubRepo": "RongleCat/grok-app",
-          "features": [
-            "通过 ACP 协议运行 Grok Build 会话并精细控制工具权限",
-            "整合多项目、Git worktree、代码编辑、差异审查与媒体预览",
-            "支持多个并行会话、自动化任务和 MCP、技能及插件扩展",
-            "可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent"
-          ]
-        },
-        {
           "id": "alook",
           "name": "Alook",
           "url": "https://alook.ai",
@@ -1076,6 +1062,20 @@ export const mockData = {
             "跨房间持久化身份与记忆：为 Claude Code、Codex、OpenCode 等配置统一句柄、收件箱与持续推进的主动记忆",
             "本地优先与全端同步：Agent 核心与项目代码始终驻留本机，支持桌面客户端、Web 与移动端随时同步不掉线",
             "一键引导快速组网：通过 npx @alook/app onboard 快速检测本地运行时并接入房间（Apache-2.0 开源）"
+          ]
+        },
+        {
+          "id": "grok-app",
+          "name": "Grok App",
+          "url": "https://grok-app.com",
+          "description": "围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。",
+          "icon": "https://github.com/RongleCat.png?size=128",
+          "githubRepo": "RongleCat/grok-app",
+          "features": [
+            "通过 ACP 协议运行 Grok Build 会话并精细控制工具权限",
+            "整合多项目、Git worktree、代码编辑、差异审查与媒体预览",
+            "支持多个并行会话、自动化任务和 MCP、技能及插件扩展",
+            "可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent"
           ]
         },
         {
@@ -1149,19 +1149,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "agentspace",
-          "name": "AgentSpace",
-          "url": "https://hire-an-agent.online/",
-          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
-          "icon": "https://github.com/HKUDS.png?size=128",
-          "githubRepo": "HKUDS/AgentSpace",
-          "features": [
-            "在统一空间组织人与 Agent 团队",
-            "支持协作分工与共享任务上下文",
-            "面向多智能体项目提供工作台"
-          ]
-        },
-        {
           "id": "mainplane",
           "name": "Mainplane",
           "url": "https://github.com/mainplane-ai/mainplane",
@@ -1173,6 +1160,19 @@ export const mockData = {
             "多设备互联与随时接管：在主机部署 Server 后扫码即可从手机、桌面或浏览器随时接入各机器工作区",
             "终端 TUI 与全平台二进制：提供同源终端交互应用及 macOS、Linux 与 Windows 安装/服务组件",
             "模型供应商完全解耦：支持 Anthropic、OpenAI、Google 等自有 API，亦可复用 Claude 或 ChatGPT 订阅计划"
+          ]
+        },
+        {
+          "id": "agentspace",
+          "name": "AgentSpace",
+          "url": "https://hire-an-agent.online/",
+          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
+          "icon": "https://github.com/HKUDS.png?size=128",
+          "githubRepo": "HKUDS/AgentSpace",
+          "features": [
+            "在统一空间组织人与 Agent 团队",
+            "支持协作分工与共享任务上下文",
+            "面向多智能体项目提供工作台"
           ]
         },
         {
@@ -1285,20 +1285,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "kwant",
-          "name": "kwant",
-          "url": "https://kwant.si",
-          "description": "Rust + React 构建的开源自托管 AI Bot 团队平台，让多个专项机器人相互协作并交叉验收后才交付确认。",
-          "icon": "https://github.com/alexsergivan.png?size=128",
-          "githubRepo": "alexsergivan/kwant",
-          "features": [
-            "交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified",
-            "多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程",
-            "多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用",
-            "轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots"
-          ]
-        },
-        {
           "id": "open-vetta",
           "name": "OpenVetta",
           "url": "https://www.openvetta.com",
@@ -1313,44 +1299,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "myagents",
-          "name": "MyAgents",
-          "url": "https://myagents.io",
-          "description": "免费开源（AGPL-3.0）、本地优先的 Agent 工作台与任务中心，通过 AgentNet 让多台个人电脑组成加密协同任务网络。",
-          "icon": "https://github.com/hAcKlyc.png?size=128",
-          "githubRepo": "hAcKlyc/MyAgents",
+          "id": "kwant",
+          "name": "kwant",
+          "url": "https://kwant.si",
+          "description": "Rust + React 构建的开源自托管 AI Bot 团队平台，让多个专项机器人相互协作并交叉验收后才交付确认。",
+          "icon": "https://github.com/alexsergivan.png?size=128",
+          "githubRepo": "alexsergivan/kwant",
           "features": [
-            "集成多种 Agent Runtime：融合 Claude Agent SDK、DeepSeek Harness 与 Codex，独立配置各 Agent 工作区、模型与 Skill",
-            "条件触发 Task 任务中心：支持定时检查本地脚本并在满足条件后再唤醒 Agent 执行，亦提供持续推进的 Goal Mode",
-            "AgentNet 跨设备加密组网：无需自建服务器即可将多台电脑接入任务网络，端到端加密跨设备交接环境与资料",
-            "IM 通道与 Space 协作空间：内置飞书、钉钉与 Telegram 接入，支持 macOS 13+ 与 Windows 10+ 开箱安装"
-          ]
-        },
-        {
-          "id": "runner",
-          "name": "Runner",
-          "url": "https://github.com/yicheng47/runner",
-          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
-          "icon": "https://github.com/yicheng47.png?size=128",
-          "githubRepo": "yicheng47/runner",
-          "features": [
-            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
-            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
-            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
-            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
-          ]
-        },
-        {
-          "id": "openteams",
-          "name": "OpenTeams",
-          "url": "https://openteams-lab.com",
-          "description": "用一支 AI Agent 团队共同规划、构建并交付项目。",
-          "icon": "https://github.com/openteams-lab.png?size=128",
-          "githubRepo": "openteams-lab/openteams",
-          "features": [
-            "把复杂目标拆分给多个专业 Agent",
-            "覆盖规划、编码与交付流程",
-            "兼容 Claude Code、Codex 与 OpenCode"
+            "交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified",
+            "多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程",
+            "多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用",
+            "轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots"
           ]
         },
         {
@@ -1368,6 +1327,47 @@ export const mockData = {
           ]
         },
         {
+          "id": "runner",
+          "name": "Runner",
+          "url": "https://github.com/yicheng47/runner",
+          "description": "面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。",
+          "icon": "https://github.com/yicheng47.png?size=128",
+          "githubRepo": "yicheng47/runner",
+          "features": [
+            "多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职",
+            "保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发",
+            "原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端",
+            "统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游"
+          ]
+        },
+        {
+          "id": "myagents",
+          "name": "MyAgents",
+          "url": "https://myagents.io",
+          "description": "免费开源（AGPL-3.0）、本地优先的 Agent 工作台与任务中心，通过 AgentNet 让多台个人电脑组成加密协同任务网络。",
+          "icon": "https://github.com/hAcKlyc.png?size=128",
+          "githubRepo": "hAcKlyc/MyAgents",
+          "features": [
+            "集成多种 Agent Runtime：融合 Claude Agent SDK、DeepSeek Harness 与 Codex，独立配置各 Agent 工作区、模型与 Skill",
+            "条件触发 Task 任务中心：支持定时检查本地脚本并在满足条件后再唤醒 Agent 执行，亦提供持续推进的 Goal Mode",
+            "AgentNet 跨设备加密组网：无需自建服务器即可将多台电脑接入任务网络，端到端加密跨设备交接环境与资料",
+            "IM 通道与 Space 协作空间：内置飞书、钉钉与 Telegram 接入，支持 macOS 13+ 与 Windows 10+ 开箱安装"
+          ]
+        },
+        {
+          "id": "openteams",
+          "name": "OpenTeams",
+          "url": "https://openteams-lab.com",
+          "description": "用一支 AI Agent 团队共同规划、构建并交付项目。",
+          "icon": "https://github.com/openteams-lab.png?size=128",
+          "githubRepo": "openteams-lab/openteams",
+          "features": [
+            "把复杂目标拆分给多个专业 Agent",
+            "覆盖规划、编码与交付流程",
+            "兼容 Claude Code、Codex 与 OpenCode"
+          ]
+        },
+        {
           "id": "tarobird",
           "name": "TaroBird",
           "url": "https://cloveric.github.io/tarobird-site/",
@@ -1379,6 +1379,20 @@ export const mockData = {
             "ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务",
             "多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件",
             "原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机"
+          ]
+        },
+        {
+          "id": "autoloom",
+          "name": "Autoloom",
+          "url": "https://autoloom.codes/",
+          "description": "面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。",
+          "icon": "https://raw.githubusercontent.com/GanyuanRan/Autoloom/main/assets/autoloom-logo.png",
+          "githubRepo": "GanyuanRan/Autoloom",
+          "features": [
+            "Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核",
+            "透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置",
+            "本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务",
+            "Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商"
           ]
         },
         {
@@ -1407,20 +1421,6 @@ export const mockData = {
             "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
             "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
             "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
-          ]
-        },
-        {
-          "id": "autoloom",
-          "name": "Autoloom",
-          "url": "https://autoloom.codes/",
-          "description": "面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。",
-          "icon": "https://raw.githubusercontent.com/GanyuanRan/Autoloom/main/assets/autoloom-logo.png",
-          "githubRepo": "GanyuanRan/Autoloom",
-          "features": [
-            "Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核",
-            "透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置",
-            "本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务",
-            "Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商"
           ]
         },
         {
@@ -3464,20 +3464,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "raven",
-          "name": "Raven",
-          "url": "https://raven.evermind.ai",
-          "description": "以记忆为核心、可自我改进的 Agent Harness，支持主动行为、上下文控制与技能演化，构建面向全域协作的自进化多智能体生态。",
-          "icon": "https://github.com/EverMind-AI.png?size=128",
-          "githubRepo": "EverMind-AI/Raven",
-          "features": [
-            "以记忆为核心与自我演化（RSI）：面向递归自我改进设计，沉淀长效记忆与成功经验，驱动智能体持续自我升级",
-            "上下文精准控制与主动行为：具备主动环境感知、动态 DAG 任务编排与长短期上下文精细化治理能力",
-            "技能进化与工具自主扩容：支持在真实任务中探索、提炼并沉淀新技能，实现跨域技能网络自我进化",
-            "多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同"
-          ]
-        },
-        {
           "id": "linger",
           "name": "Linger",
           "url": "https://heylinger.com",
@@ -3489,6 +3475,20 @@ export const mockData = {
             "模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用",
             "主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进",
             "完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴"
+          ]
+        },
+        {
+          "id": "raven",
+          "name": "Raven",
+          "url": "https://raven.evermind.ai",
+          "description": "以记忆为核心、可自我改进的 Agent Harness，支持主动行为、上下文控制与技能演化，构建面向全域协作的自进化多智能体生态。",
+          "icon": "https://github.com/EverMind-AI.png?size=128",
+          "githubRepo": "EverMind-AI/Raven",
+          "features": [
+            "以记忆为核心与自我演化（RSI）：面向递归自我改进设计，沉淀长效记忆与成功经验，驱动智能体持续自我升级",
+            "上下文精准控制与主动行为：具备主动环境感知、动态 DAG 任务编排与长短期上下文精细化治理能力",
+            "技能进化与工具自主扩容：支持在真实任务中探索、提炼并沉淀新技能，实现跨域技能网络自我进化",
+            "多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同"
           ]
         },
         {
