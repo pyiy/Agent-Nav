@@ -1223,9 +1223,11 @@ const generateLlmsFullText = () => {
   return lines.join('\n')
 }
 
+// llms-full.txt 完全由导航数据派生，只写进构建产物。
+// 早期还会回写 public/llms-full.txt 做“双份同步”，但该文件被 git 跟踪，
+// 导致每次本地构建都把工作区弄脏，且容易把生成物当源码提交。
 const llmsFullContent = generateLlmsFullText()
 await writeFile(resolve(distDirectory, 'llms-full.txt'), llmsFullContent, 'utf8')
-await writeFile(resolve(rootDirectory, 'public/llms-full.txt'), llmsFullContent, 'utf8')
 
 // 确保 _headers 与 llms.txt 同步至 dist
 try {

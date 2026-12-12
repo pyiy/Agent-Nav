@@ -129,16 +129,22 @@ distTest('A9: generated output paths stay inside dist and IDs are validated', as
   assert.equal(isValidId('../bad'), false)
 })
 
-distTest('A10: llms.txt links every live category and keeps public and dist copies in sync', async () => {
+distTest('A10: llms.txt links every live category and llms-full is generated into the bundle only', async () => {
   const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
   const llms = await readFile(resolve(distDir, 'llms.txt'), 'utf8')
   const publicLlms = await readFile(resolve(rootDir, 'public/llms.txt'), 'utf8')
   const full = await readFile(resolve(distDir, 'llms-full.txt'), 'utf8')
-  const publicFull = await readFile(resolve(rootDir, 'public/llms-full.txt'), 'utf8')
 
+  // llms.txt 是人工维护的源文件，dist 副本由 vite 从 public/ 拷贝，需保持一致。
   assert.equal(llms, publicLlms)
-  assert.equal(full, publicFull)
   assert.doesNotMatch(llms, /200\+|#cat-/)
+
+  // llms-full.txt 由数据派生，只存在于构建产物中：public/ 下不应残留。
+  assert.ok(full.length > 5000, 'llms-full.txt must be generated in dist')
+  await assert.rejects(
+    () => access(resolve(rootDir, 'public/llms-full.txt')),
+    'generated llms-full.txt must not be written back into public/',
+  )
 
   for (const category of mockData.categories) {
     assert.ok(llms.includes(`#category-${category.id}`), `llms.txt must link #category-${category.id}`)
