@@ -1,5 +1,57 @@
 [
   {
+    "id": "update-2026-12-12",
+    "date": "2026-12-12",
+    "timestamp": "2026-12-12T08:45:15.679Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站 272 个开源项目仓库的最新提交动态、Star 关注数与元数据，并保持各子分类按 Star 降序排列。",
+    "stats": {
+      "totalProjects": 274,
+      "synced": 272,
+      "starsRanked": true
+    }
+  },
+  {
+    "id": "update-2026-12-11",
+    "date": "2026-12-11",
+    "timestamp": "2026-12-11T08:31:49.960Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站 272 个开源项目仓库的最新提交动态、Star 关注数与元数据，并保持各子分类按 Star 降序排列。",
+    "stats": {
+      "totalProjects": 274,
+      "synced": 272,
+      "starsRanked": true
+    }
+  },
+  {
+    "id": "update-2026-12-10",
+    "date": "2026-12-10",
+    "timestamp": "2026-12-10T06:50:48.121Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站 272 个开源项目仓库的最新提交动态、Star 关注数与元数据，并保持各子分类按 Star 降序排列。",
+    "stats": {
+      "totalProjects": 274,
+      "synced": 272,
+      "starsRanked": true
+    }
+  },
+  {
+    "id": "update-2026-12-09",
+    "date": "2026-12-09",
+    "timestamp": "2026-12-09T02:34:45.432Z",
+    "type": "sync",
+    "title": "GitHub 每日仓库全量数据例行同步",
+    "summary": "自动同步全站 272 个开源项目仓库的最新提交动态、Star 关注数与元数据，并保持各子分类按 Star 降序排列。",
+    "stats": {
+      "totalProjects": 274,
+      "synced": 272,
+      "starsRanked": true
+    }
+  },
+  {
     "id": "update-2026-12-08",
     "date": "2026-12-08",
     "timestamp": "2026-12-08T05:41:23.031Z",
