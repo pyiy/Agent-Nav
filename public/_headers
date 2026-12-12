@@ -4,12 +4,14 @@
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
-  Content-Security-Policy: default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data: blob:; frame-ancestors 'none';
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests
   Link: </llms.txt>; rel="alternate"; type="text/markdown"
 
+# /admin 原先设成 default-src 'none'，后台页会连自己的 JS/CSS 都加载不了。
+# 它需要同源脚本与内联样式，但仍禁止嵌套、外部脚本与 eval。
 /admin*
   X-Frame-Options: DENY
-  Content-Security-Policy: frame-ancestors 'none'; default-src 'none'; base-uri 'none'; form-action 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
   Cache-Control: no-store, no-cache, must-revalidate, private
   Referrer-Policy: no-referrer
   X-Robots-Tag: noindex, nofollow
@@ -19,6 +21,7 @@
   Content-Security-Policy: default-src 'none'; frame-ancestors 'none'
   Cache-Control: no-store, no-cache, must-revalidate, private
   Referrer-Policy: no-referrer
+
 /llms.txt
   Content-Type: text/plain; charset=utf-8
   Cache-Control: public, max-age=86400
@@ -30,3 +33,15 @@
 /.well-known/*
   Content-Type: application/json; charset=utf-8
   Access-Control-Allow-Origin: *
+
+/icon-32.png
+  Cache-Control: public, max-age=604800
+
+/icon-96.png
+  Cache-Control: public, max-age=604800
+
+/apple-touch-icon.png
+  Cache-Control: public, max-age=604800
+
+/og-image.png
+  Cache-Control: public, max-age=604800

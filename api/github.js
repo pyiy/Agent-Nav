@@ -313,14 +313,16 @@ export default async function handler(req, res) {
       return res.status(500).json({ success: false, error: '服务端 ADMIN_PASSWORD 未配置' })
     }
 
-    const githubToken = (process.env.GITHUB_TOKEN || '').trim()
-    if (!githubToken) {
-      return res.status(500).json({ success: false, error: '服务端 GITHUB_TOKEN 未配置' })
-    }
-
+    // Authenticate before reporting deployment misconfiguration: an unauthenticated
+    // caller should not be able to probe whether GITHUB_TOKEN is configured.
     const session = verifySessionRequest(req, process.env)
     if (!session.valid) {
       return res.status(session.status || 401).json({ success: false, error: session.error || '认证失败，请重新登录' })
+    }
+
+    const githubToken = (process.env.GITHUB_TOKEN || '').trim()
+    if (!githubToken) {
+      return res.status(500).json({ success: false, error: '服务端 GITHUB_TOKEN 未配置' })
     }
 
     let body

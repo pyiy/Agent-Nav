@@ -345,19 +345,20 @@ export async function onRequestPost(context) {
       )
     }
 
-    const githubToken = (env.GITHUB_TOKEN || '').trim()
-    if (!githubToken) {
-      return new Response(
-        JSON.stringify({ success: false, error: '服务端 GITHUB_TOKEN 未配置，请在部署平台环境变量中添加 GITHUB_TOKEN（不带 VITE_ 前缀）' }),
-        { status: 500, headers },
-      )
-    }
-
+    // 先认证再报告部署配置缺失：未登录调用方不应能探测 GITHUB_TOKEN 是否已配置。
     const session = await verifySessionRequest(request, env)
     if (!session.valid) {
       return new Response(
         JSON.stringify({ success: false, error: session.error || '认证失败，请重新登录' }),
         { status: session.status || 401, headers },
+      )
+    }
+
+    const githubToken = (env.GITHUB_TOKEN || '').trim()
+    if (!githubToken) {
+      return new Response(
+        JSON.stringify({ success: false, error: '服务端 GITHUB_TOKEN 未配置，请在部署平台环境变量中添加 GITHUB_TOKEN（不带 VITE_ 前缀）' }),
+        { status: 500, headers },
       )
     }
 
