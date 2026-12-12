@@ -1,5 +1,5 @@
 <template>
-  <div class="skills-page-layout">
+  <div id="main-content" class="skills-page-layout">
     <!-- 专属全宽顶栏 -->
     <StandaloneTopNav subtitle="精选 Agent Skills 技能库" active-section="skill" />
 

@@ -1,5 +1,5 @@
 <template>
-  <div class="mcp-page-layout">
+  <div id="main-content" class="mcp-page-layout">
     <!-- 专属全宽顶栏 -->
     <StandaloneTopNav subtitle="精选 MCP Servers 协议中心" active-section="mcp" />
 

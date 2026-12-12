@@ -1,5 +1,5 @@
 <template>
-  <div class="updates-page-layout">
+  <div id="main-content" class="updates-page-layout">
     <!-- 专属顶栏 -->
     <StandaloneTopNav subtitle="更新记录" active-section="updates" />
 

@@ -434,3 +434,45 @@ body {
   }
 }
 
+/* ==========================================================================
+   Reduced motion
+   全站有大量过渡/滚动动画，但此前完全没有 prefers-reduced-motion 分支。
+   对前庭功能敏感的用户与"减少动态效果"系统设置应获得静态体验。
+   ========================================================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+}
+
+/* 键盘用户可以跳过重复的导航区，直达内容。 */
+.skip-link {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  z-index: 2000;
+  padding: 10px 16px;
+  border-radius: 0 0 8px 8px;
+  background: var(--color-background, #fff);
+  color: var(--color-heading, #111);
+  border: 1px solid var(--color-border, #ccc);
+  font-weight: 600;
+  text-decoration: none;
+  transition: top 0.15s ease;
+}
+
+.skip-link:focus-visible {
+  top: 0;
+  outline: 2px solid var(--color-accent, #2563eb);
+  outline-offset: 2px;
+}
+

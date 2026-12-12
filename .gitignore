@@ -32,6 +32,7 @@ coverage
 *.tsbuildinfo
 local_data.js
 scratch/
+.workbuddy/
 # >>> Comet managed project state >>>
 !/.comet/
 /.comet/*

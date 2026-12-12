@@ -1,5 +1,5 @@
 <template>
-  <main class="product-detail-view" :data-transition-mode="supportsViewTransition ? 'native' : 'fallback'">
+  <main id="main-content" class="product-detail-view" :data-transition-mode="supportsViewTransition ? 'native' : 'fallback'">
     <!-- 加载中 -->
     <div v-if="loading" class="product-detail-state">
       <div class="product-detail-spinner" aria-hidden="true"></div>

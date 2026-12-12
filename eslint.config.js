@@ -9,7 +9,18 @@ export default defineConfig([
     files: ['**/*.{js,mjs,jsx,vue}'],
   },
 
-  globalIgnores(['**/dist/**', '**/dist-ssr/**', '**/coverage/**', '**/.wrangler/**']),
+  globalIgnores([
+    '**/dist/**',
+    '**/dist-ssr/**',
+    '**/coverage/**',
+    '**/.wrangler/**',
+    // Vendored agent tooling: third-party minified bundles, not our code. They used
+    // to flood `npm run lint` with ~3.1k errors and mask every real finding.
+    '**/.agents/**',
+    '**/.codegraph/**',
+    '**/.worktrees/**',
+    '**/scratch/**',
+  ]),
 
   {
     languageOptions: {
@@ -20,8 +31,8 @@ export default defineConfig([
   },
 
   {
-    name: 'app/vercel-functions',
-    files: ['api/**/*.js'],
+    name: 'app/edge-functions',
+    files: ['api/**/*.js', 'functions/**/*.js', 'cloud-functions/**/*.js'],
     languageOptions: {
       globals: {
         ...globals.node,
@@ -31,7 +42,17 @@ export default defineConfig([
 
   {
     name: 'app/node-scripts',
-    files: ['scripts/**/*.mjs'],
+    files: ['scripts/**/*.mjs', 'build/**/*.js'],
+    languageOptions: {
+      globals: {
+        ...globals.node,
+      },
+    },
+  },
+
+  {
+    name: 'app/tests',
+    files: ['tests/**/*.js'],
     languageOptions: {
       globals: {
         ...globals.node,
