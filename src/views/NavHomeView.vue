@@ -18,7 +18,7 @@
     />
 
     <!-- 右侧主内容区 -->
-    <main class="main-content">
+    <main id="main-content" class="main-content">
       <!-- 顶部聚合 Omnibox 搜索栏 -->
       <NavOmniSearch
         v-model="directoryQuery"
@@ -199,7 +199,7 @@ import LockOverlay from '@/components/nav/LockOverlay.vue'
 const route = useRoute()
 const router = useRouter()
 const { categories, title, icpNumber, defaultSearchEngine, loading, error, fetchCategories } = useNavigation()
-const { lastFetchedAt: catalogLastFetchedAt, fetchRepositoryCatalog, getRepositoryRecord } = useRepositoryCatalog()
+const { lastFetchedAt: catalogLastFetchedAt, fetchRepositoryIndex, getRepositoryRecord } = useRepositoryCatalog()
 const { pinnedKeys, isPinned, togglePin, removePin, clearAllPinned } = usePinnedFavorites()
 
 // 静态常量定义
@@ -597,7 +597,11 @@ watch(viewMode, (newMode) => {
 
 onMounted(async () => {
   compareSelection.value = readCompareKeys()
-  await Promise.all([fetchCategories(), fetchRepositoryCatalog()])
+  // Category content is what the page renders; star counts and update badges are
+  // decoration. Awaiting the catalog here delayed first paint on a 168KB(gzip) fetch,
+  // so it now streams in and re-renders through the computed index when it lands.
+  fetchRepositoryIndex()
+  await fetchCategories()
   syncQueryToUrl()
   if (activeCategoryId.value !== 'all') {
     await scrollToCategoryAnchor(activeCategoryId.value)

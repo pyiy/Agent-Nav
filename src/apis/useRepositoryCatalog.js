@@ -1,15 +1,41 @@
 import { computed, ref } from 'vue'
 import { normalizeGitHubRepository } from './useRepositoryUpdates.js'
 
+const CATALOG_URL = '/data/repository-catalog.json'
+const INDEX_URL = '/data/repository-index.json'
+
 const catalog = ref({ generatedAt: '', repositories: {} })
+const index = ref({ generatedAt: '', repositories: {} })
 const loading = ref(false)
 const error = ref(null)
 let catalogLoadPromise = null
+let indexLoadPromise = null
 let hasLoadedCatalog = false
+let hasLoadedIndex = false
+
+// The slim index carries every field the directory, search and command palette read.
+// The full catalog only adds platformEvidence/detailedDescription, which /admin and the
+// product detail page need - those fetch it on demand instead of on first paint.
+const isCatalogLoaded = computed(() => Object.keys(catalog.value.repositories || {}).length > 0)
+
+const effectiveRepositories = computed(() => {
+  const full = catalog.value.repositories || {}
+  return Object.keys(full).length ? full : (index.value.repositories || {})
+})
 
 const repositoryIndex = computed(() => Object.fromEntries(
-  Object.entries(catalog.value.repositories || {}).map(([repository, value]) => [repository.toLowerCase(), value])
+  Object.entries(effectiveRepositories.value).map(([repository, value]) => [repository.toLowerCase(), value])
 ))
+
+async function loadJson(url, label) {
+  const response = await fetch(url, { cache: 'no-cache' })
+  if (!response.ok) throw new Error(label)
+  const result = await response.json()
+  return {
+    generatedAt: result.generatedAt || '',
+    repositories: result.repositories || {},
+  }
+}
 
 export function useRepositoryCatalog() {
   const fetchRepositoryCatalog = async () => {
@@ -19,28 +45,44 @@ export function useRepositoryCatalog() {
     catalogLoadPromise = (async () => {
       loading.value = true
       error.value = null
-
       try {
-        const response = await fetch('/data/repository-catalog.json', { cache: 'no-cache' })
-        if (!response.ok) throw new Error('无法读取仓库目录')
-
-        const result = await response.json()
-        catalog.value = {
-          generatedAt: result.generatedAt || '',
-          repositories: result.repositories || {},
-        }
+        catalog.value = await loadJson(CATALOG_URL, '无法读取仓库目录')
         hasLoadedCatalog = true
-        return catalog.value
       } catch (catalogError) {
         error.value = catalogError.message
-        return catalog.value
       } finally {
         loading.value = false
         catalogLoadPromise = null
       }
+      return catalog.value
     })()
 
     return catalogLoadPromise
+  }
+
+  const fetchRepositoryIndex = async () => {
+    if (hasLoadedIndex || isCatalogLoaded.value) return effectiveRepositories.value
+    if (indexLoadPromise) return indexLoadPromise
+
+    indexLoadPromise = (async () => {
+      loading.value = true
+      error.value = null
+      try {
+        index.value = await loadJson(INDEX_URL, '无法读取仓库索引')
+        hasLoadedIndex = true
+      } catch (indexError) {
+        error.value = indexError.message
+        // Deployments that predate the slim index simply fall back to the full file:
+        // the page gets slower, never broken.
+        await fetchRepositoryCatalog().catch(() => {})
+      } finally {
+        loading.value = false
+        indexLoadPromise = null
+      }
+      return effectiveRepositories.value
+    })()
+
+    return indexLoadPromise
   }
 
   const getRepositoryRecord = (repositoryInput) => {
@@ -51,9 +93,12 @@ export function useRepositoryCatalog() {
 
   return {
     catalog,
-    lastFetchedAt: computed(() => catalog.value.generatedAt),
+    index,
+    lastFetchedAt: computed(() => catalog.value.generatedAt || index.value.generatedAt),
     loading,
     error,
+    isCatalogLoaded,
+    fetchRepositoryIndex,
     fetchRepositoryCatalog,
     getRepositoryRecord,
   }

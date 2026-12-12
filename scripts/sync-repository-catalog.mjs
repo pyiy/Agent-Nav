@@ -685,6 +685,23 @@ export async function syncCatalog(options = {}) {
   await mkdir(dirname(catalogOutputPath), { recursive: true })
   await writeFile(catalogOutputPath, JSON.stringify(output, null, 2) + '\n')
 
+  // Slim index for first paint: the list/search views only need ranking and badge
+  // fields. `platformEvidence` (106KB) and `detailedDescription` (73KB) are audit
+  // payloads used by /admin and the product detail page, where the full catalog is
+  // fetched on demand instead of being forced onto every home page visit.
+  const indexOutput = {
+    generatedAt: output.generatedAt,
+    repositoryCount: output.repositoryCount,
+    repositories: Object.fromEntries(
+      Object.entries(output.repositories).map(([key, record]) => {
+        const slim = { ...record }
+        delete slim.platformEvidence
+        delete slim.detailedDescription
+        return [key, slim]
+      }),
+    ),
+  }
+  await writeFile(resolve(dirname(catalogOutputPath), 'repository-index.json'), JSON.stringify(indexOutput, null, 2) + '\n')
   console.log('Repository catalog updated: ' + evidence.length + '/' + targetRepositories.length)
   console.log('Chinese README feature summaries refreshed: ' + evidence.length)
   if (failures.length) console.log('Failed repositories: ' + failures.map((item) => item.repository).join(', '))

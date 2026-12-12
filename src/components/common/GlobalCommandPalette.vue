@@ -141,7 +141,7 @@ import {
 const router = useRouter()
 const themeStore = useThemeStore()
 const { categories, fetchCategories } = useNavigation()
-const { fetchRepositoryCatalog, getRepositoryRecord } = useRepositoryCatalog()
+const { fetchRepositoryIndex, getRepositoryRecord } = useRepositoryCatalog()
 
 const isOpen = ref(false)
 const searchQuery = ref('')
@@ -553,7 +553,7 @@ let lockObserver = null
 
 onMounted(() => {
   fetchCategories()
-  fetchRepositoryCatalog()
+  fetchRepositoryIndex()
   window.addEventListener('keydown', handleKeyDown)
   window.addEventListener('open-command-palette', openPalette)
 
