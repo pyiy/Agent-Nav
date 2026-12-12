@@ -1,8 +1,7 @@
 User-agent: *
 Allow: /
 
-# 后台与调试页面不需要被收录
+# 后台管理页不需要被收录
 Disallow: /admin
-Disallow: /test
 
 Sitemap: https://agent.hiing.net/sitemap.xml

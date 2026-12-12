@@ -1,7 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import NavHomeView from '../views/NavHomeView.vue'
 import ProductDetailView from '../views/ProductDetailView.vue'
-import TestView from '../views/TestView.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -51,8 +50,7 @@ const router = createRouter({
       name: 'admin',
       component: () => import('../views/AdminView.vue'),
       meta: {
-        title: '管理后台 - AI Agent 导航',
-        requiresAuth: true
+        title: '管理后台 - AI Agent 导航'
       }
     },
     {
@@ -69,14 +67,6 @@ const router = createRouter({
       component: () => import('../views/LegalInfoView.vue'),
       meta: {
         title: '隐私政策与免责声明 - AI Agent 导航'
-      }
-    },
-    {
-      path: '/test',
-      name: 'test',
-      component: TestView,
-      meta: {
-        title: '环境变量测试 - AI Agent 导航'
       }
     },
   ],

@@ -1,11 +1,26 @@
-# 这里刻意不写任何规则。
-#
-# 构建期已为每个路由生成真实静态文件：
-#   /                  -> index.html
-#   /product/<分类>/<条目> -> product/<分类>/<条目>/index.html
-#   /admin, /test      -> admin|test/index.html（空壳，交给客户端路由）
-#   未匹配路径          -> 404.html，返回真实 404 状态码
+# 构建期已为每个路由生成真实静态文件，因此主站不需要重写规则：
+#   /                        -> index.html
+#   /product/<分类>/<条目>    -> product/<分类>/<条目>/index.html
+#   /admin                   -> admin/index.html（空壳，交给客户端路由）
+#   未匹配路径                -> 404.html，返回真实 404 状态码
 #
 # 实测结论：Cloudflare Pages 的 404.html 优先于带通配符的 200 重写，
-# 所以 /product/* 之类的规则不会生效，写了反而误导。
+# 所以 /product/* 之类的 200 规则不会生效，写了反而误导。
 # 更要避免 /admin /index.html 200：它会把后台重写成预渲染首页。
+
+# 产品级 AMP 页已停止生成（292 页占 dist 一半，sitemap 从未收录）。
+# 已索引的旧地址用 301 送回对应的 canonical 产品页，避免硬 404。
+# /amp 与 /amp/updates 两个入口页仍然生成，不受此规则影响。
+/amp/product/*  /product/:splat  301
+
+# 「自建工具」分类及其 8 个站点原先使用时间戳 ID，已改为语义 slug。
+# 旧地址整体 301 到新地址。
+/product/category-1784791842398/site-1785303472171  /product/self-hosted-tools/4k-wallpaper  301
+/product/category-1784791842398/site-1784791896095  /product/self-hosted-tools/aways-api  301
+/product/category-1784791842398/site-1784792072434  /product/self-hosted-tools/sublink-worker  301
+/product/category-1784791842398/site-1784791930795  /product/self-hosted-tools/umami  301
+/product/category-1784791842398/site-1784792128776  /product/self-hosted-tools/online-paint  301
+/product/category-1784791842398/site-1784791955305  /product/self-hosted-tools/server-probe  301
+/product/category-1784791842398/site-1785728802288  /product/self-hosted-tools/simulated-black-hole  301
+/product/category-1784791842398/site-1784792103605  /product/self-hosted-tools/deep-research  301
+/product/category-1784791842398/*  /product/self-hosted-tools/:splat  301

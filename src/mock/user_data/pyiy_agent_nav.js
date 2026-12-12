@@ -3970,13 +3970,13 @@ export const mockData = {
       ]
     },
     {
-      "id": "category-1784791842398",
+      "id": "self-hosted-tools",
       "icon": "🛠️",
       "name": "自建工具",
       "order": 8,
       "sites": [
         {
-          "id": "site-1785303472171",
+          "id": "4k-wallpaper",
           "name": "4K壁纸",
           "url": "https://wallpaper.step.qzz.io/",
           "description": "面向桌面美化与视觉创作参考的高清 4K/8K 壁纸图库与灵感画廊，收录动漫插画、自然风光、建筑摄影与极简抽象等多元题材，提供按分辨率、主色调与标签快速检索以及无压缩原图预览下载服务。",
@@ -3989,7 +3989,7 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784791896095",
+          "id": "aways-api",
           "name": "away's API",
           "url": "https://api.hiing.net/",
           "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
@@ -4002,7 +4002,7 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784792072434",
+          "id": "sublink-worker",
           "name": "Sublink Worker",
           "url": "https://sublink1.away.nyc.mn/",
           "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
@@ -4015,7 +4015,7 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784791930795",
+          "id": "umami",
           "name": "umami站点统计",
           "url": "https://umami.hiing.net/",
           "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
@@ -4028,7 +4028,7 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784792128776",
+          "id": "online-paint",
           "name": "在线画图",
           "url": "https://draw.away.nyc.mn/",
           "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
@@ -4041,7 +4041,7 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784791955305",
+          "id": "server-probe",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
           "description": "自建多节点服务器运行状态与基础性能实时监控探针平台，将分布在不同区域与云厂商的服务器硬件负载、网络吞吐及节点延迟汇总至统一 Web 状态大屏，辅助运维与开发者快速掌握集群健康度。",
@@ -4054,7 +4054,7 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1785728802288",
+          "id": "simulated-black-hole",
           "name": "模拟黑洞",
           "url": "https://blackhole.pull.eu.org/",
           "description": "由 Hy3 部署的 GARGANTUA 史瓦西黑洞实时光线追踪模拟程序，完全运行于浏览器 WebGL 片元着色器中，通过逐像素积分广义相对论零测地线，实时计算黑洞引力透镜弯曲、爱因斯坦环与吸积盘多普勒效应。",
@@ -4067,7 +4067,7 @@ export const mockData = {
           ]
         },
         {
-          "id": "site-1784792103605",
+          "id": "deep-research",
           "name": "深度研究",
           "url": "https://research.away.nyc.mn/",
           "description": "自建 AI 深度研究与自动化信息检索工作区（Deep Research），支持灵活接入任意主流大语言模型，围绕复杂研究命题自动拆解子问题、多轮并发检索公开网页与交叉核验信源，最终生成附带引用依据的结构化深度研报。",

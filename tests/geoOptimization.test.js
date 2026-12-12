@@ -1,12 +1,18 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFile, access } from 'node:fs/promises'
+import { existsSync } from 'node:fs'
 import { resolve } from 'node:path'
 
 const rootDir = resolve(import.meta.dirname, '..')
 const distDir = resolve(rootDir, 'dist')
 
-test('ACC-20 / A12: llms.txt & llms-full.txt must exist with sufficient quality and links', async () => {
+// Every assertion here inspects build output. On a fresh clone dist/ is absent, so
+// skip with a visible reason rather than turning `npm test` red for the wrong cause.
+const distMissing = existsSync(distDir) ? false : 'dist/ 未构建：先跑 npm run build（CI 已保证顺序）'
+const distTest = (name, fn) => test(name, { skip: distMissing }, fn)
+
+distTest('ACC-20 / A12: llms.txt & llms-full.txt must exist with sufficient quality and links', async () => {
   const llmsPath = resolve(distDir, 'llms.txt')
   await access(llmsPath)
   const content = await readFile(llmsPath, 'utf8')
@@ -22,7 +28,7 @@ test('ACC-20 / A12: llms.txt & llms-full.txt must exist with sufficient quality 
   assert.ok(fullContent.length > 5000, 'llms-full.txt must contain full catalog details')
 })
 
-test('CIT-02 & CIT-03: Category sections in index.html must have structured, quotable intro paragraphs', async () => {
+distTest('CIT-02 & CIT-03: Category sections in index.html must have structured, quotable intro paragraphs', async () => {
   const indexHtml = await readFile(resolve(distDir, 'index.html'), 'utf8')
 
   // Check categories have introductory paragraphs
@@ -31,14 +37,14 @@ test('CIT-02 & CIT-03: Category sections in index.html must have structured, quo
   assert.match(indexHtml, /class="category-meta"/, 'index.html must have category-meta statistical density')
 })
 
-test('CIT-05: FAQ section with question-form headings must exist in index.html', async () => {
+distTest('CIT-05: FAQ section with question-form headings must exist in index.html', async () => {
   const indexHtml = await readFile(resolve(distDir, 'index.html'), 'utf8')
   assert.match(indexHtml, /<section class="faq-section"/, 'FAQ section must exist')
   assert.match(indexHtml, /<h3>什么是 AI Agent/, 'Question-form heading must exist')
   assert.match(indexHtml, /<h3>什么是 Model Context Protocol/, 'MCP question heading must exist')
 })
 
-test('SCH-06 & ENT-01~05: JSON-LD must declare WebSite and Organization entity with sameAs & contactPoint', async () => {
+distTest('SCH-06 & ENT-01~05: JSON-LD must declare WebSite and Organization entity with sameAs & contactPoint', async () => {
   const indexHtml = await readFile(resolve(distDir, 'index.html'), 'utf8')
   const match = indexHtml.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)
   assert.ok(match, 'JSON-LD script must be present')
@@ -56,15 +62,17 @@ test('SCH-06 & ENT-01~05: JSON-LD must declare WebSite and Organization entity w
   assert.ok(org.contactPoint, 'Organization must declare contactPoint')
 })
 
-test('SOC-03 & SOC-07: Open Graph image and Twitter card metadata must be declared', async () => {
+distTest('SOC-03 & SOC-07: Open Graph image and Twitter card metadata must be declared', async () => {
   const indexHtml = await readFile(resolve(distDir, 'index.html'), 'utf8')
 
-  assert.match(indexHtml, /<meta property="og:image" content="https:\/\/agent\.hiing\.net\/preview\.png">/, 'og:image must be absolute HTTPS URL')
+  assert.match(indexHtml, /<meta property="og:image" content="https:\/\/agent\.hiing\.net\/og-image\.png">/, 'og:image must be absolute HTTPS URL')
+  assert.match(indexHtml, /<meta property="og:image:width" content="1200">/, 'og:image:width must match the real asset')
+  assert.match(indexHtml, /<meta property="og:image:height" content="630">/, 'og:image:height must match the real asset')
   assert.match(indexHtml, /<meta name="twitter:card" content="summary_large_image">/, 'twitter:card must be summary_large_image')
-  assert.match(indexHtml, /<meta name="twitter:image" content="https:\/\/agent\.hiing\.net\/preview\.png">/, 'twitter:image must be present')
+  assert.match(indexHtml, /<meta name="twitter:image" content="https:\/\/agent\.hiing\.net\/og-image\.png">/, 'twitter:image must be present')
 })
 
-test('SEC-02 & SEC-03: Cloudflare Pages _headers must declare full security hardening headers', async () => {
+distTest('SEC-02 & SEC-03: Cloudflare Pages _headers must declare full security hardening headers', async () => {
   const headers = await readFile(resolve(distDir, '_headers'), 'utf8')
 
   assert.match(headers, /Strict-Transport-Security: max-age=31536000/, 'HSTS header must be configured')
@@ -73,9 +81,12 @@ test('SEC-02 & SEC-03: Cloudflare Pages _headers must declare full security hard
   assert.match(headers, /Referrer-Policy: strict-origin-when-cross-origin/, 'Referrer-Policy must be configured')
   assert.match(headers, /Permissions-Policy:/, 'Permissions-Policy must be configured')
   assert.match(headers, /Content-Security-Policy:/, 'CSP must be configured')
+  assert.match(headers, /Content-Security-Policy:[^\n]*script-src 'self'/, 'CSP must restrict scripts to same origin')
+  assert.match(headers, /Content-Security-Policy:[^\n]*object-src 'none'/, 'CSP must block plugins')
+  assert.doesNotMatch(headers, /'unsafe-eval'/, "CSP must not allow 'unsafe-eval'")
 })
 
-test('EAT-08~10: About and Privacy pages must be prerendered with accessible footer links', async () => {
+distTest('EAT-08~10: About and Privacy pages must be prerendered with accessible footer links', async () => {
   const aboutHtml = await readFile(resolve(distDir, 'about/index.html'), 'utf8')
   assert.match(aboutHtml, /关于 AI Agent 导航/, 'About page must be generated')
 
@@ -87,7 +98,7 @@ test('EAT-08~10: About and Privacy pages must be prerendered with accessible foo
   assert.match(indexHtml, /<a href="\/privacy">/, 'Home page must link to Privacy')
 })
 
-test('A07 & A08: Well-known MCP and Agent Skills files must be valid and served', async () => {
+distTest('A07 & A08: Well-known MCP and Agent Skills files must be valid and served', async () => {
   const mcpCard = JSON.parse(await readFile(resolve(distDir, '.well-known/mcp/server-card.json'), 'utf8'))
   assert.equal(mcpCard.name, 'agent-nav-catalog')
 
@@ -95,7 +106,7 @@ test('A07 & A08: Well-known MCP and Agent Skills files must be valid and served'
   assert.equal(skillsIndex.name, 'agent-nav-skills')
 })
 
-test('A9: JSON-LD serializer escapes raw angle brackets without double-escaping entities', async () => {
+distTest('A9: JSON-LD serializer escapes raw angle brackets without double-escaping entities', async () => {
   const { serializeJsonLd } = await import('../scripts/seoBuilders.mjs')
   const serialized = serializeJsonLd({
     '@type': 'SoftwareApplication',
@@ -108,7 +119,7 @@ test('A9: JSON-LD serializer escapes raw angle brackets without double-escaping 
   assert.match(serialized, /&lt; ok/, 'existing HTML entities must remain readable')
 })
 
-test('A9: generated output paths stay inside dist and IDs are validated', async () => {
+distTest('A9: generated output paths stay inside dist and IDs are validated', async () => {
   const { isValidId, resolveDistPath } = await import('../scripts/seoBuilders.mjs')
 
   assert.equal(resolveDistPath(distDir, 'llms.txt'), resolve(distDir, 'llms.txt'))
@@ -118,7 +129,7 @@ test('A9: generated output paths stay inside dist and IDs are validated', async 
   assert.equal(isValidId('../bad'), false)
 })
 
-test('A10: llms.txt links every live category and keeps public and dist copies in sync', async () => {
+distTest('A10: llms.txt links every live category and keeps public and dist copies in sync', async () => {
   const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
   const llms = await readFile(resolve(distDir, 'llms.txt'), 'utf8')
   const publicLlms = await readFile(resolve(rootDir, 'public/llms.txt'), 'utf8')
@@ -134,7 +145,7 @@ test('A10: llms.txt links every live category and keeps public and dist copies i
   }
 })
 
-test('A10: well-known discovery files contain real skills, tools, and linkset metadata', async () => {
+distTest('A10: well-known discovery files contain real skills, tools, and linkset metadata', async () => {
   const skillsIndex = JSON.parse(await readFile(resolve(distDir, '.well-known/agent-skills/index.json'), 'utf8'))
   assert.equal(skillsIndex.name, 'agent-nav-skills')
   assert.ok(Array.isArray(skillsIndex.skills) && skillsIndex.skills.length >= 15)
@@ -166,14 +177,17 @@ test('A10: well-known discovery files contain real skills, tools, and linkset me
   }
 })
 
-test('A9: _headers denies admin framing and disables sensitive route caching', async () => {
+distTest('A9: _headers denies admin framing and disables sensitive route caching', async () => {
   const headers = await readFile(resolve(distDir, '_headers'), 'utf8')
   assert.match(headers, /\/admin\*\s*\n(?:\s*.*\n)*?\s*X-Frame-Options: DENY/)
-  assert.match(headers, /\/admin\*[\s\S]*?Content-Security-Policy: frame-ancestors 'none'/)
+  assert.match(headers, /\/admin\*[\s\S]*?Content-Security-Policy: [^\n]*frame-ancestors 'none'/)
+  // The admin shell is a real SPA: its CSP must allow same-origin scripts, otherwise
+  // the page cannot boot at all (default-src 'none' was doing exactly that).
+  assert.match(headers, /\/admin\*[\s\S]*?Content-Security-Policy: [^\n]*script-src 'self'/)
   assert.match(headers, /\/api\/\*[\s\S]*?Cache-Control: no-store/)
 })
 
-test('A9: category anchors are consistent across generated HTML, AMP, and llms.txt', async () => {
+distTest('A9: category anchors are consistent across generated HTML, AMP, and llms.txt', async () => {
   const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
   const indexHtml = await readFile(resolve(distDir, 'index.html'), 'utf8')
   const ampHome = await readFile(resolve(distDir, 'amp/index.html'), 'utf8')
@@ -189,25 +203,40 @@ test('A9: category anchors are consistent across generated HTML, AMP, and llms.t
   }
 })
 
-test('A9: formerly thin product pages are indexable in HTML, AMP, and sitemap', async () => {
+distTest('A9: product pages are indexable, sitemap-listed, and keep semantic slugs', async () => {
   const { mockData } = await import('../src/mock/user_data/pyiy_agent_nav.js')
+  const hasProductAmp = existsSync(resolve(distDir, 'amp/product'))
+
+  const selfHosted = mockData.categories.find((category) => category.id === 'self-hosted-tools')
+  assert.ok(selfHosted, '「自建工具」分类必须使用语义 ID self-hosted-tools')
+  assert.equal(selfHosted.sites.length, 8)
+  for (const site of selfHosted.sites) {
+    assert.match(site.id, /^[a-z0-9][a-z0-9-]*$/, `站点 ID 必须语义化，当前为 ${site.id}`)
+  }
+
   const githubIds = new Set(['t3code', 'xiaoye-ai', 'vlaina'])
-  const targets = mockData.categories.flatMap((category) =>
-    category.sites
-      .filter((site) => githubIds.has(site.id) || category.id === 'category-1784791842398')
-      .map((site) => ({ categoryId: category.id, siteId: site.id })),
-  )
+  const targets = [
+    ...mockData.categories.flatMap((category) =>
+      category.sites
+        .filter((site) => githubIds.has(site.id))
+        .map((site) => ({ categoryId: category.id, siteId: site.id })),
+    ),
+    ...selfHosted.sites.map((site) => ({ categoryId: selfHosted.id, siteId: site.id })),
+  ]
   assert.equal(targets.length, 11)
 
   const sitemap = await readFile(resolve(distDir, 'sitemap.xml'), 'utf8')
   for (const { categoryId, siteId } of targets) {
     const productPath = `/product/${categoryId}/${siteId}`
     const html = await readFile(resolve(distDir, 'product', categoryId, siteId, 'index.html'), 'utf8')
-    const amp = await readFile(resolve(distDir, 'amp/product', categoryId, siteId, 'index.html'), 'utf8')
 
     assert.doesNotMatch(html, /<meta name="robots" content="[^"]*noindex/)
-    assert.doesNotMatch(amp, /<meta name="robots" content="[^"]*noindex/)
-    assert.ok(html.includes(`rel="amphtml" href="/amp${productPath}"`))
     assert.ok(sitemap.includes(`https://agent.hiing.net${productPath}`))
+    // 产品级 AMP 默认关闭时，canonical 页不得再声明指向已删除页面的 amphtml。
+    if (!hasProductAmp) {
+      assert.doesNotMatch(html, /rel="amphtml"/)
+    } else {
+      assert.ok(html.includes(`rel="amphtml" href="/amp${productPath}"`))
+    }
   }
 })

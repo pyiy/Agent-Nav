@@ -2,7 +2,7 @@
 
 > 站点主页: https://agent.hiing.net/
 > 仓库地址: https://github.com/pyiy/Agent-Nav
-> 生成时间: 2026-11-29T16:24:01.663Z
+> 生成时间: 2026-12-12T08:39:32.289Z
 > 收录规模: 9 个分类，共 292 款精选开源 Agent 与工具
 
 ---
@@ -10,7 +10,7 @@
 ## 分类：头部Agent (14 款)
 头部 Agent 分类收录了全球最具技术突破性的顶级开源自主软件开发与通用任务执行智能体。涵盖端到端软件工程闭环、多智能体通信网关与长周期任务 Harness，具备在隔离沙箱中自主理解业务需求、运行终端命令与修复代码缺陷的能力。适合追求高成熟度、开箱即用的技术团队与资深架构师作为首选生产力工具。
 
-### OpenCode (229634 Stars) [TypeScript]
+### OpenCode (230849 Stars) [TypeScript]
 - 官网/主页: https://mirasim.com/anomalyco/opencode
 - GitHub: https://github.com/anomalyco/opencode
 - 简介: OpenCode 是全球极具影响力的顶级开源 AI 软件工程智能体。它突破性地将智能体决策交互循环与底层语言模型解耦，允许开发者在同一个会话中按需无缝切换 200+ 主流云端与本地开源模型。OpenCode 提供优雅的终端 TUI 界面、桌面 GUI 客户端以及可编程 TypeScript SDK，并标配经过实战检验的双智能体模式：Plan 模式专用于安全无破坏的只读代码库探索与架构推导，Build 模式则拥有完整系统权限自主编写代码、运行测试并迭代修复，全面释放开发者的生产力潜能。
@@ -21,7 +21,7 @@
   * 开箱即用极速安装：提供单行命令安装脚本，深度支持各类现代软件工程研发场景与端到端交付
   * 提供桌面应用体验
 
-### Orca (142458 Stars) [TypeScript]
+### Orca (153927 Stars) [TypeScript]
 - 官网/主页: https://onOrca.dev
 - GitHub: https://github.com/stablyai/orca
 - 简介: Orca 专注于可在桌面、移动端与 VPS 管理并行编码 Agent 团队的 ADE。 在核心能力方面，系统能够高效支持并行运行与管理一组编码 Agent与持自有订阅及多种 Agent CLI，并针对覆盖桌面、移动设备与 VPS进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时提供桌面应用体验，便于融入多样化的工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。
@@ -32,7 +32,7 @@
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### OpenHands (94468 Stars) [TypeScript]
+### OpenHands (94823 Stars) [TypeScript]
 - 官网/主页: https://openhands.dev
 - GitHub: https://github.com/OpenHands/OpenHands
 - 简介: OpenHands 专注于顶尖开源 AI 软件开发智能体，能够自主理解需求、编写代码、修复缺陷并与真实开发环境和 GitHub 协同交互。 在核心功能上，系统支持深度集成 GitHub 工作流：支持自动化解决 Issue、审查代码并创建高质量 Pull Request。 在运行环境与生态集成方面，全自主端到端软件开发：在隔离沙箱环境中自主读写代码、运行终端命令与修复 Bug，同时支持多模型与自托管：兼容各类商业前沿与本地大模型，提供完整 Docker 容器化运行保障，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -43,7 +43,18 @@
   * 交互式 Web 与 Headless 双模式：支持工程师在网页界面协同指导或无头自动化批量运行
   * 支持终端与命令行工作流
 
-### LobeHub (86206 Stars) [TypeScript]
+### t3code (88325 Stars) [TypeScript]
+- 官网/主页: https://t3.codes
+- GitHub: https://github.com/pingdotgg/t3code
+- 简介: t3code 是一款专为现代开发流程打造的开源 AI 编程工作台。它集中组织 AI 编程任务与多会话开发流，针对现代 TypeScript 项目与工程架构进行了深度调优。结合直观的可视化界面与高度透明的执行过程，帮助开发者在复杂代码库中更自如地推进特性开发、重构和日常调试。
+- 主要特性:
+  * 多智能体控制平面：直接调用本机已配置的 Claude Code、Codex、OpenCode 等 CLI 智能体会话并自由切换
+  * Git 分支隔离与内联审查：每个 Agent 会话运行在独立分支，支持实时 Diff 审查及一键提交、推送与生成 PR
+  * 权限与交互模式分离：独立配置自动审批权限边界与对话/规划交互模式，针对现代 TypeScript 工程工作流深度优化
+  * 本地服务跨端同步：提供 macOS、Windows 与 Linux 桌面客户端，以及 Web 与 iOS/Android 移动端远程协同体验
+  * 提供桌面应用体验
+
+### LobeHub (86408 Stars) [TypeScript]
 - 官网/主页: https://lobehub.com
 - GitHub: https://github.com/lobehub/lobehub
 - 简介: LobeHub 是面向团队与个人的开源 Super-Agents 协同中枢与智能体平台。通过将具备自成长能力的超级智能体（Super-Agents）无缝整合进团队日常使用的通讯与协作工具，智能体能够主动识别工作流意图、自主拆解与执行研发及业务任务，并在每一次实际交付中复盘反思、持续进化。系统全面支持多模型统一网关与 MCP（Model Context Protocol）协议扩展，赋能团队实现高确定性的人机协同。
@@ -54,7 +65,7 @@
   * 开箱即用的主动型 Agent：提供主动式任务管理、多智能体协同与个人及团队生产力中枢
   * 支持多 Agent 并行协作与任务编排
 
-### DeerFlow (85880 Stars) [Python]
+### DeerFlow (86103 Stars) [Python]
 - 官网/主页: https://github.com/bytedance/deer-flow
 - 简介: DeerFlow（Deep Exploration and Efficient Research Flow）是字节跳动开源的超长周期 SuperAgent Harness。系统针对需要数十分钟乃至数小时的深度复杂任务设计，集成了沙箱运行环境、长期记忆管理、工具扩展与多子智能体编排系统。在核心能力方面，系统能够高效支持深度课题研究与复杂代码工程编写，并针对跨子智能体的并行协作与消息网关路由进行了深度打磨。在运行环境与生态集成方面，支持 Docker 沙箱隔离与可扩展的技能协议，无论是应对企业级长时间自主研发，还是嵌入团队前沿的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -64,18 +75,7 @@
   * 安全隔离运行沙箱与持久化长期记忆系统
   * 支持多 Agent 并行协作与任务编排
 
-### t3code (82180 Stars) [TypeScript]
-- 官网/主页: https://t3.codes
-- GitHub: https://github.com/pingdotgg/t3code
-- 简介: t3code 是一款专为现代开发流程打造的开源 AI 编程工作台。它集中组织 AI 编程任务与多会话开发流，针对现代 TypeScript 项目与工程架构进行了深度调优。结合直观的可视化界面与高度透明的执行过程，帮助开发者在复杂代码库中更自如地推进特性开发、重构和日常调试。
-- 主要特性:
-  * 集中组织 AI 编程任务与开发会话
-  * 面向现代 TypeScript 项目工作流
-  * 提供开源代码与独立产品体验
-  * 提供桌面应用体验
-  * 支持移动端访问与跨设备协同
-
-### Cherry Studio (53935 Stars) [TypeScript]
+### Cherry Studio (54088 Stars) [TypeScript]
 - 官网/主页: https://cherryai.com
 - GitHub: https://github.com/CherryHQ/cherry-studio
 - 简介: Cherry Studio 专注于多模型桌面 AI 生产力工作台，集成自主智能体、300+ 专属智能助手与统一的前沿大模型服务接入。 在具体应用场景中，不仅支持全模型聚合接入：统一管理 OpenAI、Claude、DeepSeek、Gemini 及本地 Ollama 等多种模型服务，还可协同完成自主智能体与多助手生态：内置 300+ 开箱即用的专业智能体助手，覆盖开发、翻译、写作与数据分析。 在运行环境与生态集成方面，支持 Agent Skills 与 MCP 扩展：无缝接入 MCP 工具协议与自定义技能库，扩展本地工具调用能力，同时精美跨平台桌面体验：提供 macOS、Windows 与 Linux 原生级客户端，支持数据完全本地存储与端到端隐私保护，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -86,7 +86,7 @@
   * 精美跨平台桌面体验：提供 macOS、Windows 与 Linux 原生级客户端，支持数据完全本地存储与端到端隐私保护
   * 支持移动端访问与跨设备协同
 
-### Buzz (37806 Stars) [Rust]
+### Buzz (37909 Stars) [Rust]
 - 官网/主页: https://github.com/block/buzz
 - 简介: Buzz 是一套让多个智能体协作交流的蜂群式通信平台。 在具体应用场景中，不仅支持为智能体团队提供结构化通信能力，还可协同完成采用 Rust 构建高性能核心。 在运行环境与生态集成方面，支持多参与者共享上下文与协同，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。
 - 主要特性:
@@ -96,7 +96,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 提供桌面应用体验
 
-### AgentScope (36828 Stars) [Python]
+### AgentScope (37127 Stars) [Python]
 - 官网/主页: https://docs.agentscope.io/
 - GitHub: https://github.com/agentscope-ai/agentscope
 - 简介: AgentScope 是阿里巴巴开源的可观测多智能体开发框架，致力于帮助开发者高效构建、运行并深度理解可信的 Agent 系统。框架原生提供了丰富的多智能体协作与分布式编排机制，内置工作流执行追踪与可视化监控能力。在工程生态上，不仅无缝打通多模型调度与外部工具链生态，还配备了完善的执行日志与交互调试支持，为企业级 Agent 应用落地提供了可靠的开发底座。
@@ -107,7 +107,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 提供可从浏览器访问的 Web 界面
 
-### Agent Desktop (27091 Stars) [Rust]
+### Agent Desktop (27926 Stars) [Rust]
 - 官网/主页: https://github.com/vercel-labs/agent-desktop
 - 简介: Agent Desktop 是由 Vercel Labs 推出的创新性开源 Computer Use CLI 与桌面环境自动化底座。不同于依赖截图视觉分析与像素坐标匹配的传统脆弱方案，Agent Desktop 深入操作系统底层的 Accessibility 无障碍树 API（macOS AX、Windows UI Automation 与 Linux AT-SPI），实时将桌面窗口的所有可交互控件转化为高精度、具备唯一持久引用（Refs）的结构化 JSON。AI Coding Agent 可借助其提供的极速 Rust CLI 或 C 绑定，实现毫秒级精准的语义化点击、文本键入与状态验证。
 - 主要特性:
@@ -117,7 +117,7 @@
   * 轻量极速与沙箱友好：极低资源开销与低延迟，专为 Coding Agent 与自主系统桌面试验打造
   * 提供桌面应用体验
 
-### Prime Agent (22944 Stars) [Rust]
+### Prime Agent (23007 Stars) [Rust]
 - 官网/主页: https://primeintellect.ai/
 - GitHub: https://github.com/PrimeIntellect-ai/prime-agent
 - 简介: Prime Agent 是一款面向编码与研究的开源、自我改进 RLM Agent，适合长周期自主任务。 在核心能力方面，系统能够高效支持以递归语言模型（RLM）和持久 Python REPL 驱动 Agent 工作流与内置子 Agent、并行任务与后台会话，支持长时间运行，并针对通过可回滚的 Harness 状态持续沉淀记忆、技能与工作方式进行了深度打磨。 在交互与运行形态上，支持终端与命令行工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。
@@ -128,7 +128,7 @@
   * 支持终端与命令行工作流
   * 支持多模型接入与自定义模型路由
 
-### Octop (12595 Stars) [Python]
+### Octop (12753 Stars) [Python]
 - 官网/主页: https://tencentcloud.github.io/Octop/
 - GitHub: https://github.com/TencentCloud/Octop
 - 简介: Octop 专注于腾讯云开源的自托管多用户、多 Agent AI 助手，融合长期记忆、工具审批与多平台协作。 在运行环境与生态集成方面，以单进程提供 Web 控制台、CLI、IM 渠道与定时自动化，同时支持多用户隔离、专家库、MBTI 人格与多 Agent 协同，便于融入多样化的工作流。 为多智能体系统的分布式协作、可观测追踪与大规模生产落地，提供了具备前瞻性的工业级支撑。
@@ -139,7 +139,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### MyGo (7059 Stars) [Go]
+### MyGo (7465 Stars) [Go]
 - 官网/主页: https://github.com/egoist/mygo
 - 简介: MyGo 是知名开源开发者 EGOIST 打造的高性能跨平台桌面应用框架。采用 100% 纯 Go 实现（绝无 CGO 依赖），开发者可以轻松在任一系统上一键交叉编译出仅有数兆大小的极简独立二进制。MyGo 支持双重渲染引擎：既可以通过系统原生 Webview 加载任何现代 Web 前端，并通过强类型 IPC 客户端直接调用 Go 逻辑；也可以采用完全纯 Go 编写原生 UI，直接利用 Metal、Direct3D 11 或 OpenGL 在 GPU 上极速绘制，实现微秒级冷启动与超低内存消耗，非常适合构建轻巧强韧的垂直 Agent 桌面客户端。
 - 主要特性:
@@ -149,7 +149,7 @@
   * 完整桌面系统集成：开箱即用支持应用生命周期、系统托盘、多窗口、原生菜单、通知与自动更新
   * 提供桌面应用体验
 
-### VibeSDK (5491 Stars) [TypeScript]
+### VibeSDK (5496 Stars) [TypeScript]
 - 官网/主页: https://build.cloudflare.dev
 - GitHub: https://github.com/cloudflare/vibesdk
 - 简介: VibeSDK 专注于Cloudflare 官方开源的自然语言编程（Vibe Coding）智能体全栈平台，一键将创意转化为边缘高可用 Web 应用。 在核心能力方面，系统能够高效支持Cloudflare 原生无服务器架构：基于 Workers 与 Durable Objects 构建，原生具备毫秒级冷启动与边缘高并发与完整的 Vibe Coding 开发者套件：支持开发者基于该平台构建自己的“文本到应用”（Text-to-App）专属平台，并针对内置沙箱与一键全球发布：生成的代码直接在沙箱中热更新运行，并支持一键发布到全球边缘网络进行了深度打磨。 在交互与运行形态上，纯自然语言生成完整应用：通过自然语言提示词自动生成、调试并实时预览全栈 Web 应用程序。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -165,7 +165,7 @@
 ## 分类：Agent (141 款)
 通用 Agent 分类汇聚了开源社区覆盖面最广的编程辅助、自主搜索与办公自动化全流程智能体平台。各个项目提供了标准化的 ReAct 推理循环、动态工具调用与短期反思纠错机制，广泛支持主流商业与本地私有化大模型。是二次开发自研智能体与企业内部业务赋能的基础中枢引擎。
 
-### Agency Agents (170628 Stars) [Shell]
+### Agency Agents (172947 Stars) [Shell]
 - 官网/主页: https://agencyagents.app
 - GitHub: https://github.com/msitarzewski/agency-agents
 - 简介: Agency Agents 是一个面向团队协同的开源 AI 智能机构，聚合了涵盖前端、工程架构、营销策划与社区运营等多个专业领域的 AI 角色。每个 Agent 角色都预置了清晰的人格设定、标准作业流程、交付物规范与成功指标。用户可以通过桌面客户端快速浏览并将这些角色一键接入各种编码 Agent 环境，在保障多 Agent 协同效率的同时，依托本地优先设计完整保留用户对自身数据的控制权。
@@ -176,7 +176,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### Paperclip (117609 Stars) [TypeScript]
+### Paperclip (119189 Stars) [TypeScript]
 - 官网/主页: https://paperclip.ing
 - GitHub: https://github.com/paperclipai/paperclip
 - 简介: Paperclip 专注于开源多智能体团队组织与业务协同控制台，以组织架构、商业目标与预算治理驱动 AI 团队自主运转。 在具体应用场景中，不仅支持商业目标与预算治理：从宏观商业目标驱动各智能体协作，统一监控任务预算与 API 开销，还可协同完成完备的人工审批门禁与任务看板，保障执行可信治理。 在运行环境与生态集成方面，多 Agent 团队组织化编排：支持构建类似公司的组织架构（Org Charts），分配各岗位职能，同时全兼容 Agent 运行时：适配各类开源与商业智能体，统一在仪表盘中协同调度，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -187,7 +187,7 @@
   * 完备的人工审批门禁与任务看板，保障执行可信治理
   * 支持多 Agent 并行协作与任务编排
 
-### Odysseus (96016 Stars) [Python]
+### Odysseus (96144 Stars) [Python]
 - 官网/主页: https://odysseus-dev.github.io/odysseus
 - GitHub: https://github.com/odysseus-dev/odysseus
 - 简介: Odysseus 是一款面向个人与团队的可自托管 AI 工作空间。 在核心能力方面，系统能够高效支持持在自己的基础设施上部署与集中组织 AI 对话与工作资料，并针对以开放源码保留数据控制权进行了深度打磨。 在交互与运行形态上，支持移动端访问与跨设备协同。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -198,7 +198,7 @@
   * 支持移动端访问与跨设备协同
   * 支持多模型接入与自定义模型路由
 
-### Plane (63283 Stars) [TypeScript]
+### Plane (63701 Stars) [TypeScript]
 - 官网/主页: https://plane.so
 - GitHub: https://github.com/makeplane/plane
 - 简介: Plane 专注于开源现代项目管理与团队智能协作平台，Jira 与 Linear 的开源替代品，支持任务看板、需求规划与智能分流。 在核心能力方面，系统能够高效支持代化项目与任务流管理：支持敏捷看板、周期循环（Cycles）、里程碑与产品规划路线图与文档与知识中心集成：内置沉浸式编辑器，将需求文档、会议记录与开发任务紧密关联，并针对持可复用工作流与任务自动化进行了深度打磨。 在运行环境与生态集成方面，智能分流与自动化 Triage：支持问题自动归类、指派与状态流转，协同工程团队高效响应，同时云端协同与灵活自托管：提供安全的数据隔离与完整的 Docker 私有化自托管部署支持，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -209,7 +209,7 @@
   * 云端协同与灵活自托管：提供安全的数据隔离与完整的 Docker 私有化自托管部署支持
   * 支持可复用工作流与任务自动化
 
-### Multica (58200 Stars) [Go]
+### Multica (58993 Stars) [Go]
 - 官网/主页: https://multica.ai
 - GitHub: https://github.com/multica-ai/multica
 - 简介: Multica 是一套把 AI 编码 Agent 当作团队成员协作管理的开源、可自托管工作区。 在具体应用场景中，不仅支持通过看板分配任务并跟踪 Agent 进度与阻塞，还可协同完成兼容多种 Agent CLI，支持团队、项目与技能管理。 在运行环境与生态集成方面，支持自托管及 Web、桌面和移动端协作，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -220,7 +220,7 @@
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### Goose (57081 Stars) [Rust]
+### Goose (57279 Stars) [Rust]
 - 官网/主页: https://goose-docs.ai/
 - GitHub: https://github.com/aaif-goose/goose
 - 简介: Goose 是一款高度可扩展的开源自主编码 Agent，能够自由接入任意主流大语言模型。与单纯提供代码建议的辅助工具不同，Goose 拥有自主安装依赖、编辑代码文件与直接执行测试的完整闭环能力。在生态扩展上，它深度兼容 MCP 协议，并兼顾桌面客户端与终端命令行交互模式，让开发者能够以极低摩擦将 AI 融入日常开发与调试流程中。
@@ -231,7 +231,7 @@
   * 提供桌面应用体验
   * 支持终端与命令行工作流
 
-### CowAgent (48116 Stars) [Python]
+### CowAgent (48202 Stars) [Python]
 - 官网/主页: https://cowagent.ai
 - GitHub: https://github.com/zhayujie/CowAgent
 - 简介: CowAgent 专注于开源全渠道个人 AI 助手与智能体 Harness（支持微信等 Bot 接入），具备任务规划、记忆演化与工具调用能力。 在核心能力方面，系统能够高效支持全渠道 Bot 接入支持：无缝打通微信、钉钉、飞书、企业微信与 Telegram 等多种主流 IM 渠道与自主任务规划与执行：支持将复杂目标自主拆解为子任务并调用外部工具与 Skills 落地执行，并针对记忆与知识自我进化：具备长期对话记忆机制与知识库检索，伴随使用持续迭代个性化能力进行了深度打磨。 在运行环境与生态集成方面，轻量易扩展与一键部署：提供极简的单行脚本安装体验，全面兼容开源大模型与商业 API，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -242,7 +242,7 @@
   * 轻量易扩展与一键部署：提供极简的单行脚本安装体验，全面兼容开源大模型与商业 API
   * 支持多 Agent 并行协作与任务编排
 
-### OpenHuman (42898 Stars) [Rust]
+### OpenHuman (43018 Stars) [Rust]
 - 官网/主页: https://tinyhumans.ai/openhuman
 - GitHub: https://github.com/tinyhumansai/openhuman
 - 简介: OpenHuman 专注于以本地记忆、Agent 编排和深度研究为核心的个人 AI。 在核心能力方面，系统能够高效支持在本地构建个人长期记忆与编排 Agent 团队与自动化工作流，并针对持面向复杂问题的深度研究进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -253,7 +253,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### Khoj (38267 Stars) [Python]
+### Khoj (38337 Stars) [Python]
 - 官网/主页: https://khoj.dev
 - GitHub: https://github.com/khoj-ai/khoj
 - 简介: Khoj 专注于开源可自托管的 AI 第二大脑与个人智能体，支持文档知识库、深度搜索、自定义 Agent 与多模型接入。 在具体应用场景中，不仅支持连接个人文档（Markdown、PDF、Notion、Obsidian）构建专属私有知识库，还可协同完成持本地与云端多种 LLM（GPT、Claude、Gemini、Llama、Qwen、Mistral 等）。 在运行环境与生态集成方面，创建自定义 Agent 与自动化定时研究工作流，具备完整隐私保护与自托管能力，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -264,7 +264,7 @@
   * 采用本地优先设计并保留用户数据控制权
   * 支持移动端访问与跨设备协同
 
-### AionUi (34553 Stars) [TypeScript]
+### AionUi (34650 Stars) [TypeScript]
 - 官网/主页: https://www.aionui.com
 - GitHub: https://github.com/iOfficeAI/AionUi
 - 简介: AionUi 专注于可全天运行并组合 20 多种 CLI Agent 的开源协作应用。 在具体应用场景中，不仅支持兼容 Claude Code、Codex、OpenCode 等 CLI Agent，还可协同完成持自定义助手并组建 Agent 团队。 在运行环境与生态集成方面，提供持续运行的桌面与 Web 协作界面，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -275,7 +275,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 支持移动端访问与跨设备协同
 
-### OpenMausBot (28550 Stars) [TypeScript]
+### OpenMausBot (30283 Stars) [TypeScript]
 - 官网/主页: https://www.openmausbot.com/
 - GitHub: https://github.com/milind-soni/OpenMausBot
 - 简介: OpenMausBot（openmausbot.com）是一款备受瞩目的开源 Grok Bot 替代方案与自主 AI Agent 协作平台。应用以现代化多 Bot 聊天界面为载体，侧边栏中的每个 Bot 均为独立的真实 Agent（底层驱动 Claude Code 或 Codex），配备独立的个性设定、专属模型连接与隔离的虚拟机（VM）运行环境。支持在云端或本地沙箱中自主使用浏览器、终端与互联应用，帮助用户通过联系人对话与授权审批掌控强大的自动化 Agent 团队。
@@ -286,7 +286,7 @@
   * 本地优先与极简审批交互：像联系人一样与 Bot 对话、实时观摩执行过程，关键敏感操作一键授权审批
   * 采用本地优先设计并保留用户数据控制权
 
-### Paseo (25981 Stars) [TypeScript]
+### Paseo (26945 Stars) [TypeScript]
 - 官网/主页: https://paseo.sh
 - GitHub: https://github.com/getpaseo/paseo
 - 简介: Paseo 是一套在桌面端和移动端统一编排多个编码 Agent。 在具体应用场景中，不仅支持从桌面与手机管理编码任务，还可协同完成并行编排 Claude Code、Codex 等 Agent。 在运行环境与生态集成方面，支持跨设备持续跟进执行进度，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -297,7 +297,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 提供桌面应用体验
 
-### Happy Engineering (24898 Stars) [Swift]
+### Happy Engineering (24965 Stars) [Swift]
 - 官网/主页: https://happy.engineering/
 - GitHub: https://github.com/slopus/happy
 - 简介: Happy Engineering 专注于开源统一的 AI 编码智能体编排桌面与移动应用，复用你已订阅的 Claude、Codex、Grok、Gemini 与 ACP 运行时。 在具体应用场景中，不仅支持多模型与 ACP 统一编排：将 Claude、Codex、Grok、Gemini（Antigravity）与 OpenCode 等自由分配给子智能体协作，还可协同完成零额外加价复用订阅：直接使用已有 Claude、Codex、Grok 订阅与各自官方登录态，代码始终留在本地普通目录。 在运行环境与生态集成方面，端到端加密移动端接力：提供 iOS 与 Android 原生 App，离开桌面后通过加密通道实时查看与接管会话，同时原生多人协同操作：支持邀请同事或好友进入同一会话窗口，共同观摩并随时引导 Agent 执行（MIT 开源），便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -308,7 +308,7 @@
   * 原生多人协同操作：支持邀请同事或好友进入同一会话窗口，共同观摩并随时引导 Agent 执行（MIT 开源）
   * 提供桌面应用体验
 
-### OpenWork (24618 Stars) [TypeScript]
+### OpenWork (24662 Stars) [TypeScript]
 - 官网/主页: https://openworklabs.com
 - GitHub: https://github.com/different-ai/openwork
 - 简介: OpenWork 是一款开源的企业级工作流自动化平台，致力于将多智能体协作与日常办公流程深度融合。系统支持可视化编排数据流与业务操作，能够自动抓取并整合多源异构数据，生成结构化的分析报表与任务派发。通过标准化的权限管控与审计追踪，为组织内部构建透明、可靠的自动化数字生产线。
@@ -319,7 +319,7 @@
   * 提供桌面应用体验
   * 支持终端与命令行工作流
 
-### jcode (22108 Stars) [Rust]
+### jcode (22283 Stars) [Rust]
 - 官网/主页: https://jcode.sh
 - GitHub: https://github.com/1jehuang/jcode
 - 简介: jcode 是一款基于 Rust 开发的高性能、低资源消耗 Agent Harness，专为多会话编码工作流量身打造。它能够在极低内存占用下稳定承载高频 Agent 任务，全面支持 Claude、OpenAI 等主流模型以及灵活的模型自定义路由。在扩展性与交互体验上，jcode 深度集成了 MCP 协议与模型插件能力，并提供覆盖 macOS、Linux 和 Windows 的终端 TUI 交互界面，为追求极致性能与轻量体验的工程师带来了沉浸式命令行开发助手。
@@ -330,7 +330,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 支持终端与命令行工作流
 
-### OpenCodex (18776 Stars) [TypeScript]
+### OpenCodex (18869 Stars) [TypeScript]
 - 官网/主页: https://opencodex.me/
 - GitHub: https://github.com/lidge-jun/opencodex
 - 简介: OpenCodex 专注于为 Codex 与 Claude Code 接入多种模型的通用代理。 在核心能力方面，系统能够高效支持兼容 Codex CLI、App 与 SDK与持 Claude、Gemini、DeepSeek、Ollama 等模型，并针对统一管理模型路由与供应商接口进行了深度打磨。 在运行环境与生态集成方面，支持移动端访问与跨设备协同，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -341,7 +341,7 @@
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### Rowboat (18328 Stars) [TypeScript]
+### Rowboat (18342 Stars) [TypeScript]
 - 官网/主页: https://www.rowboatlabs.com/
 - GitHub: https://github.com/rowboatlabs/rowboat
 - 简介: Rowboat 是由 Y Combinator（S24）孵化的开源多人协同 AI 智能体平台。针对传统 AI 工具“只能单人单窗口对话、需要反复手工粘贴上下文”的痛点，Rowboat 提出了多人联机（Multiplayer）智能体架构。团队中的每位成员都在本地运行专属于自己的 Rowboat Agent，沉淀个人工作专属记忆（包括代码、邮件、笔记与会议纪要），并使用自有的模型密钥。而在共同的协作空间（Space）中，成员只需输入 @rowboat，就能唤起个人智能体带着精准的私有上下文共同推进任务并带回方案。系统覆盖桌面端与 Web 协作形态，既守护了个人与企业的数据隐私边界，又打破了孤岛式 AI 交互，为现代研发与知识团队带来前所未有的协同增效。
@@ -352,7 +352,7 @@
   * 跨平台原生桌面应用：提供 macOS、Windows 与 Linux 客户端
   * 支持自带来模型密钥（BYOK），数据严格保留在个人设备中
 
-### Paradev (16937 Stars) [TypeScript]
+### Paradev (17112 Stars) [TypeScript]
 - 官网/主页: https://paradev.com
 - GitHub: https://github.com/ParadevAI/Paradev
 - 简介: Paradev 专注于开源并行编码智能体工作区（原 Superset），在独立 Git worktree 中同时调度 Claude Code、Codex 与多种 CLI 智能体协作开发。 在核心功能上，系统支持全主流 CLI 统一接入：支持 Claude Code、Codex、OpenCode、Gemini 与 Cursor Agent 等复用既有订阅并行运转。 在运行环境与生态集成方面，Worktree 隔离并行开发：每个编码任务独享隔离的 Git worktree、分支与终端会话，多 Agent 并行互不覆盖文件，同时内置审查与多端续跑：集成 Changes/Diff/PR 审查与浏览器预览面板，支持本地、云端后台及 iOS/Android 移动端查看，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -363,7 +363,7 @@
   * Agent 互驱与开放自动化：内置 superset CLI、MCP Server 与 Skills，允许智能体编排调度应用与其他 Agent（暂未支持 Windows）
   * 提供桌面应用体验
 
-### QM (15806 Stars) [TypeScript]
+### QM (16204 Stars) [TypeScript]
 - 官网/主页: https://github.com/yc-software/qm
 - 简介: QM（Quartermaster）是由 Y Combinator 开源的多人协作企业级 AI Agent Harness，旨在打破个人单终端 Agent 的边界，让整个团队能够在一个组织化的环境中协同调度智能体。系统为每位团队成员和每个具体项目提供完全隔离的运行沙箱、专属工作区、凭据作用域与持久化记忆，同时允许 Agent 进驻 Slack 频道与 Web 工作台参与团队讨论与任务交接。QM 采用高度模块化的无头架构，将调度 Harness、会话存储与沙箱环境深度解耦，能够自由接入 Claude Code、Codex 等主流智能体运行时。依托断点续跑与状态恢复机制，QM 为成长型团队和企业在工程研发、法务运营及日常项目推进中，提供了兼顾安全合规与多人协作的企业级智能体底座。
 - 主要特性:
@@ -373,7 +373,7 @@
   * 断点续跑与持久化运行：会话日志、智能体运行时与执行沙箱独立隔离，支持服务重启后无缝恢复
   * 提供可从浏览器访问的 Web 界面
 
-### Trellis (15202 Stars) [TypeScript]
+### Trellis (15210 Stars) [TypeScript]
 - 官网/主页: https://docs.trytrellis.app
 - GitHub: https://github.com/mindfold-ai/Trellis
 - 简介: Trellis 是一款面向生产环境与复杂任务的高性能 AI Agent Harness 框架，提供统一的执行运行时与工具调用评测体系。 在核心能力方面，系统能够高效支持生产级 Agent 运行底座与执行 Harness与持标准化的工具调度、子任务拆解与上下文控制，并针对内置评测与观测指标，确保 Agent 复杂任务高保真落地进行了深度打磨。 在运行环境与生态集成方面，支持移动端访问与跨设备协同，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -384,17 +384,7 @@
   * 支持移动端访问与跨设备协同
   * 支持终端与命令行工作流
 
-### GenericAgent (14455 Stars) [Python]
-- 官网/主页: https://github.com/lsdefine/GenericAgent
-- 简介: GenericAgent 是一套从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。 在具体应用场景中，不仅支持以 9 个原子工具和精简 Agent Loop 驱动任务，还可协同完成通过 ADB 控制 Android 移动设备。 在运行环境与生态集成方面，可操作浏览器、终端、文件系统、键鼠与屏幕，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 以 9 个原子工具和精简 Agent Loop 驱动任务
-  * 可操作浏览器、终端、文件系统、键鼠与屏幕
-  * 通过 ADB 控制 Android 移动设备
-  * 支持多 Agent 并行协作与任务编排
-  * 采用本地优先设计并保留用户数据控制权
-
-### OpenBot (13809 Stars) [TypeScript]
+### OpenBot (14609 Stars) [TypeScript]
 - 官网/主页: https://www.copilotkit.ai/openbot
 - GitHub: https://github.com/CopilotKit/OpenBot
 - 简介: OpenBot 是由 CopilotKit 开源的 AI 虚拟同事平台，旨在将智能体真正作为团队成员融入实际工作流。它为每个 AI 虚拟同事分配了完全隔离的虚拟电脑环境，内置独立的 Chromium 浏览器、文件系统工作区与专用工具链。平台深度内置操作治理机制，在执行关键动作前开展策略评估，事后留存完整的可追溯审计记录；同时广泛兼容 AG-UI 与 LangGraph 协议，配合开箱即用的 Web 协同控制台，让企业与开发者能够安全、可控地调度专属数字员工。
@@ -405,7 +395,17 @@
   * 开箱即用 Web 交互台：基于 React/Vite 与 Hono 构建，提供直观的同事列表、频道协同与多模型接入
   * 采用本地优先设计并保留用户数据控制权
 
-### OpenChamber (13336 Stars) [TypeScript]
+### GenericAgent (14508 Stars) [Python]
+- 官网/主页: https://github.com/lsdefine/GenericAgent
+- 简介: GenericAgent 是一套从约 3.3K 行种子代码持续生长技能树的自进化通用 Agent。 在具体应用场景中，不仅支持以 9 个原子工具和精简 Agent Loop 驱动任务，还可协同完成通过 ADB 控制 Android 移动设备。 在运行环境与生态集成方面，可操作浏览器、终端、文件系统、键鼠与屏幕，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 以 9 个原子工具和精简 Agent Loop 驱动任务
+  * 可操作浏览器、终端、文件系统、键鼠与屏幕
+  * 通过 ADB 控制 Android 移动设备
+  * 支持多 Agent 并行协作与任务编排
+  * 采用本地优先设计并保留用户数据控制权
+
+### OpenChamber (13496 Stars) [TypeScript]
 - 官网/主页: https://openchamber.dev/
 - GitHub: https://github.com/openchamber/openchamber
 - 简介: OpenChamber 是一款基于 OpenCode 的开源 Agentic Development Environment，覆盖桌面、Web/PWA、VS Code 与移动端。 在具体应用场景中，不仅支持用 Session Goals、Multi-run 和 Fusion 管理多模型编码任务，还可协同完成在内置 Preview 中把页面截图、样式、位置和浏览器错误交给 Agent。 在运行环境与生态集成方面，支持 GitHub issue/PR 上下文、跨设备继续工作和定时任务，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -416,7 +416,7 @@
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### 毕昇 BISHENG (12448 Stars) [Python]
+### 毕昇 BISHENG (12523 Stars) [Python]
 - 官网/主页: http://www.bisheng.ai
 - GitHub: https://github.com/dataelement/bisheng
 - 简介: 毕昇 BISHENG 是一套【主攻企业场景】面向企业级下一代 AI 应用的开源大模型开发运维平台（LLM DevOps），主攻企业级 RAG、复杂业务流程编排与企业 Agent。 在核心能力方面，系统能够高效支持专为企业复杂业务打造：提供企业级权限控制、组织管理、多租户隔离与审计可观测性与高可用 GenAI 流程与 Agent 编排：以低代码/可视化画布自由串联大模型、工具、条件分支与多智能体，并针对企业级高质量知识库 RAG：深度结合高精度 OCR、多格式文档切分与混合检索，破解企业非结构化数据落地难题进行了深度打磨。 在运行环境与生态集成方面，模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -427,7 +427,7 @@
   * 模型全生命周期 DevOps 治理：支持统一模型网关管理、模型评测、SFT 微调与私有化高可用集群部署
   * 可通过 MCP、插件或技能扩展能力
 
-### Omnigent (11584 Stars) [Python]
+### Omnigent (11667 Stars) [Python]
 - 官网/主页: https://omnigent.ai
 - GitHub: https://github.com/omnigent-ai/omnigent
 - 简介: Omnigent 是一款面向 Claude Code、Codex、Cursor、Pi 等 Agent 的开源元框架，可统一编排、治理并切换运行时。 在具体应用场景中，不仅支持在同一编排层组合 Claude Code、Codex、Cursor、Pi 与自定义 Agent，还可协同完成持策略审批、权限治理、沙箱与云端执行环境。 在运行环境与生态集成方面，可从终端、浏览器、手机和桌面端实时协作，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -438,7 +438,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 提供桌面应用体验
 
-### Cindy (10736 Stars) [TypeScript]
+### Cindy (10962 Stars) [TypeScript]
 - 官网/主页: https://cindy.app
 - GitHub: https://github.com/makecindy/cindy
 - 简介: Cindy 是一套开箱即用、覆盖桌面与移动端的开源个人 AI Agent。 在具体应用场景中，不仅支持无需复杂配置即可开始执行任务，还可协同完成兼容 Claude Code、Codex 等能力。 在运行环境与生态集成方面，支持桌面与移动设备协同使用，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -449,40 +449,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### Mika (10252 Stars) [Kotlin]
-- 官网/主页: https://mikaphone.com
-- GitHub: https://github.com/wangzan101/Mika
-- 简介: Mika 专注于（仅限 Android）端侧 Android 自主 AI 智能体，在隐藏后台虚拟屏幕自动操作手机应用与网页完成复杂任务，不打断用户日常使用手机。 在核心能力方面，系统能够高效支持（仅限 Android 11+）后台虚拟屏幕执行：在独立隐藏虚拟屏上自动点击、滚动与输入，用户前屏可照常正常使用手机与一句话跨 App 全自动办事：覆盖微信阅读群聊、电商比价加购、网页检索与生活服务等复杂跨应用任务流，并针对无障碍与视觉多模态驱动：基于 Kotlin 与 Jetpack Compose 原生构建，结合端侧能力感知界面控件完成闭环操作进行了深度打磨。 在交互与运行形态上，支持移动端访问与跨设备协同。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * （仅限 Android 11+）后台虚拟屏幕执行：在独立隐藏虚拟屏上自动点击、滚动与输入，用户前屏可照常正常使用手机
-  * 一句话跨 App 全自动办事：覆盖微信阅读群聊、电商比价加购、网页检索与生活服务等复杂跨应用任务流
-  * 无障碍与视觉多模态驱动：基于 Kotlin 与 Jetpack Compose 原生构建，结合端侧能力感知界面控件完成闭环操作
-  * Apache-2.0 开源移动智能体：纯 Android 手机端运行交付，提供官方签名 APK 安装包开箱体验
-  * 支持移动端访问与跨设备协同
-
-### Superplane (10183 Stars) [Go]
-- 官网/主页: https://superplane.com
-- GitHub: https://github.com/superplanehq/superplane
-- 简介: Superplane 专注于【突出企业工程自动化控制中心】面向企业级一次性工程（One-shot Engineering）的自动化控制中心，连接 AI 智能体、工具链与 CI/CD 流水线，实现复杂工程任务的高可靠编排。 在核心能力方面，系统能够高效支持企业级一次性工程工厂：为软件研发、运维发布与基础设施构建自动化管控中枢与事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务，同时开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 【核心：企业工程自动化控制中心】企业级一次性工程工厂：为软件研发、运维发布与基础设施构建自动化管控中枢
-  * AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务
-  * 事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪
-  * 开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成
-  * 支持可复用工作流与任务自动化
-
-### Munder Difflin (10063 Stars) [TypeScript]
-- 官网/主页: https://munderdiffl.in
-- GitHub: https://github.com/HarnessMD/munder-difflin
-- 简介: Munder Difflin（munderdiffl.in）是一款开源的多智能体虚拟办公室编排平台，作为传统 agent 框架的本地优先替代方案。它支持开发者在本地笔记本、沙箱或任意环境中并发调度多个类似 Claude Code / Codex 的编程 Agent 团队，直接复用既有的模型订阅，提供全流程代码审查、分支 Diff 追踪与沙箱隔离执行能力。
-- 主要特性:
-  * 多 Agent 虚拟办公室编排：并发运行数十个类 Claude Code / Codex 的 Coding Agent 团队
-  * 直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型
-  * 本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障
-  * 面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度
-  * 支持多 Agent 并行协作与任务编排
-
-### Rakazo (10015 Stars) [TypeScript]
+### Rakazo (10918 Stars) [TypeScript]
 - 官网/主页: https://rakazo.com
 - GitHub: https://github.com/elie222/rakazo
 - 简介: Rakazo 是一套可自托管、支持持久记忆与多端访问的 AI Teammate 平台。 在具体应用场景中，不仅支持为每个 AI Teammate 保留对话、记忆、例程与历史，还可协同完成持 Pi、Docker、E2B、Daytona 与 Box 等运行环境。 在运行环境与生态集成方面，支持浏览器、终端、文件与图形桌面操作，同时提供 Web、Electron 桌面与 Expo 移动端，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -493,7 +460,40 @@
   * 支持 Pi、Docker、E2B、Daytona 与 Box 等运行环境
   * 提供桌面应用体验
 
-### Terax (9502 Stars) [TypeScript]
+### Mika (10709 Stars) [Kotlin]
+- 官网/主页: https://mikaphone.com
+- GitHub: https://github.com/wangzan101/Mika
+- 简介: Mika 专注于（仅限 Android）端侧 Android 自主 AI 智能体，在隐藏后台虚拟屏幕自动操作手机应用与网页完成复杂任务，不打断用户日常使用手机。 在核心能力方面，系统能够高效支持（仅限 Android 11+）后台虚拟屏幕执行：在独立隐藏虚拟屏上自动点击、滚动与输入，用户前屏可照常正常使用手机与一句话跨 App 全自动办事：覆盖微信阅读群聊、电商比价加购、网页检索与生活服务等复杂跨应用任务流，并针对无障碍与视觉多模态驱动：基于 Kotlin 与 Jetpack Compose 原生构建，结合端侧能力感知界面控件完成闭环操作进行了深度打磨。 在交互与运行形态上，支持移动端访问与跨设备协同。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * （仅限 Android 11+）后台虚拟屏幕执行：在独立隐藏虚拟屏上自动点击、滚动与输入，用户前屏可照常正常使用手机
+  * 一句话跨 App 全自动办事：覆盖微信阅读群聊、电商比价加购、网页检索与生活服务等复杂跨应用任务流
+  * 无障碍与视觉多模态驱动：基于 Kotlin 与 Jetpack Compose 原生构建，结合端侧能力感知界面控件完成闭环操作
+  * Apache-2.0 开源移动智能体：纯 Android 手机端运行交付，提供官方签名 APK 安装包开箱体验
+  * 采用本地优先设计并保留用户数据控制权
+
+### Munder Difflin (10402 Stars) [JavaScript]
+- 官网/主页: https://munderdiffl.in
+- GitHub: https://github.com/HarnessMD/munder-difflin
+- 简介: Munder Difflin（munderdiffl.in）是一款开源的多智能体虚拟办公室编排平台，作为传统 agent 框架的本地优先替代方案。它支持开发者在本地笔记本、沙箱或任意环境中并发调度多个类似 Claude Code / Codex 的编程 Agent 团队，直接复用既有的模型订阅，提供全流程代码审查、分支 Diff 追踪与沙箱隔离执行能力。
+- 主要特性:
+  * 多 Agent 虚拟办公室编排：并发运行数十个类 Claude Code / Codex 的 Coding Agent 团队
+  * 直接复用已有模型订阅：零额外中转开销，无缝兼容主流 LLM 订阅与本地自托管模型
+  * 本地优先与沙箱隔离：支持全本地数据驻留，提供跨进程与沙箱环境的代码执行安全屏障
+  * 面向复杂工程的全流程审查：一站式集中审阅所有并发 Agent 的改动、分支 Diff 与工作进度
+  * 支持多 Agent 并行协作与任务编排
+
+### Superplane (10283 Stars) [Go]
+- 官网/主页: https://superplane.com
+- GitHub: https://github.com/superplanehq/superplane
+- 简介: Superplane 专注于【突出企业工程自动化控制中心】面向企业级一次性工程（One-shot Engineering）的自动化控制中心，连接 AI 智能体、工具链与 CI/CD 流水线，实现复杂工程任务的高可靠编排。 在核心能力方面，系统能够高效支持企业级一次性工程工厂：为软件研发、运维发布与基础设施构建自动化管控中枢与事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务，同时开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 【核心：企业工程自动化控制中心】企业级一次性工程工厂：为软件研发、运维发布与基础设施构建自动化管控中枢
+  * AI Agent 与工具链统一调度：协同调度各类编码 Agent、测试套件与自动化脚本执行全流程工程任务
+  * 事件驱动工作流与安全审计：支持细粒度权限管控、审批流拦截、日志审计与端到端状态追踪
+  * 开源可扩展与本地/云端部署：支持与 GitHub、GitLab、Slack、Kubernetes 等企业现有基建无缝集成
+  * 支持可复用工作流与任务自动化
+
+### Terax (9505 Stars) [TypeScript]
 - 官网/主页: https://terax.app
 - GitHub: https://github.com/crynta/terax-ai
 - 简介: Terax 是一套仅约 7MB、以终端为核心的 AI 原生开发工作区。 在具体应用场景中，不仅支持轻量安装包与快速启动体验，还可协同完成持 Windows、macOS 与 Linux。 在运行环境与生态集成方面，围绕终端组织 AI 开发任务，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -504,7 +504,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### ThinkRail (8478 Stars) [TypeScript]
+### ThinkRail (8539 Stars) [TypeScript]
 - 官网/主页: https://thinkrail.ai/
 - GitHub: https://github.com/JetBrains/thinkrail
 - 简介: ThinkRail 专注于JetBrains 孵化的轻量 Pi Worktree IDE，将真实编辑器、终端与多会话 Agent 集成在一起。 在具体应用场景中，不仅支持为每个 Git worktree 提供独立分支、目录和 Agent 上下文，还可协同完成持多个并发 Pi 会话，并提供桌面安装包与 CLI 浏览器界面。 在运行环境与生态集成方面，集成 Monaco 编辑器、Git Changes、终端和规格图查看器，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -515,7 +515,7 @@
   * 提供桌面应用体验
   * 支持终端与命令行工作流
 
-### LoopX (6769 Stars) [Python]
+### LoopX (6793 Stars) [Python]
 - 官网/主页: https://loopx-project.github.io/loopx/
 - GitHub: https://github.com/loopx-project/loopx
 - 简介: LoopX 是一款面向长周期任务与个人 Agent 团队的本地优先控制平面，具备持久状态内核，让智能体持续自主推进工作。 在具体应用场景中，不仅支持长周期任务持久编排：跨会话保存目标、决策与证据链，实现无损任务交接与可恢复续跑，还可协同完成广泛兼容主流智能体运行时：统一适配 Codex、Claude Code、DeepSeek Harness 等多种 Agent Runtime。 在运行环境与生态集成方面，本地优先持久状态内核：将任务状态与执行上下文留存在本地，减少人工介入与重复核对，同时团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering），便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -526,7 +526,7 @@
   * 团队协作与决策归属：支持多 Agent 分工明确的同行所有权与闭环工程执行（Loop Engineering）
   * 支持多 Agent 并行协作与任务编排
 
-### OpenMuse (6602 Stars) [TypeScript]
+### OpenMuse (6648 Stars) [TypeScript]
 - 官网/主页: https://github.com/CopilotKit/OpenMuse
 - 简介: OpenMuse 是一款基于 CopilotKit 与 AG-UI 构建的个人全能智能体，自带浏览器、终端与文件工作空间，跨设备持续运行。 在核心功能上，系统支持任务持续推进与规划追踪：设定目标后自动制定方案并逐步执行动作，支持人工审查与长效运转。 在运行环境与生态集成方面，全功能环境集成：内置浏览器自动化、交互式终端与本地文件读写环境，支持自主浏览与操作，同时跨平台多端覆盖：基于 CopilotKit React Native 构建，无缝运行于 iOS、Android 及 Web 桌面端，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -536,18 +536,7 @@
   * 高兼容性架构：兼容多种主流 Agent Harness 与 LLM 驱动，便于自托管与功能定制
   * 支持移动端访问与跨设备协同
 
-### Kun (6383 Stars) [TypeScript]
-- 官网/主页: https://www.kun-agent.com
-- GitHub: https://github.com/KunAgent/Kun
-- 简介: Kun 是一款覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。 在具体应用场景中，不仅支持统一处理编码、写作、设计与研究任务，还可协同完成桌面 GUI 与 TUI 共用同一运行时。 在运行环境与生态集成方面，支持 MCP、多 Agent 和本地优先数据，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 统一处理编码、写作、设计与研究任务
-  * 桌面 GUI 与 TUI 共用同一运行时
-  * 支持 MCP、多 Agent 和本地优先数据
-  * 支持多 Agent 并行协作与任务编排
-  * 采用本地优先设计并保留用户数据控制权
-
-### OpenMinis (6178 Stars) [Swift]
+### OpenMinis (6445 Stars) [Swift]
 - 官网/主页: https://openminis.app
 - GitHub: https://github.com/OpenMinis/OpenMinis
 - 简介: OpenMinis（openminis.app）是一款开源轻量的全平台 AI 智能体客户端应用。采用原生 Swift 语言精心构建，具备极其轻量和极致流畅的跨平台交互体验。支持聚合接入主流商业与开源大模型，无商业捆绑，个人数据纯本地存储，提供沉浸式的多会话管理与智能生产力流转体验。
@@ -558,7 +547,18 @@
   * 沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板
   * 支持移动端访问与跨设备协同
 
-### oh-my-hermes (6120 Stars) [Python]
+### Kun (6387 Stars) [TypeScript]
+- 官网/主页: https://www.kun-agent.com
+- GitHub: https://github.com/KunAgent/Kun
+- 简介: Kun 是一款覆盖编程、写作、设计、研究和自动化的本地优先 Agent 工作区。 在具体应用场景中，不仅支持统一处理编码、写作、设计与研究任务，还可协同完成桌面 GUI 与 TUI 共用同一运行时。 在运行环境与生态集成方面，支持 MCP、多 Agent 和本地优先数据，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 统一处理编码、写作、设计与研究任务
+  * 桌面 GUI 与 TUI 共用同一运行时
+  * 支持 MCP、多 Agent 和本地优先数据
+  * 支持多 Agent 并行协作与任务编排
+  * 采用本地优先设计并保留用户数据控制权
+
+### oh-my-hermes (6308 Stars) [Python]
 - 官网/主页: https://omher.app
 - GitHub: https://github.com/rlaope/oh-my-hermes
 - 简介: oh-my-hermes 是 Hermes Agent 之上的操作层套件。提供 /dag-ulw 有向无环图并行编排、多模型通道自适应路由、100+ 按需专家技能扩展与带理由审计的可信长期记忆机制。
@@ -569,7 +569,7 @@
   * 可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据
   * 采用本地优先设计并保留用户数据控制权
 
-### OpenAgent (5755 Stars) [Go]
+### OpenAgent (5766 Stars) [Go]
 - 官网/主页: https://www.openagentai.org/
 - GitHub: https://github.com/the-open-agent/openagent
 - 简介: OpenAgent 是一套使用 Go 编写、以单文件二进制直接运行的个人 AI Agent。 在核心能力方面，系统能够高效支持Go 后端编译为无运行时依赖的单文件二进制与结合 RAG 与知识库增强回答，并针对持电脑操作、浏览器操作和编码任务进行了深度打磨。 在运行环境与生态集成方面，提供 MCP 与多智能体扩展能力，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -580,18 +580,7 @@
   * 提供 MCP 与多智能体扩展能力
   * 支持多 Agent 并行协作与任务编排
 
-### MonkeyCode (5394 Stars) [TypeScript]
-- 官网/主页: https://monkeycode-ai.com/
-- GitHub: https://github.com/chaitin/MonkeyCode
-- 简介: MonkeyCode（monkeycode-ai.com）是由长亭科技开源的企业级 AI 编程开发平台。与单纯的代码补全或单兵编程工具不同，MonkeyCode 专注于专业研发团队协作，内置开发环境容器沙箱管理、大模型统一调度、项目需求与任务追踪管理。支持对接主流国内外大模型（DeepSeek、Qwen、GLM、Claude 等），提供企业内网私有化离线部署能力，并在 PC 端与移动端提供无缝协同的 AI 研发闭环。
-- 主要特性:
-  * 面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑
-  * 真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览
-  * 广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由
-  * 私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端
-  * 支持移动端访问与跨设备协同
-
-### wigolo (5568 Stars) [TypeScript]
+### wigolo (5577 Stars) [TypeScript]
 - 官网/主页: https://github.com/KnockOutEZ/wigolo
 - 简介: wigolo 是一款面向 AI Agent 的本地优先 Web 智能检索与采集引擎，零 Key 零云端依赖，支持 Search、Crawl、Extract 与 MCP 服务。 在核心功能上，系统支持多客户端即插即用：原生支持 Claude Code、Cursor、Codex、Gemini CLI、Antigravity 与 VS Code。 在运行环境与生态集成方面，本地优先架构：零 API Key、零云端依赖、无计费账单，所有数据缓存留存在本地 ~/.wigolo/，同时全功能 Web 智能套件：集成 Search、Fetch、Crawl、Extract、Find-Similar 与自主 Research 循环，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -601,7 +590,18 @@
   * 高扩展集成：支持标准 MCP Server、REST API、LangChain、CrewAI 与 TypeScript SDK
   * 采用本地优先设计并保留用户数据控制权
 
-### CodeG (4724 Stars) [Rust]
+### MonkeyCode (5433 Stars) [TypeScript]
+- 官网/主页: https://monkeycode-ai.com/
+- GitHub: https://github.com/chaitin/MonkeyCode
+- 简介: MonkeyCode（monkeycode-ai.com）是由长亭科技开源的企业级 AI 编程开发平台。与单纯的代码补全或单兵编程工具不同，MonkeyCode 专注于专业研发团队协作，内置开发环境容器沙箱管理、大模型统一调度、项目需求与任务追踪管理。支持对接主流国内外大模型（DeepSeek、Qwen、GLM、Claude 等），提供企业内网私有化离线部署能力，并在 PC 端与移动端提供无缝协同的 AI 研发闭环。
+- 主要特性:
+  * 面向团队的企业级 AI 开发平台：内置开发环境、模型管理、需求管理与 AI 任务调度，摆脱散装拼凑
+  * 真实云端沙箱环境：不依赖本地开发机，每个任务分配独立容器沙箱，云端完成代码编写、编译、测试与预览
+  * 广泛适配主流与国产模型：接入 DeepSeek、Qwen、GLM、Kimi、Claude 等模型，支持按任务场景智能路由
+  * 私有化内网部署与多端协同：支持企业私有化安全离线部署，数据纯本地驻留，深度适配 PC 与移动端
+  * 支持终端与命令行工作流
+
+### CodeG (4832 Stars) [Rust]
 - 官网/主页: https://docs.codeg.app
 - GitHub: https://github.com/xintaofei/codeg
 - 简介: CodeG 是一套聚合多种编码 Agent 会话的协作式多智能体工作区。 在核心功能上，系统支持聚合 Claude Code、Codex、Pi 等会话。 在运行环境与生态集成方面，支持多 Agent 协作与 Git worktree，同时提供桌面端、自托管服务与 Docker 部署，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -612,18 +612,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### MossX (4629 Stars) [TypeScript]
-- 官网/主页: https://www.mossx.ai/download
-- GitHub: https://github.com/zhukunpenglinyutong/desktop-cc-gui
-- 简介: MossX 专注于把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。 在核心功能上，系统支持统一接入多种 AI 编程引擎。 在运行环境与生态集成方面，基于 Tauri 提供跨平台桌面体验，同时支持 DeepSeek Harness 等扩展生态，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 统一接入多种 AI 编程引擎
-  * 基于 Tauri 提供跨平台桌面体验
-  * 支持 DeepSeek Harness 等扩展生态
-  * 支持多 Agent 并行协作与任务编排
-  * 提供桌面应用体验
-
-### OpenBitFun (原 BitFun) (4199 Stars) [Rust]
+### OpenBitFun (原 BitFun) (4687 Stars) [Rust]
 - 官网/主页: https://openbitfun.com
 - GitHub: https://github.com/GCWing/OpenBitFun
 - 简介: OpenBitFun (原 BitFun) 专注于高度可定制的开源 Agent 工作台，融合 Rust 高性能运行时与桌面客户端，提供 4 种 Agent Harness 模式与跨设备远程控制。 在具体应用场景中，不仅支持供四种一流 Agent Harness 模式（极简、标准、极致与创造），任务自主推进直到完成，还可协同完成基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力。 在运行环境与生态集成方面，支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续，同时从 Mini App 插件市场到核心源码全方位可定制，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -634,7 +623,18 @@
   * 从 Mini App 插件市场到核心源码全方位可定制
   * 采用本地优先设计并保留用户数据控制权
 
-### MonoCode (4166 Stars) [Rust]
+### MossX (4645 Stars) [TypeScript]
+- 官网/主页: https://www.mossx.ai/download
+- GitHub: https://github.com/zhukunpenglinyutong/desktop-cc-gui
+- 简介: MossX 专注于把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。 在核心功能上，系统支持统一接入多种 AI 编程引擎。 在运行环境与生态集成方面，基于 Tauri 提供跨平台桌面体验，同时支持 DeepSeek Harness 等扩展生态，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 统一接入多种 AI 编程引擎
+  * 基于 Tauri 提供跨平台桌面体验
+  * 支持 DeepSeek Harness 等扩展生态
+  * 支持多 Agent 并行协作与任务编排
+  * 提供桌面应用体验
+
+### MonoCode (4274 Stars) [Rust]
 - 官网/主页: https://usemono.dev
 - GitHub: https://github.com/hardbeat920/monocode
 - 简介: MonoCode 是一款面向主流 Coding Agent 的桌面图形界面，在同一窗口管理会话、代码差异、终端与编辑器。 在具体应用场景中，不仅支持兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx，还可协同完成直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token。 在运行环境与生态集成方面，将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -645,7 +645,7 @@
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### Sourcebot (4041 Stars) [Python]
+### Sourcebot (4049 Stars) [Python]
 - 官网/主页: https://sourcebot.dev
 - GitHub: https://github.com/sourcebot-dev/sourcebot
 - 简介: Sourcebot 是一款开源自托管的代码智能与搜索平台，帮助人类工程师与 AI Agent 深入理解与检索海量代码库。在核心能力方面，系统能够高效支持自托管代码智能搜索：支持在私有基础设施上运行，秒级索引多仓库代码，并针对 Agent 语义上下文引擎：提供代码符号定义、调用链与语义导航，无缝对接各类 Coding Agent 进行了深度打磨。无论是应对复杂的全栈工程检索，还是作为 AI Agent 的底层代码知识库，都能发挥出色的增效价值。
@@ -656,7 +656,7 @@
   * 多仓库极速正则检索与结构化代码浏览体验
   * 支持多模型接入与自定义模型路由
 
-### AiPy (4032 Stars) [HTML]
+### AiPy (4029 Stars) [HTML]
 - 官网/主页: https://aipy.app
 - GitHub: https://github.com/knownsec/aipyapp
 - 简介: AiPy 是一套让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。 在核心能力方面，系统能够高效支持将任务拆解为计划、代码、执行与反馈闭环与直接调用 Python API 与生态包完成复杂操作，并针对供任务模式和 Python 模式两种使用方式进行了深度打磨。 在交互与运行形态上，可通过 MCP、插件或技能扩展能力。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -667,7 +667,7 @@
   * 可通过 MCP、插件或技能扩展能力
   * 支持可复用工作流与任务自动化
 
-### Letta Code (3923 Stars) [TypeScript]
+### Letta Code (3961 Stars) [TypeScript]
 - 官网/主页: https://www.letta.com/agent
 - GitHub: https://github.com/letta-ai/letta-code
 - 简介: Letta Code 由 MemGPT 原班团队倾力打造，是一款以革命性持续长期记忆为核心的有状态具身编码 Agent。系统基于 MemGPT 与 sleep-time compute 的最新科研成果，通过 Memory Blocks 允许 Agent 程序化自主重写长期上下文与系统提示词。所有长期记忆依托 MemFS 进行 Git 分布式版本追踪，支持在空闲时通过做梦机制周期性沉淀经验并自主演化出新技能。此外，Letta 还支持在 CLI、桌面端、Web 与聊天频道之间实现跨端记忆实时漫游，让专属智能体在不同工作场景下始终保持贯穿一致的认知与上下文。
@@ -678,7 +678,7 @@
   * 【自配置与多智能体系统】支持子 Agent 后台调用、权限精细化治理与全局/项目级 Skill 挂载
   * 支持多 Agent 并行协作与任务编排
 
-### Zeron (3772 Stars) [Rust]
+### Zeron (3851 Stars) [Rust]
 - 官网/主页: https://zeron.sh
 - GitHub: https://github.com/zeronsh/zeron
 - 简介: Zeron 是一款基于 Rust 与 GPUI 构建的高性能本地优先编码智能体控制中心（Control Plane）。它为开发者提供统一的本地工作台，能够无缝接管并调度 Claude Code、Codex、Cursor、Devin、Grok、Hermes 及 Pi 等主流智能体。软件默认以本地轻量 Daemon 形式运行，全部会话与上下文完全保存在本机，免除账号注册与数据外泄顾虑。内置基于 GPUI 渲染的原生极速界面，支持实时分支代码差异侧边栏与交互式任务干预。同时提供可选的端到端加密多设备同步，支持在本地笔记本发起任务后无缝移交至云端常开服务器持续执行，兼顾极致响应速度与灵活协作能力。
@@ -689,7 +689,7 @@
   * 可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制
   * 采用本地优先设计并保留用户数据控制权
 
-### EchoBird (3593 Stars) [TypeScript]
+### EchoBird (3609 Stars) [TypeScript]
 - 官网/主页: https://Echobird.ai
 - GitHub: https://github.com/edison7009/EchoBird
 - 简介: EchoBird 是一套一键安装并切换主流 AI 编码 CLI 与桌面 Agent。 在具体应用场景中，不仅支持一键安装 Claude Code、Codex、OpenCode 等工具，还可协同完成覆盖 OpenClaw、Pi 与 DeepSeek Harness 生态。 在运行环境与生态集成方面，集中切换模型与命令行 Agent，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -700,7 +700,17 @@
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### OpenOcta (3259 Stars) [TypeScript]
+### Eta (3341 Stars) [Kotlin]
+- 官网/主页: https://github.com/Mangi-11/Eta
+- 简介: Eta 是一款突破性的开源 Android 系统级 AI Agent。不同于常规受限于沙盒与单一前台运行的手机助手，Eta 借助系统底层扩展让大模型具备全局屏幕感知、圈选搜索、本地 Shell 终端调用与底层数据接口访问能力，深度兼容小米 HyperOS、OPPO ColorOS 等主流系统，实现真正自主的系统级任务执行。
+- 主要特性:
+  * 系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API
+  * 屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力
+  * 内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流
+  * 适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电
+  * 支持移动端访问与跨设备协同
+
+### OpenOcta (3264 Stars) [TypeScript]
 - 官网/主页: http://www.openocta.com
 - GitHub: https://github.com/openocta/openocta
 - 简介: OpenOcta 是一款面向 DevOps、DBA 与 SRE 场景的开源桌面 AIOps Agent。 在核心功能上，系统支持通过 Agent 辅助 DevOps、DBOps 与 SRE 工作。 在运行环境与生态集成方面，集成 SSH、终端与文件传输能力，同时提供 Windows 与 macOS 桌面应用，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -711,17 +721,7 @@
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Eta (3226 Stars) [Kotlin]
-- 官网/主页: https://github.com/Mangi-11/Eta
-- 简介: Eta 是一款突破性的开源 Android 系统级 AI Agent。不同于常规受限于沙盒与单一前台运行的手机助手，Eta 借助系统底层扩展让大模型具备全局屏幕感知、圈选搜索、本地 Shell 终端调用与底层数据接口访问能力，深度兼容小米 HyperOS、OPPO ColorOS 等主流系统，实现真正自主的系统级任务执行。
-- 主要特性:
-  * 系统级底层打通：依托系统级权限越过常规应用沙盒，让 AI 能够直接调用系统底层服务与 API
-  * 屏幕感知与智能交互：具备全局屏幕感知、圈选搜索与实时 UI 元素解析与操作能力
-  * 内置终端与数据访问：支持本地 Shell 终端直接调用，安全访问设备存储与通知流
-  * 适配主流深度定制系统：原生兼容 HyperOS、ColorOS 与各类 AOSP 扩展，运行高效省电
-  * 支持移动端访问与跨设备协同
-
-### Pinvou Agent (3047 Stars) [Rust]
+### Pinvou Agent (3048 Stars) [Rust]
 - 官网/主页: https://pinvou.com/
 - GitHub: https://github.com/Pinvou/pinvou-agent
 - 简介: Pinvou Agent 是一款面向工具、文件、知识和工作流交付的本地优先桌面 Agent。 在具体应用场景中，不仅支持围绕工具、文件与知识组织 Agent 工作，还可协同完成通过工作流生成可直接使用的交付成果。 在运行环境与生态集成方面，采用 Rust 与 Tauri 构建本地优先桌面体验，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -732,7 +732,7 @@
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Memoh (2831 Stars) [Go]
+### Memoh (2836 Stars) [Go]
 - 官网/主页: https://memoh.ai
 - GitHub: https://github.com/felinics/Memoh
 - 简介: Memoh 是一套开源的云端多智能体运行与托管平台。系统的核心理念是“为每个 AI Agent 配备一台专属云端电脑”，在独立的 Workspace 中为智能体提供完整的文件系统、桌面视窗、无头浏览器、网络访问与跨会话长期记忆。不同于传统依赖本地终端会话的临时运行方式，部署在 Memoh 上的 Agent 具备 7x24 小时全天候长周期运行能力，即便开发者合上笔记本离线，智能体依然能在云端持续执行复杂的编码、数据调研与定期巡检任务。此外，系统原生支持集成 Claude Code、Codex 等第三方 Coding Agent，并打通了飞书、微信、Telegram、Discord 等全平台消息网关，让开发者随时随地调配属于自己的常驻数字员工。
@@ -743,71 +743,7 @@
   * 支持 Telegram、Discord、飞书、微信与 WebUI 等多渠道随时交互唤醒
   * 支持跨会话、跨平台的结构化长期记忆管理与自带来模型密钥（BYOK）
 
-### Waku Agent (2290 Stars) [Python]
-- 官网/主页: https://github.com/ShenSeanChen/waku-agent
-- 简介: Waku Agent 是一套本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。 在具体应用场景中，不仅支持结合 SQLite 管理本地记忆与运行状态，还可协同完成供评估机制，便于持续验证 Agent 行为。 在运行环境与生态集成方面，内置可读、可扩展的 Agent Loop，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 内置可读、可扩展的 Agent Loop
-  * 结合 SQLite 管理本地记忆与运行状态
-  * 提供评估机制，便于持续验证 Agent 行为
-  * 采用本地优先设计并保留用户数据控制权
-  * 支持终端与命令行工作流
-
-### LiveAgent (2281 Stars) [TypeScript]
-- 官网/主页: https://github.com/Stack-Cairn/LiveAgent
-- 简介: LiveAgent 专注于可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。 在核心功能上，系统支持兼容多种编码及通用 Agent。 在运行环境与生态集成方面，同时提供桌面客户端与 WebUI 访问，同时支持 MCP、技能与界面扩展，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 同时提供桌面客户端与 WebUI 访问
-  * 兼容多种编码及通用 Agent
-  * 支持 MCP、技能与界面扩展
-  * 采用本地优先设计并保留用户数据控制权
-  * 提供桌面应用体验
-
-### Skales (2242 Stars)
-- 官网/主页: https://skales.app
-- GitHub: https://github.com/skalesapp/skales
-- 简介: Skales 是一款本地优先的个人桌面 AI Agent 客户端，致力于让自主智能体真正开箱即用。它无需繁琐的 Docker 容器或终端命令行配置，用户设定目标后，Agent 即可自主规划并执行跨应用复杂任务，涵盖基于 Playwright 的网页自动化、邮件日程处理与文件管理等。应用采用本地优先设计与 Bring Your Own Key（BYOK）模式，将全部对话记录、记忆与私有数据加密存储于本地，支持接入 15+ 主流大模型供应商以及 Ollama 本地模型。同时支持 Agent2Agent 协作编排、双端桌面配对、代码编辑模式与 SKILL.md 技能扩展，为个人与团队带来兼顾极致隐私与高度自主的智能桌面助手。
-- 主要特性:
-  * 开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境
-  * 自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务
-  * 本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型
-  * Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）
-  * 采用本地优先设计并保留用户数据控制权
-
-### OmniBot (小万) (2166 Stars) [Dart]
-- 官网/主页: https://omnibot.omnimind.com.cn
-- GitHub: https://github.com/omnimind-ai/OmniBot
-- 简介: OmniBot（小万，omnibot.omnimind.com.cn）是一款开源全能移动端 AI 代理与个人智能体，专为手机生态打造。它突破传统移动端受限交互，在 Android 环境下提供内置 Alpine Linux 终端沙箱操作能力，配合视觉识别与自动化无障碍流转执行跨应用多步复杂任务，具备可扩展的 Skills 插件系统，为移动用户带来随身携带的智能伙伴体验。
-- 主要特性:
-  * 全能移动端 AI 代理：专为手机移动端打造的终端交互与系统自动化个人智能体
-  * 终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务
-  * 跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作
-  * 端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验
-  * 支持移动端访问与跨设备协同
-
-### LLM Space (2159 Stars) [TypeScript]
-- 官网/主页: https://deer-flow.github.io/llm-space/
-- GitHub: https://github.com/deer-flow/llm-space
-- 简介: LLM Space 是一款用于构建、检查、回放和评估 Agent 的本地优先实验室。 在核心能力方面，系统能够高效支持快速验证 Agent 构想与工作流与逐步检查 Harness 调用并回放失败，并针对评估 Agent 表现并支持云端托管进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 快速验证 Agent 构想与工作流
-  * 逐步检查 Harness 调用并回放失败
-  * 评估 Agent 表现并支持云端托管
-  * 采用本地优先设计并保留用户数据控制权
-  * 提供桌面应用体验
-
-### Nezha (1902 Stars) [TypeScript]
-- 官网/主页: https://nezha.hanshutx.com/
-- GitHub: https://github.com/hanshuaikang/nezha
-- 简介: Nezha 是一款面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。 在核心能力方面，系统能够高效支持跨项目运行多个 Claude Code 与 Codex Agent与集中管理并行编码会话，并针对供面向 Agent 工作流的代码编辑体验进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 跨项目运行多个 Claude Code 与 Codex Agent
-  * 集中管理并行编码会话
-  * 提供面向 Agent 工作流的代码编辑体验
-  * 提供桌面应用体验
-  * 集成 Git、worktree 与代码审查工作流
-
-### Synara (2332 Stars) [TypeScript]
+### Synara (2409 Stars) [TypeScript]
 - 官网/主页: https://trysynara.com
 - GitHub: https://github.com/Emanuele-web04/synara
 - 简介: Synara 是一款以本地优先为核心原则打造的现代化 AI 编码智能体桌面工作空间。它为开发者屏蔽了管理多个智能体 CLI 的底层复杂性，在直观的图形化界面中统一组织项目开发流、终端交互与浏览器实时预览。平台独创了跨 Provider 的任务移交机制，允许开发者在 Claude Code、Codex 等不同模型与工具之间平滑流转任务，同时无缝延续项目整体上下文。为了应对多 Agent 并行推进的高并发场景，Synara 深度集成了 Git 隔离 Worktree 管理，有效防止不同智能体对代码文件的意外覆盖。此外，Synara 原生支持双向 MCP 协议，既可让内置 Agent 调用丰富的外接工具链，又能作为 MCP 服务端对外开放，为开发者带来了安全、可控且优雅的端到端 Agent 编程环境。
@@ -818,7 +754,71 @@
   * 本地优先桌面架构：覆盖 Windows、macOS 与 Linux，在本地完整掌控所有执行会话、终端与浏览器预览
   * 采用本地优先设计并保留用户数据控制权
 
-### Waku (1624 Stars) [Rust]
+### Waku Agent (2376 Stars) [Python]
+- 官网/主页: https://github.com/ShenSeanChen/waku-agent
+- 简介: Waku Agent 是一套本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。 在具体应用场景中，不仅支持结合 SQLite 管理本地记忆与运行状态，还可协同完成供评估机制，便于持续验证 Agent 行为。 在运行环境与生态集成方面，内置可读、可扩展的 Agent Loop，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 内置可读、可扩展的 Agent Loop
+  * 结合 SQLite 管理本地记忆与运行状态
+  * 提供评估机制，便于持续验证 Agent 行为
+  * 采用本地优先设计并保留用户数据控制权
+  * 支持终端与命令行工作流
+
+### LiveAgent (2283 Stars) [TypeScript]
+- 官网/主页: https://github.com/Stack-Cairn/LiveAgent
+- 简介: LiveAgent 专注于可通过 WebUI 访问并自由定制扩展的 AI Agent 桌面客户端。 在核心功能上，系统支持兼容多种编码及通用 Agent。 在运行环境与生态集成方面，同时提供桌面客户端与 WebUI 访问，同时支持 MCP、技能与界面扩展，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 同时提供桌面客户端与 WebUI 访问
+  * 兼容多种编码及通用 Agent
+  * 支持 MCP、技能与界面扩展
+  * 采用本地优先设计并保留用户数据控制权
+  * 提供桌面应用体验
+
+### Skales (2246 Stars)
+- 官网/主页: https://skales.app
+- GitHub: https://github.com/skalesapp/skales
+- 简介: Skales 是一款本地优先的个人桌面 AI Agent 客户端，致力于让自主智能体真正开箱即用。它无需繁琐的 Docker 容器或终端命令行配置，用户设定目标后，Agent 即可自主规划并执行跨应用复杂任务，涵盖基于 Playwright 的网页自动化、邮件日程处理与文件管理等。应用采用本地优先设计与 Bring Your Own Key（BYOK）模式，将全部对话记录、记忆与私有数据加密存储于本地，支持接入 15+ 主流大模型供应商以及 Ollama 本地模型。同时支持 Agent2Agent 协作编排、双端桌面配对、代码编辑模式与 SKILL.md 技能扩展，为个人与团队带来兼顾极致隐私与高度自主的智能桌面助手。
+- 主要特性:
+  * 开箱即用的跨平台桌面客户端，覆盖 Windows、macOS 与 Linux 等环境
+  * 自主任务执行与自动化：支持浏览器自动化、日程邮件管理与周期性自主任务
+  * 本地优先与 BYOK：对话与记忆完全保存在本地，支持接入 15+ 主流大模型及 Ollama 本地模型
+  * Agent2Agent 与团队协同：支持双桌面配对、多 Agent 组织协作、编码模式与技能扩展（SKILL.md）
+  * 采用本地优先设计并保留用户数据控制权
+
+### LLM Space (2182 Stars) [TypeScript]
+- 官网/主页: https://deer-flow.github.io/llm-space/
+- GitHub: https://github.com/deer-flow/llm-space
+- 简介: LLM Space 是一款用于构建、检查、回放和评估 Agent 的本地优先实验室。 在核心能力方面，系统能够高效支持快速验证 Agent 构想与工作流与逐步检查 Harness 调用并回放失败，并针对评估 Agent 表现并支持云端托管进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 快速验证 Agent 构想与工作流
+  * 逐步检查 Harness 调用并回放失败
+  * 评估 Agent 表现并支持云端托管
+  * 采用本地优先设计并保留用户数据控制权
+  * 提供桌面应用体验
+
+### OmniBot (小万) (2175 Stars) [Dart]
+- 官网/主页: https://omnibot.omnimind.com.cn
+- GitHub: https://github.com/omnimind-ai/OmniBot
+- 简介: OmniBot（小万，omnibot.omnimind.com.cn）是一款开源全能移动端 AI 代理与个人智能体，专为手机生态打造。它突破传统移动端受限交互，在 Android 环境下提供内置 Alpine Linux 终端沙箱操作能力，配合视觉识别与自动化无障碍流转执行跨应用多步复杂任务，具备可扩展的 Skills 插件系统，为移动用户带来随身携带的智能伙伴体验。
+- 主要特性:
+  * 全能移动端 AI 代理：专为手机移动端打造的终端交互与系统自动化个人智能体
+  * 终端与系统级操作能力：内置 Alpine Linux 终端沙箱，支持执行复杂脚本与命令行任务
+  * 跨 App 手机屏幕自动化：结合视觉识别与无障碍服务自主完成 Android 应用流转与任务操作
+  * 端侧优先与扩展技能：支持接入各类 Skills 与自动化工作流，带来随身携带的智能体体验
+  * 支持移动端访问与跨设备协同
+
+### Nezha (1904 Stars) [TypeScript]
+- 官网/主页: https://nezha.hanshutx.com/
+- GitHub: https://github.com/hanshuaikang/nezha
+- 简介: Nezha 是一款面向 Agent 时代、可跨项目并行运行编码智能体的编辑器。 在核心能力方面，系统能够高效支持跨项目运行多个 Claude Code 与 Codex Agent与集中管理并行编码会话，并针对供面向 Agent 工作流的代码编辑体验进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 跨项目运行多个 Claude Code 与 Codex Agent
+  * 集中管理并行编码会话
+  * 提供面向 Agent 工作流的代码编辑体验
+  * 提供桌面应用体验
+  * 集成 Git、worktree 与代码审查工作流
+
+### Waku (1627 Stars) [Rust]
 - 官网/主页: https://waku.sh
 - GitHub: https://github.com/egoist/waku
 - 简介: Waku 是一款专为开发者打造的原生桌面 Coding Agent 聚合工作台。它能够自动检测本地安装的各类编程智能体（包括 Claude Code、Codex、Cursor、Pi、Grok、OpenCode 等），并在单一极速响应的原生界面中统一组织多项目、多任务的并发开发会话。Waku 深度利用各 Agent 的结构化协议与会话连续性，不仅支持在 Agent 持续编码过程中动态排队或实时干预后续指令，还提供了基于 Git 的智能检查点回滚机制，让开发者随时撤销不满意的代码变更。无论是探索多个模型的编程表现，还是并行推进复杂工程任务，Waku 都能为工程师带来流畅可控的现代化 Agent 开发体验。
@@ -829,40 +829,7 @@
   * Git 智能检查点回滚：结合会话上下文实现任务状态与代码变更的一键快速撤销
   * 提供桌面应用体验
 
-### Grok App (1565 Stars) [TypeScript]
-- 官网/主页: https://grok-app.com
-- GitHub: https://github.com/RongleCat/grok-app
-- 简介: Grok App 是一套围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。 在具体应用场景中，不仅支持通过 ACP 协议运行 Grok Build 会话并精细控制工具权限，还可协同完成整合多项目、Git worktree、代码编辑、差异审查与媒体预览。 在运行环境与生态集成方面，支持多个并行会话、自动化任务和 MCP、技能及插件扩展，同时可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 通过 ACP 协议运行 Grok Build 会话并精细控制工具权限
-  * 整合多项目、Git worktree、代码编辑、差异审查与媒体预览
-  * 支持多个并行会话、自动化任务和 MCP、技能及插件扩展
-  * 可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent
-  * 提供桌面应用体验
-
-### Neovate Code (1557 Stars) [TypeScript]
-- 官网/主页: https://neovateai.dev/
-- GitHub: https://github.com/neovateai/neovate-code
-- 简介: Neovate Code 是一款专为软件研发打造的增强型编码智能体，支持交互式与无头 Headless 模式，自主生成代码、修复缺陷与编写单测。 在核心能力方面，系统能够高效支持端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现与自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证，并针对智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码进行了深度打磨。 在运行环境与生态集成方面，交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现
-  * 自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证
-  * 交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务
-  * 智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码
-  * 支持终端与命令行工作流
-
-### Alook (1549 Stars) [TypeScript]
-- 官网/主页: https://alook.ai
-- GitHub: https://github.com/alookai/alook
-- 简介: Alook 专注于让人类与多编码智能体共享同一协作房间的工作平台，赋予本地 Agent 跨房间持久化身份与主动记忆。 在核心能力方面，系统能够高效支持人机同室实时协作：邀请队友进入共享服务器、频道与私信房间，像联系同事一样直接 `@` 并指派本地编码 Agent与跨房间持久化身份与记忆：为 Claude Code、Codex、OpenCode 等配置统一句柄、收件箱与持续推进的主动记忆，并针对一键引导快速组网：通过 npx @alook/app onboard 快速检测本地运行时并接入房间（Apache-2.0 开源）进行了深度打磨。 在运行环境与生态集成方面，本地优先与全端同步：Agent 核心与项目代码始终驻留本机，支持桌面客户端、Web 与移动端随时同步不掉线，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 人机同室实时协作：邀请队友进入共享服务器、频道与私信房间，像联系同事一样直接 `@` 并指派本地编码 Agent
-  * 跨房间持久化身份与记忆：为 Claude Code、Codex、OpenCode 等配置统一句柄、收件箱与持续推进的主动记忆
-  * 本地优先与全端同步：Agent 核心与项目代码始终驻留本机，支持桌面客户端、Web 与移动端随时同步不掉线
-  * 一键引导快速组网：通过 npx @alook/app onboard 快速检测本地运行时并接入房间（Apache-2.0 开源）
-  * 支持多 Agent 并行协作与任务编排
-
-### tty7 (1535 Stars) [Rust]
+### tty7 (1574 Stars) [Rust]
 - 官网/主页: https://tty7.io
 - GitHub: https://github.com/l0ng-ai/tty7
 - 简介: tty7 是一款基于纯 Rust 打造的高性能终端工作台，专为高频使用终端与 Coding Agent 的工程师量身设计。它采用 Zed 开源的 gpui 硬件加速渲染框架与 Alacritty 的 VT 核心，带来超越传统终端模拟器的极速高刷响应。系统革新了终端架构，通过独立的后台守护进程管理所有 Shell 窗格与任务会话，即便关闭窗口、应用退出或系统重启，所有会话状态与运行中的 Coding Agent 依然完整持久化。tty7 原生感知各类编程智能体（如 Claude Code 等），内置分屏状态指示、通知系统与 Git 状态追踪，并集成了纯 Rust 实现的原生 SSH、SFTP 与端口转发能力，配合灵活的 CLI 脚本编程接口，为命令行极客与 Agent 辅助编程打造了沉浸且不间断的现代工作流。
@@ -873,7 +840,40 @@
   * 原生 Rust SSH 与脚本控制：内置原生 SSH、SFTP 与端口转发，支持通过 CLI 编程驱动窗格与自动化交互
   * 支持终端与命令行工作流
 
-### OpenMOSS (1343 Stars) [Python]
+### Grok App (1572 Stars) [TypeScript]
+- 官网/主页: https://grok-app.com
+- GitHub: https://github.com/RongleCat/grok-app
+- 简介: Grok App 是一套围绕本地 Grok Build CLI 打造的开源跨平台桌面 Agent 工作台。 在具体应用场景中，不仅支持通过 ACP 协议运行 Grok Build 会话并精细控制工具权限，还可协同完成整合多项目、Git worktree、代码编辑、差异审查与媒体预览。 在运行环境与生态集成方面，支持多个并行会话、自动化任务和 MCP、技能及插件扩展，同时可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 通过 ACP 协议运行 Grok Build 会话并精细控制工具权限
+  * 整合多项目、Git worktree、代码编辑、差异审查与媒体预览
+  * 支持多个并行会话、自动化任务和 MCP、技能及插件扩展
+  * 可通过多种 IM 渠道和移动 Web 页面远程接管本地 Agent
+  * 提供桌面应用体验
+
+### Neovate Code (1558 Stars) [TypeScript]
+- 官网/主页: https://neovateai.dev/
+- GitHub: https://github.com/neovateai/neovate-code
+- 简介: Neovate Code 是一款专为软件研发打造的增强型编码智能体，支持交互式与无头 Headless 模式，自主生成代码、修复缺陷与编写单测。 在核心能力方面，系统能够高效支持端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现与自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证，并针对智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码进行了深度打磨。 在运行环境与生态集成方面，交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 端到端代码生成与重构：基于项目全局上下文精准编写新功能代码、重构老旧逻辑并自动补全缺失实现
+  * 自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证
+  * 交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务
+  * 智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码
+  * 支持终端与命令行工作流
+
+### Alook (1551 Stars) [TypeScript]
+- 官网/主页: https://alook.ai
+- GitHub: https://github.com/alookai/alook
+- 简介: Alook 专注于让人类与多编码智能体共享同一协作房间的工作平台，赋予本地 Agent 跨房间持久化身份与主动记忆。 在核心能力方面，系统能够高效支持人机同室实时协作：邀请队友进入共享服务器、频道与私信房间，像联系同事一样直接 `@` 并指派本地编码 Agent与跨房间持久化身份与记忆：为 Claude Code、Codex、OpenCode 等配置统一句柄、收件箱与持续推进的主动记忆，并针对一键引导快速组网：通过 npx @alook/app onboard 快速检测本地运行时并接入房间（Apache-2.0 开源）进行了深度打磨。 在运行环境与生态集成方面，本地优先与全端同步：Agent 核心与项目代码始终驻留本机，支持桌面客户端、Web 与移动端随时同步不掉线，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 人机同室实时协作：邀请队友进入共享服务器、频道与私信房间，像联系同事一样直接 `@` 并指派本地编码 Agent
+  * 跨房间持久化身份与记忆：为 Claude Code、Codex、OpenCode 等配置统一句柄、收件箱与持续推进的主动记忆
+  * 本地优先与全端同步：Agent 核心与项目代码始终驻留本机，支持桌面客户端、Web 与移动端随时同步不掉线
+  * 一键引导快速组网：通过 npx @alook/app onboard 快速检测本地运行时并接入房间（Apache-2.0 开源）
+  * 支持多 Agent 并行协作与任务编排
+
+### OpenMOSS (1339 Stars) [Python]
 - 官网/主页: https://github.com/uluckyXH/OpenMOSS
 - 简介: OpenMOSS 是一套面向 OpenClaw 生态打造的自组织多智能体协作平台与 AI 公司操作系统。系统允许多个专用 Agent 组成高协同的数字团队，涵盖产品规划、代码执行、测试审查与日常巡检，全程无需人工介入即可自主推进项目演进。在交互与运行形态上，后端采用 Python FastAPI 驱动，前端提供响应灵敏的 Vue 3 工作台，数据本地持久化存储。无论是用于多智能体团队的模拟仿真，还是支撑小型数字团队的 7x24 小时全自动研发运作，都能带来扎实的协同增效。
 - 主要特性:
@@ -883,7 +883,7 @@
   * 内置健康巡检、异常自动恢复与多渠道即时消息通知
   * 支持多 Agent 并行协作与任务编排
 
-### OpenDroid (1307 Stars) [Kotlin]
+### OpenDroid (1337 Stars) [Kotlin]
 - 官网/主页: https://yashab-cyber.github.io/opendroid/
 - GitHub: https://github.com/yashab-cyber/opendroid
 - 简介: OpenDroid（yashab-cyber.github.io/opendroid）是一款面向 Android 平台的开源自主 AI 智能体助手。系统结合本地端侧与云端大模型，依托 Android 无障碍服务与多模态视觉理解实现真正的系统级屏幕自主操作。具备复杂指令自规划分解、执行监控与容错重试能力，并支持从用户高频操作中自动学习并提炼自动化日常流（Routine）。
@@ -894,18 +894,18 @@
   * 习惯与自动化日常挖掘：自动识别用户的日常高频应用操作链路，支持一键转化为自动化 Routine 快捷指令
   * 采用本地优先设计并保留用户数据控制权
 
-### Orbital (1191 Stars) [Python]
+### Orbital (1246 Stars) [Python]
 - 官网/主页: https://orbital.top/
 - GitHub: https://github.com/zqiren/Orbital
 - 简介: Orbital 专注于项目级 Agent 上下文管理。当单次会话额度耗尽或发生故障时，下一个智能体（如 Claude Code 或 Codex）可读取同一份项目上下文即时接手，实现上下文长久沉淀与多 Agent 互为备份。
 - 主要特性:
-  * 在项目文件中维护状态、决策、经验、队列与产物
-  * 调度 Claude Code、Codex、Gemini CLI 等可替换 Worker
-  * 支持沙箱执行、任务恢复及 Windows/macOS 安装包
-  * 支持移动端访问与跨设备协同
+  * 会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行
+  * 项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用
+  * 多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”
+  * 提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游
   * 支持终端与命令行工作流
 
-### AgentSpace (1037 Stars) [TypeScript]
+### AgentSpace (1036 Stars) [TypeScript]
 - 官网/主页: https://hire-an-agent.online/
 - GitHub: https://github.com/HKUDS/AgentSpace
 - 简介: AgentSpace 是一套让人与多个 AI Agent 在同一空间组队协作的工作平台。 在核心能力方面，系统能够高效支持在统一空间组织人与 Agent 团队与持协作分工与共享任务上下文，并针对面向多智能体项目提供工作台进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -916,7 +916,17 @@
   * 支持多 Agent 并行协作与任务编排
   * 支持终端与命令行工作流
 
-### EnsoAI (993 Stars) [TypeScript]
+### Mainplane (1012 Stars) [Go]
+- 官网/主页: https://github.com/mainplane-ai/mainplane
+- 简介: Mainplane 是一套Go 语言编写的开源 Agent Harness 生态，以精简工具链连接多台主机与移动设备，提供终端 TUI 与跨端 Web 工作台。 在核心能力方面，系统能够高效支持自研轻量 Harness 运行环：使用 Go 语言实现模型循环与受控 Shell/文件工具，通过跨会话检索保持紧凑高效上下文与多设备互联与随时接管：在主机部署 Server 后扫码即可从手机、桌面或浏览器随时接入各机器工作区，并针对模型供应商完全解耦：支持 Anthropic、OpenAI、Google 等自有 API，亦可复用 Claude 或 ChatGPT 订阅计划进行了深度打磨。 在运行环境与生态集成方面，终端 TUI 与全平台二进制：提供同源终端交互应用及 macOS、Linux 与 Windows 安装/服务组件，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 自研轻量 Harness 运行环：使用 Go 语言实现模型循环与受控 Shell/文件工具，通过跨会话检索保持紧凑高效上下文
+  * 多设备互联与随时接管：在主机部署 Server 后扫码即可从手机、桌面或浏览器随时接入各机器工作区
+  * 终端 TUI 与全平台二进制：提供同源终端交互应用及 macOS、Linux 与 Windows 安装/服务组件
+  * 模型供应商完全解耦：支持 Anthropic、OpenAI、Google 等自有 API，亦可复用 Claude 或 ChatGPT 订阅计划
+  * 支持移动端访问与跨设备协同
+
+### EnsoAI (991 Stars) [TypeScript]
 - 官网/主页: https://enso.j3.do
 - GitHub: https://github.com/J3n5en/EnsoAI
 - 简介: EnsoAI 是一套以并行流程同时调度多个 AI Agent 的桌面工作台。 在核心能力方面，系统能够高效支持并行运行多个智能体任务与用可视化流程组织工作步骤，并针对集中查看任务进度与结果进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -927,7 +937,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### WeSight (978 Stars) [TypeScript]
+### WeSight (979 Stars) [TypeScript]
 - 官网/主页: https://wesight.ai
 - GitHub: https://github.com/freestylefly/wesight
 - 简介: WeSight 是一套一键配置主流 Agent 并支持自定义模型路由的桌面工作区。 在具体应用场景中，不仅支持一键配置 Claude Code、Codex、OpenClaw 等 Agent，还可协同完成为不同任务自定义 LLM 模型路由。 在运行环境与生态集成方面，提供本地优先的桌面 Agent 工作区，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -938,17 +948,7 @@
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Mainplane (956 Stars) [Go]
-- 官网/主页: https://github.com/mainplane-ai/mainplane
-- 简介: Mainplane 是一套Go 语言编写的开源 Agent Harness 生态，以精简工具链连接多台主机与移动设备，提供终端 TUI 与跨端 Web 工作台。 在核心能力方面，系统能够高效支持自研轻量 Harness 运行环：使用 Go 语言实现模型循环与受控 Shell/文件工具，通过跨会话检索保持紧凑高效上下文与多设备互联与随时接管：在主机部署 Server 后扫码即可从手机、桌面或浏览器随时接入各机器工作区，并针对模型供应商完全解耦：支持 Anthropic、OpenAI、Google 等自有 API，亦可复用 Claude 或 ChatGPT 订阅计划进行了深度打磨。 在运行环境与生态集成方面，终端 TUI 与全平台二进制：提供同源终端交互应用及 macOS、Linux 与 Windows 安装/服务组件，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 自研轻量 Harness 运行环：使用 Go 语言实现模型循环与受控 Shell/文件工具，通过跨会话检索保持紧凑高效上下文
-  * 多设备互联与随时接管：在主机部署 Server 后扫码即可从手机、桌面或浏览器随时接入各机器工作区
-  * 终端 TUI 与全平台二进制：提供同源终端交互应用及 macOS、Linux 与 Windows 安装/服务组件
-  * 模型供应商完全解耦：支持 Anthropic、OpenAI、Google 等自有 API，亦可复用 Claude 或 ChatGPT 订阅计划
-  * 支持移动端访问与跨设备协同
-
-### AQBot (928 Stars) [Rust]
+### AQBot (951 Stars) [Rust]
 - 官网/主页: https://app.aqbot.top
 - GitHub: https://github.com/AQBot-Desktop/AQBot
 - 简介: AQBot 专注于融合 AI 对话、Agent 与模型网关的轻量级高性能跨平台桌面客户端。 在具体应用场景中，不仅支持统一提供 AI 对话、Agent 与模型网关能力，还可协同完成采用 Rust 与 Tauri 构建轻量桌面体验。 在运行环境与生态集成方面，支持跨平台使用及 OpenClaw 生态，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -959,7 +959,7 @@
   * 提供桌面应用体验
   * 支持终端与命令行工作流
 
-### SuperHive (836 Stars) [TypeScript]
+### SuperHive (848 Stars) [TypeScript]
 - 官网/主页: https://wangrongding.github.io/SuperHive/en/
 - GitHub: https://github.com/wangrongding/SuperHive
 - 简介: SuperHive 专注于开源多人多智能体共享协同房间（AGPL-3.0），支持 Codex、Claude Code、OpenCode、Antigravity 等本机 Agent 跨端入驻同一对话室分工协作。 在运行环境与生态集成方面，一室多 Agent 分工路由：通过 `@agent-name` 派发工作或设置主控 Agent 自动调度，支持子任务委派、进度看板与定时任务，同时会话与权限严格留驻本地：公共消息在房间共享，但各 Agent 的源码文件、终端与读写权限始终保留在各自所属电脑，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -980,7 +980,7 @@
   * 代码修改与工件实时捕获：深度适配开发流程，实时呈现多智能体执行日志与文件产物
   * 任务流可视化追踪：清晰展示各 Agent 的协作链路与状态节点
 
-### Lexora (821 Stars) [TypeScript]
+### Lexora (819 Stars) [TypeScript]
 - 官网/主页: https://uselexora.app/
 - GitHub: https://github.com/useLexora/Lexora
 - 简介: Lexora 专注于在真实桌面实践中自我演化的本地优先个人 AI Agent 工作台，集结伙伴小队、专业 NPC、对话分支与自建插件协同推进编码、创作、Office 文档整理与日常任务。 在核心能力方面，系统提供伙伴小队与专业 NPC 协作：让不同伙伴与探索、研究、执行、审查类 NPC 分工联动，支持对话分支画布与执行中插话澄清与本地模型与端侧生图：支持搜索下载 Hugging Face 等本地模型，直接在本机完成对话、识图、语音与图像生成。 在扩展与文档协同方面，还涵盖Office 文档整理与源码协同：集中处理文档、表格、演示文稿与 PDF，并支持引用 Word 段落及读写本地代码工作区及Skills、MCP 与对话造插件：将流程沉淀为可复用 Skills，接入外部 MCP 服务，或通过对话生成界面面板、定时与工具插件，适配 Windows、macOS、Linux 与 Android 等多端使用场景。
@@ -989,8 +989,9 @@
   * 本地模型与端侧生图：支持搜索下载 Hugging Face 等本地模型，直接在本机完成对话、识图、语音与图像生成
   * Office 文档整理与源码协同：集中处理文档、表格、演示文稿与 PDF，并支持引用 Word 段落及读写本地代码工作区
   * Skills、MCP 与对话造插件：将流程沉淀为可复用 Skills，接入外部 MCP 服务，或通过对话生成界面面板、定时与工具插件
+  * 支持多 Agent 并行协作与任务编排
 
-### Aether (扶摇) (783 Stars) [Kotlin]
+### Aether (扶摇) (796 Stars) [Kotlin]
 - 官网/主页: https://aether.baimoqilin.com
 - GitHub: https://github.com/Zhou-Shilin/Aether
 - 简介: Aether 扶摇（aether.baimoqilin.com）是一款轻量级、面向多端的现代原生 AI 智能体工作台，致力于将强大的类 Codex 智能编程与系统协作体验带到 Android、iOS 和 macOS 设备。原生适配多平台交互与触控手势，支持快速审查代码 Diff、终端操作与自定义多模型 API 连接。
@@ -1001,18 +1002,7 @@
   * 现代响应式体验：针对触屏与键盘输入深度优化，提供沉浸式多会话管理与快捷指令
   * 支持移动端访问与跨设备协同
 
-### kwant (701 Stars) [Rust]
-- 官网/主页: https://kwant.si
-- GitHub: https://github.com/alexsergivan/kwant
-- 简介: kwant 专注于Rust + React 构建的开源自托管 AI Bot 团队平台，让多个专项机器人相互协作并交叉验收后才交付确认。 在核心能力方面，系统能够高效支持交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified与多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程，并针对多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用进行了深度打磨。 在运行环境与生态集成方面，轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified
-  * 多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程
-  * 多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用
-  * 轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots
-  * 支持多 Agent 并行协作与任务编排
-
-### Pine (629 Stars) [TypeScript]
+### Pine (765 Stars) [TypeScript]
 - 官网/主页: https://pine.pmnd.re
 - GitHub: https://github.com/pmndre/pine
 - 简介: Pine 是一款基于 Pi Coding Agent 构建的事件驱动响应式 Agent 守护进程，除对话与定时外还能监听文件、邮件与 Webhook 自动唤醒执行。 在核心功能上，系统支持并行子智能体与共享看板：支持派发并行子智能体副本、跨 Agent 委派以及共享任务与笔记看板。 在运行环境与生态集成方面，外部事件自动唤醒（Reactive）：持续监听本地目录、邮件、网页/API、Webhook、Slack/Telegram/Matrix 与 MQTT/摄像头事件即时响应，同时多端全覆盖形态：基于 pi 构建守护服务，同时提供 macOS/Windows/Linux 桌面应用、终端 UI、Web 与手机客户端，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1023,7 +1013,28 @@
   * 全模型与扩展兼容：支持 Claude、ChatGPT、Copilot 订阅及本地模型，集成 MCP 服务器、Skills 与内置浏览器沙盒
   * 提供桌面应用体验
 
-### MyAgents (608 Stars) [TypeScript]
+### Antumi (753 Stars) [TypeScript]
+- 官网/主页: https://github.com/flyhero/antumi
+- 简介: Antumi 专注于多 Agent 智能值班与协同桌面工作台，支持任务 Bug 自动排查、群聊 @ 答疑、多账号额度自动接力以及 12 种编码 Agent 混合委派。 在核心能力方面，系统提供收件箱自动接手与回写：自动同步任务或 Bug 交由 Agent 排查并输出修复方案，支持飞书、Lark、钉钉与 Slack 群内 @ 只读答疑与额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交。 在部署与运行体验上，还涵盖委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话及全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI，便于快速投入个人与团队日常工作流。
+- 主要特性:
+  * 收件箱自动接手与回写：自动同步任务或 Bug 交由 Agent 排查并输出修复方案，支持飞书、Lark、钉钉与 Slack 群内 @ 只读答疑
+  * 额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交
+  * 委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话
+  * 全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI
+  * 支持多 Agent 并行协作与任务编排
+
+### kwant (704 Stars) [Rust]
+- 官网/主页: https://kwant.si
+- GitHub: https://github.com/alexsergivan/kwant
+- 简介: kwant 专注于Rust + React 构建的开源自托管 AI Bot 团队平台，让多个专项机器人相互协作并交叉验收后才交付确认。 在核心能力方面，系统能够高效支持交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified与多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程，并针对多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用进行了深度打磨。 在运行环境与生态集成方面，轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 交叉复核门禁机制：Bot 之间在共享频道用 `@` 相互交接与检查产出，任务看板仅在执行实际检查后才标为 Verified
+  * 多账号与独立空间隔离：复用自有各模型账号并划分工作与个人独立 Space，支持高危动作审批与后台定时例程
+  * 多端原生与手机 PWA：提供 macOS、Linux（.deb/.AppImage）与 Windows 安装包，并支持 iPhone/Android 添加至主屏使用
+  * 轻量单二进制与 Docker 自托管：基于 Rust 高性能核心打造，开源（AGPL-3.0）替代 Grok Bot、Claude Duet 与 OpenAI dots
+  * 支持多 Agent 并行协作与任务编排
+
+### MyAgents (611 Stars) [TypeScript]
 - 官网/主页: https://myagents.io
 - GitHub: https://github.com/hAcKlyc/MyAgents
 - 简介: MyAgents 专注于免费开源（AGPL-3.0）、本地优先的 Agent 工作台与任务中心，通过 AgentNet 让多台个人电脑组成加密协同任务网络。 在核心能力方面，系统能够高效支持集成多种 Agent Runtime：融合 Claude Agent SDK、DeepSeek Harness 与 Codex，独立配置各 Agent 工作区、模型与 Skill与条件触发 Task 任务中心：支持定时检查本地脚本并在满足条件后再唤醒 Agent 执行，亦提供持续推进的 Goal Mode，并针对IM 通道与 Space 协作空间：内置飞书、钉钉与 Telegram 接入，支持 macOS 13+ 与 Windows 10+ 开箱安装进行了深度打磨。 在运行环境与生态集成方面，AgentNet 跨设备加密组网：无需自建服务器即可将多台电脑接入任务网络，端到端加密跨设备交接环境与资料，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1034,7 +1045,7 @@
   * IM 通道与 Space 协作空间：内置飞书、钉钉与 Telegram 接入，支持 macOS 13+ 与 Windows 10+ 开箱安装
   * 采用本地优先设计并保留用户数据控制权
 
-### OpenTeams (598 Stars) [TypeScript]
+### OpenTeams (599 Stars) [TypeScript]
 - 官网/主页: https://openteams-lab.com
 - GitHub: https://github.com/openteams-lab/openteams
 - 简介: OpenTeams 专注于用一支 AI Agent 团队共同规划、构建并交付项目。 在核心能力方面，系统能够高效支持把复杂目标拆分给多个专业 Agent与覆盖规划、编码与交付流程，并针对兼容 Claude Code、Codex 与 OpenCode进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1045,7 +1056,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### Runner (580 Stars) [Rust]
+### Runner (596 Stars) [Rust]
 - 官网/主页: https://github.com/yicheng47/runner
 - 简介: Runner 是一款面向终端编码智能体的原生桌面协同工作区，统一调度 Claude Code、Codex、Copilot CLI 与 Pi 共同推进同一任务。 在核心功能上，系统支持原生极速桌面体验：基于 Rust + GPUI 构建，原生支持 macOS 与 Windows 客户端。 在运行环境与生态集成方面，多终端 Agent 协作同任务：让 Claude Code、Codex、Copilot CLI 与 Pi 在同一任务下各司其职，同时保留真实原生 TUI 交互：每个智能体保留其原生终端界面细节，Runner 负责统一协调与消息分发，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -1055,7 +1066,7 @@
   * 统一管理 MCP Server 与 Agent Skills，支持 CLI 驱动与会话状态实时漫游
   * 支持多 Agent 并行协作与任务编排
 
-### OpenVetta (513 Stars) [TypeScript]
+### OpenVetta (565 Stars) [TypeScript]
 - 官网/主页: https://www.openvetta.com
 - GitHub: https://github.com/openvetta/open-vetta
 - 简介: OpenVetta 是一款开源、本地优先的编程与自主智能体（Coding & Autonomous Agent）工作台。在核心能力方面，系统具备本地优先与隐私保障：数据全本地存储，自带私有知识库与安全隔离环境，支持自由接入模型（BYOK）：支持主流商业模型与本地大模型，消除单一供应商依赖，并深度集成 MCP 协议、Agent Skills 技能系统、插件与自动化工作流。为开发者打造开箱即用的跨平台桌面协同体验。
@@ -1066,7 +1077,7 @@
   * 跨平台桌面体验：提供开箱即用的现代化桌面客户端与开发者工作区
   * 采用本地优先设计并保留用户数据控制权
 
-### Diri (502 Stars) [Rust]
+### Diri (507 Stars) [Rust]
 - 官网/主页: https://diri.sh
 - GitHub: https://github.com/cristicretu/diri
 - 简介: Diri（diri.sh）是一款基于 Rust 与 Zed 同款 GPUI 渲染引擎打造的高性能多编程智能体（Coding Agent）并行协作桌面平台。系统支持在沙箱隔离环境中并发运行多达 50 个 Agent，支持智能体自主派生（Spawn）子任务 Agent 分工攻克复杂任务，并提供统一的一站式代码审阅与差异变更控制台。完美兼容 Claude Code、Codex 等前沿编码智能体，极大释放高并发 AI 软件工程生产力。
@@ -1077,7 +1088,7 @@
   * 统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文
   * 提供桌面应用体验
 
-### Intent (475 Stars) [JavaScript]
+### Intent (487 Stars) [Python]
 - 官网/主页: https://intentapp.dev
 - GitHub: https://github.com/intent-hq/intent
 - 简介: Intent 是一款面向大规模编码智能体协同的桌面应用与控制中枢，统一管理工作区、任务、Git 与终端 Agent 协作。 在核心功能上，系统支持内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游。 在运行环境与生态集成方面，大规模编码智能体协同：统一管理多个工作区中的 Coding Agent，并发调度复杂软件开发工作流，同时一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1087,6 +1098,17 @@
   * 一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端
   * 跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式
   * 采用本地优先设计并保留用户数据控制权
+
+### Autoloom (449 Stars) [JavaScript]
+- 官网/主页: https://autoloom.codes/
+- GitHub: https://github.com/GanyuanRan/Autoloom
+- 简介: Autoloom 专注于面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。 在核心治理能力上，系统提供Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核与透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置。 在开发环境与扩展协同方面，还涵盖本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务及Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商，让自动化软件开发保持可核对、低熵与稳定交付。
+- 主要特性:
+  * Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核
+  * 透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置
+  * 本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务
+  * Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商
+  * 提供桌面应用体验
 
 ### Open Session (428 Stars) [TypeScript]
 - 官网/主页: https://opensession.com
@@ -1099,17 +1121,7 @@
   * 提供桌面应用体验
   * 支持移动端访问与跨设备协同
 
-### Autoloom (405 Stars) [JavaScript]
-- 官网/主页: https://autoloom.codes/
-- GitHub: https://github.com/GanyuanRan/Autoloom
-- 简介: Autoloom 专注于面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。 在核心治理能力上，系统提供Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核与透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置。 在开发环境与扩展协同方面，还涵盖本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务及Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商，让自动化软件开发保持可核对、低熵与稳定交付。
-- 主要特性:
-  * Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核
-  * 透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置
-  * 本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务
-  * Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商
-
-### Lorca (389 Stars) [Rust]
+### Lorca (394 Stars) [Rust]
 - 官网/主页: https://lorca.app
 - GitHub: https://github.com/egoist/lorca
 - 简介: Lorca 专注于类 Grok Bot 体验的端到端加密智能体平台，以原生桌面与移动端为入口，支持 1v1 对话与 Bot 群聊协同。 在具体应用场景中，不仅支持持创建多个独立 Bot 机器人，并进行 1v1 对话或群聊协作，还可协同完成原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持。 在运行环境与生态集成方面，机器人任务接力与编排：群聊中 Bot 可相互委派任务，自主协同达成目标，同时端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1119,6 +1131,17 @@
   * 端到端强加密架构：身份基于本地密钥对，跨设备配对协同，流量全程端到端加密
   * 原生 AppKit 桌面体验与多平台支持：提供 macOS 原生客户端、Rust CLI 核心与移动设备支持
   * 提供桌面应用体验
+
+### TaroBird (392 Stars) [TypeScript]
+- 官网/主页: https://cloveric.github.io/tarobird-site/
+- GitHub: https://github.com/cloveric/tarobird
+- 简介: TaroBird 专注于像即时通讯工具般易用的开源自托管 ADE（智能体开发环境），支持在桌面与手机随时指挥多台机器上的 Codex、Claude Code 与 Pi 等 CLI 智能体。 在核心能力方面，系统提供IM 化全平台对话工作台：macOS、Windows、iOS、Android 与 Web 共享同一批 Bot 与对话，手机随时接续电脑终端任务与ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务。 在部署与运行体验上，还涵盖多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件及原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机，便于快速投入个人与团队日常工作流。
+- 主要特性:
+  * IM 化全平台对话工作台：macOS、Windows、iOS、Android 与 Web 共享同一批 Bot 与对话，手机随时接续电脑终端任务
+  * ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务
+  * 多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件
+  * 原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机
+  * 支持多 Agent 并行协作与任务编排
 
 ### SkyDot (364 Stars) [TypeScript]
 - 官网/主页: https://github.com/2SinceJuly/SkyDot
@@ -1130,7 +1153,18 @@
   * 出站设备节点与跨端审批：支持 VPS 主服务搭配手机端审批与 Electron 桌面端，提供 GitHub 事件订阅与 WAL 一致性备份
   * 提供桌面应用体验
 
-### Vibex (332 Stars) [Rust]
+### Kettu (356 Stars) [TypeScript]
+- 官网/主页: https://www.kettu.sh
+- GitHub: https://github.com/KettuAI/Kettu
+- 简介: Kettu 专注于高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。 在核心能力方面，系统提供款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行与无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制。 在部署与运行体验上，还涵盖精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图及全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端，便于快速投入个人与团队日常工作流。
+- 主要特性:
+  * 48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行
+  * 无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制
+  * 精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图
+  * 全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端
+  * 支持多 Agent 并行协作与任务编排
+
+### Vibex (349 Stars) [Rust]
 - 官网/主页: https://vibex.peatboy.com
 - GitHub: https://github.com/vibex-ai/vibex
 - 简介: Vibex 专注于基于 ACP 协议的原生本地优先 AI 编程工作台，以 Rust + GPUI 构建，整合多 Agent 会话、Git Worktree 并行开发、内置浏览器与移动端远程操控。 在核心能力方面，系统提供多 Agent 与并行 Worktree：支持 Codex、Claude Code、ZCode、OpenCode 与 ACP 智能体在独立 Git Worktree 中并发开发与 Diff 审查与主子 Agent 团队委派：主智能体可自主或按引导将任务分派给不同 Harness 的子智能体，实现跨 Agent 协同。 在部署与运行体验上，还涵盖共享供应商与本地协议网关：支持在 OpenAI、Anthropic 与 Gemini 协议间实时转换并故障转移，统一接入多家模型及跨端原生操控（桌面 / 终端 / 手机）：提供 Mac/Win/Linux 原生客户端及 iOS/Android 移动伴侣，支持端到端加密 Relay 远程续接，便于快速投入个人与团队日常工作流。
@@ -1139,8 +1173,9 @@
   * 主子 Agent 团队委派：主智能体可自主或按引导将任务分派给不同 Harness 的子智能体，实现跨 Agent 协同
   * 共享供应商与本地协议网关：支持在 OpenAI、Anthropic 与 Gemini 协议间实时转换并故障转移，统一接入多家模型
   * 跨端原生操控（桌面 / 终端 / 手机）：提供 Mac/Win/Linux 原生客户端及 iOS/Android 移动伴侣，支持端到端加密 Relay 远程续接
+  * 支持多 Agent 并行协作与任务编排
 
-### OpenGhost (306 Stars) [JavaScript]
+### OpenGhost (307 Stars) [JavaScript]
 - 官网/主页: https://github.com/ANDRETRIPOL/OpenGhost
 - 简介: OpenGhost 专注于【突出把结果直接画成图表和流程图的特性】开源跨平台桌面 Agent，原生支持将推理分析、数据流通与执行方案直接可视化渲染为动态图表与交互式流程图。 在核心能力方面，系统能够高效支持可视化优先渲染引擎：自动将数字份额、价格走势、系统架构与执行计划实时绘制为精美图表和流程图与原生就地交互与图表编辑：生成的流程图与图表支持就地展开二次调整，自由拖拽节点排版并无缝导出，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，开源跨平台桌面应用：全自主从零编写 Agent 引擎与渲染层，支持 Windows、macOS 与 Linux 跨平台运行，同时本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -1150,15 +1185,15 @@
   * 本地文件、Git 与终端协同：在指定工作区目录中自主执行命令、读写文件、跟踪 Git 变更并调用网页浏览器
   * 提供桌面应用体验
 
-### TaroBird (298 Stars) [TypeScript]
-- 官网/主页: https://cloveric.github.io/tarobird-site/
-- GitHub: https://github.com/cloveric/tarobird
-- 简介: TaroBird 专注于像即时通讯工具般易用的开源自托管 ADE（智能体开发环境），支持在桌面与手机随时指挥多台机器上的 Codex、Claude Code 与 Pi 等 CLI 智能体。 在核心能力方面，系统提供IM 化全平台对话工作台：macOS、Windows、iOS、Android 与 Web 共享同一批 Bot 与对话，手机随时接续电脑终端任务与ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务。 在部署与运行体验上，还涵盖多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件及原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机，便于快速投入个人与团队日常工作流。
+### Rovai AI (290 Stars) [Rust]
+- 官网/主页: https://github.com/murray17/rovai-ai
+- 简介: Rovai AI 专注于公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。 在具体应用场景中，不仅支持长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契，还可协同完成营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图。 在运行环境与生态集成方面，公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行，同时跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
-  * IM 化全平台对话工作台：macOS、Windows、iOS、Android 与 Web 共享同一批 Bot 与对话，手机随时接续电脑终端任务
-  * ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务
-  * 多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件
-  * 原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机
+  * 公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行
+  * 长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契
+  * 营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图
+  * 跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包
+  * 支持多 Agent 并行协作与任务编排
 
 ### Monet (287 Stars) [Rust]
 - 官网/主页: https://github.com/zenolab124/monet/releases
@@ -1171,24 +1206,26 @@
   * 提供桌面应用体验
   * 支持终端与命令行工作流
 
-### Rovai AI (284 Stars) [Rust]
-- 官网/主页: https://github.com/murray17/rovai-ai
-- 简介: Rovai AI 专注于公会制多 Agent 协同成长桌面工作台，招募不同性格分工的长期队员，建立团队默契与协作记忆。 在具体应用场景中，不仅支持长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契，还可协同完成营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图。 在运行环境与生态集成方面，公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行，同时跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+### RokBot (254 Stars) [JavaScript]
+- 官网/主页: https://rokbot.cosfoc.com
+- GitHub: https://github.com/hongfaqiu/rokbot
+- 简介: RokBot 专注于基于 ProkBot 衍生的私有 AI 助手自托管方案，内置 6 场景模型路由、本地画布、原生六端客户端与 Docker 预构建镜像一键部署。 在核心能力方面，系统提供场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型与全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新。 在部署与运行体验上，还涵盖本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出及远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚，便于快速投入个人与团队日常工作流。
 - 主要特性:
-  * 公会制多 Agent 团队：招募不同性格、视角与分工的长期队员，共同探索、讨论与执行
-  * 长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契
-  * 营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图
-  * 跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包
-  * 支持多 Agent 并行协作与任务编排
+  * 场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型
+  * 全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新
+  * 本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出
+  * 远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚
+  * 提供桌面应用体验
 
-### Antumi (275 Stars) [TypeScript]
-- 官网/主页: https://github.com/flyhero/antumi
-- 简介: Antumi 专注于多 Agent 智能值班与协同桌面工作台，支持任务 Bug 自动排查、群聊 @ 答疑、多账号额度自动接力以及 12 种编码 Agent 混合委派。 在核心能力方面，系统提供收件箱自动接手与回写：自动同步任务或 Bug 交由 Agent 排查并输出修复方案，支持飞书、Lark、钉钉与 Slack 群内 @ 只读答疑与额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交。 在部署与运行体验上，还涵盖委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话及全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI，便于快速投入个人与团队日常工作流。
+### TogoSpace (Togobot) (249 Stars) [Python]
+- 官网/主页: https://github.com/alexazhou/TogoSpace
+- 简介: TogoSpace (Togobot) 专注于多智能体团队协同平台 Togobot (TogoSpace)，让 AI 组成可分工、开会、派任务、互相验收并自主推进的研发与创意团队。 在核心能力方面，系统提供真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板与结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转。 在扩展与运行体验方面，还涵盖长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩及人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署。 兼容 OpenAI 与 Anthropic 多种协议及本地与云端模型接入，满足研发团队或个人打造自动化 AI 协同网络需求。
 - 主要特性:
-  * 收件箱自动接手与回写：自动同步任务或 Bug 交由 Agent 排查并输出修复方案，支持飞书、Lark、钉钉与 Slack 群内 @ 只读答疑
-  * 额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交
-  * 委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话
-  * 全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI
+  * 真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板
+  * 结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转
+  * 长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩
+  * 人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署
+  * 支持多 Agent 并行协作与任务编排
 
 ### LeAgent (248 Stars) [Python]
 - 官网/主页: https://vixues.com.cn
@@ -1201,26 +1238,7 @@
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Kettu (223 Stars) [TypeScript]
-- 官网/主页: https://www.kettu.sh
-- GitHub: https://github.com/KettuAI/Kettu
-- 简介: Kettu 专注于高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。 在核心能力方面，系统提供款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行与无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制。 在部署与运行体验上，还涵盖精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图及全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端，便于快速投入个人与团队日常工作流。
-- 主要特性:
-  * 48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行
-  * 无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制
-  * 精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图
-  * 全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端
-
-### TogoSpace (Togobot) (212 Stars) [Python]
-- 官网/主页: https://github.com/alexazhou/TogoSpace
-- 简介: TogoSpace (Togobot) 专注于多智能体团队协同平台 Togobot (TogoSpace)，让 AI 组成可分工、开会、派任务、互相验收并自主推进的研发与创意团队。 在核心能力方面，系统提供真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板与结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转。 在扩展与运行体验方面，还涵盖长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩及人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署。 兼容 OpenAI 与 Anthropic 多种协议及本地与云端模型接入，满足研发团队或个人打造自动化 AI 协同网络需求。
-- 主要特性:
-  * 真实团队式协作网络：支持群聊与私聊自主发言、多部门层级组织架构及 17 个预置角色模板
-  * 结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转
-  * 长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩
-  * 人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署
-
-### BotArk (203 Stars) [TypeScript]
+### BotArk (221 Stars) [TypeScript]
 - 官网/主页: https://qybaihe.github.io/botark/
 - GitHub: https://github.com/qybaihe/botark
 - 简介: BotArk 专注于对标 Grok Bot 的定制化多 Personal Agent 原生桌面工作台，在一个 macOS / Windows 窗口集成 6 大个人智能体并支持多 Bot 协作室。 在核心能力方面，系统提供六大 Personal Agent 一站收拢：同框并排驱动 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark 与开源 Hermes与多 Agent 协作室与账号车队导入：支持一键浏览器授权、Cookie/Token 导入及 Meta Muse / Dot 多账号批量车队接入。 在部署与运行体验上，还涵盖定制化 Sand 原生桌面美学：拒绝简陋网页套壳，采用手绘双色调矢量图标、弹簧物理交互与全原生三栏工作区及macOS 与 Windows 原生支持：提供苹果官方签名公证的 Apple Silicon / Intel .dmg 及 Windows 安装包，便于快速投入个人与团队日常工作流。
@@ -1229,8 +1247,30 @@
   * 多 Agent 协作室与账号车队导入：支持一键浏览器授权、Cookie/Token 导入及 Meta Muse / Dot 多账号批量车队接入
   * 定制化 Sand 原生桌面美学：拒绝简陋网页套壳，采用手绘双色调矢量图标、弹簧物理交互与全原生三栏工作区
   * macOS 与 Windows 原生支持：提供苹果官方签名公证的 Apple Silicon / Intel .dmg 及 Windows 安装包
+  * 支持多 Agent 并行协作与任务编排
 
-### Snow App (170 Stars) [TypeScript]
+### Mingle (215 Stars) [TypeScript]
+- 官网/主页: https://mingle.build/zh/
+- GitHub: https://github.com/earayu/Mingle
+- 简介: Mingle 让你直接将智能体伙伴接入常用的日常即时通讯应用（微信、飞书、钉钉、Discord 等），智能体在本地运行，全渠道共享一份任务记忆与上下文，安全可控无云端数据泄露。
+- 主要特性:
+  * 全主流 IM 渠道集成：无缝接入微信、企业微信、飞书、钉钉、QQ、Discord、Slack 等日常聊天软件
+  * 跨平台统一记忆共享：同一个 Agent 在飞书、微信和 Discord 等渠道中共享上下文与记忆
+  * 直接复用已有 Agent：跑在用户现有的 Claude Code、Codex 等 harness 和模型订阅之上，无需额外中转费
+  * 本地优先与隐私安全：端侧运行无中央服务端，无账号绑定与数据上报，保障隐私合规
+  * 采用本地优先设计并保留用户数据控制权
+
+### ProkBot Plus (179 Stars) [JavaScript]
+- 官网/主页: https://github.com/ferretgeek/prokbot-plus
+- 简介: ProkBot Plus 专注于Grok Bot 开源自托管增强版，通过 Docker 将服务端私有部署在自有服务器并自由选择模型，兼容 Windows、macOS、Linux、iOS、Android 与网页版。 在核心能力方面，系统提供自托管服务端与隐私隔离：通过 Docker Compose 将 Host 与 Bot 执行环境部署在自有 Linux 服务器，关闭遥测与自动更新与多模型与协议路由：兼容 Anthropic Messages、OpenAI Responses 与 OpenAI Chat 接口，支持按 Bot 指定主模型与备用模型。 在部署与运行体验上，还涵盖全平台多端客户端覆盖：提供 Windows/Linux 桌面补丁、macOS/iOS 适配、自研 Android 外壳与响应式网页端，配对码一键接入及完整任务能力与一键运维：保留联网搜索、生图、记忆、定时任务与桌面命令执行审批，提供 doctor/init/up 一体化部署工具，便于快速投入个人与团队日常工作流。
+- 主要特性:
+  * 自托管服务端与隐私隔离：通过 Docker Compose 将 Host 与 Bot 执行环境部署在自有 Linux 服务器，关闭遥测与自动更新
+  * 多模型与协议路由：兼容 Anthropic Messages、OpenAI Responses 与 OpenAI Chat 接口，支持按 Bot 指定主模型与备用模型
+  * 全平台多端客户端覆盖：提供 Windows/Linux 桌面补丁、macOS/iOS 适配、自研 Android 外壳与响应式网页端，配对码一键接入
+  * 完整任务能力与一键运维：保留联网搜索、生图、记忆、定时任务与桌面命令执行审批，提供 doctor/init/up 一体化部署工具
+  * 支持移动端访问与跨设备协同
+
+### Snow App (172 Stars) [TypeScript]
 - 官网/主页: https://github.com/MayDay-wpf/snow-app
 - 简介: Snow App 是一套把 AI 对话、终端、SSH、Git 与浏览器整合进同一桌面开发工作区。 在核心功能上，系统支持内置支持自动化的浏览器面板。 在运行环境与生态集成方面，集成流式 AI 对话、终端、SSH 与 Git 工具，同时支持 MCP、技能系统与并行 Sub-Agent，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -1240,7 +1280,7 @@
   * 支持移动端访问与跨设备协同
   * 支持终端与命令行工作流
 
-### Gold Band (168 Stars) [Rust]
+### Gold Band (169 Stars) [Rust]
 - 官网/主页: https://github.com/diodeme/Gold-Band
 - 简介: Gold Band 是一款面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。 在核心能力方面，系统能够高效支持通过 ACP 统一连接 Claude Code、Codex 等本地 Agent与供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式，并针对持可恢复会话、附件产物、权限管理与运行时观测进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -1250,7 +1290,7 @@
   * 支持多 Agent 并行协作与任务编排
   * 提供桌面应用体验
 
-### EnsoCode (165 Stars) [TypeScript]
+### EnsoCode (164 Stars) [TypeScript]
 - 官网/主页: https://enso.j3.do
 - GitHub: https://github.com/J3n5en/EnsoCode
 - 简介: EnsoCode 专注于基于 Electron + pi 内核打造的本地优先自主编码 Agent 编排工作台，支持 Subagent 与长期 Coworker 分工协作、Git Checkpoint 回滚及端到端加密手机伴侣。 在核心能力方面，系统提供Subagent 与 Coworker 分级调度：短任务派给一次性 Subagent，长线协作由独立 Tab 的 Coworker 承接，支持随时旁观与插话与任务隔离与 Git Checkpoint 回滚：支持 enso/* Git Worktree 并行隔离、三档执行审批流，并在写入前自动打快照支持一键回退。 在部署与运行体验上，还涵盖目标跟踪 (/goal) 与集成侧栏：内置最多 25 轮目标推进、文件树、内嵌 Diff 审查、分栏终端、内置浏览器与 SSH 直连及手机伴侣与无界面自建服务端：支持扫码配对端到端加密 PWA 手机伴侣远程审批，并可迁移现有 Claude/Codex/Cursor 配置与技能，便于开发者高效统筹多智能体协同工程流。
@@ -1259,8 +1299,9 @@
   * 任务隔离与 Git Checkpoint 回滚：支持 enso/* Git Worktree 并行隔离、三档执行审批流，并在写入前自动打快照支持一键回退
   * 目标跟踪 (/goal) 与集成侧栏：内置最多 25 轮目标推进、文件树、内嵌 Diff 审查、分栏终端、内置浏览器与 SSH 直连
   * 手机伴侣与无界面自建服务端：支持扫码配对端到端加密 PWA 手机伴侣远程审批，并可迁移现有 Claude/Codex/Cursor 配置与技能
+  * 采用本地优先设计并保留用户数据控制权
 
-### DouChat (162 Stars) [TypeScript]
+### DouChat (163 Stars) [TypeScript]
 - 官网/主页: https://douchat.ai
 - GitHub: https://github.com/thinkany-ai/douchat
 - 简介: DouChat 专注于将主流大模型与自主智能体整合在统一工作空间的协作平台，支持 1v1 对话与多 Bot 机器人协同调度。 在具体应用场景中，不仅支持持快速创建与装配多个专注不同业务方向的独立 AI Bot 机器人，还可协同完成多模型与多智能体聚合：统一在单工作区中接入多种前沿模型，消除多平台切换成本。 在运行环境与生态集成方面，任务协同与消息路由：支持多个智能体在群聊与工作流中分工接力，共同推进复杂目标，同时现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1271,14 +1312,16 @@
   * 现代简约响应式界面：提供开箱即用的跨端 Web 访问与团队协作环境
   * 支持多 Agent 并行协作与任务编排
 
-### ProkBot Plus (159 Stars) [JavaScript]
-- 官网/主页: https://github.com/ferretgeek/prokbot-plus
-- 简介: ProkBot Plus 专注于Grok Bot 开源自托管增强版，通过 Docker 将服务端私有部署在自有服务器并自由选择模型，兼容 Windows、macOS、Linux、iOS、Android 与网页版。 在核心能力方面，系统提供自托管服务端与隐私隔离：通过 Docker Compose 将 Host 与 Bot 执行环境部署在自有 Linux 服务器，关闭遥测与自动更新与多模型与协议路由：兼容 Anthropic Messages、OpenAI Responses 与 OpenAI Chat 接口，支持按 Bot 指定主模型与备用模型。 在部署与运行体验上，还涵盖全平台多端客户端覆盖：提供 Windows/Linux 桌面补丁、macOS/iOS 适配、自研 Android 外壳与响应式网页端，配对码一键接入及完整任务能力与一键运维：保留联网搜索、生图、记忆、定时任务与桌面命令执行审批，提供 doctor/init/up 一体化部署工具，便于快速投入个人与团队日常工作流。
+### Friday Code (144 Stars) [TypeScript]
+- 官网/主页: https://www.tryfridaywork.com
+- GitHub: https://github.com/splashxmoon/friday-code
+- 简介: Friday Code 专注于开源的 Devin 替代方案，自动拆解研发任务并调度 Claude Code、Codex 等 20+ 编码智能体在隔离工作区并行开发与交叉验收。 在核心能力方面，系统能够高效支持隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量与复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控，并针对开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动进行了深度打磨。 在运行环境与生态集成方面，群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
-  * 自托管服务端与隐私隔离：通过 Docker Compose 将 Host 与 Bot 执行环境部署在自有 Linux 服务器，关闭遥测与自动更新
-  * 多模型与协议路由：兼容 Anthropic Messages、OpenAI Responses 与 OpenAI Chat 接口，支持按 Bot 指定主模型与备用模型
-  * 全平台多端客户端覆盖：提供 Windows/Linux 桌面补丁、macOS/iOS 适配、自研 Android 外壳与响应式网页端，配对码一键接入
-  * 完整任务能力与一键运维：保留联网搜索、生图、记忆、定时任务与桌面命令执行审批，提供 doctor/init/up 一体化部署工具
+  * 群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进
+  * 隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量
+  * 复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控
+  * 开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动
+  * 支持多 Agent 并行协作与任务编排
 
 ### WorldBase (143 Stars) [Rust]
 - 官网/主页: https://worldbase.world
@@ -1289,6 +1332,7 @@
   * API 自动验证与数据分析：智能体可自主调用运行中子项目的 API 检验修改效果，并直连查询本地 SQLite 数据库做分析
   * 进程托管与局域网直连：自动编排子项目进程启停与端口分配，内置 LAN Server 支持局域网直接访问所有自建项目
   * Rust 同核驱动三端协同：Electron 桌面（Win/Mac/Linux）、Flutter 移动（Android/iOS）与 CLI 共用同一本地 Agent 核心，数据零出本机
+  * 采用本地优先设计并保留用户数据控制权
 
 ### Mobius (142 Stars) [TypeScript]
 - 官网/主页: https://mobius.nutshellai.cn/
@@ -1301,60 +1345,7 @@
   * 多形态极速部署：支持 Docker 容器化编排、Windows / macOS 一键脚本与原生 Linux 部署
   * 支持多 Agent 并行协作与任务编排
 
-### Friday Code (131 Stars) [TypeScript]
-- 官网/主页: https://www.tryfridaywork.com
-- GitHub: https://github.com/splashxmoon/friday-code
-- 简介: Friday Code 专注于开源的 Devin 替代方案，自动拆解研发任务并调度 Claude Code、Codex 等 20+ 编码智能体在隔离工作区并行开发与交叉验收。 在核心能力方面，系统能够高效支持隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量与复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控，并针对开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动进行了深度打磨。 在运行环境与生态集成方面，群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 群聊式多智能体协同：Agent 间实时消息互通接口变更与问题，自动将复杂需求拆解至共享任务板并行推进
-  * 隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量
-  * 复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控
-  * 开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动
-  * 支持多 Agent 并行协作与任务编排
-
-### Aivory (118 Stars) [Go]
-- 官网/主页: https://docs.aivorygo.com
-- GitHub: https://github.com/hjxwz123/Aivory
-- 简介: Aivory 专注于自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。 在核心能力方面，系统提供多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件与深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表。 在扩展与运行体验方面，还涵盖团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离及多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理。 面向个人服务器与团队私有部署场景，提供持久化 Python 沙箱执行环境、渠道管理、额度控制与全量备份能力。
-- 主要特性:
-  * 多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件
-  * 深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表
-  * 团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离
-  * 多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理
-
-### WorkWit (111 Stars) [Python]
-- 官网/主页: https://github.com/crane-in-clear-sky/WorkWit-AI-Agent
-- 简介: WorkWit 专注于可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。 在具体应用场景中，不仅支持供合同审查、简历筛选等开箱即用的办公场景，还可协同完成持多租户 RBAC、沙箱执行与 Docker Compose 一键部署。 在运行环境与生态集成方面，集成 Skills、工具、MCP 连接器、定时自动化和长期记忆，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 提供合同审查、简历筛选等开箱即用的办公场景
-  * 集成 Skills、工具、MCP 连接器、定时自动化和长期记忆
-  * 支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署
-  * 支持多 Agent 并行协作与任务编排
-  * 支持移动端访问与跨设备协同
-
-### Mingle (196 Stars) [TypeScript]
-- 官网/主页: https://mingle.build/zh/
-- GitHub: https://github.com/earayu/Mingle
-- 简介: Mingle 让你直接将智能体伙伴接入常用的日常即时通讯应用（微信、飞书、钉钉、Discord 等），智能体在本地运行，全渠道共享一份任务记忆与上下文，安全可控无云端数据泄露。
-- 主要特性:
-  * 全主流 IM 渠道集成：无缝接入微信、企业微信、飞书、钉钉、QQ、Discord、Slack 等日常聊天软件
-  * 跨平台统一记忆共享：同一个 Agent 在飞书、微信和 Discord 等渠道中共享上下文与记忆
-  * 直接复用已有 Agent：跑在用户现有的 Claude Code、Codex 等 harness 和模型订阅之上，无需额外中转费
-  * 本地优先与隐私安全：端侧运行无中央服务端，无账号绑定与数据上报，保障隐私合规
-  * 采用本地优先设计并保留用户数据控制权
-
-### CubeLoop (106 Stars) [Python]
-- 官网/主页: https://cubeloop.dev
-- GitHub: https://github.com/cubeplexai/cubeloop
-- 简介: CubeLoop 专注于Pythonic 原生异步 Agent 运行时与 Harness 核心，用清晰的线性 while 循环替代复杂状态图并实现生产级持久化。 在核心能力方面，系统能够高效支持极简线性异步循环设计：用可读的 run_agent_loop 与统一 async for 事件流取代复杂 DAG 状态机与多套回调与Append-Only 高效检查点：仅追加写入新消息实现 O(1) 数据库落盘持久化，免除全量历史重复序列化开销，并针对极轻依赖与函数即工具：核心仅依赖 pydantic、anthropic 与 openai，普通异步函数即可声明工具并自动并行执行进行了深度打磨。 在运行环境与生态集成方面，生态标准无缝对接：内置 Anthropic/OpenAI 原生 Provider 协议，兼容 MCP 工具与 Pi Agent 核心（MIT 开源），同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 极简线性异步循环设计：用可读的 run_agent_loop 与统一 async for 事件流取代复杂 DAG 状态机与多套回调
-  * Append-Only 高效检查点：仅追加写入新消息实现 O(1) 数据库落盘持久化，免除全量历史重复序列化开销
-  * 极轻依赖与函数即工具：核心仅依赖 pydantic、anthropic 与 openai，普通异步函数即可声明工具并自动并行执行
-  * 生态标准无缝对接：内置 Anthropic/OpenAI 原生 Provider 协议，兼容 MCP 工具与 Pi Agent 核心（MIT 开源）
-  * 支持移动端访问与跨设备协同
-
-### Conduit (Hermes Desktop) (96 Stars) [TypeScript]
+### Conduit (Hermes Desktop) (121 Stars) [TypeScript]
 - 官网/主页: https://hermesconduit.app/desktop/
 - GitHub: https://github.com/kaishi00/hermes-conduit-desktop
 - 简介: Conduit (Hermes Desktop) 是一款面向 Hermes Agent 的全平台桌面客户端，与 iPhone 版 Conduit 共用后台会话、即时审批通知与多主机并行工作台。 在具体应用场景中，不仅支持快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标，还可协同完成三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行。 在运行环境与生态集成方面，多主机协同与移动一致体验：并排连接多台 Hermes 主机，与移动端 Conduit 共享同一套对话、机器人与待审批（Needs you）视图，同时受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1365,7 +1356,50 @@
   * 三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行
   * 提供桌面应用体验
 
-### Cradle (90 Stars) [TypeScript]
+### Aivory (118 Stars) [Go]
+- 官网/主页: https://docs.aivorygo.com
+- GitHub: https://github.com/hjxwz123/Aivory
+- 简介: Aivory 专注于自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。 在核心能力方面，系统提供多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件与深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表。 在扩展与运行体验方面，还涵盖团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离及多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理。 面向个人服务器与团队私有部署场景，提供持久化 Python 沙箱执行环境、渠道管理、额度控制与全量备份能力。
+- 主要特性:
+  * 多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件
+  * 深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表
+  * 团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离
+  * 多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理
+  * 支持多模型接入与自定义模型路由
+
+### Ducter (Mac Only) (113 Stars) [TypeScript]
+- 官网/主页: https://ducter.ai
+- GitHub: https://github.com/wey-gu/ducter
+- 简介: Ducter 是一款 macOS 平台专属的自托管个人 AI 协作伙伴。开发者只需向其发起自然语言任务，Ducter 便会在后台智能拆解并调度 Claude Code、Codex、Pi 或 DeepSeek Harness 展开执行，全程私密静默推进，在任务真正交付或需要关键确认时主动汇报，支持已有的订阅账号与 MCP 扩展体系。
+- 主要特性:
+  * macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储
+  * 智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness
+  * 异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报
+  * 复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展
+  * 支持多 Agent 并行协作与任务编排
+
+### WorkWit (112 Stars) [Python]
+- 官网/主页: https://github.com/crane-in-clear-sky/WorkWit-AI-Agent
+- 简介: WorkWit 专注于可私有化部署的企业办公 AI Agent 平台，内置合同审查、简历筛选与 40 多种技能。 在具体应用场景中，不仅支持供合同审查、简历筛选等开箱即用的办公场景，还可协同完成持多租户 RBAC、沙箱执行与 Docker Compose 一键部署。 在运行环境与生态集成方面，集成 Skills、工具、MCP 连接器、定时自动化和长期记忆，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 提供合同审查、简历筛选等开箱即用的办公场景
+  * 集成 Skills、工具、MCP 连接器、定时自动化和长期记忆
+  * 支持多租户 RBAC、沙箱执行与 Docker Compose 一键部署
+  * 支持多 Agent 并行协作与任务编排
+  * 支持移动端访问与跨设备协同
+
+### CubeLoop (108 Stars) [Python]
+- 官网/主页: https://cubeloop.dev
+- GitHub: https://github.com/cubeplexai/cubeloop
+- 简介: CubeLoop 专注于Pythonic 原生异步 Agent 运行时与 Harness 核心，用清晰的线性 while 循环替代复杂状态图并实现生产级持久化。 在核心能力方面，系统能够高效支持极简线性异步循环设计：用可读的 run_agent_loop 与统一 async for 事件流取代复杂 DAG 状态机与多套回调与Append-Only 高效检查点：仅追加写入新消息实现 O(1) 数据库落盘持久化，免除全量历史重复序列化开销，并针对极轻依赖与函数即工具：核心仅依赖 pydantic、anthropic 与 openai，普通异步函数即可声明工具并自动并行执行进行了深度打磨。 在运行环境与生态集成方面，生态标准无缝对接：内置 Anthropic/OpenAI 原生 Provider 协议，兼容 MCP 工具与 Pi Agent 核心（MIT 开源），同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 极简线性异步循环设计：用可读的 run_agent_loop 与统一 async for 事件流取代复杂 DAG 状态机与多套回调
+  * Append-Only 高效检查点：仅追加写入新消息实现 O(1) 数据库落盘持久化，免除全量历史重复序列化开销
+  * 极轻依赖与函数即工具：核心仅依赖 pydantic、anthropic 与 openai，普通异步函数即可声明工具并自动并行执行
+  * 生态标准无缝对接：内置 Anthropic/OpenAI 原生 Provider 协议，兼容 MCP 工具与 Pi Agent 核心（MIT 开源）
+  * 支持移动端访问与跨设备协同
+
+### Cradle (92 Stars) [TypeScript]
 - 官网/主页: https://cradle.wibus.ren
 - GitHub: https://github.com/wibus-wee/cradle-app
 - 简介: Cradle 是一套统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。 在具体应用场景中，不仅支持统一运行和管理多模型 Agent、会话、技能与工具，还可协同完成数据保留在本机，不依赖云端遥测。 在运行环境与生态集成方面，整合工作区、终端、编辑器、Git worktree 与差异审查，同时提供看板、Agent 委派、定时自动化及插件市场，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1385,27 +1419,7 @@
   * 内置协调者与任务流水线：Coordinator 与 Bot 协助澄清需求、派发 Claude Code / Codex 执行并经审阅与 PR 检查验收闭环
   * 工作区统一权限与 BYO 订阅：复用已有 Claude 或 ChatGPT/Codex 订阅与 API Key，统一管控 MCP Server 与设备读写权限
   * 多形态客户端与 MCP 接入：支持 Web、macOS 与 iOS 客户端，可通过 HTTP MCP 直接接入 Claude Code 及 Telegram / Slack
-
-### Ducter (Mac Only) (86 Stars) [TypeScript]
-- 官网/主页: https://ducter.ai
-- GitHub: https://github.com/wey-gu/ducter
-- 简介: Ducter 是一款 macOS 平台专属的自托管个人 AI 协作伙伴。开发者只需向其发起自然语言任务，Ducter 便会在后台智能拆解并调度 Claude Code、Codex、Pi 或 DeepSeek Harness 展开执行，全程私密静默推进，在任务真正交付或需要关键确认时主动汇报，支持已有的订阅账号与 MCP 扩展体系。
-- 主要特性:
-  * macOS 专属自托管 AI 伙伴：完全运行在本机 Mac 或个人服务器上，数据私密本地存储
-  * 智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness
-  * 异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报
-  * 复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展
   * 支持多 Agent 并行协作与任务编排
-
-### RokBot (75 Stars) [JavaScript]
-- 官网/主页: https://rokbot.cosfoc.com
-- GitHub: https://github.com/hongfaqiu/rokbot
-- 简介: RokBot 专注于基于 ProkBot 衍生的私有 AI 助手自托管方案，内置 6 场景模型路由、本地画布、原生六端客户端与 Docker 预构建镜像一键部署。 在核心能力方面，系统提供场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型与全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新。 在部署与运行体验上，还涵盖本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出及远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚，便于快速投入个人与团队日常工作流。
-- 主要特性:
-  * 场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型
-  * 全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新
-  * 本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出
-  * 远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚
 
 ### TouchAI (63 Stars) [TypeScript]
 - 官网/主页: https://Touch-AI.org
@@ -1429,7 +1443,7 @@
   * 自托管与跨平台运行：支持 Linux、macOS 与 Windows，提供 npm CLI 与开源服务端
   * 提供桌面应用体验
 
-### PiBot (52 Stars) [JavaScript]
+### PiBot (56 Stars) [JavaScript]
 - 官网/主页: https://github.com/FireSpoonYZ/PiBot
 - 简介: PiBot 专注于基于 Pi 内核的开源多端自托管 AI 助手与 Agent 协同平台，采用「中心管控 + 设备本地执行」架构，覆盖 Windows、Linux、macOS 与 Android。 在核心能力方面，系统提供中心管控与本地隐私执行：Docker 自托管 Center 统一管控模型与权限，Bot 工具和会话保留在本地设备真实工作目录运行与跨机 Bot 看板与群聊协同：桌面与移动端共享实时状态看板，支持跨设备 Room 群聊协作、Webhook 与自动 Skill 学习建议。 在部署与运行体验上，还涵盖Shower 虚拟屏图形控制：支持在 Windows 桌面、Linux Xvnc 与 Android Shizuku 虚拟屏中执行独立 GUI 自动化任务及全平台后台常驻体验：提供 Tauri 桌面及 Android 客户端，依托 systemd / LaunchAgent / 前台服务实现关窗不中断执行，便于快速投入个人与团队日常工作流。
 - 主要特性:
@@ -1437,8 +1451,9 @@
   * 跨机 Bot 看板与群聊协同：桌面与移动端共享实时状态看板，支持跨设备 Room 群聊协作、Webhook 与自动 Skill 学习建议
   * Shower 虚拟屏图形控制：支持在 Windows 桌面、Linux Xvnc 与 Android Shizuku 虚拟屏中执行独立 GUI 自动化任务
   * 全平台后台常驻体验：提供 Tauri 桌面及 Android 客户端，依托 systemd / LaunchAgent / 前台服务实现关窗不中断执行
+  * 提供桌面应用体验
 
-### enowX (43 Stars) [Go]
+### enowX (46 Stars) [Go]
 - 官网/主页: https://enowx.ai
 - GitHub: https://github.com/enowdev/enowx
 - 简介: enowX 是一款专为并行运行与控制主流 Coding Agent 打造的原生桌面端工作台。它支持在本地 Mac/Windows/Linux 或自建服务器上集中管理 Claude Code、Codex、OpenCode 等智能体，配备顶层 GOD of Agents 调度编排系统，坚持本地优先与零遥测隐私设计，为开发者提供高可控的多 Agent 编码体验。
@@ -1458,8 +1473,20 @@
   * 多模型协议与子代理调度：兼容 OpenAI、Anthropic、DeepSeek 与阿里等渠道，内置检索与代码审查子代理及 80% 窗口自动压缩
   * 完整商业级后台与积分体系：内置普通用户/管理员/站长三级权限、兑换码分发、按 token 预冻结多退少补结算与用量日志
   * 个人知识库与 Docker 开箱即用：支持跨项目 Markdown 个人知识库审批写入与联网搜索，提供完整 Docker Compose 一键部署方案
+  * 支持自托管部署与私有化运行
 
-### Lumi (33 Stars) [C#]
+### Hyla (36 Stars) [Go]
+- 官网/主页: https://hyla.rpcx.io
+- GitHub: https://github.com/smallnest/hyla
+- 简介: Hyla（雨蛙）是一款专为 AI 编码 Agent 设计的跨平台原生终端系统。基于 Go 与 MyGo/Ghostty 架构设计，支持在 macOS、Windows 和 Linux 上按项目工程集中对会话进行分组，实时呈现每个 Agent 会话的等待与执行状态，让多智能体并发编码井然有序。
+- 主要特性:
+  * 专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅
+  * 项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器
+  * 跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态
+  * 跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置
+  * 支持终端与命令行工作流
+
+### Lumi (34 Stars) [C#]
 - 官网/主页: https://letlumi.com
 - GitHub: https://github.com/adirh3/Lumi
 - 简介: Lumi 是一款由 C#/.NET 与 Avalonia 驱动的开源跨平台桌面 Agent。它能够直接复用开发者已有的 AI 订阅（如 GitHub Copilot、ChatGPT、商业 API 或本地 Ollama 模型），提供代码编写、文档处理与网页探索全流程能力，并支持移动端 companion 随时接续任务，原生集成 Model Context Protocol (MCP) 扩展生态。
@@ -1470,7 +1497,7 @@
   * 原生 MCP 工具协议扩展：支持 Model Context Protocol 插件，安全扩展外部工具
   * 采用本地优先设计并保留用户数据控制权
 
-### Agent Hive (31 Stars) [JavaScript]
+### Agent Hive (32 Stars) [JavaScript]
 - 官网/主页: https://ericwang915.github.io/agent-hive/
 - GitHub: https://github.com/ericwang915/agent-hive
 - 简介: Agent Hive 是一款面向 macOS 开发者的开源智能体编排桌面应用，支持将 Claude Code、Codex、Gemini CLI、Cursor Agent 等组织为协同蜂群，通过 Honeycomb 蜂巢网格实时监控任务流水线与代码审查闭环。
@@ -1481,7 +1508,17 @@
   * 纯原生 Mac 体验 (Mac Only)：无缝接入已有 CLI 授权与模型订阅，无需额外配置中转 API Key
   * 支持多 Agent 并行协作与任务编排
 
-### SpecWithCode (26 Stars) [TypeScript]
+### Threadlane (28 Stars) [Rust]
+- 官网/主页: https://github.com/wheregmis/threadlane
+- 简介: Threadlane 是一款基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、会话持久化、智能体执行与沙箱 WASI 扩展。 在核心功能上，系统支持跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全。 在运行环境与生态集成方面，原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境，同时多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
+- 主要特性:
+  * 原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境
+  * 多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成
+  * 沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具
+  * 跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全
+  * 提供桌面应用体验
+
+### SpecWithCode (27 Stars) [TypeScript]
 - 官网/主页: https://specwithcode.com
 - GitHub: https://github.com/anton-abyzov/specwithcode
 - 简介: SpecWithCode 专注于免费开源（MIT）跨设备多编码智能体桌面编排器，当某个 Agent 触发额度上限时自动切换备用供应商在同一上下文中无缝续写。 在核心能力方面，系统能够高效支持配额耗尽无缝回退（Fallback）：Claude Code 等触发使用上限时自动由 Codex 或其他已配供应商接管同一 worktree 线程继续开发与多机多智能体并排运行：统一调度 Claude Code、Codex 与 GitHub Copilot 等在不同项目或工作树中并行推进任务，并针对轻量安装与自带凭据：提供 macOS、Windows、Linux 桌面端与一键服务端安装脚本，使用自有账号与 API Key进行了深度打磨。 在运行环境与生态集成方面，面向规范驱动研发（Spec-Driven）：结合 Git worktree、MCP 能力与项目规则约束代码生成轨迹，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1491,16 +1528,6 @@
   * 面向规范驱动研发（Spec-Driven）：结合 Git worktree、MCP 能力与项目规则约束代码生成轨迹
   * 轻量安装与自带凭据：提供 macOS、Windows、Linux 桌面端与一键服务端安装脚本，使用自有账号与 API Key
   * 支持多 Agent 并行协作与任务编排
-
-### Threadlane (26 Stars) [Rust]
-- 官网/主页: https://github.com/wheregmis/threadlane
-- 简介: Threadlane 是一款基于 Rust 构建的原生桌面 Agent 协同工作区，整合项目管理、会话持久化、智能体执行与沙箱 WASI 扩展。 在核心功能上，系统支持跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全。 在运行环境与生态集成方面，原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境，同时多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
-- 主要特性:
-  * 原生 Rust 高性能工作区：支持多项目工作台切换、持久化会话与统一的终端执行环境
-  * 多 Agent 协议适配：支持外部 ACP（Agent Control Protocol）智能体与统一 MCP 工具集成
-  * 沙箱化 WASI 扩展体系：通过安全隔离的 WebAssembly 系统接口加载各类自定义开发者工具
-  * 跨模型提供商适配与本地执行：支持自由接入主流大模型，保护开发上下文安全
-  * 提供桌面应用体验
 
 ### Strado (23 Stars) [TypeScript]
 - 官网/主页: https://strado.io
@@ -1523,7 +1550,7 @@
   * 内置 Electron 跨平台桌面客户端与运行时性能 Profiler
   * 提供桌面应用体验
 
-### Vermes (17 Stars) [Python]
+### Vermes (18 Stars) [Python]
 - 官网/主页: https://github.com/donghzs/vermes
 - 简介: Vermes 专注于开箱即用的中文自进化 AI Agent，融合 Skillhub 技能生态，具备经验自进化与 30+ 内置开箱即用技能。 在核心能力方面，系统能够高效支持自进化智能体：从运行经验中学习并自主创建与改进技能与深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，内置开箱即用技能，支持通过 Skillhub 技能商店一键扩展，同时全平台终端命令行与对话支持（macOS / Windows / Linux），便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -1532,6 +1559,17 @@
   * 深度适配国内大模型：预置 DeepSeek、Qwen、GLM、OpenAI 与 Ollama
   * 全平台终端命令行与对话支持（macOS / Windows / Linux）
   * 提供桌面应用体验
+
+### Qunica (16 Stars) [Rust]
+- 官网/主页: https://qunica.cc/
+- GitHub: https://github.com/sligter/qunica
+- 简介: Qunica 专注于本地优先的多智能体群聊协作工作台，将人与内置/外部 ACP CLI 智能体放进同一项目房间规划、分工并就地交付代码。 在核心能力方面，系统提供四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度与外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据。 在扩展与运行体验方面，还涵盖共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批及全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式。 提供文件就地读写、Git 差异管理、有界与主持人调度及受守卫 Shell 审批机制，适合全栈本地团队协作。
+- 主要特性:
+  * 四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度
+  * 外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据
+  * 共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批
+  * 全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式
+  * 支持多 Agent 并行协作与任务编排
 
 ### Droi (15 Stars) [Go]
 - 官网/主页: https://github.com/kkkk2323/droi
@@ -1542,27 +1580,6 @@
   * 多工作区与快速切换：支持在多个工程项目、会话分支与任务目标间无缝穿梭
   * 轻量极速与原生体验：借助 MyGo 纯 Go 桌面技术栈，实现毫秒级启动与极低资源开销
   * 提供桌面应用体验
-
-### Qunica (15 Stars) [Rust]
-- 官网/主页: https://qunica.cc/
-- GitHub: https://github.com/sligter/qunica
-- 简介: Qunica 专注于本地优先的多智能体群聊协作工作台，将人与内置/外部 ACP CLI 智能体放进同一项目房间规划、分工并就地交付代码。 在核心能力方面，系统提供四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度与外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据。 在扩展与运行体验方面，还涵盖共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批及全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式。 提供文件就地读写、Git 差异管理、有界与主持人调度及受守卫 Shell 审批机制，适合全栈本地团队协作。
-- 主要特性:
-  * 四种群拓扑路由：内置 mesh、star、hierarchical、ring 发言规则，支持有界顺序调度与主持人动态调度
-  * 外部 CLI Agent 无缝入群：通过 ACP 协议直接接入本机 Claude Code、Codex、Pi、OpenCode 与 DSH，不保存第三方凭据
-  * 共享上下文与受守卫执行：成员共用对话、笔记与工作目录，硬性拦截高危命令并在破坏性 Shell 操作前触发审批
-  * 全跨端本地优先架构：基于 Tauri 2 + Rust + SQLite 构建，覆盖 Windows、macOS、Linux、Android 及 Docker 服务模式
-
-### Hyla (9 Stars) [Go]
-- 官网/主页: https://hyla.rpcx.io
-- GitHub: https://github.com/smallnest/hyla
-- 简介: Hyla（雨蛙）是一款专为 AI 编码 Agent 设计的跨平台原生终端系统。基于 Go 与 MyGo/Ghostty 架构设计，支持在 macOS、Windows 和 Linux 上按项目工程集中对会话进行分组，实时呈现每个 Agent 会话的等待与执行状态，让多智能体并发编码井然有序。
-- 主要特性:
-  * 专为 Coding Agent 设计的原生终端：基于 Go 与 MyGo/Ghostty 架构，多端原生流畅
-  * 项目化会话分组与状态侧栏：按代码工程集中分组管理 Claude Code、Codex、Pi 与开发服务器
-  * 跨会话一目了然：侧边栏实时呈现每个 Agent 会话的等待、执行中与完成状态
-  * 跨平台覆盖：全面支持 macOS、Windows 与 Linux，无需复杂环境配置
-  * 支持终端与命令行工作流
 
 ### Monolith (8 Stars) [Rust]
 - 官网/主页: https://github.com/amine123max/Monolith
@@ -1593,15 +1610,6 @@
   * 跨 Agent 技能共享与迁移：一键将某个工具优秀的 Skill 复制共享给其他 Agent 使用
   * 跨平台原生桌面端：覆盖 Windows、macOS 与 Linux，水豚萌趣图标设计，开箱即用
   * 可通过 MCP、插件或技能扩展能力
-
-### Oscar Agent
-- 官网/主页: https://gitlab.com/ArkHost/oscar-agent
-- 简介: 托管于 GitLab 的 Rust 单二进制本地 AI 智能体，支持 Lua 脚本扩展、审批门控沙盒与端到端加密聊天网关。
-- 主要特性:
-  * 零运行时依赖单二进制：Rust 编译约 35MB 静态可执行文件，无需安装 Python 或 Node.js 即可运行全屏 TUI 与后台服务
-  * 审批门控与边界隔离：支持 auto/ask/never 三级审批模式与最终拒绝策略，高危命令强制拦截确认并生成脱敏审计日志
-  * 多平台加密聊天网关：内置 Matrix（支持端到端加密）、Telegram 与 Discord 网关，可随持久会话与长期记忆进化 Skills
-  * Lua 扩展与自由模型路由：支持通过 Lua 扩展自定义工具，按模型族路由 OpenCode Go、OpenRouter、Anthropic 与 OpenAI Compatible 接口
 
 ### MiniCode (3 Stars) [Rust]
 - 官网/主页: https://github.com/oysterhyd/minicode
@@ -1665,12 +1673,21 @@
   * 集中监控与会话管理：一站式掌握多个并发 Coding Agent 的执行进度与输出
   * 支持终端与命令行工作流
 
+### Oscar Agent
+- 官网/主页: https://gitlab.com/ArkHost/oscar-agent
+- 简介: 托管于 GitLab 的 Rust 单二进制本地 AI 智能体，支持 Lua 脚本扩展、审批门控沙盒与端到端加密聊天网关。
+- 主要特性:
+  * 零运行时依赖单二进制：Rust 编译约 35MB 静态可执行文件，无需安装 Python 或 Node.js 即可运行全屏 TUI 与后台服务
+  * 审批门控与边界隔离：支持 auto/ask/never 三级审批模式与最终拒绝策略，高危命令强制拦截确认并生成脱敏审计日志
+  * 多平台加密聊天网关：内置 Matrix（支持端到端加密）、Telegram 与 Discord 网关，可随持久会话与长期记忆进化 Skills
+  * Lua 扩展与自由模型路由：支持通过 Lua 扩展自定义工具，按模型族路由 OpenCode Go、OpenRouter、Anthropic 与 OpenAI Compatible 接口
+
 ---
 
 ## 分类：Pi类Agent (27 款)
 Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器与边缘物联网芯片上的轻量化自主代理部署。针对低算力、受限内存与离线弱网环境进行了高度指令精简与模型量化，实现低延迟本地自主控制与传感器联动。为家庭自动化、边缘机器视觉与便携式自主机器人系统提供低功耗的智能大脑。
 
-### Ekko Studio (原 Hermes Studio) (11833 Stars) [TypeScript]
+### Ekko Studio (原 Hermes Studio) (11855 Stars) [TypeScript]
 - 官网/主页: https://ekkostudio.xyz
 - GitHub: https://github.com/EKKOLearnAI/ekko-studio
 - 简介: Ekko Studio (原 Hermes Studio) 专注于本地优先的多 Agent 桌面应用与 Web 控制台，支持 Hermes、Claude Code、Codex、Pi、DSH 等主流智能体与可视化工作流。 在核心功能上，系统支持统一调度 Hermes、Ekko、Claude Code、Codex、Pi 与 DSH 等运行时。 在运行环境与生态集成方面，统一运行对话、多 Agent 群组协作、可视化工作流与编码任务，同时提供本地优先会话、工具调用链路追踪与生成文件实时预览，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1681,7 +1698,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持跨平台桌面客户端（Windows/macOS）与自托管 Docker/Web 控制台
   * 支持多 Agent 并行协作与任务编排
 
-### PI-Desktop (8287 Stars) [TypeScript]
+### PI-Desktop (8412 Stars) [TypeScript]
 - 官网/主页: https://pi-docs.aiuo.net
 - GitHub: https://github.com/vastsa/PI-Desktop
 - 简介: PI-Desktop 专注于可拆卸的本地优先 AI Agent 桌面工作台，集成 Rust 主机核心、Pi Agent 编排与插件驱动扩展生态。 在核心功能上，系统支持深度支持 Pi 智能体编排：内置 Pi Agent Harness 与 Subagent 协作调度，支持复杂编程任务分解与执行。 在运行环境与生态集成方面，独立桌面工作空间：为 Project、Session、Review 与 Preview 提供独立的桌面工作环境，不依附于特定 IDE 或终端，同时本地优先与模型自由：工程资产与执行状态完整留存本地，任意切换与接入各类开源与商业大模型，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1692,7 +1709,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 全方位插件驱动生态：面板、视图、Widget、MCP 工具与后台服务均支持用户按需插件化扩展
   * 支持多 Agent 并行协作与任务编排
 
-### HanaAgent (OpenHanako) (6896 Stars) [TypeScript]
+### HanaAgent (OpenHanako) (6907 Stars) [TypeScript]
 - 官网/主页: https://github.com/liliMozi/openhanako
 - 简介: HanaAgent (OpenHanako) 专注于兼具长期记忆、自定义人格与主动行动能力的开源私人 AI 助理与多 Agent 桌面工作台，面向日常办公与跨平台远程协作打造。 在运行环境与生态集成方面，记忆、人格与角色卡包：支持自定义人格模板与长期记忆系统，Agent 与 Skills 均可一键打包为本地优先 zip 分享迁移，同时多 Agent 群聊与书桌空间：每位 Agent 拥有独立工作桌（Desk）与便签任务流，支持频道群聊协作及相互委派，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -1702,7 +1719,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 多端互联与丰富扩展：原生接入 Telegram、飞书、QQ 与微信机器人，托管 /mobile/ PWA 及 LAN 远端连接并兼容社区 Skills 与插件
   * 提供桌面应用体验
 
-### Apache Maka (6015 Stars) [Rust]
+### Apache Maka (6032 Stars) [Rust]
 - 官网/主页: https://github.com/apache/maka
 - 简介: Apache Maka 是一套以可恢复事件记录为核心、覆盖桌面与终端入口的本地优先 Agent 工作区。 在核心能力方面，系统能够高效支持以追加式日志保存消息、工具调用与权限决策与统一桌面、TUI、CLI 与评估的 Agent 运行时，并针对持本地数据、沙箱权限、崩溃恢复与会话分支进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。
 - 主要特性:
@@ -1712,7 +1729,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 支持终端与命令行工作流
 
-### FrontierAgent (5450 Stars) [Python]
+### FrontierAgent (5454 Stars) [Python]
 - 官网/主页: https://www.apodex.ai
 - GitHub: https://github.com/ApodexAI/FrontierAgent
 - 简介: FrontierAgent 是一款面向长周期研究与文件工作的开源 Agent 运行时、终端产品及评估套件。 在核心能力方面，系统能够高效支持供单 Agent ReAct 与并行 Agent Team 工作流与在任务级沙箱中完成研究、文件处理与交付，并针对内置任务看板、操作审批、运行追踪与评估工具进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行协作与任务编排，同时支持终端与命令行工作流，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。
@@ -1723,7 +1740,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多 Agent 并行协作与任务编排
   * 支持终端与命令行工作流
 
-### FastClaw (1412 Stars) [Go]
+### FastClaw (1417 Stars) [Go]
 - 官网/主页: https://fastclaw.ai
 - GitHub: https://github.com/fastclaw-ai/fastclaw
 - 简介: FastClaw 是一款用于创建、运行和协同多个智能体的开放多 Agent 框架。 在具体应用场景中，不仅支持持快速构建自定义 Agent，还可协同完成以 Go 实现可部署的服务核心。 在运行环境与生态集成方面，提供多 Agent 运行时与协同机制，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。
@@ -1734,7 +1751,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多 Agent 并行协作与任务编排
   * 提供可从浏览器访问的 Web 界面
 
-### poco-claw (1356 Stars) [Python]
+### poco-claw (1355 Stars) [Python]
 - 官网/主页: https://github.com/poco-ai/poco-claw
 - 简介: poco-claw（Poco）是一款更美观易用的 OpenClaw 团队协作替代方案。系统将 AI 智能体包装为身边的“口袋协同伙伴”，采用现代化的类 Slack/Discord 频道与讨论树架构，支持多人及多 Agent 共同驻留交流。在底层能力上，系统结合了 Docker 沙箱环境与 Claude Code 高性能推理内核，保证代码和终端指令在安全隔离环境中执行，并原生支持 IM 即时通信接入。无论是个人开发者组织日常辅助，还是分布式小团队实时共享 Agent 工作流，都能享受到丝滑流畅的交互体验。
 - 主要特性:
@@ -1744,7 +1761,17 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 原生内置即时通讯（IM）支持与团队协作权限控制
   * 支持移动端访问与跨设备协同
 
-### GooeyPi (981 Stars) [TypeScript]
+### PiDeck (1267 Stars) [TypeScript]
+- 官网/主页: https://github.com/ayuayue/PiDeck
+- 简介: PiDeck 是一款开源的 Pi 与 DSH 编码智能体桌面工作台。系统以轻量图形化视窗为载体，旨在帮助开发者在本地项目目录中统一管理多个 Pi Agent 会话，并能够无缝导入 Codex、Claude 等外部编码助手的本地历史记录进行回放与恢复。在核心能力方面，系统提供了多项目工作区快速切换、实时 Git 差异可视化、内置终端命令交互以及图形化模型参数与插件配置，让本地智能体在复杂多仓库场景下保持清晰可追溯。在运行环境与生态集成方面，基于 Electron 与 React 19 构建，全面适配 Windows、macOS 与 Linux 桌面环境，让多项目 AI 辅助编码流程更加流畅受控。
+- 主要特性:
+  * 统一管理 Pi 与 DSH 编码 Agent 会话
+  * 支持导入并浏览恢复 Codex、Claude 本地历史会话
+  * 多项目工作区、Git 状态可视化与内置终端集成
+  * 图形化模型路由配置、插件扩展与参数管理
+  * 基于 Electron + React 19 + TypeScript 构建的跨平台桌面应用
+
+### GooeyPi (983 Stars) [TypeScript]
 - 官网/主页: https://github.com/am-will/gooey-pi
 - 简介: GooeyPi 是一款创新的桌面编码工作区，将 Pi、OMP 与 Prime 等多个主流编码 Agent 融于统一的可视化界面中。它整合了 Git 版本管理、终端交互、内置浏览器与并行会话管理，让开发者能够在同一窗口中灵活切换不同 Agent 的能力，大幅提升日常代码开发与原型调试的流转效率。
 - 主要特性:
@@ -1754,7 +1781,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Pi Agent Desktop (948 Stars) [TypeScript]
+### Pi Agent Desktop (957 Stars) [TypeScript]
 - 官网/主页: https://pi.348580.xyz
 - GitHub: https://github.com/abcwyc/pi-agent-desktop
 - 简介: Pi Agent Desktop 是一款开箱即用的跨平台桌面级 Pi 编码 Agent，专注于为开发者带来零门槛的辅助编程体验。用户无需在本地手动配置复杂的开发环境或记忆繁琐的终端命令，下载安装后即可直接开启项目编码与自动化任务。软件深度复刻了先进编码智能体的交互优势，并同时覆盖桌面端与浏览器 Web 访问方式，让智能编码真正做到随时随地、触手可及。
@@ -1765,17 +1792,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供桌面应用体验
   * 提供可从浏览器访问的 Web 界面
 
-### PiDeck (1247 Stars) [TypeScript]
-- 官网/主页: https://github.com/ayuayue/PiDeck
-- 简介: PiDeck 是一款开源的 Pi 与 DSH 编码智能体桌面工作台。系统以轻量图形化视窗为载体，旨在帮助开发者在本地项目目录中统一管理多个 Pi Agent 会话，并能够无缝导入 Codex、Claude 等外部编码助手的本地历史记录进行回放与恢复。在核心能力方面，系统提供了多项目工作区快速切换、实时 Git 差异可视化、内置终端命令交互以及图形化模型参数与插件配置，让本地智能体在复杂多仓库场景下保持清晰可追溯。在运行环境与生态集成方面，基于 Electron 与 React 19 构建，全面适配 Windows、macOS 与 Linux 桌面环境，让多项目 AI 辅助编码流程更加流畅受控。
-- 主要特性:
-  * 统一管理 Pi 与 DSH 编码 Agent 会话
-  * 支持导入并浏览恢复 Codex、Claude 本地历史会话
-  * 多项目工作区、Git 状态可视化与内置终端集成
-  * 图形化模型路由配置、插件扩展与参数管理
-  * 基于 Electron + React 19 + TypeScript 构建的跨平台桌面应用
-
-### Pi Pocket (913 Stars) [TypeScript]
+### Pi Pocket (930 Stars) [TypeScript]
 - 官网/主页: https://tannermidd.github.io/pi-pocket/
 - GitHub: https://github.com/TannerMidd/pi-pocket
 - 简介: Pi Pocket 是一款基于 Pi Durable 构建的移动优先、多人协作且可断点续跑的 Pi 编码智能体 Web 与桌面工作台，支持本地电脑启动会话并在手机端随时审阅 Diff 与协同指挥。 在核心能力方面，系统能够高效支持Pi Durable 持久化续跑与定时跟进：服务重启后自动恢复运行上下文，并支持预约巡检与 Pull Request 状态持续追踪与IM Relay 双向桥接与多会话 PiP：支持接入 Discord、Slack、Telegram 与 Matrix 对话触发任务，并通过画中画（PiP）并行盯看多个会话，并针对全端运行形态与远程访问：支持 npm/npx、Windows/macOS 桌面安装包、Termux（Android）、Docker/Nix 及 LAN、Tailscale 与 Cloudflare 安全远程连接进行了深度打磨。 在运行环境与生态集成方面，移动优先与多人实时协同：电脑本地运行代码会话，支持手机端审阅 Diff、排队发送跟进指令及邀请协作者同步围观或接管引导，同时Agent Teams 编排与内置沙盒工具：支持子智能体/团队协同回传、内置 Chromium 浏览器操作与产物预览，并可分叉至独立 Git worktree 试验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1786,28 +1803,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * Agent Teams 编排与内置沙盒工具：支持子智能体/团队协同回传、内置 Chromium 浏览器操作与产物预览，并可分叉至独立 Git worktree 试验
   * 全端运行形态与远程访问：支持 npm/npx、Windows/macOS 桌面安装包、Termux（Android）、Docker/Nix 及 LAN、Tailscale 与 Cloudflare 安全远程连接
 
-### Pi App (417 Stars) [TypeScript]
-- 官网/主页: https://github.com/justhil/pi-app
-- 简介: Pi App 专注于为 pi-agent 打造的简洁桌面图形界面。 在核心能力方面，系统能够高效支持用图形界面操作 pi-agent与集中管理对话与 Agent 会话，并针对供桌面化的任务执行体验进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。
-- 主要特性:
-  * 用图形界面操作 pi-agent
-  * 集中管理对话与 Agent 会话
-  * 提供桌面化的任务执行体验
-  * 提供桌面应用体验
-  * 支持移动端访问与跨设备协同
-
-### Pi Agent Desktop (Chasen) (341 Stars) [TypeScript]
-- 官网/主页: https://chasen-liao.github.io/pi-agent-desktop/
-- GitHub: https://github.com/Chasen-Liao/pi-agent-desktop
-- 简介: Pi Agent Desktop (Chasen) 专注于以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。 在核心能力方面，系统能够高效支持供 Plan、Ask 与 Full 三种 Agent 安全模式与集成长期记忆、会话分支及模型切换，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，通过界面管理 MCP、扩展、Skill 与工具权限，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。
-- 主要特性:
-  * 提供 Plan、Ask 与 Full 三种 Agent 安全模式
-  * 集成长期记忆、会话分支及模型切换
-  * 通过界面管理 MCP、扩展、Skill 与工具权限
-  * 提供桌面应用体验
-  * 提供可从浏览器访问的 Web 界面
-
-### Pi Bot (677 Stars) [TypeScript]
+### Pi Bot (826 Stars) [TypeScript]
 - 官网/主页: https://pibot.space
 - GitHub: https://github.com/w01fb0ss/PiBot
 - 简介: Pi Bot 是一个基于轻量级 Pi 内核打造的本地优先 AI 团队桌面端。支持多个具名机器人分工协同，支持屏幕操作与高危行为审核批准，覆盖多操作系统与 Android 移动端。
@@ -1818,7 +1814,28 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android
   * 支持多 Agent 并行协作与任务编排
 
-### PiCove (111 Stars) [TypeScript]
+### Pi App (425 Stars) [TypeScript]
+- 官网/主页: https://github.com/justhil/pi-app
+- 简介: Pi App 专注于为 pi-agent 打造的简洁桌面图形界面。 在核心能力方面，系统能够高效支持用图形界面操作 pi-agent与集中管理对话与 Agent 会话，并针对供桌面化的任务执行体验进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。
+- 主要特性:
+  * 用图形界面操作 pi-agent
+  * 集中管理对话与 Agent 会话
+  * 提供桌面化的任务执行体验
+  * 提供桌面应用体验
+  * 支持移动端访问与跨设备协同
+
+### Pi Agent Desktop (Chasen) (345 Stars) [TypeScript]
+- 官网/主页: https://chasen-liao.github.io/pi-agent-desktop/
+- GitHub: https://github.com/Chasen-Liao/pi-agent-desktop
+- 简介: Pi Agent Desktop (Chasen) 专注于以个人极简版 Codex 为目标、围绕 Pi 编程智能体打造的 Electron 桌面客户端。 在核心能力方面，系统能够高效支持供 Plan、Ask 与 Full 三种 Agent 安全模式与集成长期记忆、会话分支及模型切换，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，通过界面管理 MCP、扩展、Skill 与工具权限，同时提供桌面应用体验，便于融入多样化的工作流。 大幅简化了本地运行与交互配置，帮助用户在熟悉的桌面或终端中迅速聚焦核心智能辅助。
+- 主要特性:
+  * 提供 Plan、Ask 与 Full 三种 Agent 安全模式
+  * 集成长期记忆、会话分支及模型切换
+  * 通过界面管理 MCP、扩展、Skill 与工具权限
+  * 提供桌面应用体验
+  * 提供可从浏览器访问的 Web 界面
+
+### PiCove (109 Stars) [TypeScript]
 - 官网/主页: https://github.com/Skitre/PiCove
 - 简介: PiCove 是一款面向 Pi Coding Agent 的原生可视化桌面工作区。系统为开发者提供了直观的图形化交互界面，能够实时追踪智能体对话演进、工具调用链路与运行状态。在核心能力方面，系统支持多会话并行切换、模型路由配置与扩展包集中管理，彻底告别繁琐的纯命令行配置。在运行环境与生态集成方面，深度适配 Windows 与 macOS 平台，无论是应对日常敏捷开发，还是观察智能体复杂调用的全过程，都能显著提升交互效率与可控度。
 - 主要特性:
@@ -1836,6 +1853,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * Codex 风格会话工作台：提供侧边栏、会话时间线、输入框以及支持热重载与隔离调试的开发模式（ZENO_ISOLATED）
   * 内置安全隔离与浏览器预览：除 Electron 43 桌面壳外还提供独立浏览器时间线预览与落地页工作流
   * 跨平台桌面打包与自动更新：发布 Windows NSIS、macOS（Apple Silicon/x64 DMG）与 Linux AppImage/deb 安装包并支持启动检查更新
+  * 提供桌面应用体验
 
 ### Finch Agent (86 Stars) [TypeScript]
 - 官网/主页: https://www.finchwork.app
@@ -1848,7 +1866,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持 13+ 云模型提供商及本地模型
   * 提供桌面应用体验
 
-### Prometheus (77 Stars) [TypeScript]
+### Prometheus (79 Stars) [TypeScript]
 - 官网/主页: https://github.com/Mouseww/Prometheus
 - 简介: Prometheus 专注于开源可自托管的跨端 AI Agent 工作台，TUI、桌面、Web 与安卓共用同一会话，支持对话中途无缝切换 Pi、Claude Code、Codex 与 OpenCode。 在核心能力方面，系统提供会话内实时切换 Agent 运行时：对话中途可随时在 Pi、Claude Code、Codex、OpenCode 与 ACP 智能体间切换，上下文无损延续与四端统一会话续接：桌面端（Tauri 2）、Web 浏览器、TUI 终端与 Android 客户端共用一套服务端与协议，出门手机无缝续接。 在部署与运行体验上，还涵盖隐私面罩与先问再做防线：写文件与命令执行前弹窗完整确认，连接串与密钥等机密在出网前经 Veil 隐私面罩脱敏换化名及万物皆插件与自主目标推进：通过 definePlugin 扩展网关、知识库、MCP、Computer Use 与内置浏览器，支持 /goal 连续循环执行，便于快速投入个人与团队日常工作流。
 - 主要特性:
@@ -1856,6 +1874,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 四端统一会话续接：桌面端（Tauri 2）、Web 浏览器、TUI 终端与 Android 客户端共用一套服务端与协议，出门手机无缝续接
   * 隐私面罩与先问再做防线：写文件与命令执行前弹窗完整确认，连接串与密钥等机密在出网前经 Veil 隐私面罩脱敏换化名
   * 万物皆插件与自主目标推进：通过 definePlugin 扩展网关、知识库、MCP、Computer Use 与内置浏览器，支持 /goal 连续循环执行
+  * 提供桌面应用体验
 
 ### NekoCode Desktop (58 Stars) [TypeScript]
 - 官网/主页: https://code.nekofun.top/
@@ -1866,6 +1885,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * OpenUI 动态应用与交互预览：对话中直接生成带表格、图表、弹窗的交互小应用及前端预览，并支持本地 KaTeX 数学公式渲染
   * 完整研发与 GitHub 工作台：集成 unstaged/staged/branch Diff 审查、真实 node-pty 终端、可停靠浏览器与验收中心
   * 全端覆盖与定时自动化：支持 Interval/Daily/Cron 周期提示词自动执行，提供 Windows/macOS/Linux 桌面端及 Android/iOS 伴侣
+  * 提供桌面应用体验
 
 ### OpenPipal (54 Stars) [TypeScript]
 - 官网/主页: https://github.com/yuanlang12/OpenPipal
@@ -1886,6 +1906,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 浏览器自动验证与桌面操控：Agent 可驱动独立 Playwright 浏览器截图排错，并可在 Windows 上开启 Computer Use 操作桌面软件
   * 统一项目工作台与手机远程接续：整合本地编码、Git、终端、MCP 与 Skills，支持扫码安全配对手机端查看进度并控制任务
   * 自选模型与媒体扩展：支持接入自有 API Key 或 Claude/ChatGPT/Grok 本地授权，提供 Windows、macOS 桌面端与 Web 工作台
+  * 支持多 Agent 并行协作与任务编排
 
 ### AgentPod (27 Stars) [JavaScript]
 - 官网/主页: https://github.com/caicaicai/AgentPod
@@ -1905,6 +1926,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 离线优先与多目标执行：基于 SQLite 持久化离线聊天记录，支持 SSH 远程工作区目标执行与控制
   * 审阅式 Git 工作流：Repository Inspector 严格分离 Fetch 与集成，支持不可变快照下的仅快进、Merge 与线性 Rebase
   * 全端桌面与移动端支持：提供 Windows、macOS、Linux 安装包与 Android APK，并集成签名校验自动更新
+  * 采用本地优先设计并保留用户数据控制权
 
 ### 北辰 Pi 桌面端 (16 Stars) [TypeScript]
 - 官网/主页: https://github.com/opopile/beichen-pi-desktop
@@ -1916,7 +1938,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Orb (9 Stars) [Go]
+### Orb (10 Stars) [Go]
 - 官网/主页: https://github.com/OrdalieTech/orb
 - 简介: Orb 是由 Ordalie 打造的超轻量纯 Go 语言智能体平台，既可作为 SDK 优先的 Go 模块嵌入，也提供独立的静态 CLI 单二进制文件。它作为官方 Pi 编码智能体（pi.dev）的忠实重写版本，在线缆协议、扩展行为与数据格式上严格遵循上游规范，内置 SQLite 本地持久化与 JSONL 导入导出，兼具极致的启动速度与广泛的平台适应性。
 - 主要特性:
@@ -1953,7 +1975,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 ## 分类：垂直类Agent (40 款)
 垂直类 Agent 精选针对金融量化交易、学术研究文献分析、医疗健康问答与法律条款审查等高门槛行业场景打造的专业智能体。系统内嵌领域行业专有知识库与深度核验工具链，通过多阶段链条推理与事实对照规避大模型幻觉风险。显著提升垂直行业专家的复杂信息提炼与日常决策分析效能。
 
-### OpenBB (75801 Stars) [Python]
+### OpenBB (76018 Stars) [Python]
 - 官网/主页: https://openbb.co
 - GitHub: https://github.com/OpenBB-finance/OpenBB
 - 简介: OpenBB 是一款面向分析师、量化研究与 AI Agent 的开放金融数据平台，统一连接并分发多源数据。 在核心能力方面，系统能够高效支持统一接入专有、授权及公开的股票、期权、加密资产和宏观金融数据与持量化分析、研究仪表盘以及金融 AI Copilot 和 Agent 工作流，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，通过 Python、REST API、Excel、Workspace 与 MCP 向下游应用提供数据，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -1964,7 +1986,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持终端与命令行工作流
   * 支持多模型接入与自定义模型路由
 
-### GPT 学术优化 (gpt_academic) (71733 Stars) [Python]
+### GPT 学术优化 (gpt_academic) (71751 Stars) [Python]
 - 官网/主页: https://github.com/binary-husky/gpt_academic
 - 简介: GPT 学术优化 (gpt_academic) 专注于【突出学术优化】专为科研与学术论文打造的实用化大模型交互智能体，深度优化学术论文润色、精读翻译、文献解析与代码自译解。 在核心能力方面，系统能够高效支持专为学术科研深度定制：支持论文一键语法纠错、学术行文润色、段落翻译与全文研读与PDF 与 LaTeX 论文深度解析：一键翻译与精简总结 PDF/LaTeX 论文，保留公式与文献排版结构，并针对代码工程项目自译解剖析：支持对 Python、C++ 等复杂开源项目进行全仓函数调用链分析与自动化架构总结进行了深度打磨。 在运行环境与生态集成方面，模块化函数插件与多模型并行：支持并行问询多种大模型对比学术论点，全面兼容云端商业与本地开源大模型，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -1974,7 +1996,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 模块化函数插件与多模型并行：支持并行问询多种大模型对比学术论点，全面兼容云端商业与本地开源大模型
   * 支持终端与命令行工作流
 
-### DeepTutor (63797 Stars) [Python]
+### DeepTutor (65387 Stars) [Python]
 - 官网/主页: https://deeptutor.info
 - GitHub: https://github.com/HKUDS/DeepTutor
 - 简介: DeepTutor 专注于【突出学习辅导导师】香港大学开源的终身个性化 AI 学习辅导导师智能体系统，通过多智能体协同提供启发式全天候个性化教学辅导。 在核心能力方面，系统能够高效支持终身个性化私人导师：根据学生的知识储备与认知节奏，动态制定循序渐进的辅导路径与启发式交互教学与答疑：采用引导式提问（苏格拉底教学法）而非直接抛出答案，培养自主思考与解题能力，并针对深度检索与知识点掌握追踪：结合领域知识库 RAG 与长效记忆，精准绘制学习者知识图谱并查漏补缺进行了深度打磨。 在运行环境与生态集成方面，多智能体协同教学生态：调度学科专家、教学策略、知识检索与进度评估等多角色 Agent 共同参与辅导，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -1985,7 +2007,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 深度检索与知识点掌握追踪：结合领域知识库 RAG 与长效记忆，精准绘制学习者知识图谱并查漏补缺
   * 支持多 Agent 并行协作与任务编排
 
-### OpenViking (42940 Stars) [Python]
+### OpenViking (43179 Stars) [Python]
 - 官网/主页: https://openviking.ai/
 - GitHub: https://github.com/volcengine/OpenViking
 - 简介: OpenViking 是一套火山引擎开源的 Agent 上下文数据库，将记忆、知识和技能统一组织为可浏览的长期记忆系统。 在核心能力方面，系统能够高效支持以 viking:// 虚拟文件系统统一管理 Agent 记忆、资源与技能与通过 L0 摘要、L1 概览、L2 详情分层加载，降低上下文与 Token 消耗，并针对采用目录递归检索并记录可观测的检索轨迹，便于调试记忆召回进行了深度打磨。 在交互与运行形态上，采用本地优先设计并保留用户数据控制权。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -1996,7 +2018,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 会话提交后自动提取用户偏好与 Agent 经验，持续形成长期记忆
   * 采用本地优先设计并保留用户数据控制权
 
-### BettaFish (微舆) (42792 Stars) [Python]
+### BettaFish (微舆) (42836 Stars) [Python]
 - 官网/主页: https://github.com/666ghj/BettaFish
 - 简介: BettaFish 是一套专注于舆情研判、趋势预测与辅助决策的智能化多 Agent 系统。它通过编排多个分工明确的专业 Agent，对全网多渠道数据进行分布式采集与聚合分析，敏锐捕捉公众舆论与市场趋势的变化脉络。结合知识库与长效研究记忆，系统能够自动梳理事件发展脉络并输出高质量的结构化决策报告，帮助分析团队在海量信息中迅速提取关键事实与洞察。
 - 主要特性:
@@ -2006,7 +2028,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 零依赖轻量原生实现：从零自主实现 Agent 核心通信与任务调度，无需臃肿框架即可私有化低成本部署
   * 支持多 Agent 并行协作与任务编排
 
-### Banana Slides (16101 Stars) [Python]
+### Banana Slides (16128 Stars) [Python]
 - 官网/主页: https://github.com/Anionex/banana-slides
 - 简介: Banana Slides 是一款原生的 AI PPT 演示文稿生成器，支持基于用户提供的模板与参考素材快速生成页面内容。它支持直接上传既有 PPT 模板以完整延续企业或品牌的视觉风格，并能导出保留完整图层与可编辑文本的 PowerPoint 文件，真正做到了从构思出稿到细节精修的平滑衔接。
 - 主要特性:
@@ -2016,7 +2038,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持终端与命令行工作流
   * 支持多模型接入与自定义模型路由
 
-### Agent Orchestrator (15224 Stars) [TypeScript]
+### Agent Orchestrator (15424 Stars) [TypeScript]
 - 官网/主页: http://aoagents.dev/
 - GitHub: https://github.com/Untrivial-ai/agent-orchestrator
 - 简介: Agent Orchestrator 是一款专为编程智能体（Coding Agent）集群打造的可视化编排与协同监督 IDE。系统聚焦于解决大中型软件工程中多个编码智能体如何高效协作的核心痛点，原生支持包括 Claude Code、Codex 在内的 25+ 种智能体 Harness 运行时。在核心能力方面，系统能够将大型研发需求自动拆解并指派给独立的编程智能体，配合基于 Git Worktree 的物理沙箱隔离，让多智能体并行编码、自动修复 CI 错误并处理合并冲突。在工程协作与管理层面，内置全景 Kanban 看板与审查流，开发者可以一览所有工作智能体的执行阶段与 PR 进度，真正将编程智能体由单一命令行工具升级为组织有序的虚拟工程师团队。
@@ -2027,7 +2049,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 全自动 CI 修复、代码冲突解决与 Pull Request 审查交付
   * 实时 Kanban 看板：全局追踪每个智能体的工作进度与分支状态
 
-### Presenton (12073 Stars) [TypeScript]
+### Presenton (12137 Stars) [TypeScript]
 - 官网/主页: https://presenton.ai
 - GitHub: https://github.com/presenton/presenton
 - 简介: Presenton 专注于可自托管、可通过 API 使用的开源 AI 演示文稿生成器。 在具体应用场景中，不仅支持根据主题或资料自动生成完整演示文稿，还可协同完成供 API 以接入自动化内容生产流程。 在运行环境与生态集成方面，支持自托管及多种模型配置，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2038,7 +2060,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### NarratoAI (11953 Stars) [Python]
+### NarratoAI (12015 Stars) [Python]
 - 官网/主页: https://www.narratoai.cn
 - GitHub: https://github.com/linyqh/NarratoAI
 - 简介: NarratoAI 是一款基于多模态大模型的全自动影视解说与视频剪辑 Agent，支持一键文案生成、配音配乐与剪映草稿导出。 在核心能力方面，系统能够高效支持结合视觉大模型（Qwen2-VL、Pegasus 等）自动理解视频画面并生成专业解说文案与集成多种本地与在线 TTS 语音克隆引擎（IndexTTS、OmniVoice、VoxCPM）与 AI 自动配乐，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，支持短剧混剪、影视解说、字幕对齐与剪映草稿一键导出，提供 Windows/macOS 整合包与 WebUI，同时支持自托管部署与私有化运行，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2049,7 +2071,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多模型接入与自定义模型路由
   * 支持自托管部署与私有化运行
 
-### Graft (11526 Stars) [TypeScript]
+### Graft (11593 Stars) [TypeScript]
 - 官网/主页: https://graft.nanonets.ai
 - GitHub: https://github.com/trailhq/Graft
 - 简介: Graft 是一款专为编程智能体（Claude Code、Cursor、Codex、Gemini 等）打造的开源代码库上下文图谱层（Context Layer）。针对编码智能体在每次任务启动时“盲目”重新摸索项目结构、频繁消耗大量 Token 与工具调用的痛点，Graft 在本地将代码库的架构设计、接口调用与核心业务逻辑预先解析为互联的 Markdown 知识网络。智能体无需维护沉重向量数据库，即可像阅读人类工程文档一样自然定位全局上下文。系统深度打通终端开发流，支持代码变更后后台增量构建与状态同步，实测可缩短 60% 任务耗时并降低 40% 以上的 Token 开销，让智能体编码更精准、更高效。
@@ -2060,7 +2082,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 轻量免向量数据库：采用纯文本图谱结构，随本地代码修改后台自动增量维护
   * 开箱即用 CLI 与可视化：提供 graft grep 快速检索、graft map 全景视图与 graft viz 交互式拓扑图
 
-### OpenResearch (8557 Stars) [Rust]
+### OpenResearch (8627 Stars) [Rust]
 - 官网/主页: https://openresearch.sh/
 - GitHub: https://github.com/alphaXiv/OpenResearch
 - 简介: OpenResearch 是由学术前沿平台 alphaXiv 打造的本地优先科研智能体工作台。它巧妙地将成熟的 Claude Code、Codex、OpenCode 与 Cursor 等代码智能体升级为具备端到端自主科研能力的“研究智能体”（Research Agents）。在完整的 Autoresearch 闭环中，智能体能够自主检索前沿文献、推导科研假说、修改实验代码、调度算力执行并对比分析实验数据。系统深度基于 Git 原生能力构建，通过隔离的 Git Worktree 支撑多条探索方向并发推演，并在不可变的实验谱系树中精准归档每次运行的代码快照与日志产物。支持无缝调度本地 GPU、远程 SSH 算力乃至 Slurm/K8s 集群，为科研人员与算法工程师构筑起现代化的 AI 自主科研实验空间。
@@ -2071,7 +2093,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 不可变实验谱系追踪：完整留存每次实验的代码快照、日志、Diff 与成果文件，保证可复现性
   * 弹性算力调度：支持本地机器、远程 SSH 服务器以及 Slurm、Kubernetes、Modal 等分布式集群
 
-### fx (4047 Stars) [Zig]
+### fx (4119 Stars) [Zig]
 - 官网/主页: https://fx.sh
 - GitHub: https://github.com/vercel-labs/fx
 - 简介: fx 是一套以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。 在核心能力方面，系统能够高效支持使用 Zig 编写并提供约 7.8 MiB 的轻量二进制与面向研究、性能和嵌入式集成优化，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，以终端和命令行为核心完成编码任务，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2082,7 +2104,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持终端与命令行工作流
   * 支持多模型接入与自定义模型路由
 
-### OpenBiliClaw (3835 Stars) [Python]
+### OpenBiliClaw (3867 Stars) [Python]
 - 官网/主页: https://whiteguo233.github.io/OpenBiliClaw/
 - GitHub: https://github.com/whiteguo233/OpenBiliClaw
 - 简介: OpenBiliClaw 是一款本地私有、开源自进化的跨平台内容发现智能体。它打破了传统平台算法的信息茧房与被动投喂机制，主打“先理解你、再主动为你找内容”。系统将用户在多平台的使用偏好、对话反馈与阅读足迹加密沉淀于本机 SQLite 中，构建专属的心理认知画像。Agent 带着对你的深刻理解，主动穿梭于 B站、小红书、抖音、YouTube、X、知乎、Reddit、GitHub 等数十个主流社区与开放 Web 检索高价值内容，并附带详尽的推荐理由。支持 Chrome 扩展、跨平台桌面托盘应用与移动端，且创新推出了 DeepSeek Harness（DSH）客户端插件与 22 个 Agent Bridge 工具，让开发者在编程工作流中也能随心沉浸于精准的个性化知识发现之中。
@@ -2093,7 +2115,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 深度整合 DeepSeek Harness：原生提供 DSH 客户端插件与 22 个 Agent Bridge 工具，干活与探索两不误
   * 全平台开箱即用：提供 Chrome 浏览器扩展、macOS/Windows 桌面常驻托盘以及移动端 App
 
-### Agentero (2951 Stars) [TypeScript]
+### Agentero (3098 Stars) [TypeScript]
 - 官网/主页: https://github.com/poco-ai/Agentero
 - 简介: Agentero 是一套为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。 在核心能力方面，系统能够高效支持以 Agent 友好的结构管理文献资料与辅助提取、检索和引用论文内容，并针对连接研究资料与智能工作流进行了深度打磨。 在运行环境与生态集成方面，提供桌面应用体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
 - 主要特性:
@@ -2103,7 +2125,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供桌面应用体验
   * 支持终端与命令行工作流
 
-### Gloomberb (2821 Stars) [TypeScript]
+### Gloomberb (2888 Stars) [TypeScript]
 - 官网/主页: https://gloom.sh
 - GitHub: https://github.com/gloom-sh/gloomberb
 - 简介: Gloomberb（gloom.sh）是一款面向投资人与量化研究者的开源终端金融分析工作台（Bloomberg 终端开源替代品）。系统完全运行在命令行 TUI 界面中，支持毫秒级实时股票、外汇与加密资产行情流，提供专业级 ASCII/Unicode 技术指标走势图表与多资产投资组合盈亏跟踪。基于 TypeScript 与高性能终端引擎构建，带来本地优先、极速无干扰的金融投研体验。
@@ -2114,7 +2136,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 极速轻量与本地优先：基于 TypeScript 与终端界面引擎构建，毫秒级响应无臃肿开销
   * 提供桌面应用体验
 
-### Memmy Agent (2364 Stars) [TypeScript]
+### Memmy Agent (2379 Stars) [TypeScript]
 - 官网/主页: https://memmy.bot
 - GitHub: https://github.com/MemTensor/memmy-agent
 - 简介: Memmy Agent 专注于为不同 AI Agent 提供同一份可控本地长期记忆，让任务上下文跨工具持续衔接。 在具体应用场景中，不仅支持在 Claude Code、Codex、DeepSeek Harness、Hermes、OpenCode 与 Pi 之间共享记忆，还可协同完成从本地协作历史提取项目背景、用户偏好、进度和结构化长期记忆。 在运行环境与生态集成方面，提供桌面应用、CLI/TUI 和 Agent 运行时，并支持由用户控制的数据与模型配置，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2125,7 +2147,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Lody (1873 Stars) [TypeScript]
+### Lody (1896 Stars) [TypeScript]
 - 官网/主页: https://lody.ai
 - GitHub: https://github.com/LodyAI/Lody
 - 简介: Lody 专注于半开源的团队编码 Agent 工作区，连接桌面、移动端、Web 与 CLI，共享并调度真实开发会话。 在具体应用场景中，不仅支持兼容 Claude Code、Codex、Kimi、OpenCode 等 ACP Agent，还可协同完成共享完整对话、运行状态、文件和代码变更，并保留机器私有边界。 在运行环境与生态集成方面，从桌面、手机、Web 或 CLI 调度连接的机器执行任务，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2136,7 +2158,28 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### Luvus (1020 Stars) [Rust]
+### Wake (1604 Stars) [Rust]
+- 官网/主页: https://github.com/iAmCorey/Wake
+- 简介: Wake 是一款专为编程智能体（Coding Agent）深度研发工作流打造的原生桌面管理工作台。在当前 AI 辅助研发中，开发者的智能体会话往往散落在 ~/.claude、~/.codex 以及各类终端私有目录下，难以检索与复盘。Wake 底层采用纯 Rust 与 Zed 同源的 GPUI 引擎构建，以极低的内存开销与毫秒级速度，将本地分散的 Claude Code、Codex、Pi、Cline、Aider 等所有编程智能体会话统一聚合管理。在核心能力方面，系统内置 SQLite FTS5 全文索引，不仅支持对复杂代码片段（如代码符号、函数调用与配置语法）的高速精准检索，还能以结构化气泡完整复现智能体的思考过程、折叠工具调用与 30+ 种语言的代码高亮。最关键的是，开发者只需轻点一下，即可在原始项目目录中瞬间无缝恢复（Resume）终端编码会话，彻底解决了多智能体并行编程时上下文丢失与会话断层的痛点。
+- 主要特性:
+  * 专为编程智能体设计：统一归集并聚合本地所有 Coding Agent 会话历史
+  * 原生极速 Rust + GPUI 架构：极低内存开销与丝滑 120FPS 响应渲染
+  * 毫秒级全文检索（SQLite FTS5）：精准搜索中英文、函数名与代码切片（如 useEffect 等）
+  * 终端会话一键无缝恢复（One-click Resume）：原目录秒级拉起对应 Coding Agent
+  * 精细化代码与工具调用回放：支持 30+ 种语言 Tree-sitter 高亮与折叠工具调用追踪
+
+### NovaNova Studio (1052 Stars) [Java]
+- 官网/主页: https://www.novanovastudio.cn/
+- GitHub: https://github.com/Swayingleaves/novanova-studio
+- 简介: NovaNova Studio 专注于Agent 驱动的开源 AI 漫剧、短剧与全流程视觉创作平台，基于无限画布与 AgentScope 编排整合图片视频生成、小说转剧本及商业计费运营。 在核心能力方面，系统提供Agent 驱动连续创作上下文：基于 AgentScope 编排，自然语言即可调用生图、视频、提示词优化与画布工具协同迭代与无限画布与 AI 漫剧/短剧流水线：支持文字、参考图、视频同画布编排，并支持小说解析剧本、3D 导演台与首尾帧工作流。 在部署与运行体验上，还涵盖开放模型渠道与自定义 API：适配 OpenAI 兼容、Gemini、Seedance、MiniMax 等渠道，支持自定义模板与多云对象存储及完整商业化与并发运维底座：基于 Spring Boot + Next.js + Redis Stream 队列，内置积分流水、用户管理与 Docker 部署，便于快速投入团队与行业内容创作工作流。
+- 主要特性:
+  * Agent 驱动连续创作上下文：基于 AgentScope 编排，自然语言即可调用生图、视频、提示词优化与画布工具协同迭代
+  * 无限画布与 AI 漫剧/短剧流水线：支持文字、参考图、视频同画布编排，并支持小说解析剧本、3D 导演台与首尾帧工作流
+  * 开放模型渠道与自定义 API：适配 OpenAI 兼容、Gemini、Seedance、MiniMax 等渠道，支持自定义模板与多云对象存储
+  * 完整商业化与并发运维底座：基于 Spring Boot + Next.js + Redis Stream 队列，内置积分流水、用户管理与 Docker 部署
+  * 支持可复用工作流与任务自动化
+
+### Luvus (1024 Stars) [Rust]
 - 官网/主页: https://luvus.dev
 - GitHub: https://github.com/RizRiyz/luvus
 - 简介: Luvus 是一款用于统一观察、操作和编排多种 AI 编码 Agent 的终端任务控制台。 在核心能力方面，系统能够高效支持检测多种编码 Agent 的运行、等待与完成状态与使用 worktree、任务依赖与质量门禁编排 Agent，并针对集成 Git、worktree 与代码审查工作流进行了深度打磨。 在运行环境与生态集成方面，通过持久工作区管理终端、文件、Git 与 GitHub，同时支持终端与命令行工作流，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2147,17 +2190,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持移动端访问与跨设备协同
   * 支持终端与命令行工作流
 
-### NovaNova Studio (1020 Stars) [Java]
-- 官网/主页: https://www.novanovastudio.cn/
-- GitHub: https://github.com/Swayingleaves/novanova-studio
-- 简介: NovaNova Studio 专注于Agent 驱动的开源 AI 漫剧、短剧与全流程视觉创作平台，基于无限画布与 AgentScope 编排整合图片视频生成、小说转剧本及商业计费运营。 在核心能力方面，系统提供Agent 驱动连续创作上下文：基于 AgentScope 编排，自然语言即可调用生图、视频、提示词优化与画布工具协同迭代与无限画布与 AI 漫剧/短剧流水线：支持文字、参考图、视频同画布编排，并支持小说解析剧本、3D 导演台与首尾帧工作流。 在部署与运行体验上，还涵盖开放模型渠道与自定义 API：适配 OpenAI 兼容、Gemini、Seedance、MiniMax 等渠道，支持自定义模板与多云对象存储及完整商业化与并发运维底座：基于 Spring Boot + Next.js + Redis Stream 队列，内置积分流水、用户管理与 Docker 部署，便于快速投入团队与行业内容创作工作流。
-- 主要特性:
-  * Agent 驱动连续创作上下文：基于 AgentScope 编排，自然语言即可调用生图、视频、提示词优化与画布工具协同迭代
-  * 无限画布与 AI 漫剧/短剧流水线：支持文字、参考图、视频同画布编排，并支持小说解析剧本、3D 导演台与首尾帧工作流
-  * 开放模型渠道与自定义 API：适配 OpenAI 兼容、Gemini、Seedance、MiniMax 等渠道，支持自定义模板与多云对象存储
-  * 完整商业化与并发运维底座：基于 Spring Boot + Next.js + Redis Stream 队列，内置积分流水、用户管理与 Docker 部署
-
-### VOZEB PRO (1004 Stars)
+### VOZEB PRO (1005 Stars)
 - 官网/主页: https://github.com/csyqlz/VOZEB-PRO
 - 简介: VOZEB PRO 是一款覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。 在核心能力方面，系统能够高效支持从创作简报建立结构化生产任务与维持批量内容中的角色与视觉一致性，并针对集中复盘生成结果并持续迭代进行了深度打磨。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
 - 主要特性:
@@ -2167,17 +2200,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多模型接入与自定义模型路由
   * 支持可复用工作流与任务自动化
 
-### Wake (1596 Stars) [Rust]
-- 官网/主页: https://github.com/iAmCorey/Wake
-- 简介: Wake 是一款专为编程智能体（Coding Agent）深度研发工作流打造的原生桌面管理工作台。在当前 AI 辅助研发中，开发者的智能体会话往往散落在 ~/.claude、~/.codex 以及各类终端私有目录下，难以检索与复盘。Wake 底层采用纯 Rust 与 Zed 同源的 GPUI 引擎构建，以极低的内存开销与毫秒级速度，将本地分散的 Claude Code、Codex、Pi、Cline、Aider 等所有编程智能体会话统一聚合管理。在核心能力方面，系统内置 SQLite FTS5 全文索引，不仅支持对复杂代码片段（如代码符号、函数调用与配置语法）的高速精准检索，还能以结构化气泡完整复现智能体的思考过程、折叠工具调用与 30+ 种语言的代码高亮。最关键的是，开发者只需轻点一下，即可在原始项目目录中瞬间无缝恢复（Resume）终端编码会话，彻底解决了多智能体并行编程时上下文丢失与会话断层的痛点。
-- 主要特性:
-  * 专为编程智能体设计：统一归集并聚合本地所有 Coding Agent 会话历史
-  * 原生极速 Rust + GPUI 架构：极低内存开销与丝滑 120FPS 响应渲染
-  * 毫秒级全文检索（SQLite FTS5）：精准搜索中英文、函数名与代码切片（如 useEffect 等）
-  * 终端会话一键无缝恢复（One-click Resume）：原目录秒级拉起对应 Coding Agent
-  * 精细化代码与工具调用回放：支持 30+ 种语言 Tree-sitter 高亮与折叠工具调用追踪
-
-### DataAgent (749 Stars) [TypeScript]
+### DataAgent (750 Stars) [TypeScript]
 - 官网/主页: https://datagallery-ai.github.io/dataagent/
 - GitHub: https://github.com/datagallery-ai/dataagent
 - 简介: DataAgent 是由 DataGallery 开源的企业级数据分析智能体编排与治理框架。针对传统 AI 数据分析缺乏可控性与审计追踪的痛点，DataAgent 构筑了一套受控的多步骤执行运行时，能够将业务人员的自然语言意图严格转化为数据源选取、指标计算、工具调用、逻辑校验与结构化呈现的标准流水线。作为 DataFoundry 数据分析工作台的核心组件，它深度协同统一了底层多源数据、领域知识与 Agent 执行环境，并内置完善的企业级操作治理与全流程审计追溯机制，为企业从 AI 原型探索跨越到生产级智能数据研判提供了高可靠的工程基座。
@@ -2188,7 +2211,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 交互式数据洞察与报表：支持特征工程、多维分析探索与自动化结构化交付
   * 支持终端与命令行工作流
 
-### Termio (705 Stars) [Swift]
+### Termio (726 Stars) [Swift]
 - 官网/主页: https://termio.sh
 - GitHub: https://github.com/termio-sh/termio
 - 简介: Termio 专注于让多种 CLI 编码 Agent 在原生终端中并行工作，并可通过 iPhone 远程接管的 ADE。 在具体应用场景中，不仅支持集中显示 Agent 状态并管理项目、会话与 Git worktree，还可协同完成通过 iPhone 伴侣端查看会话、语音输入并远程响应。 在运行环境与生态集成方面，在真实终端中并行运行 Claude Code、Codex 等 CLI Agent，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2199,7 +2222,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持移动端访问与跨设备协同
   * 支持终端与命令行工作流
 
-### Invoice-Downloader (560 Stars) [Python]
+### Invoice-Downloader (567 Stars) [Python]
 - 官网/主页: https://github.com/EthanYoQ/Invoice-Downloader
 - 简介: Invoice-Downloader 专注于电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。 在核心能力方面，系统能够高效支持持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接与集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档，并针对持可复用工作流与任务自动化进行了深度打磨。 在运行环境与生态集成方面，自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件，同时可通过 MCP、插件或技能扩展能力，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
 - 主要特性:
@@ -2209,7 +2232,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 可通过 MCP、插件或技能扩展能力
   * 支持可复用工作流与任务自动化
 
-### KohakuTerrarium (556 Stars) [Python]
+### KohakuTerrarium (557 Stars) [Python]
 - 官网/主页: https://terrarium.kohaku-lab.org/
 - GitHub: https://github.com/Kohaku-Lab/KohakuTerrarium
 - 简介: KohakuTerrarium 专注于【突出构建 Agent 的框架】全功能通用 AI Agent 开发框架与一体化应用，内置工具链、子智能体协作、持久化会话、TUI 与 Web UI。 在核心功能上，系统支持久化多会话管理与上下文隔离：支持状态快照、历史回溯、跨会话长期记忆与数据安全隔离。 在运行环境与生态集成方面，开箱即用的通用 Agent 开发框架：支持快速构建、运行与编排自包含智能体与多 Agent 协作团队，同时丰富内置工具与子智能体系统：内置文件、网络、代码执行等多维度工具，并支持无限级递归派生 Sub-agents 协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2220,7 +2243,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 双界面开箱即用：原生提供沉浸式终端 TUI 与现代响应式 Web UI，开发调试与日常使用两相宜
   * 支持多 Agent 并行协作与任务编排
 
-### Flowix (521 Stars) [TypeScript]
+### Flowix (529 Stars) [TypeScript]
 - 官网/主页: https://flowix-memo.com/
 - GitHub: https://github.com/text2future/flowix
 - 简介: Flowix 专注于把 Markdown 笔记变成 Agent 可持续使用的工作记忆，连接写作、办公、研究与 Coding。 在具体应用场景中，不仅支持以纯 Markdown 笔记沉淀需求、决策、研究资料与个人知识，还可协同完成持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文。 在运行环境与生态集成方面，通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文，同时内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2231,15 +2254,15 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记
   * 提供桌面应用体验
 
-### Nova Image Studio (515 Stars) [TypeScript]
+### Nova Image Studio (521 Stars) [TypeScript]
 - 官网/主页: https://github.com/tianjiangqiji/nova-image-studio
 - 简介: Nova Image Studio 是一套集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。 在核心能力方面，系统能够高效支持在无限画布中组织图像生成与编辑流程与通过 Agent 辅助完成复杂视觉创作，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，支持自托管与 PWA 跨设备访问，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
 - 主要特性:
   * 在无限画布中组织图像生成与编辑流程
   * 通过 Agent 辅助完成复杂视觉创作
   * 支持自托管与 PWA 跨设备访问
+  * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
-  * 支持移动端访问与跨设备协同
 
 ### LingTai (508 Stars) [Go]
 - 官网/主页: https://lingtai.ai
@@ -2252,7 +2275,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### Reviva (348 Stars) [Python]
+### Reviva (359 Stars) [Python]
 - 官网/主页: https://github.com/mingchen666/Reviva
 - 简介: Reviva 是一套集资料问答、笔记、复习、Wiki 与 Agent 于一体的本地学习工作台。 在具体应用场景中，不仅支持将资料问答、笔记与知识回顾集中管理，还可协同完成通过 Wiki 组织可持续积累的个人知识。 在运行环境与生态集成方面，以本地优先方式提供 Agent 辅助学习，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
 - 主要特性:
@@ -2266,11 +2289,12 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 - 官网/主页: https://github.com/capybara-zy/xiaoye-ai
 - 简介: Xiaoye AI 是一款面向图像与视频生成的一站式多模态 AI 内容创作平台。 在核心能力方面，系统能够高效支持集中使用多种图像与视频生成模型与管理提示词、素材与创作结果，并针对覆盖从灵感到多模态内容交付的流程进行了深度打磨。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
 - 主要特性:
-  * 集中使用多种图像与视频生成模型
-  * 管理提示词、素材与创作结果
-  * 覆盖从灵感到多模态内容交付的流程
+  * 多模型 AI 图像生成：支持 Gemini、Seedream 等生图模型切换，提供参考图控制与最高 4K 高清出图能力
+  * 异步视频生成工作流：支持 Seedance、Veo 3.1 等模型的文生视频与图生视频任务调度及状态轮询
+  * 电商营销图与提示词工程：内置模板化商品图批量生成、DeepSeek 驱动的提示词改写与以图反推提示词工具
+  * 社区广场与积分体系：内置作品展示广场支持点赞与 Remix 二创，并结合邮箱、OAuth 登录与任务积分流转管理
 
-### Ship Studio (300 Stars) [TypeScript]
+### Ship Studio (303 Stars) [TypeScript]
 - 官网/主页: https://www.ship.studio
 - GitHub: https://github.com/ship-studio/ship-studio
 - 简介: Ship Studio 是一套把 Agent 终端、实时预览、可视化编辑、Git 与部署整合到一处的开发工作室。 在核心能力方面，系统能够高效支持在同一窗口使用 Claude Code、Codex 或 OpenCode与供实时预览、响应式断点与可视化元素编辑，并针对集成 GitHub、分支、PR、快照及一键部署进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2292,7 +2316,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供桌面应用体验
   * 支持终端与命令行工作流
 
-### Prism Legal OS (226 Stars) [TypeScript]
+### Prism Legal OS (227 Stars) [TypeScript]
 - 官网/主页: https://prism.futurixai.com/
 - GitHub: https://github.com/FuturixAI-and-Quantum-Works/Prism-Legal-OS
 - 简介: Prism Legal OS 是一款面向法律行业的开源 Legal AI 操作系统，专为法律合同智能起草审查、法务合规检索与诉讼案件管理打造。 在核心能力方面，系统能够高效支持合同智能审查与红线对比：秒级提取合同关键条款、履约义务与合规风险，直观对比不同版本条款变动与内置 Luna 法律专属 AI 助手：深度针对法律工作流调优，支持法律文书检索、条款解读与法条引用，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，专注法律行业痛点，提供合同起草、协议对比、法务合规与诉讼全流程智能协同，同时案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2303,7 +2327,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 案件工作区与隐私合规：统一整合案件证据与诉讼案卷，支持私有化部署确保客户法律敏感数据绝对安全
   * 支持多模型接入与自定义模型路由
 
-### Reviu (111 Stars) [Rust]
+### Reviu (116 Stars) [Rust]
 - 官网/主页: https://reviu.dev
 - GitHub: https://github.com/reviu-dev/reviu
 - 简介: Reviu 是一款专为智能体编程打造的原生 AI 代码审查（Code Review）桌面应用，深度闭环审查 Agent 生成的每一行代码与 Git 变更。 在核心能力方面，系统能够高效支持针对 Claude Code、Codex、Gemini CLI 等智能体生成的代码进行逐行审查、差异对比与行级反馈与无缝融入真实 Git 工作流：直接在桌面端完成分支切换、Diff 审阅、Stage 暂存、Rebase 与 Commit 提交，并针对Rust + GPUI 极速原生桌面体验：轻量、秒级响应，为专业开发者打造低延迟的 Agent 代码审查工作台进行了深度打磨。 在运行环境与生态集成方面，ACP 协议与多 Agent 联动：兼容 Agent Control Protocol，统一在一个原生应用中监控会话与分发审查建议，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2325,7 +2349,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供可从浏览器访问的 Web 界面
   * 支持终端与命令行工作流
 
-### Persona (28 Stars) [TypeScript]
+### Persona (30 Stars) [TypeScript]
 - 官网/主页: https://jayamitkatariya.github.io/personacli/
 - GitHub: https://github.com/jayamitkatariya/personacli
 - 简介: Persona 是一套用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。 在具体应用场景中，不仅支持以普通 Markdown 文件保存笔记、任务与项目资料，还可协同完成通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索。 在运行环境与生态集成方面，内置看板、语音输入及可供其他 Agent 使用的 MCP 服务，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2336,17 +2360,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 支持终端与命令行工作流
 
-### Axiom (21 Stars) [Python]
-- 官网/主页: https://github.com/QingJ01/Axiom
-- 简介: Axiom 专注于为 AI 编程助手赋予可持续的工程化研发能力。不同于每次对话都“重置记忆”的传统模式，Axiom 通过本地 .agent/memory 持久化项目关键架构决策与用户偏好，并引入覆盖从草稿构思、代码审查到拆解执行的标准化工程门禁。在核心能力方面，系统不仅支持多主流编程助手（Gemini CLI、Claude Code、Codex、Copilot）的跨工具行为对齐，还针对异常错误自动诊断与版本回滚进行了细致支持，让 AI 真正从单纯问答升级为有规范、可验证的团队工程大脑。
-- 主要特性:
-  * 本地长期记忆系统（.agent/memory）：持久化项目架构决策与用户偏好
-  * 全流程工程质量门禁：规范 Draft -> Review -> Decompose -> Implement 流程
-  * 智能诊断与错误恢复：内置 /analyze-error 自动分析、修复与安全回滚
-  * 多编程助手统一适配：兼容 Gemini CLI、Claude Code、Codex CLI 与 Copilot
-  * 支持终端与命令行工作流
-
-### Trek (8 Stars) [Rust]
+### Trek (29 Stars) [Rust]
 - 官网/主页: https://trekdesktop.com
 - GitHub: https://github.com/dokyit/Trek
 - 简介: Trek 是一款基于 Rust 构建的免费开源原生多编码 Agent 收件箱桌面端，集中调度 Claude Code、Codex、OpenCode 与 Cursor 并配手机伴侣应用。 在核心能力方面，系统能够高效支持所有 Agent 汇聚同一收件箱：从单一原生桌面界面统一发起并管理 Claude Code、Codex、OpenCode、Cursor、Copilot 及本地模型会话与关键方案卡人工审批流：直观呈现在旁等待确认的计划与文件变更列表，搭配 Dock/系统托盘角标实时提醒待办线程，并针对Rust 原生极速体验：原生适配 macOS 13+（支持 iOS Simulator 集成）、Windows 11 与 Linux，资源轻巧响应迅速（Apache-2.0）进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2356,6 +2370,16 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * Rust 原生极速体验：原生适配 macOS 13+（支持 iOS Simulator 集成）、Windows 11 与 Linux，资源轻巧响应迅速（Apache-2.0）
   * iPhone 伴侣与移动远程控制：内置 iOS 原生伴侣客户端并支持通过手机浏览器安全远程查看与审批任务
   * 提供桌面应用体验
+
+### Axiom (21 Stars) [Python]
+- 官网/主页: https://github.com/QingJ01/Axiom
+- 简介: Axiom 专注于为 AI 编程助手赋予可持续的工程化研发能力。不同于每次对话都“重置记忆”的传统模式，Axiom 通过本地 .agent/memory 持久化项目关键架构决策与用户偏好，并引入覆盖从草稿构思、代码审查到拆解执行的标准化工程门禁。在核心能力方面，系统不仅支持多主流编程助手（Gemini CLI、Claude Code、Codex、Copilot）的跨工具行为对齐，还针对异常错误自动诊断与版本回滚进行了细致支持，让 AI 真正从单纯问答升级为有规范、可验证的团队工程大脑。
+- 主要特性:
+  * 本地长期记忆系统（.agent/memory）：持久化项目架构决策与用户偏好
+  * 全流程工程质量门禁：规范 Draft -> Review -> Decompose -> Implement 流程
+  * 智能诊断与错误恢复：内置 /analyze-error 自动分析、修复与安全回滚
+  * 多编程助手统一适配：兼容 Gemini CLI、Claude Code、Codex CLI 与 Copilot
+  * 支持终端与命令行工作流
 
 ### Twinbraid (5 Stars) [JavaScript]
 - 官网/主页: https://aaryanbindage.github.io/twinbraid/
@@ -2376,13 +2400,14 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 全链路证据溯源与零幻觉校验：内置 Citation Validator 与来源健康度监控，每条研报结论均可反向追查原始行情、公告与新闻依据
   * A 股真实摩擦量化回测：事件驱动回测引擎严格模拟 T+1、手续费、滑点与防未来函数约束，并提供合规免责与零 Key Demo 体验
   * FastAPI + React 19 本地优先架构：支持 20 源自动注册与三级降级、AES-GCM 密钥加密，提供 Windows 一键安装包及 Docker 部署
+  * 支持多 Agent 并行协作与任务编排
 
 ---
 
 ## 分类：写作/笔记类Agent (25 款)
 写作与笔记类 Agent 专区致力于构建下一代知识管理系统、个人第二大脑与长篇文档自动化协同起草引擎。智能体深度结合本地 Markdown 文件库、网页深度剪藏与高维向量检索，实现从碎片灵感捕捉到结构化万字长文的一键成型。帮助研究员、学者与创意创作者构筑无缝连接的沉浸式知识工作流。
 
-### Open Notebook (42279 Stars) [TypeScript]
+### Open Notebook (42438 Stars) [TypeScript]
 - 官网/主页: https://www.open-notebook.ai
 - GitHub: https://github.com/lfnovo/open-notebook
 - 简介: Open Notebook 专注于灵活、可自托管的开源 NotebookLM 替代方案。 在核心能力方面，系统能够高效支持围绕来源资料开展对话、研究与内容整理与持多模型接入及语音、视频等多种内容，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，可自托管并保留对数据与工作流的控制，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2393,7 +2418,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 完全自托管与跨模型驱动：支持本地部署与私有化运行，可自由接入 OpenAI、Anthropic、Ollama 等各类大模型
   * 支持移动端访问与跨设备协同
 
-### Tolaria (20619 Stars) [TypeScript]
+### Tolaria (20662 Stars) [TypeScript]
 - 官网/主页: https://tolaria.md
 - GitHub: https://github.com/refactoringhq/tolaria
 - 简介: Tolaria 是一款用于管理 Markdown 知识库与写作资料的桌面应用。 在核心能力方面，系统能够高效支持以 Markdown 文件组织知识与文本与在桌面界面中浏览、编辑和关联内容，并针对保留开放文件格式便于迁移与版本管理进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
@@ -2404,7 +2429,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 桌面优先与数据主权完全可控：本地优先存储，拒绝云端厂商锁定，支持 Git 统一版本控制与跨平台数据同步
   * 采用本地优先设计并保留用户数据控制权
 
-### Inkos (11475 Stars) [TypeScript]
+### Inkos (11581 Stars) [TypeScript]
 - 官网/主页: https://github.com/Narcooo/inkos
 - 简介: Inkos 是一款覆盖小说、剧本、翻译、互动游戏与 IP 内容的创作 Agent。 在核心能力方面，系统能够高效支持为小说和剧本提供结构化 AI 创作与持翻译、互动叙事与游戏内容生产，并针对围绕角色和世界观复用 IP 资产进行了深度打磨。 在运行环境与生态集成方面，提供可从浏览器访问的 Web 界面，同时支持终端与命令行工作流，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2414,7 +2439,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供可从浏览器访问的 Web 界面
   * 支持终端与命令行工作流
 
-### LandPPT (3654 Stars) [Python]
+### LandPPT (3655 Stars) [Python]
 - 官网/主页: https://landppt.com
 - GitHub: https://github.com/sligter/LandPPT
 - 简介: LandPPT 是一款由大语言模型驱动、可将文档转为专业演示文稿的平台。 在核心能力方面，系统能够高效支持从主题或现有文档生成演示文稿与自动规划内容结构与页面布局，并针对持多模型和自定义模板配置进行了深度打磨。 在交互与运行形态上，支持自托管部署与私有化运行。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2425,7 +2450,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 多大模型兼容与标准格式导出：支持自由切换各类国内外主流 LLM，一键导出为标准 PPTX 格式并支持二次编辑
   * 支持多模型接入与自定义模型路由
 
-### MuMu AI Novel (3366 Stars) [Python]
+### MuMu AI Novel (3385 Stars) [Python]
 - 官网/主页: https://github.com/xiamuceer-j/MuMuAINovel
 - 简介: MuMu AI Novel 是一款用于规划、生成和完善小说内容的 AI 智能创作助手。 在核心能力方面，系统能够高效支持辅助构建小说大纲和章节结构与根据上下文生成与续写正文，并针对管理创作资料并优化成稿进行了深度打磨。 在交互与运行形态上，可通过 MCP、插件或技能扩展能力。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2435,7 +2460,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多模型接入与自定义模型路由
   * 可通过 MCP、插件或技能扩展能力
 
-### AI Novel Writer (2942 Stars) [TypeScript]
+### AI Novel Writer (3050 Stars) [TypeScript]
 - 官网/主页: https://github.com/EthanYoQ/AI-Novel-Writer
 - 简介: AI Novel Writer 专注于从灵感、角色、世界观到章节与审稿的可控 AI 小说创作流程。 在核心能力方面，系统能够高效支持逐步构建角色、世界观与故事大纲与根据结构生成和续写章节内容，并针对通过审稿环节检查一致性与质量进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2445,7 +2470,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### AINovel CLI (2382 Stars) [Go]
+### AINovel CLI (2411 Stars) [Go]
 - 官网/主页: https://github.com/voocel/ainovel-cli
 - 简介: AINovel CLI 是一套使用 Go 编写、通过多 Agent 自动完成小说生产的命令行工具。 在核心能力方面，系统能够高效支持由多个专业 Agent 协作生成小说与自动推进从规划到章节成稿的流程，并针对持多模型接入与自定义模型路由进行了深度打磨。 在运行环境与生态集成方面，以 Go 实现便于部署的命令行体验，同时支持终端与命令行工作流，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2455,7 +2480,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持终端与命令行工作流
   * 支持多模型接入与自定义模型路由
 
-### Burner-X (1810 Stars) [JavaScript]
+### Burner-X (1809 Stars) [JavaScript]
 - 官网/主页: https://www.paperburner.site/
 - GitHub: https://github.com/Feather-2/Burner-X
 - 简介: Burner-X 是一套在浏览器中完成文献识别、批量翻译、阅读与智能分析的工具。 在核心能力方面，系统能够高效支持识别网页与文档中的学术内容与持批量翻译和沉浸式文献阅读，并针对使用 AI 提取重点并辅助理解进行了深度打磨。 帮助专业领域团队在复杂业务流中，显著增强信息研判深度与执行落地效率。
@@ -2476,7 +2501,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 强防幻觉与学术规范保障：严格限制生成内容必须有真实学术出处支撑，告别编造文献与虚假引用风险
   * 专业排版与标准格式导出：支持自动生成学术参考文献列表（BibTeX/APA 等），一键导出标准学术排版文档
 
-### Arboris Novel (1630 Stars) [Python]
+### Arboris Novel (1628 Stars) [Python]
 - 官网/主页: https://github.com/t59688/arboris-novel
 - 简介: Arboris Novel 专注于陪伴作者规划故事并持续完成长篇内容的 AI 写作伙伴。 在核心能力方面，系统能够高效支持协助梳理故事构思与叙事结构与围绕已有设定生成和修订章节，并针对管理长篇创作上下文与作品进度进行了深度打磨。 在交互与运行形态上，支持自托管部署与私有化运行。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2495,7 +2520,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 可通过 MCP、插件或技能扩展能力
   * 具备知识库、长期记忆或研究能力
 
-### NovelForge (1297 Stars) [Python]
+### NovelForge (1299 Stars) [Python]
 - 官网/主页: https://github.com/RhythmicWave/NovelForge
 - 简介: NovelForge 是一套采用卡片、结构化生成和上下文引用的长篇创作工作台。 在核心能力方面，系统能够高效支持用卡片拆分和组织长篇创作要素与通过 JSON Schema 约束结构化生成，并针对精确引用已有内容以维持上下文一致进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2505,7 +2530,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供桌面应用体验
   * 支持可复用工作流与任务自动化
 
-### Denova (1057 Stars) [Go]
+### Denova (1076 Stars) [Go]
 - 官网/主页: https://denova-ai.com/
 - GitHub: https://github.com/alfredxw/denova
 - 简介: Denova 是一个面向小说写作与 AI 角色扮演游戏的一体化 AI 创作平台，专为长篇叙事、世界观设定与角色推演打造。平台内置自主 AI Agents、SubAgent 协作编排系统、角色记忆与一致性追踪，并提供项目版本管理与图像生成支持，为叙事创作者提供专业严谨的工程化创作环境。
@@ -2526,7 +2551,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 提供桌面应用体验
   * 支持多模型接入与自定义模型路由
 
-### 纸研社 (AI_paper) (788 Stars) [JavaScript]
+### 纸研社 (AI_paper) (792 Stars) [JavaScript]
 - 官网/主页: https://github.com/Abnerla/AI_paper
 - 简介: 纸研社 (AI_paper) 是一款面向学术写作场景的智能论文辅助助手，系统覆盖了选题论证、大纲框架规划、初稿生成与学术润色全流程。针对学术出版与答辩的严格要求，平台深度优化了学术语言规范，支持针对性降低 AI 痕迹与格式纠错，帮助科研人员与学生高效规范地推进学术写作。
 - 主要特性:
@@ -2536,7 +2561,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 格式规范与学术标准化：支持常见学术期刊与毕业论文的标准格式自动校验与段落结构优化
   * 可通过 MCP、插件或技能扩展能力
 
-### 叙界 Scriverse (231 Stars) [TypeScript]
+### 叙界 Scriverse (232 Stars) [TypeScript]
 - 官网/主页: https://scriverse.top/
 - GitHub: https://github.com/musnows/scriverse
 - 简介: 叙界 Scriverse 专注于面向长篇小说创作的本地 AI 工作台（叙界），将正文编辑、世界设定、组织时间线、伏笔与 3D 人物关系集中在同一项目工程。 在核心能力方面，系统提供大体量分卷与正文管理：支持章节树、自动保存、历史版本、行号引用、TXT/DOCX 导入及不含密钥的安全导出与完备设定与伏笔体系：整合世界设定库、多组织隶属、多轨看板时间线、3D 银河人物关系图与大纲伏笔回收提醒。 在扩展与运行体验方面，还涵盖智能创作与结构化任务：支持流式对话引用章节上下文，并内置结构分析、角色抽取、时间线及一致性检查任务及双协议多端运行：兼容 OpenAI 与 Anthropic 接口，支持 Node.js、Docker 部署与 @musnows/scriverse CLI 远程连接。 专为长篇设定密集型小说工程设计，提供章节历史追踪、加密密钥存储及 @musnows/scriverse CLI 协同管理。
@@ -2545,8 +2570,9 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 完备设定与伏笔体系：整合世界设定库、多组织隶属、多轨看板时间线、3D 银河人物关系图与大纲伏笔回收提醒
   * 智能创作与结构化任务：支持流式对话引用章节上下文，并内置结构分析、角色抽取、时间线及一致性检查任务
   * 双协议多端运行：兼容 OpenAI 与 Anthropic 接口，支持 Node.js、Docker 部署与 @musnows/scriverse CLI 远程连接
+  * 支持终端与命令行工作流
 
-### Author (224 Stars) [JavaScript]
+### Author (227 Stars) [JavaScript]
 - 官网/主页: https://github.com/YuanShiJiLoong/author
 - 简介: Author 是一套为小说家与编剧设计的 AI 辅助写作平台。 在核心能力方面，系统能够高效支持组织角色、剧情与创作素材与辅助小说和剧本的规划与成稿，并针对在长篇项目中管理章节和上下文进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时提供桌面应用体验，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2556,7 +2582,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先设计并保留用户数据控制权
   * 提供桌面应用体验
 
-### Novel Tool (210 Stars) [TypeScript]
+### Novel Tool (209 Stars) [TypeScript]
 - 官网/主页: https://github.com/sum2yang/novel-tool
 - 简介: Novel Tool 专注于结合项目状态、资料沉淀与 AI 协作的小说创作工具台。 在核心能力方面，系统能够高效支持跟踪小说项目、章节和创作进度与沉淀角色、设定与参考资料，并针对在统一上下文中与 AI 协作写作进行了深度打磨。 在交互与运行形态上，可通过 MCP、插件或技能扩展能力。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
@@ -2566,14 +2592,15 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持多模型接入与自定义模型路由
   * 可通过 MCP、插件或技能扩展能力
 
-### Vlaina (139 Stars) [TypeScript]
+### Vlaina (138 Stars) [TypeScript]
 - 官网/主页: http://vlaina.com
 - GitHub: https://github.com/vladelaina/vlaina
 - 简介: Vlaina 专注于强调现代编辑体验与知识整理的开源笔记应用。 在核心能力方面，系统能够高效支持通过现代编辑器记录和组织笔记与集中管理个人知识与创作素材，并针对供面向日常写作的清晰工作区进行了深度打磨。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
 - 主要特性:
-  * 通过现代编辑器记录和组织笔记
-  * 集中管理个人知识与创作素材
-  * 提供面向日常写作的清晰工作区
+  * 高保真 Markdown 与学术排版：支持 Frontmatter 边界保护、Wiki-link 双向链接、公式选择器与 Mermaid 实时预览
+  * 交互式知识图谱与白板：通过关联图谱梳理笔记脉络，内置支持图形识别、箭头吸附与文本标注的白板画布
+  * 多模型 AI 助手与联网检索：支持 Anthropic、xAI、OpenRouter 等流式对话、联网搜索与模型健康检查
+  * Git 版本同步与多格式导出：支持将笔记库直接绑定 Git 仓库同步管理，并支持 DOCX、PNG 与 PDF 批量导出
   * 支持多模型接入与自定义模型路由
 
 ### Narralume (128 Stars) [TypeScript]
@@ -2596,6 +2623,16 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持移动端访问与跨设备协同
   * 支持自托管部署与私有化运行
 
+### OpenFicM (57 Stars) [Python]
+- 官网/主页: https://github.com/tioners/OpenFicM
+- 简介: OpenFicM 是一款基于 OpenFic 构建、面向 Android 的移动小说写作工作区。 在核心能力方面，系统能够高效支持在 Android 设备上进行移动写作与继承 OpenFic 的 AI 小说创作流程，并针对随时管理作品、章节与创作上下文进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
+- 主要特性:
+  * 在 Android 设备上进行移动写作
+  * 继承 OpenFic 的 AI 小说创作流程
+  * 随时管理作品、章节与创作上下文
+  * 采用本地优先设计并保留用户数据控制权
+  * 支持移动端访问与跨设备协同
+
 ### Agentic Writing Workbench (54 Stars) [Python]
 - 官网/主页: https://github.com/Peter-So/Agentic-Writing-Workbench
 - 简介: Agentic Writing Workbench 是一套本地优先、过程可审计的长篇创作 Agent 工作台。 在具体应用场景中，不仅支持使用多个写作 Agent 分工完成长篇内容，还可协同完成保留创作过程与修改依据以供审查。 在运行环境与生态集成方面，采用本地优先方式管理作品资料，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
@@ -2605,16 +2642,6 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 采用本地优先方式管理作品资料
   * 采用本地优先设计并保留用户数据控制权
   * 提供可从浏览器访问的 Web 界面
-
-### OpenFicM (53 Stars) [Python]
-- 官网/主页: https://github.com/tioners/OpenFicM
-- 简介: OpenFicM 是一款基于 OpenFic 构建、面向 Android 的移动小说写作工作区。 在核心能力方面，系统能够高效支持在 Android 设备上进行移动写作与继承 OpenFic 的 AI 小说创作流程，并针对随时管理作品、章节与创作上下文进行了深度打磨。 在运行环境与生态集成方面，采用本地优先设计并保留用户数据控制权，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 为创作者在构思立项、章节深耕与成稿交付全流程中，提供了连贯、结构化的高质量协同辅助。
-- 主要特性:
-  * 在 Android 设备上进行移动写作
-  * 继承 OpenFic 的 AI 小说创作流程
-  * 随时管理作品、章节与创作上下文
-  * 采用本地优先设计并保留用户数据控制权
-  * 支持移动端访问与跨设备协同
 
 ### Do Write (34 Stars) [Java]
 - 官网/主页: https://github.com/zhazhahehedian/do-write
@@ -2626,7 +2653,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
   * 支持终端与命令行工作流
   * 支持多模型接入与自定义模型路由
 
-### Planet Windows [Go]
+### Planet Windows (2 Stars) [Go]
 - 官网/主页: https://github.com/Stdq123/planet-windows
 - 简介: Planet Windows 是基于 MyGo（Go + 原生 Webview）开发的去中心化写作客户端，成功将原先仅限 macOS 的 Planet 应用带到了 Windows 平台。创作者可以在 Windows 桌面以 Markdown 格式随心写作，并一键去中心化发布至 IPFS 网络，内置 Web Feeds 订阅阅读器，确保个人创作数据的完全独立与主权。
 - 主要特性:
@@ -2641,7 +2668,7 @@ Pi 类 Agent 专区专注于树莓派（Raspberry Pi）、嵌入式微控制器�
 ## 分类：DSH/Harness (21 款)
 DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测、任务沙箱安全隔离与多子智能体路由调度的核心基建平台。为开发者提供具备确定性、可严谨复现的自动化评测场景与故障归因分析，是生产级智能体上线前不可或缺的安全防护网。有效隔离外部不可信代码运行风险并精准量化自主决策完成率。
 
-### DSH Next (Anywhere Labs) (36965 Stars) [TypeScript]
+### DSH Next (Anywhere Labs) (37254 Stars) [TypeScript]
 - 官网/主页: https://dshdesktop.cn
 - GitHub: https://github.com/anywhere-labs/dsh-desktop
 - 简介: DSH Next (Anywhere Labs，原 DSH Desktop) 是一套为 DeepSeek Harness (DSH) 插件生态打造的现代化开源桌面客户端。在核心架构上，桌面端自动管理本地 Web UI 与 Host 运行时，践行万物皆「插件」设计哲学。支持 Windows、macOS 与 Linux（deb、AppImage）多端开箱即用，提供窗口托盘、终端协同与多工作区集成。
@@ -2652,7 +2679,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 支持 Windows、macOS 与 Linux 跨平台开箱即用（提供 deb、AppImage 等格式）
   * 提供桌面应用体验
 
-### DSH Desktop (DataElement) (20293 Stars) [JavaScript]
+### DSH Desktop (DataElement) (19242 Stars) [JavaScript]
 - 官网/主页: https://dshdesktop.com
 - GitHub: https://github.com/dataelement/dsh-desktop
 - 简介: DSH Desktop（DataElement 版本）是一款为 DeepSeek Harness 打造的开箱即用、本地优先跨平台桌面客户端。相较于其他 DSH 封装客户端，DataElement 版本在承载原生 Harness 运行时的同时，深度补齐了企业与专业用户的关键桌面宿主体验。软件创新提供了便携式 .dshpreset 预设包规范，支持一键导入与分发包含模型配置、系统 Prompt 与插件调度的完整 Agent 方案；内置集成 PPT 智能生成模式，预置 16 套模板与 192 种版式，可将素材直接转化为可二次编辑的真实 PPTX 幻灯片。此外，它支持局域网或加密公网隧道扫码连接手机接力会话，提供第三方插件隔离安全模式与启动故障引导自愈，客户端升级时用户配置与历史会话全程无损保留，已通过 macOS 官方公证与 Windows 代码签名认证。
@@ -2663,7 +2690,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 多端漫游与手机接力：支持局域网扫码或临时 Cloudflare 隧道，用手机无缝接力桌面端 Harness 会话
   * 故障自愈与安全隔离模式：提供第三方插件异常屏蔽安全模式与 harness.log 诊断引导，已完成双端代码签名认证
 
-### Raven (6343 Stars) [Python]
+### Raven (6410 Stars) [Python]
 - 官网/主页: https://raven.evermind.ai
 - GitHub: https://github.com/EverMind-AI/Raven
 - 简介: Raven 专注于以记忆为核心、可自我改进的 Agent Harness，支持主动行为、上下文控制与技能演化，构建面向全域协作的自进化多智能体生态。 在核心能力方面，系统能够高效支持以记忆为核心与自我演化（RSI）：面向递归自我改进设计，沉淀长效记忆与成功经验，驱动智能体持续自我升级与上下文精准控制与主动行为：具备主动环境感知、动态 DAG 任务编排与长短期上下文精细化治理能力，并针对技能进化与工具自主扩容：支持在真实任务中探索、提炼并沉淀新技能，实现跨域技能网络自我进化进行了深度打磨。 在运行环境与生态集成方面，多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2674,7 +2701,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同
   * 支持多 Agent 并行协作与任务编排
 
-### Linger (5104 Stars) [TypeScript]
+### Linger (5986 Stars) [TypeScript]
 - 官网/主页: https://heylinger.com
 - GitHub: https://github.com/simplexai-labs/linger
 - 简介: Linger 旨在打破科技巨头对顶尖 AI 能力的垄断，通过 PolyStrata 与 Strata 架构的高效协同，让用户在自己的消费级 PC 与 Mac 上全离线运行主动型高智力个人助手。
@@ -2685,7 +2712,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴
   * 支持多 Agent 并行协作与任务编排
 
-### DSH-IM (3842 Stars) [JavaScript]
+### DSH-IM (3972 Stars) [JavaScript]
 - 官网/主页: https://github.com/xmanrui/dsh-im
 - 简介: DSH-IM 是一套将飞书、微信、钉钉等九种 IM 渠道连接到 DeepSeek Harness 的插件。 在核心能力方面，系统能够高效支持通过扫码、App Manifest 或凭据接入多个 IM 机器人与持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 与 WhatsApp，并针对供 AI Office Connector、流式回复与文件回传进行了深度打磨。 在运行环境与生态集成方面，支持终端与命令行工作流，同时可通过 MCP、插件或技能扩展能力，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。
 - 主要特性:
@@ -2695,7 +2722,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 支持移动端访问与跨设备协同
   * 支持终端与命令行工作流
 
-### Agents Anywhere (3823 Stars) [TypeScript]
+### Agents Anywhere (3939 Stars) [TypeScript]
 - 官网/主页: https://www.agents-anywhere.com
 - GitHub: https://github.com/anywhere-labs/Agents-Anywhere
 - 简介: Agents Anywhere 是跨设备的开源 Agent 工作台，支持在桌面、移动端和 Web 端无缝管理连接的 AI Agent。它支持连接运行 Codex、Claude Code 或 DeepSeek Harness 的本地工作设备，提供跨设备会话同步、用户权限实时审批、工作区文件浏览与远程终端操控。支持官方 Cloud 以及通过 Docker 完整私有自托管，利用分布式 MeshCall 架构实现低延迟安全通信。
@@ -2706,7 +2733,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 开源自托管支持：提供 Connector CLI、官方 Web 云端与完整 Docker 自托管部署方案，采用安全 MeshCall 通信
   * 支持移动端访问与跨设备协同
 
-### DSH Tauri 桌面版 (3789 Stars) [TypeScript]
+### DSH Tauri 桌面版 (3809 Stars) [TypeScript]
 - 官网/主页: https://dshtauri.mintlify.site
 - GitHub: https://github.com/dsh-tauri/deepseek-harness-desktop
 - 简介: DSH Tauri 桌面版 是一款基于 Tauri 构建的 DeepSeek Harness 跨平台桌面与移动端客户端（MIT），无需手动配置 Node.js、pnpm 或 Docker 环境并内置预置插件。 在具体应用场景中，不仅支持零环境依赖开箱启动：完整封装 DeepSeek Harness 运行时，无需本地预先搭建 Node.js、pnpm 或 Docker，还可协同完成轻量原生 Tauri 架构：兼具低内存占用与高响应原生交互体验，遵循 MIT 协议完全开源。 在运行环境与生态集成方面，内置预置插件体系：开箱自带常用增强插件与完善中文文档体系（dshtauri.mintlify.site），支持多语言界面，同时全桌面与移动端发布：官方 Release 同步提供 Windows（exe/msi）、macOS（dmg）、Linux（deb/AppImage）及 Android APK，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2717,7 +2744,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 全桌面与移动端发布：官方 Release 同步提供 Windows（exe/msi）、macOS（dmg）、Linux（deb/AppImage）及 Android APK
   * 提供桌面应用体验
 
-### Minke (704 Stars) [TypeScript]
+### Minke (707 Stars) [TypeScript]
 - 官网/主页: https://github.com/lencx/Minke
 - 简介: Minke 是一款面向 DeepSeek Harness 的本地优先跨平台原生桌面工作区。 在核心功能上，系统支持内置可由用户随时接管的 Agent Browser 与元素标注。 在运行环境与生态集成方面，在同一界面组织对话、项目文件、终端、浏览器与插件，同时支持通过微信、Telegram、Discord 及响应式 Web 页面远程控制，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。
 - 主要特性:
@@ -2727,7 +2754,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 可发现本地模型服务，并安全迁移会话、插件与设置数据
   * 采用本地优先设计并保留用户数据控制权
 
-### Pentest Harness (480 Stars) [TypeScript]
+### Pentest Harness (627 Stars) [TypeScript]
 - 官网/主页: https://github.com/S1N6H/pentest-harness
 - 简介: Pentest Harness 是一款专为渗透测试与安全评估场景打造的自动化执行框架。它将安全评估工具链与自动化流水线紧密结合，支持安全工程师标准化编排信息收集、脆弱性排查与漏洞验证流程。在执行过程中，系统完整记录操作日志与证据链，便于安全团队快速复现安全隐患并生成符合行业规范的审计报告，大幅提升安全基线检查与红蓝对抗的工作效率。
 - 主要特性:
@@ -2737,7 +2764,17 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 提供可从浏览器访问的 Web 界面
   * 支持终端与命令行工作流
 
-### HelixHarness (466 Stars) [Python]
+### DeepSeek Harness Uncensored (DSHU) (497 Stars) [TypeScript]
+- 官网/主页: https://github.com/Water-Run/deepseek-harness-uncensored
+- 简介: DeepSeek Harness Uncensored (DSHU) 专注于基于 DeepSeek Harness 打造的桌面智能体工作台（DSHU），内置开箱即用的破甲提示词与四种按需加载模式的专属工作手册。 在核心能力方面，系统提供四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册与旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率。 在扩展与运行体验方面，还涵盖跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制及全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册。 在 DeepSeek Harness 基础上强化长任务旁问、随问、输入预测、余额监控及独立网络代理等实用桌面增强能力。
+- 主要特性:
+  * 四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册
+  * 旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率
+  * 跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制
+  * 全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册
+  * 可通过 MCP、插件或技能扩展能力
+
+### HelixHarness (470 Stars) [Python]
 - 官网/主页: https://github.com/didi/helixharness
 - 简介: HelixHarness 源自滴滴金融科技团队在真实复杂工程场景中的长期 AI Coding 探索实践。平台不仅提供了完整的 AI 编码基础能力与自动化评估门禁，更开创性地支持企业和产研团队结合自身独特的领域业务知识、架构约束与研发流程，持续构建与演进团队专属的智能体 Harness。通过规范化的 Propose → Apply → Archive 工作流与丰富的宿主扩展插件，为 Codex、Claude Code 等前沿编码环境提供坚实的工业级工程支撑。
 - 主要特性:
@@ -2746,15 +2783,6 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 主流 Agent 原生扩展套件：为 Codex、Claude Code、OpenCode 等主流环境提供官方 Host Kits
   * 可视化平台与数据看板：提供 Local Web UI 平台，支持版本追踪、基准评测与使用度量分析
   * 支持移动端访问与跨设备协同
-
-### DeepSeek Harness Uncensored (DSHU) (378 Stars) [TypeScript]
-- 官网/主页: https://github.com/Water-Run/deepseek-harness-uncensored
-- 简介: DeepSeek Harness Uncensored (DSHU) 专注于基于 DeepSeek Harness 打造的桌面智能体工作台（DSHU），内置开箱即用的破甲提示词与四种按需加载模式的专属工作手册。 在核心能力方面，系统提供四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册与旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率。 在扩展与运行体验方面，还涵盖跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制及全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册。 在 DeepSeek Harness 基础上强化长任务旁问、随问、输入预测、余额监控及独立网络代理等实用桌面增强能力。
-- 主要特性:
-  * 四大场景专属模式：缺省、网安（含七类现场手册与案件记录）、逆向（二进制/协议分析）与写作模式随主题色按需加载工具手册
-  * 旁问与随问不停机交互：任务长链路执行期间支持随时旁路提问或追加对话，配合输入预测补全提升协作效率
-  * 跨对话记忆与额度可视化：内置余额曲线监控、可选额度限制与跨会话记忆持久化机制
-  * 全面支持桌面环境：提供 Windows、macOS（Apple Silicon）与 Linux（x64/arm64）多端安装包与使用手册
 
 ### DSCode (370 Stars) [TypeScript]
 - 官网/主页: https://dscode.ai
@@ -2767,7 +2795,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 支持多 Agent 并行协作与任务编排
   * 采用本地优先设计并保留用户数据控制权
 
-### WorkDSH (348 Stars) [TypeScript]
+### WorkDSH (358 Stars) [TypeScript]
 - 官网/主页: https://techflag.github.io/workdsh/
 - GitHub: https://github.com/techflag/workdsh
 - 简介: WorkDSH 是一款基于 DeepSeek Harness (DSH) 插件生态打造的 WorkBuddy 风格桌面级智能体工作台，本地优先管理项目、资产、专家角色与技能。 在运行环境与生态集成方面，DSH 插件生态驱动的桌面工作空间：通过 DeepSeek Harness 插件体系无缝扩展桌面工作台功能，同时本地优先与数据资产管理：在桌面端私密管理项目文件、知识资产、专家设定、Skills 与 Connectors，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2778,7 +2806,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 完全开放与社区可扩展：支持按需加载第三方 DSH 插件并自由定制本地工作流与模型接入
   * 采用本地优先设计并保留用户数据控制权
 
-### Pilot Harness (280 Stars) [TypeScript]
+### Pilot Harness (281 Stars) [TypeScript]
 - 官网/主页: https://github.com/op7418/pilot-harness
 - 简介: Pilot Harness 专注于受 CodePilot 启发的 DeepSeek Harness 桌面客户端与插件套件。 在具体应用场景中，不仅支持以 Electron 封装 DeepSeek Harness 并管理本地运行时，还可协同完成供供应商、模型、工作区与会话的可视化管理。 在运行环境与生态集成方面，通过插件扩展主题、文件侧栏、计划摘要与会话导出，同时提供桌面应用体验，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。
 - 主要特性:
@@ -2798,7 +2826,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * 支持 macOS Keychain 与 Windows 原生凭据隔离存储，提供开箱即用打包客户端
   * 支持终端与命令行工作流
 
-### DeepSeek Harness Desktop (38 Stars) [JavaScript]
+### DeepSeek Harness Desktop (39 Stars) [JavaScript]
 - 官网/主页: https://github.com/hongfeiyucode/deepseek-harness-desktop
 - 简介: DeepSeek Harness Desktop 专注于无需终端和 Node.js、双击即可使用完整 DSH Web GUI 的桌面外壳。 在核心功能上，系统支持供 Windows、macOS 与 Linux 发行版本。 在运行环境与生态集成方面，双击启动完整 DeepSeek Harness Web GUI，同时无需预装终端工具或 Node.js 环境，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。
 - 主要特性:
@@ -2838,7 +2866,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
   * Trajectory 轨迹回放复盘：内置执行轨迹可视化与复盘面板，便于调试排查复杂决策流程
   * 可通过 MCP、插件或技能扩展能力
 
-### DeepSeek Reasonix (36072 Stars) [Go]
+### DeepSeek Reasonix (36039 Stars) [Go]
 - 官网/主页: http://reasonix.io/
 - GitHub: https://github.com/esengine/DeepSeek-Reasonix
 - 简介: DeepSeek Reasonix 是一套围绕前缀缓存稳定性设计、可长期运行的终端编码 Agent。 在具体应用场景中，不仅支持为 DeepSeek 模型原生优化 Agent 循环，还可协同完成通过稳定前缀缓存降低长任务成本。 在运行环境与生态集成方面，提供终端 TUI、工具调用与插件扩展，同时提供桌面应用体验，便于融入多样化的工作流。 为自动化任务流转、基准评估与安全审计等场景，提供了开箱即用且规范严谨的工程化执行基座。
@@ -2864,7 +2892,7 @@ DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测�
 ## 分类：Design Agent (7 款)
 Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互原型、生成符合设计系统规范的界面组件与自适应样式的端到端智能体。深度融合现代前端布局规范、组件库标准与多模态视觉生成，极大缩短从产品构思到可运行前端代码之间的转化链路。助力独立开发者与设计师极速实现界面概念验证。
 
-### OpenDesign (109865 Stars) [TypeScript]
+### OpenDesign (110870 Stars) [TypeScript]
 - 官网/主页: https://open-design.ai
 - GitHub: https://github.com/nexu-io/open-design
 - 简介: OpenDesign 专注于开源 Claude Design 替代方案，本地优先的 AI 设计智能体桌面工作台，将 Coding Agent 转化为专业设计引擎。 在运行环境与生态集成方面，开源 Claude Design 级原生设计体验：本地优先的 macOS / Windows 桌面工作台，提供沙箱实时预览与多格式导出，同时将 Coding Agent 转化为设计引擎：深度适配 DeepSeek Harness (dsh)、Claude Code、Codex、Cursor、Hermes 等 20+ 终端智能体，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2875,7 +2903,7 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 系统化 DESIGN.md 与组件生态：内置品牌级设计规范体系，支持按需组合 Agent Skills 与设计插件
   * 采用本地优先设计并保留用户数据控制权
 
-### Penpot (62833 Stars) [Clojure]
+### Penpot (63118 Stars) [Clojure]
 - 官网/主页: https://penpot.app
 - GitHub: https://github.com/penpot/penpot
 - 简介: Penpot 是一款专为产品与设计研发团队打造的开源协同设计平台，原生基于 Web 标准与 SVG，连接设计原型与代码开发。 在具体应用场景中，不仅支持强大的开发交付模式：提供精准 CSS/SVG 样式代码检查与资源一键导出，彻底打通设计与研发，还可协同完成持多模型接入与自定义模型路由。 在运行环境与生态集成方面，原生 Web 标准与 SVG 架构：基于开放 Web 技术栈，设计资产无损还原并直接映射为前端代码，同时多人实时协同设计与原型制作：支持跨团队高并发实时协同、交互式原型演示与设计系统管理，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2886,7 +2914,7 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 开放插件体系与自托管支持：支持 Docker 容器化私有化部署，可扩展社区插件与自动化设计工作流
   * 支持多模型接入与自定义模型路由
 
-### OpenPencil (10156 Stars) [TypeScript]
+### OpenPencil (10298 Stars) [TypeScript]
 - 官网/主页: https://openpencil.dev
 - GitHub: https://github.com/open-pencil/open-pencil
 - 简介: OpenPencil 专注于开源 AI 原生设计编辑器，直接兼容读写 Figma (.fig) 与 Pencil (.pen) 文件，提供自然语言驱动的交互式设计引擎。 在核心能力方面，系统能够高效支持深度兼容 Figma 与 Pencil 格式：直接打开、编辑与导出 .fig 和 .pen 设计文件，支持跨应用复制粘贴设计图层与节点与AI 驱动自然语言设计：在对话中通过自然语言描述界面诉求，内置 100+ 专用设计工具实时生成与修改设计节点，并针对多模型自由接入：支持灵活配置 Anthropic、OpenAI、DeepSeek、Google AI 等主流大模型驱动设计生成进行了深度打磨。 在运行环境与生态集成方面，可编程设计工具箱：提供 Headless Vue SDK，支持开发者基于底层渲染引擎定制专属设计编辑器与插件，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2897,7 +2925,7 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 可编程设计工具箱：提供 Headless Vue SDK，支持开发者基于底层渲染引擎定制专属设计编辑器与插件
   * 采用本地优先设计并保留用户数据控制权
 
-### Rune (8305 Stars) [Rust]
+### Rune (9413 Stars) [Rust]
 - 官网/主页: https://github.com/anomalyco/rune
 - 简介: Rune 是由 Anomaly 团队打造的高性能原生 GPU 渲染 Rust UI 框架，支持 macOS、Windows、Linux 及 Web 平台。框架内置自研高效渲染器、文本排版与弹性动画引擎，特别针对 AI Agent 进行深度优化：每个应用均支持完全 Headless 无头运行，智能体能够直接渲染至 PNG 图像、转储结构化元素树并以脚本化输入精准操控，是新一代自主 UI 设计与生成应用的重要基础设施。
 - 主要特性:
@@ -2907,7 +2935,7 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 界面生成与端到端自动化：为 Coding Agent 生成、预览与自动化测试复杂跨平台桌面界面提供确定性运行底座
   * 支持移动端访问与跨设备协同
 
-### Open Codesign (8265 Stars) [TypeScript]
+### Open Codesign (8315 Stars) [TypeScript]
 - 官网/主页: https://opencoworkai.github.io/open-codesign/
 - GitHub: https://github.com/OpenCoworkAI/open-codesign
 - 简介: Open Codesign 专注于开源 Claude Design 替代方案，一键导入 Coding Agent 密钥，通过自然语言对话生成高保真原型、幻灯片与 PDF，本地优先且支持多模型。 在核心能力方面，系统能够高效支持开源 Claude Design 替代工作流：一键复用 Claude Code / Codex API Key，无需复杂配置即可体验自然语言设计与示词一键生成多端设计：支持从自然语言直接生成交互原型、演示文稿与出版级 PDF，并针对多模型自由适配与 BYOK：全面支持 Claude、GPT、Gemini、Kimi、GLM 与 Ollama 本地开源模型进行了深度打磨。 在运行环境与生态集成方面，本地优先与完全开源：MIT 开源协议，数据和设计项目全部存储在本地环境，保护核心设计资产与隐私安全，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
@@ -2929,7 +2957,7 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * CLI 命令行与 BYOK 支持：支持终端自动化构建与自定义大模型 API Key 接入，灵活嵌入 CI/CD 与本地流程
   * 支持移动端访问与跨设备协同
 
-### VibeDesign (72 Stars) [CSS]
+### VibeDesign (71 Stars) [CSS]
 - 官网/主页: https://github.com/dandandujie/vibedesign
 - 简介: VibeDesign 专注于本地优先的对话驱动设计工作台（Claude Design 体验复刻），支持 Web 与 Electron 跨平台（Win/Mac），BYOK 自由接入模型。 在核心能力方面，系统能够高效支持Claude Design 本地复刻体验：以对话驱动的交互设计工作台，在自然语言交流中实时生成并微调界面设计与BYOK 模式与多模型接入：用户自带 API Key，自由配置国内外主流大模型作为设计生成引擎，并针对时沙箱预览与成果导出：设计产物支持即时高保真交互预览并可导出为标准代码及静态资源进行了深度打磨。 在运行环境与生态集成方面，Web + Electron 双形态支持：提供浏览器网页版与 Windows/macOS 桌面应用双端，开箱即用，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。
 - 主要特性:
@@ -2953,6 +2981,24 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 高危步骤人工安全审批：关键操作强制确认，支持实时屏幕监控、随时暂停与秒级接管控制权
   * 本地运行与云端虚拟主机：支持本地 Mac/Win/Linux 免费端侧运行，或托管至云端虚拟电脑 7x24 小时执行
 
+### CrommaCode
+- 官网/主页: https://cromma.ai/code
+- 简介: 面向 Claude Code、Codex、DeepSeek Harness 与 Antigravity 的游戏化 Agent 开发环境（ADE）与原生 GPUI 控制平面，100% 本地优先。
+- 主要特性:
+  * Git Worktree 并行调度台：同时运行 Claude Code、Codex、DeepSeek Harness、Antigravity、Cursor 与 OpenCode，各占独立 worktree 与实时 Diff
+  * 游戏化舞台可观测（Game View）：将每次读写文件与子智能体调用映射到 Westworld、Loom、Chips、Rhythm 等 7 种动态可视舞台与 Git 地铁图
+  * 轻量原生 GPUI 桌面核心：桌面控制平面仅约 32 MB，支持浮动终端、痕迹回放与零云锁定的 ~/.cromma-bees 全本地落盘存储
+  * 全桌面支持与极客榜互动：支持 macOS、Windows 与 Linux，可登录参与 VibeLoft 每日建造者榜单并仅上传聚合数据
+
+### Dusk Bot
+- 官网/主页: https://dusk.bot/
+- 简介: 基于你自有 ChatGPT、Claude、Gemini、Grok、Cursor 或 DeepSeek 账号构建的多机器人协作团队，每个 Bot 配备独立电脑画面与记忆，支持聊天直派与云端挂机。
+- 主要特性:
+  * 一职一 Bot 并行协同：为研究、收件箱整理、代码审查、记账或行程规划配置专属 Bot，各自具备独立对话、工作记忆与专用虚拟电脑/浏览器
+  * 可观演与随时接管鼠标：实时观看 Bot 操作浏览器的现场画面，需要时一键收回鼠标控制权，关键决策等待明确审批后执行
+  * 例程自动化与全天候续航：支持用自然语言创建定时任务与 GitHub Issue 触发例程；本地免费运行，合盖后可切至 Dusk Cloud 离线续跑
+  * 自带账号全平台覆盖：直接复用已有 AI 订阅或 API Key，提供 macOS、Windows 10/11、Linux（.deb/.AppImage）、iPhone 与 Android 客户端
+
 ### InkCraft 墨工
 - 官网/主页: https://inkcraft.cc/
 - 简介: 面向长篇小说的本地优先 Windows AI 写作工作台，融合通用 Agent 主循环与 /write、/review、/humanize 三段式写作工作流。
@@ -2961,6 +3007,15 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 事实审查与去 AI 味 (/review · /humanize)：围绕连续性与设定逐段审查并定位原文，逐条提供降 AI 腔润色建议由作者掌控
   * 通用 Agent 主循环与受控写入：跨轮保留本地设定、人物与伏笔上下文，落笔前先审批确认并支持回收站恢复及安全撤销
   * 本地优先与免登录多模型接入：支持 Ollama/vLLM 本地模型及 BYOK 自有密钥，邮箱登录即可获赠每日 100 万免费官方模型额度
+
+### Mirasim
+- 官网/主页: https://mirasim.ai/
+- 简介: 本地主机优先的多人协同高并发 Agent 工作区，通过 AFV 文件虚拟化架构在本地磁盘落盘对话、语音与文档，联合 Mira Bot 驱动多个编码智能体。
+- 主要特性:
+  * Bot 模式与多会话并发：支持多人与 Mira Bot 在同一空间通过指令同时协调 12+ 助手并驱动 Claude Code、Codex 等并行交付
+  * AFV 智能体文件虚拟化：主机数据直接保存在 ~/.mirasim/ 纯文本日志、Markdown、音轨与会话文件，零第三方云留存且支持私有部署
+  * 集成音视频与本地语音转写：内置多人语音房间与本机语音识别模型，所有音频和会话轮次记录均保留在用户自有磁盘
+  * 灵活按量聚合与自带账号：支持单机空间免费运行及企业团队空间，并提供多主流前沿模型按量聚合计费通道
 
 ### Poke
 - 官网/主页: https://poke.com/
@@ -2980,32 +3035,14 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 跨端协同与多模态采集：移动端随时录音拍照转写并即时同步桌面，支持多语种无上限语音识别
   * 端侧隐私安全与 BYOK：核心索引与知识处理在本地优先运行，支持用户自带 API Key 保护商业隐私
 
-### Dusk Bot
-- 官网/主页: https://dusk.bot/
-- 简介: 基于你自有 ChatGPT、Claude、Gemini、Grok、Cursor 或 DeepSeek 账号构建的多机器人协作团队，每个 Bot 配备独立电脑画面与记忆，支持聊天直派与云端挂机。
+### Timon
+- 官网/主页: https://timon-ai.com/
+- 简介: 面向夜间无人值守交付的 AI 编码智能体工作站，集单窗口多终端、九宫格监控、看板流水线、限额自动切换与移动 Web 审批于一体。
 - 主要特性:
-  * 一职一 Bot 并行协同：为研究、收件箱整理、代码审查、记账或行程规划配置专属 Bot，各自具备独立对话、工作记忆与专用虚拟电脑/浏览器
-  * 可观演与随时接管鼠标：实时观看 Bot 操作浏览器的现场画面，需要时一键收回鼠标控制权，关键决策等待明确审批后执行
-  * 例程自动化与全天候续航：支持用自然语言创建定时任务与 GitHub Issue 触发例程；本地免费运行，合盖后可切至 Dusk Cloud 离线续跑
-  * 自带账号全平台覆盖：直接复用已有 AI 订阅或 API Key，提供 macOS、Windows 10/11、Linux（.deb/.AppImage）、iPhone 与 Android 客户端
-
-### CrommaCode
-- 官网/主页: https://cromma.ai/code
-- 简介: 面向 Claude Code、Codex、DeepSeek Harness 与 Antigravity 的游戏化 Agent 开发环境（ADE）与原生 GPUI 控制平面，100% 本地优先。
-- 主要特性:
-  * Git Worktree 并行调度台：同时运行 Claude Code、Codex、DeepSeek Harness、Antigravity、Cursor 与 OpenCode，各占独立 worktree 与实时 Diff
-  * 游戏化舞台可观测（Game View）：将每次读写文件与子智能体调用映射到 Westworld、Loom、Chips、Rhythm 等 7 种动态可视舞台与 Git 地铁图
-  * 轻量原生 GPUI 桌面核心：桌面控制平面仅约 32 MB，支持浮动终端、痕迹回放与零云锁定的 ~/.cromma-bees 全本地落盘存储
-  * 全桌面支持与极客榜互动：支持 macOS、Windows 与 Linux，可登录参与 VibeLoft 每日建造者榜单并仅上传聚合数据
-
-### Mirasim
-- 官网/主页: https://mirasim.ai/
-- 简介: 本地主机优先的多人协同高并发 Agent 工作区，通过 AFV 文件虚拟化架构在本地磁盘落盘对话、语音与文档，联合 Mira Bot 驱动多个编码智能体。
-- 主要特性:
-  * Bot 模式与多会话并发：支持多人与 Mira Bot 在同一空间通过指令同时协调 12+ 助手并驱动 Claude Code、Codex 等并行交付
-  * AFV 智能体文件虚拟化：主机数据直接保存在 ~/.mirasim/ 纯文本日志、Markdown、音轨与会话文件，零第三方云留存且支持私有部署
-  * 集成音视频与本地语音转写：内置多人语音房间与本机语音识别模型，所有音频和会话轮次记录均保留在用户自有磁盘
-  * 灵活按量聚合与自带账号：支持单机空间免费运行及企业团队空间，并提供多主流前沿模型按量聚合计费通道
+  * 九宫格 Multichat 与无损模型切换：单窗口纳管 Claude Code、Codex、Grok、Copilot、OpenCode 与 Hermes，支持线程中途无缝切换模型与配额耗尽自动回退
+  * 看板驱动自主编码与交叉评审：需求拆入 Kanban 后各自在独立 Git worktree 中编码、换模型交叉 Review 并等待合并，完整记录可回放轨迹
+  * 夜间系统级后台服务与定时触发器：关闭窗口仍以 Daemon 持续运行，支持 Cron 排班、GitHub/GitLab Webhook 触发与可视化工作流画布
+  * 内置第二大脑与移动端协同：本地 Markdown 笔记库随任务沉淀规则，手机端 Web 实时接收卡片推送并一键审批，支持签名插件动态扩展
 
 ### WeClaw
 - 官网/主页: https://weclaw.im/
@@ -3015,15 +3052,6 @@ Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互�
   * 台前单一入口、幕后团队协作：复杂任务自动拆解给研究、写作与绘图专员协同完成，直接交付海报、图表与成稿回聊天窗
   * 绑定个人电脑本地干活：在 My devices 授权关联个人电脑后，可将代码编写与文件命令交由本机 Claude Code 或 Codex 经审批执行
   * 跨会话持续记忆偏好：自动记住用户身份、进行中的工作与沟通偏好，每次唤醒无需重复交代背景
-
-### Timon
-- 官网/主页: https://timon-ai.com/
-- 简介: 面向夜间无人值守交付的 AI 编码智能体工作站，集单窗口多终端、九宫格监控、看板流水线、限额自动切换与移动 Web 审批于一体。
-- 主要特性:
-  * 九宫格 Multichat 与无损模型切换：单窗口纳管 Claude Code、Codex、Grok、Copilot、OpenCode 与 Hermes，支持线程中途无缝切换模型与配额耗尽自动回退
-  * 看板驱动自主编码与交叉评审：需求拆入 Kanban 后各自在独立 Git worktree 中编码、换模型交叉 Review 并等待合并，完整记录可回放轨迹
-  * 夜间系统级后台服务与定时触发器：关闭窗口仍以 Daemon 持续运行，支持 Cron 排班、GitHub/GitLab Webhook 触发与可视化工作流画布
-  * 内置第二大脑与移动端协同：本地 Markdown 笔记库随任务沉淀规则，手机端 Web 实时接收卡片推送并一键审批，支持签名插件动态扩展
 
 ---
 

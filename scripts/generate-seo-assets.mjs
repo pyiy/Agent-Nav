@@ -123,7 +123,7 @@ const shellHtml = await readFile(resolve(distDirectory, 'index.html'), 'utf8')
 const buildHead = ({ title, description, canonicalPath, noindex = false, jsonLd, ampPath, image }) => {
   const canonical = canonicalPath ? siteUrl + canonicalPath : ''
   const ampUrl = ampPath ? ampPath : ''
-  const ogImage = image || `${siteUrl}/preview.png`
+  const ogImage = image || `${siteUrl}/og-image.png`
   const tags = [
     `<title>${escapeHtml(title)}</title>`,
     `<meta name="description" content="${escapeAttribute(description)}">`,
@@ -626,7 +626,7 @@ const categoryDescriptions = {
   'dsh-agents': 'DSH 与 Harness 评估套件专区收录了专注于智能体基准性能评测、任务沙箱安全隔离与多子智能体路由调度的核心基建平台。为开发者提供具备确定性、可严谨复现的自动化评测场景与故障归因分析，是生产级智能体上线前不可或缺的安全防护网。有效隔离外部不可信代码运行风险并精准量化自主决策完成率。',
   'design-agents': 'Design Agent 设计创意类专区涵盖从自然语言输入直接推导交互原型、生成符合设计系统规范的界面组件与自适应样式的端到端智能体。深度融合现代前端布局规范、组件库标准与多模态视觉生成，极大缩短从产品构思到可运行前端代码之间的转化链路。助力独立开发者与设计师极速实现界面概念验证。',
   'closed-source-agents': '不开源 Agent 专区收录了业内顶尖的商业化闭源自主智能体与主动式个人助手。涵盖桌面级个人第二大脑与深度研究助理、具备自主屏幕与软件交互能力的桌面 AI 队友、深度嵌入通讯软件的主动式随身助理，以及面向长篇小说与专业写作的本地优先 Agent 工作台。该分类聚焦开箱即用的高完成度体验，支持用户自备大模型凭据（BYO AI / BYOK）或全本地隐私运行，在保障高生产力交付的同时兼顾企业与个人商业数据安全。',
-  'category-1784791842398': '自建工具与本地部署框架专区精选专为开发者自制专属 Agent 打造的开源轻量运行时、编排引擎与组件库。该分类着重解决数据不出域、内网私有部署与定制化 API 鉴权等刚性需求，提供轻量易控的开发范式。开发者无需依赖闭源云端托管服务，即可依托本地开源模型快速构建完全自主可控的企业级业务智能体。',
+  'self-hosted-tools': '自建工具与本地部署框架专区精选专为开发者自制专属 Agent 打造的开源轻量运行时、编排引擎与组件库。该分类着重解决数据不出域、内网私有部署与定制化 API 鉴权等刚性需求，提供轻量易控的开发范式。开发者无需依赖闭源云端托管服务，即可依托本地开源模型快速构建完全自主可控的企业级业务智能体。',
 }
 
 // 首页：H1 带核心词，每个分类提供 2~3 句信息密集导语与数据统计，并增设 FAQ 问答区块供 AI 引擎精确引用。
@@ -881,8 +881,8 @@ const organizationJsonLd = {
   logo: {
     '@type': 'ImageObject',
     url: `${siteUrl}/logo.png`,
-    width: 512,
-    height: 512,
+    width: 256,
+    height: 256,
   },
   sameAs: [
     'https://github.com/pyiy/Agent-Nav',
@@ -941,12 +941,17 @@ sitemapEntries.push({ loc: siteUrl + '/updates', lastmod: isoDate(catalog.genera
 sitemapEntries.push({ loc: siteUrl + '/about', lastmod: isoDate(catalog.generatedAt), priority: '0.8' })
 sitemapEntries.push({ loc: siteUrl + '/privacy', lastmod: isoDate(catalog.generatedAt), priority: '0.7' })
 
-// 产品页生成 (Canonical + Google AMP)
+// 产品级 AMP 页默认不再生成：292 页约占 dist 的一半，但 sitemap 从未收录它们，
+// AMP 也不再是 Google 的收录前提。旧 URL 由 public/_redirects 的 301 兜底。
+// 需要在某个分支临时全量验证时，设 AMP_PRODUCT_PAGES=1 即可恢复。
+const generateProductAmpPages = process.env.AMP_PRODUCT_PAGES === '1'
+
+// 产品页生成 (Canonical，可选 AMP)
 for (const { category, site } of allSites) {
   const record = recordFor(site)
   const { html, shortDescription } = buildProductBody({ category, site, record })
   const routePath = productPath(category, site)
-  const ampPath = ampProductPath(category, site)
+  const ampPath = generateProductAmpPages ? ampProductPath(category, site) : undefined
 
   const title = `${site.name} - ${category.name} | ${siteTitle}`
   const description = toMetaDescription(shortDescription || `${site.name} 的产品介绍与适用平台。`)
@@ -972,15 +977,17 @@ for (const { category, site } of allSites) {
     body: html,
   }))
 
-  // 2. 写入 Google AMP 产品页
-  await writePage(ampPath, renderAmpPage({
-    title: `${title} (AMP)`,
-    description,
-    canonicalPath: routePath,
-    body: buildProductAmpBody({ category, site, record, canonicalPath: routePath }),
-    jsonLd: productJsonLd,
-  }))
-  ampPageCount += 1
+  // 2. 写入 Google AMP 产品页（默认关闭，见 generateProductAmpPages）
+  if (generateProductAmpPages) {
+    await writePage(ampPath, renderAmpPage({
+      title: `${title} (AMP)`,
+      description,
+      canonicalPath: routePath,
+      body: buildProductAmpBody({ category, site, record, canonicalPath: routePath }),
+      jsonLd: productJsonLd,
+    }))
+    ampPageCount += 1
+  }
 
   sitemapEntries.push({
     loc: siteUrl + routePath,
@@ -1121,10 +1128,9 @@ if (updatesAmpBody) {
   ampPageCount += 1
 }
 
-// 后台与调试页必须拿到空壳
+// 后台页必须拿到空壳（/test 已下线：它是开发期的环境变量探针，不该出现在产线）
 const appShellRoutes = [
   { path: '/admin', title: `管理后台 - ${siteTitle}` },
-  { path: '/test', title: `环境变量测试 - ${siteTitle}` },
 ]
 
 for (const { path, title } of appShellRoutes) {
@@ -1225,12 +1231,17 @@ await writeFile(resolve(rootDirectory, 'public/llms-full.txt'), llmsFullContent,
 try {
   const headersContent = await readFile(resolve(rootDirectory, 'public/_headers'), 'utf8')
   await writeFile(resolve(distDirectory, '_headers'), headersContent, 'utf8')
-} catch {}
+} catch (error) {
+  // Security headers are load-bearing: surface the failure instead of swallowing it.
+  console.warn(`[seo] 未能同步 _headers 到 dist：${error.message}`)
+}
 
 try {
   const llmsContent = await readFile(resolve(rootDirectory, 'public/llms.txt'), 'utf8')
   await writeFile(resolve(distDirectory, 'llms.txt'), llmsContent, 'utf8')
-} catch {}
+} catch (error) {
+  console.warn(`[seo] 未能同步 llms.txt 到 dist：${error.message}`)
+}
 
 // 自动生成 .well-known Agent 发现文件（A10）
 const allSkills = skillCategories.flatMap((category) =>
@@ -1319,8 +1330,10 @@ const validatorInstance = await amphtmlValidator.getInstance()
 const sampleAmpFiles = [
   resolve(distDirectory, 'amp', 'index.html'),
   resolve(distDirectory, 'amp', 'updates', 'index.html'),
-  resolve(distDirectory, 'amp', 'product', 'vertical-agents', 'graft', 'index.html'),
 ]
+if (generateProductAmpPages) {
+  sampleAmpFiles.push(resolve(distDirectory, 'amp', 'product', 'vertical-agents', 'graft', 'index.html'))
+}
 
 for (const file of sampleAmpFiles) {
   const content = await readFile(file, 'utf8')
@@ -1335,7 +1348,7 @@ for (const file of sampleAmpFiles) {
 }
 
 console.log(`预渲染页面：${allSites.length + 1}（首页 1 + 产品页 ${allSites.length}）`)
-console.log(`Google AMP 页面：${ampPageCount}（首页 1 + 更新 1 + 产品页 ${allSites.length}）[已通过 AMP Validator 认证]`)
+console.log(`Google AMP 页面：${ampPageCount}（首页 1 + 更新 1${generateProductAmpPages ? ` + 产品页 ${allSites.length}` : '；产品级 AMP 已关闭'}）[已通过 AMP Validator 认证]`)
 console.log(`应用壳页：${appShellRoutes.length}（${appShellRoutes.map((item) => item.path).join('、')}）`)
 console.log(`sitemap 收录：${sitemapEntries.length} 条`)
 console.log(`站点域名：${siteUrl}`)
