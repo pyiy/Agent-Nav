@@ -2149,6 +2149,20 @@ export const mockData = {
             "多平台加密聊天网关：内置 Matrix（支持端到端加密）、Telegram 与 Discord 网关，可随持久会话与长期记忆进化 Skills",
             "Lua 扩展与自由模型路由：支持通过 Lua 扩展自定义工具，按模型族路由 OpenCode Go、OpenRouter、Anthropic 与 OpenAI Compatible 接口"
           ]
+        },
+        {
+          "id": "opencode-rune",
+          "name": "OpenCode (Rune)",
+          "url": "https://opencode.ai",
+          "description": "以 Rust 与 Rune 引擎从零重写的桌面客户端，抛弃 Electron 与 Chromium，原生覆盖 macOS / Windows / Linux，并可经 WebGPU 在浏览器中运行，官方称比原版轻快 10–100 倍。",
+          "icon": "https://github.com/anomalyco.png?size=128",
+          "githubRepo": "anomalyco/opencode-rune",
+          "features": [
+            "Rust + Rune 原生重写：不启动 Chromium、不依赖 DOM，启动与渲染开销大幅下降，官方称比原版快 10–100 倍且更省资源",
+            "Windfoil GPU 文字渲染：直接从字形矢量轮廓在 GPU 上计算覆盖度，缩放与滚动时文字始终锐利",
+            "原生引擎栈：Ghostty-VT 终端标签、虚拟化语法高亮与分屏 diff、GPU 生成式 UI 与矢量流程图、Office 预览、Hex 本地语音听写",
+            "一套代码多端运行：macOS / Windows / Linux 安装包 + 浏览器 WebGPU 版，内置 63 种语言含 RTL，Psychoscript 插件支持热重载"
+          ]
         }
       ]
     },
