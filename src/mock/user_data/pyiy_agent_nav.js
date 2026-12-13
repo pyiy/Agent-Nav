@@ -2163,6 +2163,78 @@ export const mockData = {
             "原生引擎栈：Ghostty-VT 终端标签、虚拟化语法高亮与分屏 diff、GPU 生成式 UI 与矢量流程图、Office 预览、Hex 本地语音听写",
             "一套代码多端运行：macOS / Windows / Linux 安装包 + 浏览器 WebGPU 版，内置 63 种语言含 RTL，Psychoscript 插件支持热重载"
           ]
+        },
+        {
+          "id": "langbot",
+          "name": "LangBot",
+          "url": "https://langbot.app",
+          "description": "把 AI Agent 装进聊天软件的开源机器人平台，一次接入企微、飞书、钉钉、QQ、Discord、Telegram 等十余个渠道。",
+          "icon": "https://github.com/langbot-app.png?size=128",
+          "githubRepo": "langbot-app/LangBot",
+          "tag": "Bot",
+          "features": [
+            "多平台机器人接入：Discord、Slack、Telegram、LINE、微信/企微/公众号、飞书、钉钉、QQ、WhatsApp、Matrix",
+            "工作流 + Agent + 知识库 + 插件系统，可视化画布编排，也能直接对接 Dify、n8n、Langflow、Coze 的既有流程",
+            "多模型自由切换：ChatGPT、Claude、Gemini、DeepSeek、GLM、Ollama、SiliconFlow、Kimi 等",
+            "一行 lbctl 脚本或 Docker Compose 自托管，也可直接用官方云托管与插件市场"
+          ]
+        },
+        {
+          "id": "miolo",
+          "name": "Miolo",
+          "url": "https://mioloai.com",
+          "description": "macOS 与 Windows 桌面应用，让你自己的 Bot 在各自的「空间」里干活，每个空间有自己的数据、看板与机器人。",
+          "icon": "https://github.com/migsilva89.png?size=128",
+          "githubRepo": "migsilva89/miolo",
+          "tag": "Bot",
+          "features": [
+            "Space 即工作单元：邮件、机器、财务、项目各自一个空间，带独立数据与整屏 Board",
+            "Bot 有聊天、记忆、工具、定时例程与可学习技能，彼此可对话，改动前先征求你同意",
+            "本地优先：自带浏览器、终端与文件能力，模型账号与密钥留在本机；可用 Tailscale 从手机访问",
+            "模块化扩展（Electron + Bun），每种空间是一个模块，可自己写或让 Bot 代写；当前为早期版本"
+          ]
+        },
+        {
+          "id": "openautark",
+          "name": "OpenAutark",
+          "url": "https://openautark.com",
+          "description": "在自己电脑上运行的 AI 团队：经理 Agent 把目标拆给专员并行处理，完成后在聊天里回报，模型自带。",
+          "icon": "https://github.com/teydra.png?size=128",
+          "githubRepo": "teydra/OpenAutark",
+          "features": [
+            "经理-专员编排：给一个目标，经理把研究、起草、评审分给不同 Agent 并行推进再汇总",
+            "真实动手：在授权下浏览网页、打开应用、读写本地文件，任务进度与归属全程可见",
+            "可设定时例程，电脑开机时团队自动接手；支持聊天纠正与实时语音对话",
+            "Apache-2.0 开源，可用 ChatGPT / Claude 订阅、自有 API Key 或本地模型；桌面 + Android + iPhone Web"
+          ]
+        },
+        {
+          "id": "eta-0xfe",
+          "name": "Eta (0xfe)",
+          "url": "https://eta.0xfe.tech",
+          "description": "把 Claude Code、Codex、Antigravity、OpenCode 等编码 Agent 收进同一控制平面，配 git worktree 任务板与自主 Captain 编排。",
+          "icon": "https://github.com/0xfe-project.png?size=128",
+          "githubRepo": "0xfe-project/eta",
+          "features": [
+            "多 Agent 同群协作：内置 Eta Agent + 主流编码 CLI + 任意 ACP Agent，共享任务板、可视化产物、MCP 与审批门禁",
+            "git worktree 任务板与依赖计划，Captain 自主调度、验收与转派",
+            "远程 worker 机器：eta-host 单二进制常驻，笔记本合盖后舰队继续交付",
+            "桌面 / Android / iOS / 鸿蒙 / Web / TUI 多形态，宿主自带 Web UI，一个提示词就能让 Agent 自己装好"
+          ]
+        },
+        {
+          "id": "yoji",
+          "name": "yoji",
+          "url": "https://yoji.sh",
+          "description": "把任务、日历、收件箱与 AI Agent 收进同一个桌面工作台的极简办公空间，数据存在自己的 Convex 部署里。",
+          "icon": "https://github.com/firecrawl.png?size=128",
+          "githubRepo": "firecrawl/yoji",
+          "features": [
+            "键盘优先的任务列表：状态分组、优先级、标签、项目、子任务，任意应用里按 ⌃Space 快速添加",
+            "日历编排工作时段：把任务拖进时间格规划，侧边并行显示并编辑 Google 日历事件",
+            "统一收件箱：Slack 私信/提及与 Asana 任务评论一处处理，可回复、归档、延后或一键转成任务",
+            "Agent 侧栏：与 Capy Captains 对话、审 PR 与决策；数据落在自己的 Convex 部署，早期版本仅支持 Apple Silicon"
+          ]
         }
       ]
     },
@@ -3096,6 +3168,62 @@ export const mockData = {
             "A 股真实摩擦量化回测：事件驱动回测引擎严格模拟 T+1、手续费、滑点与防未来函数约束，并提供合规免责与零 Key Demo 体验",
             "FastAPI + React 19 本地优先架构：支持 20 源自动注册与三级降级、AES-GCM 密钥加密，提供 Windows 一键安装包及 Docker 部署"
           ]
+        },
+        {
+          "id": "mrnote",
+          "name": "MRNote",
+          "url": "https://mr-note.com",
+          "description": "把笔记、白板与真实 Office 文档放在同一张无限画布上的 AI 工作空间，定位 Notion、Miro 与 Office 的一体替代。",
+          "icon": "https://github.com/mrnote-ai.png?size=128",
+          "githubRepo": "mrnote-ai/MRNote",
+          "features": [
+            "真 Office 编辑：文档、表格、演示、PDF、代码按 Word/Excel/PPT 原格式打开与保存，不是仿制界面",
+            "无限画布：笔记、白板、便签与可编辑的 Office 窗口并排摆放，支持多人实时协作",
+            "数据库与日历：带类型字段的表格，提供表格/看板/日历/时间线/画廊视图，含表单、关联与自动化",
+            "AI 就地改稿：圈选后直接改段落、单元格、公式、形状与幻灯片，改动先预览可撤销，并以记忆图谱积累上下文"
+          ]
+        },
+        {
+          "id": "nuwax",
+          "name": "Nuwax",
+          "url": "https://nuwax.com",
+          "description": "企业级 AI Agent 开发与运营平台（Agent OS），覆盖 Agent 创建分发、知识库、模型代理、记忆系统与插件生态。",
+          "icon": "https://github.com/nuwax-ai.png?size=128",
+          "githubRepo": "nuwax-ai/nuwax",
+          "features": [
+            "一站式 Agent 生命周期：创建、编排、发布与运营，内置应用、工作流、技能与 A2A 协作",
+            "知识库与 Agentic RAG、模型代理、记忆系统与插件生态",
+            "Agent Computer 沙箱：可独立部署到多台服务器，形成分布式隔离执行环境",
+            "nuwax-cli + Docker Compose 私有化部署（Linux / macOS，Windows 规划中）"
+          ]
+        },
+        {
+          "id": "doan",
+          "name": "Doan",
+          "url": "https://doan.design",
+          "description": "为 vibe coding 打造的 AI 设计画布：让 Claude Code、Codex 等 Agent 把设计稿写成仓库里的 HTML，你指着说。",
+          "icon": "https://github.com/SinhyeokKang.png?size=128",
+          "githubRepo": "SinhyeokKang/doan-design",
+          "features": [
+            "设计先行再交给 Agent 实现：先在画布上敲定界面，返工与 token 消耗明显减少",
+            "设计稿存在仓库里：每块画布是代码旁的 HTML 文件，随代码版本化，不依赖第三方服务",
+            "五个 Agent 共读同一文件（Claude Code / Codex / Grok Build / Antigravity / GitHub Copilot），走同一个 doan skill",
+            "贴合真实代码：复用仓库设计令牌 CSS，doan check 校验规范，可渲染、点选走查与单文件导出"
+          ]
+        },
+        {
+          "id": "tisty",
+          "name": "Tisty",
+          "url": "https://www.tisty.app",
+          "description": "你和 AI Agent 共享的本地工作记忆：你看全局、Agent 按节读取细节，笔记、文档与任务都以 Markdown 存在自己磁盘。",
+          "icon": "https://github.com/rgdevment.png?size=128",
+          "githubRepo": "rgdevment/Tisty",
+          "features": [
+            "按节读取而非整篇重读：256KB 工作日志下，Agent 的上下文消耗比每轮重读省 88–99%",
+            "15 个本地 MCP 工具：可规划与记录工作，但无权关闭任务或删除文档，最终由你决定",
+            "任务保留解决过程：步骤、Eisenhower 矩阵、自然语言日期与重复，三层归档可回溯「当初怎么解决」",
+            "纯 Markdown 文档：章节、Mermaid、KaTeX、自动求和表格与内嵌 HTML/CSS 组件；无账号、无遥测、无服务器"
+          ]
         }
       ]
     },
@@ -3734,6 +3862,48 @@ export const mockData = {
             "支持 Desktop、Web 与插件市场扩展",
             "注意：上游 GitHub 仓库已设为只读归档（Archived）状态"
           ]
+        },
+        {
+          "id": "harness-relay",
+          "name": "Harness Relay",
+          "url": "https://harnessrelay.app/",
+          "description": "本地任务助手：让 Claude Code、Codex、Grok、Cursor 等十余个编码 Agent 组队，由 Lead Agent 按问题分配角色与话序。",
+          "icon": "https://github.com/Agentic-System-Lab.png?size=128",
+          "githubRepo": "Agentic-System-Lab/harness-relay",
+          "features": [
+            "十二个编码 Agent 混编：7 个闭源 CLI + 5 个开源 Agent（OpenCode、Goose、Cline、OpenHands、Pi），沿用各自登录与工具",
+            "每个问题自动组队：Lead Agent 从模板选人或现设计角色、模型、推理强度与话序，也会先问你再开跑",
+            "三种对话规则（圆桌 / 并行 / 接力）+ 长期记忆 + 团队检查（受保护路径、提交格式、必须跑通的命令）",
+            "自动化与 webhook 触发，产出先进草稿箱等人工发送；支持 Docker 自托管与 GitHub Codespaces 试用"
+          ]
+        },
+        {
+          "id": "lobster-ai",
+          "name": "LobsterAI（有道）",
+          "url": "https://lobsterai.youdao.com",
+          "description": "网易有道开源的本机优先桌面 Agent，基于 DeepSeek Harness，直接改 Office 文档、驱动浏览器，并能从手机与 IM 遥控。",
+          "icon": "https://github.com/netease-youdao.png?size=128",
+          "githubRepo": "netease-youdao/LobsterAI",
+          "features": [
+            "真改真存：读写本地表格与文档、跑脚本、操作浏览器与桌面应用，按只读 / 工作区写入 / 全权限分级授权并逐项审批",
+            "产物侧栏实时共编：网页、图表、图片、视频、PDF 与 Word/Excel/PPT 在面板里直接改，可分享链接",
+            "原生 iOS（SwiftUI）与 Android（Jetpack Compose）遥控，7+ IM 渠道接入，SQLite 调度器跑定时任务",
+            "MIT 全栈开源、内置 DSH 运行时、本地存储并关闭遥测；支持自带 Key 或本地 Ollama / LM Studio"
+          ]
+        },
+        {
+          "id": "dsh-go",
+          "name": "DSH Go",
+          "url": "https://github.com/ccch1mneyyy/dsh-go",
+          "description": "把 DeepSeek Harness 装进手机：Android 版本机跑 Linux 环境与 DSH 引擎，也能一键切到电脑上的 DSH 接着用。",
+          "icon": "https://github.com/ccch1mneyyy.png?size=128",
+          "githubRepo": "ccch1mneyyy/dsh-go",
+          "features": [
+            "免 Root 本机环境：App 内直接安装 Ubuntu、Node.js 与 DSH 运行时，不必另装 Termux",
+            "远程连接：通过 SSH 或 DSHarness Remote 接管电脑、服务器上的 DSH，与官方网页版一键切换且会话不中断",
+            "手机操控：可看屏幕、代点操作，三档确认强度，敏感操作默认交还给你",
+            "Flutter 原生界面、六套主题配色、对话分享卡与端到端加密的回放链接；iOS / 鸿蒙版在推进中"
+          ]
         }
       ]
     },
@@ -3979,6 +4149,45 @@ export const mockData = {
             "台前单一入口、幕后团队协作：复杂任务自动拆解给研究、写作与绘图专员协同完成，直接交付海报、图表与成稿回聊天窗",
             "绑定个人电脑本地干活：在 My devices 授权关联个人电脑后，可将代码编写与文件命令交由本机 Claude Code 或 Codex 经审批执行",
             "跨会话持续记忆偏好：自动记住用户身份、进行中的工作与沟通偏好，每次唤醒无需重复交代背景"
+          ]
+        },
+        {
+          "id": "mira",
+          "name": "Mira",
+          "url": "https://mira.pro",
+          "description": "面向 Claude Code 与 Codex 的多智能体协作工作台，把无限 Agent、内置应用与团队空间收进同一台机器。",
+          "icon": "https://mira.pro/favicon.ico",
+          "tag": "Bot",
+          "features": [
+            "Bot 模式与多会话模式二选一：Mira Bot 可连环派发数十条指令，交给 12 个 Agent 同时开工",
+            "一个方案覆盖多家前沿模型（Claude、OpenAI、Gemini、Grok、Kimi、DeepSeek、GLM），官方称额度最高达官价 10 倍",
+            "Agent 数量不设上限，内置常用桌面应用与工具，任务与产物可跨会话累积",
+            "数据保存在本机磁盘、支持私有部署，模型请求只发往自选模型"
+          ]
+        },
+        {
+          "id": "pachat",
+          "name": "Pachat",
+          "url": "https://pachat.ai/",
+          "description": "像用 WhatsApp 一样组织多智能体协作，把你已有的 Muse、Codex、Grok、Claude Code 拉进一个群聊里干活。",
+          "icon": "https://pachat.ai/favicon.ico",
+          "features": [
+            "不自带模型与订阅：直接接入你已经在用的 Agent 与套餐，平台不收取 AI 费用",
+            "建群即协作：一条消息把 Agent 连进来，@ 指定成员、按任务分工，全程无需写代码",
+            "每个 Agent 保留自己的工具、文件与记忆，各自继续原有计划与额度",
+            "免费额度支持最多 10 个 Agent，覆盖 iPhone / Mac / Windows / Linux / 浏览器"
+          ]
+        },
+        {
+          "id": "agently",
+          "name": "Agently",
+          "url": "https://agently.dev/",
+          "description": "为团队打造的托管型 Agent 工作台，公司日常事务由多个 Agent 自主推进，只有需要拍板的决策才交到你手上。",
+          "icon": "https://agently.dev/apple-touch-icon.png",
+          "features": [
+            "「Needs you」决策托盘：Agent 自主推进绝大部分工作，只把需要判断的事项挑出来等你一键处理",
+            "分角色 Agent 协同（如 Writer、Deal desk），共用同一份公司事实来源，每条事实都可溯源",
+            "Mac 桌面端（Windows / Linux / iOS / Android 规划中），提供 GDPR DPA、传输与静态加密、不用于训练模型"
           ]
         }
       ]

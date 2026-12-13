@@ -1,7 +1,48 @@
 {
-  "generatedAt": "2026-12-13T05:44:17.535Z",
-  "repositoryCount": 275,
+  "generatedAt": "2026-12-13T06:17:30.184Z",
+  "repositoryCount": 287,
   "repositories": {
+    "0xfe-project/eta": {
+      "repository": "0xfe-project/eta",
+      "htmlUrl": "https://github.com/0xfe-project/eta",
+      "homepage": "https://eta.0xfe.tech",
+      "pushedAt": "2026-12-13T03:55:10Z",
+      "fetchedAt": "2026-12-13T06:17:05.475Z",
+      "stars": 536,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "claude-code",
+        "grok-bot",
+        "harness",
+        "muse"
+      ],
+      "latestRelease": {
+        "tagName": "v0.5.1",
+        "name": "v0.5.1",
+        "publishedAt": "2026-12-09T11:30:23Z",
+        "htmlUrl": "https://github.com/0xfe-project/eta/releases/tag/v0.5.1"
+      },
+      "shortDescription": "把 Claude Code、Codex、Antigravity、OpenCode 等编码 Agent 收进同一控制平面，配 git worktree 任务板与自主 Captain 编排。",
+      "features": [
+        "多 Agent 同群协作：内置 Eta Agent + 主流编码 CLI + 任意 ACP Agent，共享任务板、可视化产物、MCP 与审批门禁",
+        "git worktree 任务板与依赖计划，Captain 自主调度、验收与转派",
+        "远程 worker 机器：eta-host 单二进制常驻，笔记本合盖后舰队继续交付",
+        "桌面 / Android / iOS / 鸿蒙 / Web / TUI 多形态，宿主自带 Web UI，一个提示词就能让 Agent 自己装好",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "sourcePushedAt": "2026-12-13T03:55:10Z",
+      "contentSource": "github-readme"
+    },
     "14790897/paper-ai": {
       "repository": "14790897/paper-ai",
       "htmlUrl": "https://github.com/14790897/paper-ai",
@@ -480,6 +521,60 @@
         "web"
       ],
       "sourcePushedAt": "2026-12-11T21:16:23Z",
+      "contentSource": "github-readme"
+    },
+    "Agentic-System-Lab/harness-relay": {
+      "repository": "Agentic-System-Lab/harness-relay",
+      "htmlUrl": "https://github.com/Agentic-System-Lab/harness-relay",
+      "homepage": "https://harnessrelay.app/",
+      "pushedAt": "2026-12-13T05:31:43Z",
+      "fetchedAt": "2026-12-13T06:17:12.630Z",
+      "stars": 65,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-client-protocol",
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "cursor",
+        "desktop-app",
+        "developer-tools",
+        "github-copilot",
+        "grok",
+        "llm",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "ollama",
+        "opencode",
+        "self-hosted"
+      ],
+      "latestRelease": {
+        "tagName": "2026-12-13",
+        "name": "Harness Relay 2026-12-13",
+        "publishedAt": "2026-12-13T03:27:14Z",
+        "htmlUrl": "https://github.com/Agentic-System-Lab/harness-relay/releases/tag/2026-12-13"
+      },
+      "shortDescription": "本地任务助手：让 Claude Code、Codex、Grok、Cursor 等十余个编码 Agent 组队，由 Lead Agent 按问题分配角色与话序。",
+      "features": [
+        "十二个编码 Agent 混编：7 个闭源 CLI + 5 个开源 Agent（OpenCode、Goose、Cline、OpenHands、Pi），沿用各自登录与工具",
+        "每个问题自动组队：Lead Agent 从模板选人或现设计角色、模型、推理强度与话序，也会先问你再开跑",
+        "三种对话规则（圆桌 / 并行 / 接力）+ 长期记忆 + 团队检查（受保护路径、提交格式、必须跑通的命令）",
+        "自动化与 webhook 触发，产出先进草稿箱等人工发送；支持 Docker 自托管与 GitHub Codespaces 试用",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "sourcePushedAt": "2026-12-13T05:31:43Z",
       "contentSource": "github-readme"
     },
     "agentscope-ai/agentscope": {
@@ -1715,6 +1810,51 @@
       ],
       "platforms": [],
       "sourcePushedAt": "2026-06-17T10:23:07Z",
+      "contentSource": "github-readme"
+    },
+    "ccch1mneyyy/dsh-go": {
+      "repository": "ccch1mneyyy/dsh-Go",
+      "htmlUrl": "https://github.com/ccch1mneyyy/dsh-Go",
+      "homepage": "",
+      "pushedAt": "2026-12-13T06:14:05Z",
+      "fetchedAt": "2026-12-13T06:17:18.534Z",
+      "stars": 50098,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "latestRelease": {
+        "tagName": "v1.8.2",
+        "name": "DSH Go 1.8.2",
+        "publishedAt": "2026-12-10T17:53:03Z",
+        "htmlUrl": "https://github.com/ccch1mneyyy/dsh-Go/releases/tag/v1.8.2"
+      },
+      "shortDescription": "把 DeepSeek Harness 装进手机：Android 版本机跑 Linux 环境与 DSH 引擎，也能一键切到电脑上的 DSH 接着用。",
+      "features": [
+        "免 Root 本机环境：App 内直接安装 Ubuntu、Node.js 与 DSH 运行时，不必另装 Termux",
+        "远程连接：通过 SSH 或 DSHarness Remote 接管电脑、服务器上的 DSH，与官方网页版一键切换且会话不中断",
+        "手机操控：可看屏幕、代点操作，三档确认强度，敏感操作默认交还给你",
+        "Flutter 原生界面、六套主题配色、对话分享卡与端到端加密的回放链接；iOS / 鸿蒙版在推进中",
+        "支持移动端访问与跨设备协同"
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "sourcePushedAt": "2026-12-13T06:14:05Z",
       "contentSource": "github-readme"
     },
     "chaitin/MonkeyCode": {
@@ -3742,6 +3882,39 @@
       "sourcePushedAt": "2026-12-11T23:15:55Z",
       "contentSource": "github-readme"
     },
+    "firecrawl/yoji": {
+      "repository": "firecrawl/yoji",
+      "htmlUrl": "https://github.com/firecrawl/yoji",
+      "homepage": "",
+      "pushedAt": "2026-12-11T22:57:55Z",
+      "fetchedAt": "2026-12-13T06:17:08.640Z",
+      "stars": 684,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.1.15",
+        "name": "yoji 0.1.15",
+        "publishedAt": "2026-12-11T23:12:43Z",
+        "htmlUrl": "https://github.com/firecrawl/yoji/releases/tag/v0.1.15"
+      },
+      "shortDescription": "把任务、日历、收件箱与 AI Agent 收进同一个桌面工作台的极简办公空间，数据存在自己的 Convex 部署里。",
+      "features": [
+        "键盘优先的任务列表：状态分组、优先级、标签、项目、子任务，任意应用里按 ⌃Space 快速添加",
+        "日历编排工作时段：把任务拖进时间格规划，侧边并行显示并编辑 Google 日历事件",
+        "统一收件箱：Slack 私信/提及与 Asana 任务评论一处处理，可回复、归档、延后或一键转成任务",
+        "Agent 侧栏：与 Capy Captains 对话、审 PR 与决策；数据落在自己的 Convex 部署，早期版本仅支持 Apple Silicon",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "sourcePushedAt": "2026-12-11T22:57:55Z",
+      "contentSource": "github-readme"
+    },
     "FireSpoonYZ/PiBot": {
       "repository": "FireSpoonYZ/PiBot",
       "htmlUrl": "https://github.com/FireSpoonYZ/PiBot",
@@ -5324,6 +5497,59 @@
       "sourcePushedAt": "2026-12-11T10:30:53Z",
       "contentSource": "github-readme"
     },
+    "langbot-app/LangBot": {
+      "repository": "langbot-app/LangBot",
+      "htmlUrl": "https://github.com/langbot-app/LangBot",
+      "homepage": "https://space.langbot.app/cloud",
+      "pushedAt": "2026-12-13T06:14:27Z",
+      "fetchedAt": "2026-12-13T06:16:55.377Z",
+      "stars": 24079,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "latestRelease": {
+        "tagName": "v4.12.2",
+        "name": "LangBot v4.12.2",
+        "publishedAt": "2026-12-12T06:57:08Z",
+        "htmlUrl": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.2"
+      },
+      "shortDescription": "把 AI Agent 装进聊天软件的开源机器人平台，一次接入企微、飞书、钉钉、QQ、Discord、Telegram 等十余个渠道。",
+      "features": [
+        "多平台机器人接入：Discord、Slack、Telegram、LINE、微信/企微/公众号、飞书、钉钉、QQ、WhatsApp、Matrix",
+        "工作流 + Agent + 知识库 + 插件系统，可视化画布编排，也能直接对接 Dify、n8n、Langflow、Coze 的既有流程",
+        "多模型自由切换：ChatGPT、Claude、Gemini、DeepSeek、GLM、Ollama、SiliconFlow、Kimi 等",
+        "一行 lbctl 脚本或 Docker Compose 自托管，也可直接用官方云托管与插件市场",
+        "支持终端与命令行工作流"
+      ],
+      "platforms": [
+        "windows"
+      ],
+      "sourcePushedAt": "2026-12-13T06:14:27Z",
+      "contentSource": "github-readme"
+    },
     "lencx/Minke": {
       "repository": "lencx/Minke",
       "htmlUrl": "https://github.com/lencx/Minke",
@@ -6239,6 +6465,48 @@
       "sourcePushedAt": "2026-12-11T09:03:02Z",
       "contentSource": "github-readme"
     },
+    "migsilva89/miolo": {
+      "repository": "migsilva89/miolo",
+      "htmlUrl": "https://github.com/migsilva89/miolo",
+      "homepage": "https://mioloai.com",
+      "pushedAt": "2026-12-11T15:40:31Z",
+      "fetchedAt": "2026-12-13T06:16:58.530Z",
+      "stars": 18,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "bun",
+        "desktop-app",
+        "electrobun",
+        "local-first",
+        "macos",
+        "typescript",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.57",
+        "name": "Miolo 0.1.57",
+        "publishedAt": "2026-12-11T17:44:23Z",
+        "htmlUrl": "https://github.com/migsilva89/miolo/releases/tag/v0.1.57"
+      },
+      "shortDescription": "macOS 与 Windows 桌面应用，让你自己的 Bot 在各自的「空间」里干活，每个空间有自己的数据、看板与机器人。",
+      "features": [
+        "Space 即工作单元：邮件、机器、财务、项目各自一个空间，带独立数据与整屏 Board",
+        "Bot 有聊天、记忆、工具、定时例程与可学习技能，彼此可对话，改动前先征求你同意",
+        "本地优先：自带浏览器、终端与文件能力，模型账号与密钥留在本机；可用 Tailscale 从手机访问",
+        "模块化扩展（Electron + Bun），每种空间是一个模块，可自己写或让 Bot 代写；当前为早期版本",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "sourcePushedAt": "2026-12-11T15:40:31Z",
+      "contentSource": "github-readme"
+    },
     "milind-soni/OpenMausBot": {
       "repository": "milind-soni/OpenMausBot",
       "htmlUrl": "https://github.com/milind-soni/OpenMausBot",
@@ -6476,6 +6744,54 @@
       "sourcePushedAt": "2026-12-11T17:10:12Z",
       "contentSource": "github-readme"
     },
+    "mrnote-ai/MRNote": {
+      "repository": "mrnote-ai/MRNote",
+      "htmlUrl": "https://github.com/mrnote-ai/MRNote",
+      "homepage": "https://mr-note.com",
+      "pushedAt": "2026-12-12T22:49:07Z",
+      "fetchedAt": "2026-12-13T06:17:21.106Z",
+      "stars": 2571,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "editor",
+        "electron",
+        "knowledge-base",
+        "markdown",
+        "mcp",
+        "miro",
+        "notes",
+        "notion",
+        "notion-alternative",
+        "office-suite",
+        "pptx",
+        "table",
+        "whiteboard",
+        "wiki",
+        "workspace",
+        "xlsx"
+      ],
+      "latestRelease": null,
+      "shortDescription": "把笔记、白板与真实 Office 文档放在同一张无限画布上的 AI 工作空间，定位 Notion、Miro 与 Office 的一体替代。",
+      "features": [
+        "真 Office 编辑：文档、表格、演示、PDF、代码按 Word/Excel/PPT 原格式打开与保存，不是仿制界面",
+        "无限画布：笔记、白板、便签与可编辑的 Office 窗口并排摆放，支持多人实时协作",
+        "数据库与日历：带类型字段的表格，提供表格/看板/日历/时间线/画廊视图，含表单、关联与自动化",
+        "AI 就地改稿：圈选后直接改段落、单元格、公式、形状与幻灯片，改动先预览可撤销，并以记忆图谱积累上下文",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "sourcePushedAt": "2026-12-12T22:49:07Z",
+      "contentSource": "github-readme"
+    },
     "msitarzewski/agency-agents": {
       "repository": "msitarzewski/agency-agents",
       "htmlUrl": "https://github.com/msitarzewski/agency-agents",
@@ -6690,6 +7006,56 @@
       "sourcePushedAt": "2026-03-24T06:27:53Z",
       "contentSource": "github-readme"
     },
+    "netease-youdao/LobsterAI": {
+      "repository": "netease-youdao/LobsterAI",
+      "htmlUrl": "https://github.com/netease-youdao/LobsterAI",
+      "homepage": "https://lobsterai.youdao.com",
+      "pushedAt": "2026-12-12T16:29:57Z",
+      "fetchedAt": "2026-12-13T06:17:15.999Z",
+      "stars": 6621,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "ai-assistants",
+        "automations",
+        "autonomous-agents-",
+        "browser-automation",
+        "computer-use",
+        "deepseek-harness",
+        "desktop-apps",
+        "dsh",
+        "llms",
+        "local-first",
+        "model-context-protocol",
+        "multi-agent",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "2026.12.11",
+        "name": "LobsterAI 2026.12.11",
+        "publishedAt": "2026-12-11T15:22:08Z",
+        "htmlUrl": "https://github.com/netease-youdao/LobsterAI/releases/tag/2026.12.11"
+      },
+      "shortDescription": "网易有道开源的本机优先桌面 Agent，基于 DeepSeek Harness，直接改 Office 文档、驱动浏览器，并能从手机与 IM 遥控。",
+      "features": [
+        "真改真存：读写本地表格与文档、跑脚本、操作浏览器与桌面应用，按只读 / 工作区写入 / 全权限分级授权并逐项审批",
+        "产物侧栏实时共编：网页、图表、图片、视频、PDF 与 Word/Excel/PPT 在面板里直接改，可分享链接",
+        "原生 iOS（SwiftUI）与 Android（Jetpack Compose）遥控，7+ IM 渠道接入，SQLite 调度器跑定时任务",
+        "MIT 全栈开源、内置 DSH 运行时、本地存储并关闭遥测；支持自带 Key 或本地 Ollama / LM Studio",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "sourcePushedAt": "2026-12-12T16:29:57Z",
+      "contentSource": "github-readme"
+    },
     "nexu-io/nexu": {
       "repository": "nexu-io/nexu",
       "htmlUrl": "https://github.com/nexu-io/nexu",
@@ -6825,6 +7191,53 @@
       ],
       "platforms": [],
       "sourcePushedAt": "2026-11-07T13:23:45Z",
+      "contentSource": "github-readme"
+    },
+    "nuwax-ai/nuwax": {
+      "repository": "nuwax-ai/nuwax",
+      "htmlUrl": "https://github.com/nuwax-ai/nuwax",
+      "homepage": "https://nuwax.com",
+      "pushedAt": "2026-12-10T10:18:31Z",
+      "fetchedAt": "2026-12-13T06:17:24.139Z",
+      "stars": 932,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "a2a",
+        "agent",
+        "agent-os",
+        "agent-sandbox",
+        "agentic",
+        "agentic-rag",
+        "agentos",
+        "application",
+        "chatbot",
+        "mcp",
+        "rag",
+        "skills",
+        "workflow"
+      ],
+      "latestRelease": {
+        "tagName": "v3.0.5",
+        "name": "v3.0.5",
+        "publishedAt": "2026-10-29T02:50:11Z",
+        "htmlUrl": "https://github.com/nuwax-ai/nuwax/releases/tag/v3.0.5"
+      },
+      "shortDescription": "企业级 AI Agent 开发与运营平台（Agent OS），覆盖 Agent 创建分发、知识库、模型代理、记忆系统与插件生态。",
+      "features": [
+        "一站式 Agent 生命周期：创建、编排、发布与运营，内置应用、工作流、技能与 A2A 协作",
+        "知识库与 Agentic RAG、模型代理、记忆系统与插件生态",
+        "Agent Computer 沙箱：可独立部署到多台服务器，形成分布式隔离执行环境",
+        "nuwax-cli + Docker Compose 私有化部署（Linux / macOS，Windows 规划中）",
+        "支持移动端访问与跨设备协同"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "sourcePushedAt": "2026-12-10T10:18:31Z",
       "contentSource": "github-readme"
     },
     "odysseus-dev/odysseus": {
@@ -8226,6 +8639,60 @@
       "sourcePushedAt": "2026-12-12T05:45:03Z",
       "contentSource": "github-readme"
     },
+    "rgdevment/Tisty": {
+      "repository": "rgdevment/Tisty",
+      "htmlUrl": "https://github.com/rgdevment/Tisty",
+      "homepage": "https://www.tisty.app",
+      "pushedAt": "2026-12-12T12:48:45Z",
+      "fetchedAt": "2026-12-13T06:17:30.184Z",
+      "stars": 31,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "agent-memory",
+        "ai-agent-memory",
+        "ai-agents",
+        "ai-context",
+        "ai-memory",
+        "context-engineering",
+        "local-first",
+        "markdown",
+        "mcp",
+        "mcp-server",
+        "note-taking",
+        "notion-alternative",
+        "obsidian-alternative",
+        "persistent-memory",
+        "privacy",
+        "productivity",
+        "rust",
+        "second-brain",
+        "task-manager",
+        "tauri"
+      ],
+      "latestRelease": {
+        "tagName": "v1.58.0",
+        "name": "v1.58.0",
+        "publishedAt": "2026-12-10T13:51:57Z",
+        "htmlUrl": "https://github.com/rgdevment/Tisty/releases/tag/v1.58.0"
+      },
+      "shortDescription": "你和 AI Agent 共享的本地工作记忆：你看全局、Agent 按节读取细节，笔记、文档与任务都以 Markdown 存在自己磁盘。",
+      "features": [
+        "按节读取而非整篇重读：256KB 工作日志下，Agent 的上下文消耗比每轮重读省 88–99%",
+        "15 个本地 MCP 工具：可规划与记录工作，但无权关闭任务或删除文档，最终由你决定",
+        "任务保留解决过程：步骤、Eisenhower 矩阵、自然语言日期与重复，三层归档可回溯「当初怎么解决」",
+        "纯 Markdown 文档：章节、Mermaid、KaTeX、自动求和表格与内嵌 HTML/CSS 组件；无账号、无遥测、无服务器",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "sourcePushedAt": "2026-12-12T12:48:45Z",
+      "contentSource": "github-readme"
+    },
     "RhythmicWave/NovelForge": {
       "repository": "RhythmicWave/NovelForge",
       "htmlUrl": "https://github.com/RhythmicWave/NovelForge",
@@ -8675,6 +9142,53 @@
         "macos"
       ],
       "sourcePushedAt": "2026-12-12T08:44:03Z",
+      "contentSource": "github-readme"
+    },
+    "SinhyeokKang/doan-design": {
+      "repository": "SinhyeokKang/doan-design",
+      "htmlUrl": "https://github.com/SinhyeokKang/doan-design",
+      "homepage": "https://doan.design",
+      "pushedAt": "2026-12-13T03:51:39Z",
+      "fetchedAt": "2026-12-13T06:17:27.459Z",
+      "stars": 73,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "CSS",
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "design",
+        "design-handoff",
+        "design-tools",
+        "macos",
+        "prototyping",
+        "vibe-coding",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.47",
+        "name": "v0.1.47",
+        "publishedAt": "2026-12-13T03:54:53Z",
+        "htmlUrl": "https://github.com/SinhyeokKang/doan-design/releases/tag/v0.1.47"
+      },
+      "shortDescription": "为 vibe coding 打造的 AI 设计画布：让 Claude Code、Codex 等 Agent 把设计稿写成仓库里的 HTML，你指着说。",
+      "features": [
+        "设计先行再交给 Agent 实现：先在画布上敲定界面，返工与 token 消耗明显减少",
+        "设计稿存在仓库里：每块画布是代码旁的 HTML 文件，随代码版本化，不依赖第三方服务",
+        "五个 Agent 共读同一文件（Claude Code / Codex / Grok Build / Antigravity / GitHub Copilot），走同一个 doan skill",
+        "贴合真实代码：复用仓库设计令牌 CSS，doan check 校验规范，可渲染、点选走查与单文件导出",
+        "支持终端与命令行工作流"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "sourcePushedAt": "2026-12-13T03:51:39Z",
       "contentSource": "github-readme"
     },
     "skalesapp/skales": {
@@ -9724,6 +10238,61 @@
       ],
       "platforms": [],
       "sourcePushedAt": "2026-12-10T11:08:57Z",
+      "contentSource": "github-readme"
+    },
+    "teydra/OpenAutark": {
+      "repository": "teydra/OpenAutark",
+      "htmlUrl": "https://github.com/teydra/OpenAutark",
+      "homepage": "https://openautark.com",
+      "pushedAt": "2026-12-13T00:29:16Z",
+      "fetchedAt": "2026-12-13T06:17:01.856Z",
+      "stars": 56,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "autonomous-agents",
+        "claude-code",
+        "codex",
+        "computer-use",
+        "desktop-app",
+        "desktop-automation",
+        "electron",
+        "llm",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "ollama",
+        "open-source",
+        "typescript",
+        "workflow-automation"
+      ],
+      "latestRelease": {
+        "tagName": "v0.3.51",
+        "name": "Autark 0.3.51",
+        "publishedAt": "2026-12-11T03:26:49Z",
+        "htmlUrl": "https://github.com/teydra/OpenAutark/releases/tag/v0.3.51"
+      },
+      "shortDescription": "在自己电脑上运行的 AI 团队：经理 Agent 把目标拆给专员并行处理，完成后在聊天里回报，模型自带。",
+      "features": [
+        "经理-专员编排：给一个目标，经理把研究、起草、评审分给不同 Agent 并行推进再汇总",
+        "真实动手：在授权下浏览网页、打开应用、读写本地文件，任务进度与归属全程可见",
+        "可设定时例程，电脑开机时团队自动接手；支持聊天纠正与实时语音对话",
+        "Apache-2.0 开源，可用 ChatGPT / Claude 订阅、自有 API Key 或本地模型；桌面 + Android + iPhone Web",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "sourcePushedAt": "2026-12-13T00:29:16Z",
       "contentSource": "github-readme"
     },
     "the-open-agent/openagent": {
