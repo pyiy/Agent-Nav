@@ -2250,6 +2250,21 @@ export const mockData = {
             "本地优先、文件为底：主题、摘要、产物与密钥以纯文件存于 ~/.hostlet/，SQLite（hostlet.db）承载索引、轮次与投递状态，无云账号与厂商锁定",
             "热重载插件工作台：可插拔 workbench 与 PDL 插件以可信本地 Node.js 代码扩展流程，覆盖软件研发、研究、旅行与个人事务等场景"
           ]
+        },
+        {
+          "id": "nanomuse",
+          "name": "nanoMuse",
+          "url": "https://nanomuse.cn/",
+          "description": "开源的个人 Agent，跑在你自己拥有的每台设备上：手机、电脑与浏览器共用一个账号，会动手做事、App 关掉也在跑、记得你，并在不可撤销的操作前停下来问你。",
+          "icon": "https://github.com/nano-muse.png?size=128",
+          "githubRepo": "nano-muse/nanoMuse",
+          "features": [
+            "全设备同一个 Agent：Android（arm64 APK）、iPhone / iPad（TestFlight）、Windows / macOS / Linux 桌面与浏览器演示版共用一个账号、同一份对话；在手机上说的话可以指定到 PC 上执行，消息开头写 @Mac … 即把任务派到那台机器，批准请求回到你手里这台",
+            "真的会动手：手机端在 APK 内以 proot 跑 Alpine Linux 与 shell、浏览器、MCP，桌面端是 DeepSeek Harness 加 Python 运行时；开启 Hands 后以屏幕为「手」，先走 API、再用截图操作手机 App 与电脑窗口，凡是从来没开放过 API 的地方也能碰",
+            "不可撤销前先停一下：删除、发送、付款之前会拦一次，可只放行这一次、本会话或永远；密码与验证码始终由你自己输入，登录和 CAPTCHA 交回给你，点「完成」再继续（iOS 受系统限制不开放屏幕接管）",
+            "App 关掉也在跑：按日程检查目标、在应用关闭时执行例行任务、每天早上生成一份为你写好的资讯流；它是什么、知道你的什么、什么时候醒来都是可读可改的 Markdown 文件，也能常驻飞书、钉钉、企业微信和 Telegram 回话",
+            "模型与自托管都归你：社区 relay 送一段免费额度，也可填自己在 31 家服务商的 key（百炼、OpenRouter、OpenAI、Gemini、DeepSeek 等）或直接用已付费的 ChatGPT / Claude / Kimi；relay 能一条命令跑在自己的 VPS 上，GPL-3.0-or-later 且完全不依赖厂商云"
+          ]
         }
       ]
     },
