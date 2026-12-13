@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T06:51:13.556Z",
-  "repositoryCount": 287,
-  "successfulCount": 285,
+  "generatedAt": "2026-12-13T06:55:32.265Z",
+  "repositoryCount": 288,
+  "successfulCount": 286,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -4197,6 +4197,52 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-13T06:37:28Z",
+      "contentSource": "github-readme"
+    },
+    "egoist/oi": {
+      "repository": "egoist/oi",
+      "htmlUrl": "https://github.com/egoist/oi",
+      "homepage": "oi.egoist.dev",
+      "pushedAt": "2026-12-09T15:34:39Z",
+      "fetchedAt": "2026-12-13T06:55:32.265Z",
+      "stars": 179,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Zig",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.1.22",
+        "name": "v0.1.22",
+        "publishedAt": "2026-12-09T06:40:59Z",
+        "htmlUrl": "https://github.com/egoist/oi/releases/tag/v0.1.22"
+      },
+      "shortDescription": "egoist 用 Zig 写的单二进制编码 Agent：任意模型随切、危险操作先审、会话任意节点连文件一起回退。",
+      "detailedDescription": "oi 专注于egoist 用 Zig 写的单二进制编码 Agent：任意模型随切、危险操作先审、会话任意节点连文件一起回退。 在核心能力方面，系统能够高效支持一个原生二进制搞定：Zig 编译、零运行时依赖，二进制校验和验证并每日自更新（oi update 立即升级），也可用 mise 全局安装与任意模型与订阅登录：Anthropic、OpenAI、Gemini、DeepSeek、OpenRouter、Ollama、LM Studio 及 models.dev 全量供应商，也能直接用 ChatGPT / Grok 订阅登录，会话中途随意换模型，并针对先看 diff 再放行：文件改动先展示差异，权限规则可预设允许 / 询问 / 拒绝；--sandbox on 时命令跑在 Landlock（Linux）或 Seatbelt（macOS）沙箱内进行了深度打磨。 在交互与运行形态上，可嵌入可扩展：MCP、Skills、自定义命令、Hooks 与 JavaScript 插件齐全，另有 stdio ACP 接编辑器、本地 HTTP API + Web UI（oi serve --web）与 C 库。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "一个原生二进制搞定：Zig 编译、零运行时依赖，二进制校验和验证并每日自更新（oi update 立即升级），也可用 mise 全局安装",
+        "任意模型与订阅登录：Anthropic、OpenAI、Gemini、DeepSeek、OpenRouter、Ollama、LM Studio 及 models.dev 全量供应商，也能直接用 ChatGPT / Grok 订阅登录，会话中途随意换模型",
+        "先看 diff 再放行：文件改动先展示差异，权限规则可预设允许 / 询问 / 拒绝；--sandbox on 时命令跑在 Landlock（Linux）或 Seatbelt（macOS）沙箱内",
+        "Rewind 连文件一起回退：回到会话任意节点时工作区文件同步还原，下一条提示自动开新分支；子 Agent 可并行、后台或独占 git worktree 运行",
+        "可嵌入可扩展：MCP、Skills、自定义命令、Hooks 与 JavaScript 插件齐全，另有 stdio ACP 接编辑器、本地 HTTP API + Web UI（oi serve --web）与 C 库"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：oi-windows-arm64.exe",
+          "Release：oi-windows-x64.exe"
+        ],
+        "macos": [
+          "Release：oi-darwin-arm64"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-09T15:34:39Z",
       "contentSource": "github-readme"
     },
     "egoist/waku": {

@@ -3591,6 +3591,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "oi",
+          "name": "oi",
+          "url": "https://oi.egoist.dev",
+          "description": "egoist 用 Zig 写的单二进制编码 Agent：任意模型随切、危险操作先审、会话任意节点连文件一起回退。",
+          "icon": "https://github.com/egoist.png?size=128",
+          "githubRepo": "egoist/oi",
+          "features": [
+            "一个原生二进制搞定：Zig 编译、零运行时依赖，二进制校验和验证并每日自更新（oi update 立即升级），也可用 mise 全局安装",
+            "任意模型与订阅登录：Anthropic、OpenAI、Gemini、DeepSeek、OpenRouter、Ollama、LM Studio 及 models.dev 全量供应商，也能直接用 ChatGPT / Grok 订阅登录，会话中途随意换模型",
+            "先看 diff 再放行：文件改动先展示差异，权限规则可预设允许 / 询问 / 拒绝；--sandbox on 时命令跑在 Landlock（Linux）或 Seatbelt（macOS）沙箱内",
+            "Rewind 连文件一起回退：回到会话任意节点时工作区文件同步还原，下一条提示自动开新分支；子 Agent 可并行、后台或独占 git worktree 运行",
+            "可嵌入可扩展：MCP、Skills、自定义命令、Hooks 与 JavaScript 插件齐全，另有 stdio ACP 接编辑器、本地 HTTP API + Web UI（oi serve --web）与 C 库"
+          ]
+        },
+        {
           "id": "anywhere-dsh-desktop",
           "name": "DSH Next (Anywhere Labs)",
           "url": "https://dshdesktop.cn",
