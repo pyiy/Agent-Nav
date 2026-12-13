@@ -2235,6 +2235,21 @@ export const mockData = {
             "多平台加密聊天网关：内置 Matrix（支持端到端加密）、Telegram 与 Discord 网关，可随持久会话与长期记忆进化 Skills",
             "Lua 扩展与自由模型路由：支持通过 Lua 扩展自定义工具，按模型族路由 OpenCode Go、OpenRouter、Anthropic 与 OpenAI Compatible 接口"
           ]
+        },
+        {
+          "id": "hostlet",
+          "name": "Hostlet",
+          "url": "https://hostlet.dev",
+          "description": "本地 Agent CLI 协作宿主：以「主题」为单位的树状工作台，让 Claude Code、Codex、Gemini、Kimi、opencode 在同一议题下分工、交叉评审与交接。",
+          "icon": "https://github.com/mindfn.png?size=128",
+          "githubRepo": "mindfn/hostlet",
+          "features": [
+            "主题与产物优先：每个主题是引用树上的节点，自带摘要、文件/作品与内建查看器（Markdown + Mermaid/数学公式、PDF、Office、表格、媒体），聊天降级为协作组件，项目文件夹仅作可选 refs",
+            "自带 Agent CLI 混编：内置 claude、codex、agy（Gemini）、kimi、opencode 五个适配器加通用 ACP，不同模型族可在同一主题里实现、交叉评审并交接工作",
+            "薄微内核与显式边界：只保留一个声明式操作接口 entry.op，Agent 与成员操作受 loopback 隔离、Origin 校验与人工批准 / 多成员签名卡约束",
+            "本地优先、文件为底：主题、摘要、产物与密钥以纯文件存于 ~/.hostlet/，SQLite（hostlet.db）承载索引、轮次与投递状态，无云账号与厂商锁定",
+            "热重载插件工作台：可插拔 workbench 与 PDL 插件以可信本地 Node.js 代码扩展流程，覆盖软件研发、研究、旅行与个人事务等场景"
+          ]
         }
       ]
     },
@@ -2613,6 +2628,21 @@ export const mockData = {
             "内置 Git 工作流支持",
             "为 Pi Agent 提供低干扰桌面体验",
             "官方 GitHub 仓库已归档为只读状态"
+          ]
+        },
+        {
+          "id": "gentle-shell",
+          "name": "gentle-shell",
+          "url": "https://gentlemanprogramming.com/gentle-shell/",
+          "description": "为 Pi 而生的终端编码工作台：并行编码 Agent、实时任务与 Git diff 同屏，配合 Engram 持久记忆与三档权限控制。",
+          "icon": "https://github.com/Gentleman-Programming.png?size=128",
+          "githubRepo": "Gentleman-Programming/gentle-shell",
+          "features": [
+            "Pi 原生（gentle-pi 包，npm 与 pi.dev 双渠道安装）：终端即工作台，el Gentleman 负责把意图收敛成范围、下一步与可复核证据，最终决定权始终在你",
+            "ODD 有机驱动开发：按理解度、风险与可续性给任务定级，小活儿内联跑完不派子 Agent，只有无法从 git diff 恢复的工作才落成一份 feature 文档并镜像进 Engram",
+            "理由驱动的专注子 Agent：只读 explorer、并行 writers、独立 verifier 各自独立进程并带模型 / Token / 成本 / 耗时实时卡片，父子可互相提问与回传结果",
+            "Gentle Changes 与 Gentle Tower：alt+g 两栏查看会话仓库及全部子 Agent worktree 的 Git 状态与懒加载 diff，像素楼宇视图按楼层管理各会话成本与待办",
+            "Normal / Auto / YOLO 三档权限：Auto 用独立推理核验动作，YOLO 给已定范围的长跑放行但破坏性操作仍需当场确认；Web 端只监听 127.0.0.1 且每次启动换新 token"
           ]
         }
       ]
