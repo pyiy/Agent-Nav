@@ -343,7 +343,7 @@ const selectTab = (tab) => {
 }
 
 .nav-item.active {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.15));
+  background: var(--tag-bg, color-mix(in srgb, var(--color-accent) 15%, transparent));
   color: var(--tag-text, var(--primary));
   font-weight: 600;
 }
@@ -383,7 +383,7 @@ const selectTab = (tab) => {
 }
 
 .nav-item.active .nav-count-badge {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.25));
+  background: var(--tag-bg, color-mix(in srgb, var(--color-accent) 25%, transparent));
   color: var(--tag-text, var(--primary));
 }
 
@@ -458,7 +458,7 @@ const selectTab = (tab) => {
 }
 
 .logout-icon-btn:hover {
-  background: rgba(239, 68, 68, 0.15);
+  background: color-mix(in srgb, var(--color-danger) 15%, transparent);
   color: var(--color-danger);
 }
 

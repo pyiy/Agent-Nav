@@ -398,7 +398,7 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
   font-size: 11px;
   padding: 2px 8px;
   border-radius: 10px;
-  background: rgba(16, 185, 129, 0.15);
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
   color: var(--color-success);
   font-weight: 700;
 }
@@ -468,9 +468,9 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
 }
 
 .eco-pill.is-active {
-  background: rgba(16, 185, 129, 0.15);
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
   color: var(--color-success);
-  border-color: rgba(16, 185, 129, 0.3);
+  border-color: color-mix(in srgb, var(--color-success) 30%, transparent);
   font-weight: 600;
 }
 
@@ -507,7 +507,7 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
 
 .mcp-bento-card.is-selected {
   border-color: var(--color-success);
-  background: rgba(16, 185, 129, 0.05);
+  background: color-mix(in srgb, var(--color-success) 5%, transparent);
   box-shadow: 0 0 0 1.5px var(--color-success);
 }
 
@@ -568,7 +568,7 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
   font-size: 10.5px;
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(16, 185, 129, 0.12);
+  background: color-mix(in srgb, var(--color-success) 12%, transparent);
   color: var(--color-success);
   font-weight: 600;
 }
@@ -636,12 +636,12 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
   width: 62px;
   height: 62px;
   border-radius: 14px;
-  background: rgba(16, 185, 129, 0.1);
+  background: color-mix(in srgb, var(--color-success) 10%, transparent);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  border: 1px solid rgba(16, 185, 129, 0.2);
+  border: 1px solid color-mix(in srgb, var(--color-success) 20%, transparent);
 }
 
 .mcp-img-icon-large {
@@ -671,7 +671,7 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
   font-size: 11px;
   padding: 2px 8px;
   border-radius: 4px;
-  background: rgba(16, 185, 129, 0.15);
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
   color: var(--color-success);
   font-weight: 700;
 }
@@ -781,7 +781,7 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
 }
 
 .btn-copy-action-mcp:hover {
-  background: rgba(16, 185, 129, 0.12);
+  background: color-mix(in srgb, var(--color-success) 12%, transparent);
 }
 
 .code-box-editor {

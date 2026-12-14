@@ -195,18 +195,18 @@ watch(
 }
 
 .dialog-icon.is-success {
-  background: rgba(82, 196, 26, 0.12);
+  background: color-mix(in srgb, var(--color-success) 12%, transparent);
   color: var(--color-success);
 }
 
 .dialog-icon.is-error {
-  background: rgba(255, 77, 79, 0.12);
+  background: color-mix(in srgb, var(--color-danger) 12%, transparent);
   color: var(--color-danger);
 }
 
 .dialog-icon.is-info,
 .dialog-icon.is-loading {
-  background: var(--tag-bg, rgba(30, 102, 209, 0.12));
+  background: var(--tag-bg, color-mix(in srgb, var(--color-accent) 12%, transparent));
   color: var(--color-accent);
 }
 

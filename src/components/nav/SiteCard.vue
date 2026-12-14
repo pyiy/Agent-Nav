@@ -1,6 +1,6 @@
 <template>
   <article
-    class="site-card"
+    class="site-card nav-card-shell"
     :class="{
       'is-list-view': viewMode === 'list',
       'is-pinned': isPinned,
@@ -18,6 +18,8 @@
       @keydown.enter="$emit('open-details', site, category)"
       @keydown.space.prevent="$emit('open-details', site, category)"
     >
+      <span v-if="entryNumber" class="site-index" aria-hidden="true">{{ entryNumber }}</span>
+
       <div class="site-icon-wrapper">
         <img
           :src="site.icon"
@@ -154,6 +156,10 @@ const props = defineProps({
     type: Object,
     required: true,
   },
+  entryIndex: {
+    type: Number,
+    default: null,
+  },
   category: {
     type: Object,
     default: () => ({}),
@@ -191,6 +197,14 @@ const props = defineProps({
 defineEmits(['open-details', 'toggle-pin', 'toggle-compare'])
 
 const productKey = computed(() => `${props.category?.id || 'cat'}:${props.site?.id || 'site'}`)
+
+// 目录行左端的等宽序号，只在列表视图渲染；网格视图不占位
+const entryNumber = computed(() => {
+  const index = Number(props.entryIndex)
+  if (props.viewMode !== 'list') return ''
+  if (!Number.isInteger(index) || index < 0) return ''
+  return String(index).padStart(2, '0')
+})
 
 const isFeatured = computed(() => {
   return props.category?.id === 'featured-agents' || props.site?.featured === true || props.site?.tag === 'Featured'
@@ -270,31 +284,17 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 .site-card {
   display: flex;
   flex-direction: column;
-  background: var(--color-background);
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
   overflow: hidden;
-  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
-              box-shadow 0.22s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.22s ease;
   position: relative;
-  box-shadow: var(--shadow-card);
 }
 
 .site-card:hover {
-  transform: translateY(-3px);
   border-color: var(--color-accent-border);
-  box-shadow: var(--shadow-elevated), 0 0 0 1px var(--color-accent-ring);
-}
-
-.site-card:active {
-  transform: scale(0.985);
 }
 
 /* 旗舰头部标杆卡片专属微质感提升 */
 .site-card.is-featured {
   border-color: var(--color-accent-border);
-  box-shadow: var(--shadow-card);
 }
 
 .site-card.is-featured::before {
@@ -310,12 +310,10 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 
 .site-card.is-featured:hover {
   border-color: var(--color-accent);
-  box-shadow: var(--shadow-elevated), 0 0 0 1px var(--color-accent);
 }
 
 .site-card.is-pinned {
   border-color: var(--color-pin-border);
-  box-shadow: var(--shadow-card);
 }
 
 .site-card.is-in-compare {
@@ -323,11 +321,11 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 }
 
 .site-card-body {
-  padding: 16px 16px 10px;
+  padding: var(--space-md) var(--space-md) var(--space-sm);
   cursor: pointer;
   outline: none;
   display: flex;
-  gap: 14px;
+  gap: var(--space-md);
   flex: 1;
 }
 
@@ -339,21 +337,13 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   width: 48px;
   height: 48px;
   min-width: 48px;
-  border-radius: 12px;
+  border-radius: var(--radius-md);
   background: var(--color-background-soft);
-  border: 1px solid var(--color-border);
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   overflow: hidden;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
-}
-
-.site-card:hover .site-icon-wrapper {
-  transform: scale(1.05);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
 .site-icon {
@@ -387,15 +377,15 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 
 .site-name {
   margin: 0;
-  font-size: 16px;
-  font-weight: 700;
+  font-size: var(--text-body-lg);
+  font-weight: 600;
   color: var(--color-heading);
   line-height: 1.3;
   letter-spacing: -0.01em;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
-  transition: color 0.15s ease;
+  transition: color var(--duration-feedback) ease-out;
 }
 
 .site-card:hover .site-name {
@@ -405,26 +395,26 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 .site-featured-badge {
   display: inline-flex;
   align-items: center;
-  gap: 2px;
-  font-size: 10.5px;
-  font-weight: 700;
-  line-height: 1.2;
-  padding: 1.5px 6px;
-  border-radius: 4px;
-  background: rgba(30, 102, 209, 0.1);
+  gap: var(--space-xs);
+  font-size: var(--text-label-xs);
+  font-weight: 500;
+  line-height: 16px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
   color: var(--color-accent);
-  border: 1px solid rgba(30, 102, 209, 0.22);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
   flex-shrink: 0;
 }
 
 .site-tag-badge {
   display: inline-flex;
   align-items: center;
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.2;
-  padding: 1px 6px;
-  border-radius: 4px;
+  font-size: var(--text-label-xs);
+  font-weight: 500;
+  line-height: 16px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
   background: var(--color-tag-indigo-bg);
   color: var(--color-tag-indigo);
   border: 1px solid var(--color-tag-indigo-border);
@@ -438,9 +428,9 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 }
 
 .site-category-badge {
-  font-size: 11px;
-  padding: 2px 7px;
-  border-radius: 6px;
+  font-size: var(--text-label-xs);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
   background: var(--color-background-mute);
   color: var(--color-text-meta);
   font-weight: 500;
@@ -449,7 +439,7 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 
 .site-description {
   margin: 2px 0 0;
-  font-size: 13px;
+  font-size: var(--text-caption);
   color: var(--color-text-body);
   line-height: 1.5;
   display: -webkit-box;
@@ -458,24 +448,25 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   overflow: hidden;
 }
 
-/* 核心特性亮点提示 */
+/* 核心特性亮点提示：卡片内不再嵌套带边框的小块，改用细分隔线划分字段 */
 .site-feature-preview {
-  margin-top: 6px;
+  margin-top: var(--space-sm);
   display: flex;
   align-items: flex-start;
-  gap: 5px;
-  font-size: 11.5px;
+  gap: var(--space-sm);
+  font-size: var(--text-label-sm);
   line-height: 1.4;
   color: var(--color-text-meta);
-  background: var(--color-background-soft);
-  border: 1px dashed var(--color-border);
-  padding: 4px 8px;
-  border-radius: 6px;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--color-border);
+  padding: var(--space-sm) 0 0;
+  border-radius: 0;
 }
 
 .feature-spark {
   color: var(--color-accent);
-  font-size: 11px;
+  font-size: var(--text-label-xs);
   line-height: 1.3;
   flex-shrink: 0;
 }
@@ -489,26 +480,26 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 }
 
 .site-search-match {
-  margin: 4px 0 0;
-  font-size: 11.5px;
+  margin: var(--space-xs) 0 0;
+  font-size: var(--text-label-sm);
   color: var(--color-accent);
-  background: rgba(30, 102, 209, 0.06);
-  padding: 2px 6px;
-  border-radius: 4px;
+  background: color-mix(in srgb, var(--color-accent) 6%, transparent);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: var(--space-xs);
   width: fit-content;
 }
 
 .site-platforms {
-  margin-top: 6px;
+  margin-top: var(--space-xs);
 }
 
 .search-mark {
   background: var(--color-mark-bg);
   color: inherit;
-  border-radius: 2px;
+  border-radius: var(--radius-sm);
   padding: 0 1px;
 }
 
@@ -517,39 +508,38 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 6px 14px 12px;
+  padding: var(--space-xs) var(--space-md) var(--space-sm);
   background: transparent;
-  gap: 8px;
-  font-size: 12px;
+  gap: var(--space-sm);
+  font-size: var(--text-label-sm);
 }
 
 .card-action-link {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: var(--space-xs);
   color: var(--color-accent);
   text-decoration: none;
-  font-weight: 600;
-  font-size: 12px;
-  padding: 4px 10px;
-  border-radius: 6px;
+  font-weight: 500;
+  font-size: var(--text-label-sm);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
   background: var(--color-accent-bg);
-  border: 1px solid var(--color-accent-border);
-  transition: all 0.15s ease;
+  border: 1px solid transparent;
+  transition: color var(--duration-feedback) ease-out,
+              background-color var(--duration-feedback) ease-out;
 }
 
 .card-action-link:hover {
-  background: var(--color-accent-fill);
-  color: var(--color-on-primary);
-  border-color: var(--color-accent-fill);
+  background: color-mix(in srgb, var(--color-accent) 16%, transparent);
   text-decoration: none;
 }
 
 .site-update-badge {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  font-size: 11px;
+  gap: var(--space-xs);
+  font-size: var(--text-label-xs);
   color: var(--color-text-subtle);
 }
 
@@ -560,7 +550,7 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 .footer-actions-group {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: var(--space-sm);
 }
 
 .pin-btn,
@@ -568,19 +558,17 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 4px;
-  border: 1px solid var(--color-border);
-  background: var(--color-background);
+  gap: var(--space-xs);
+  border: 1px solid transparent;
+  background: transparent;
   color: var(--color-text-meta);
-  border-radius: 6px;
-  padding: 4px 8px;
-  font-size: 11.5px;
+  border-radius: var(--radius-sm);
+  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-label-sm);
   cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.pin-btn {
-  padding: 4px 6px;
+  transition: color var(--duration-feedback) ease-out,
+              background-color var(--duration-feedback) ease-out,
+              border-color var(--duration-feedback) ease-out;
 }
 
 .pin-btn svg {
@@ -594,55 +582,123 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 }
 
 .pin-btn:hover {
-  border-color: var(--color-pin-border);
+  background: var(--color-pin-bg);
   color: var(--color-pin);
 }
 
 .compare-btn:hover {
-  border-color: var(--color-accent);
+  background: var(--color-accent-bg);
   color: var(--color-accent);
 }
 
 .compare-btn.is-selected {
-  background: var(--color-accent-fill);
-  border-color: var(--color-accent-fill);
-  color: var(--color-on-primary);
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent);
 }
 
-/* 列表模式视图 */
+/* 列表模式：年鉴式目录行 —— 去掉卡片外框，靠列对齐与行分隔线组织 */
 .site-card.is-list-view {
   flex-direction: row;
   align-items: center;
-  justify-content: space-between;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--color-border);
+  border-radius: 0;
+}
+
+.site-card.is-list-view:hover {
+  background: var(--color-background-soft);
+  box-shadow: none;
+}
+
+/* 旗舰卡片的顶部渐变线是卡片语言，目录行里由行分隔线承担同样的职责，不重复 */
+.site-card.is-list-view.is-featured::before {
+  display: none;
 }
 
 .site-card.is-list-view .site-card-body {
-  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-sm) var(--space-md);
+  flex: 1;
+  min-width: 0;
+}
+
+.site-card.is-list-view .site-index {
+  flex: none;
+  width: 28px;
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  line-height: 1;
+  color: var(--color-text-subtle);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+/* 名称列固定宽度，描述列填充剩余空间，形成目录行的两栏对齐 */
+.site-card.is-list-view .site-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.site-card.is-list-view .site-header-line {
+  flex: 0 0 220px;
+  min-width: 0;
+}
+
+/* 章节头已经说明了分类，行内不再重复分类徽标，把宽度让给名称 */
+.site-card.is-list-view .site-category-badge {
+  display: none;
+}
+
+/* 目录行里描述单行省略，不用 -webkit-box + line-clamp */
+.site-card.is-list-view .site-description {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin: 0;
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 目录行只保留识别所需的三项，细节留给详情页 */
+.site-card.is-list-view .site-feature-preview,
+.site-card.is-list-view .site-search-match,
+.site-card.is-list-view .site-platforms {
+  display: none;
 }
 
 .site-card.is-list-view .site-icon-wrapper {
-  width: 42px;
-  height: 42px;
-  min-width: 42px;
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: var(--radius-sm);
 }
 
 .site-card.is-list-view .site-icon {
-  width: 28px;
-  height: 28px;
+  width: 20px;
+  height: 20px;
 }
 
 .site-card.is-list-view .site-card-footer {
   border-top: none;
   border-left: 1px solid var(--color-border);
   background: transparent;
-  padding: 12px 16px;
+  padding: var(--space-xs) var(--space-md);
   flex-shrink: 0;
 }
 
 @media (max-width: 640px) {
   .site-card-body {
-    padding: 14px 14px 10px;
-    gap: 12px;
+    padding: var(--space-md) var(--space-md) var(--space-sm);
+    gap: var(--space-sm);
   }
 
   .site-icon-wrapper {
@@ -657,19 +713,29 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   }
 
   .site-card-footer {
-    padding: 4px 14px 12px;
+    padding: var(--space-xs) var(--space-md) var(--space-sm);
   }
 
   .pin-btn,
   .compare-btn {
-    min-height: 32px;
-    padding: 6px 10px;
-    font-size: 12px;
+    min-height: 36px;
+    padding: var(--space-xs) var(--space-sm);
+    font-size: var(--text-label-sm);
   }
 
   .site-card.is-list-view {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  .site-card.is-list-view .site-info {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--space-xs);
+  }
+
+  .site-card.is-list-view .site-header-line {
+    flex: 0 0 auto;
   }
 
   .site-card.is-list-view .site-card-footer {

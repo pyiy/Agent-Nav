@@ -531,7 +531,7 @@ onMounted(() => {
 }
 
 .filter-tab-btn.is-active .tab-count-pill {
-  background: rgba(30, 102, 209, 0.12);
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
   color: var(--color-accent);
 }
 
@@ -614,7 +614,7 @@ onMounted(() => {
 .node-type-major .node-bullet {
   background: linear-gradient(135deg, var(--color-domain-ui), var(--primary));
   color: var(--color-on-primary);
-  box-shadow: 0 0 10px rgba(139, 92, 246, 0.4);
+  box-shadow: 0 0 10px color-mix(in srgb, var(--color-domain-ui) 40%, transparent);
 }
 
 .node-type-sync .node-bullet {
@@ -679,15 +679,15 @@ onMounted(() => {
 }
 
 .badge-major {
-  background: rgba(139, 92, 246, 0.15);
+  background: color-mix(in srgb, var(--color-domain-ui) 15%, transparent);
   color: var(--color-domain-ui);
-  border: 1px solid rgba(139, 92, 246, 0.25);
+  border: 1px solid color-mix(in srgb, var(--color-domain-ui) 25%, transparent);
 }
 
 .badge-sync {
-  background: rgba(16, 185, 129, 0.12);
+  background: color-mix(in srgb, var(--color-success) 12%, transparent);
   color: var(--color-success);
-  border: 1px solid rgba(16, 185, 129, 0.22);
+  border: 1px solid color-mix(in srgb, var(--color-success) 22%, transparent);
 }
 
 .card-title {
@@ -723,8 +723,8 @@ onMounted(() => {
 
 .stats-chip.highlight-chip {
   color: var(--color-domain-strategy);
-  border-color: rgba(245, 158, 11, 0.3);
-  background: rgba(245, 158, 11, 0.08);
+  border-color: var(--color-domain-strategy-border);
+  background: var(--color-domain-strategy-bg);
   font-weight: 600;
 }
 
@@ -789,7 +789,7 @@ onMounted(() => {
   font-size: 10px;
   padding: 1px 5px;
   border-radius: 4px;
-  background: rgba(59, 130, 246, 0.15);
+  background: color-mix(in srgb, var(--color-accent) 15%, transparent);
   color: var(--primary);
   font-weight: 600;
 }

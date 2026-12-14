@@ -250,21 +250,21 @@ onMounted(() => {
 }
 
 .action-alert.info {
-  background: rgba(59, 130, 246, 0.15);
+  background: color-mix(in srgb, var(--color-accent) 15%, transparent);
   color: var(--color-accent);
-  border: 1px solid rgba(59, 130, 246, 0.3);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 30%, transparent);
 }
 
 .action-alert.success {
-  background: rgba(16, 185, 129, 0.15);
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
   color: var(--color-success);
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  border: 1px solid color-mix(in srgb, var(--color-success) 30%, transparent);
 }
 
 .action-alert.error {
-  background: rgba(239, 68, 68, 0.15);
+  background: color-mix(in srgb, var(--color-danger) 15%, transparent);
   color: var(--color-danger);
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  border: 1px solid color-mix(in srgb, var(--color-danger) 30%, transparent);
 }
 
 /* 3 Cards */
@@ -391,8 +391,8 @@ onMounted(() => {
   flex-shrink: 0;
 }
 
-.dot-major { background: var(--color-domain-ui-fill); box-shadow: 0 0 8px rgba(236, 72, 153, 0.6); }
-.dot-sync { background: var(--text-muted); box-shadow: 0 0 8px rgba(59, 130, 246, 0.5); }
+.dot-major { background: var(--color-domain-ui-fill); box-shadow: 0 0 8px color-mix(in srgb, var(--color-domain-ui) 60%, transparent); }
+.dot-sync { background: var(--text-muted); box-shadow: 0 0 8px color-mix(in srgb, var(--color-accent) 50%, transparent); }
 
 .time-line {
   flex: 1;
@@ -432,9 +432,9 @@ onMounted(() => {
   border-radius: 999px;
 }
 
-.type-major { background: rgba(236, 72, 153, 0.15); color: var(--color-domain-ui-fill); border: 1px solid rgba(236, 72, 153, 0.3); }
-.type-feature { background: rgba(59, 130, 246, 0.15); color: var(--color-accent); border: 1px solid rgba(59, 130, 246, 0.3); }
-.type-sync { background: rgba(148, 163, 184, 0.15); color: var(--text-muted); border: 1px solid rgba(148, 163, 184, 0.25); }
+.type-major { background: color-mix(in srgb, var(--color-domain-ui) 15%, transparent); color: var(--color-domain-ui-fill); border: 1px solid color-mix(in srgb, var(--color-domain-ui) 30%, transparent); }
+.type-feature { background: color-mix(in srgb, var(--color-accent) 15%, transparent); color: var(--color-accent); border: 1px solid color-mix(in srgb, var(--color-accent) 30%, transparent); }
+.type-sync { background: color-mix(in srgb, var(--color-accent) 15%, transparent); color: var(--text-muted); border: 1px solid color-mix(in srgb, var(--color-accent) 25%, transparent); }
 
 .entry-stat-pill {
   font-size: 11px;

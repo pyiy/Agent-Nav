@@ -487,7 +487,7 @@ const handleImageError = (event) => {
 
 .drag-handle:hover {
   color: var(--color-domain-search);
-  background: rgba(52, 152, 219, 0.1);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
 }
 
 .drag-handle:active {

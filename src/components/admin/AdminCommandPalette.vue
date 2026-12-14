@@ -350,7 +350,7 @@ onBeforeUnmount(() => {
 }
 
 .cmd-item.active, .cmd-item:hover {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.15));
+  background: var(--tag-bg, color-mix(in srgb, var(--color-accent) 15%, transparent));
   color: var(--tag-text, var(--primary));
 }
 
@@ -394,7 +394,7 @@ onBeforeUnmount(() => {
 .cmd-repo-tag {
   font-size: 11px;
   color: var(--tag-text, var(--primary));
-  background: var(--tag-bg, rgba(59, 130, 246, 0.1));
+  background: var(--tag-bg, color-mix(in srgb, var(--color-accent) 10%, transparent));
   padding: 1px 6px;
   border-radius: 4px;
 }

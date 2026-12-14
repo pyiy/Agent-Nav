@@ -270,7 +270,7 @@ const tabTitle = computed(() => tabTitleMap[props.currentTab] || '控制台')
 
 .save-gh-btn:hover:not(:disabled) {
   background: var(--primary-hover, var(--text-muted));
-  box-shadow: 0 0 12px rgba(37, 99, 235, 0.4);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--color-accent) 40%, transparent);
 }
 
 .save-gh-btn:disabled {

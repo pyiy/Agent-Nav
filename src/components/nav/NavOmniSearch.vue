@@ -354,7 +354,7 @@ defineExpose({ focusSearch })
   background: var(--color-background-soft);
   border-bottom: 1px solid var(--color-border);
   backdrop-filter: blur(16px);
-  transition: background-color 0.3s ease, border-color 0.3s ease;
+  transition: background-color var(--duration-content) ease-out, border-color var(--duration-content) ease-out;
 }
 
 .mobile-brand {
@@ -366,11 +366,11 @@ defineExpose({ focusSearch })
 .mobile-logo {
   width: 32px;
   height: 32px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
 }
 
 .mobile-title {
-  font-size: 16px;
+  font-size: var(--text-body-lg);
   font-weight: 700;
   color: var(--color-heading);
 }
@@ -385,9 +385,11 @@ defineExpose({ focusSearch })
   align-items: center;
   background: var(--color-background);
   border: 1px solid var(--color-border);
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
   padding: 4px 12px 4px 8px;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+  transition: border-color var(--duration-feedback) ease-out,
+              box-shadow var(--duration-feedback) ease-out,
+              background-color var(--duration-feedback) ease-out;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
 }
 
@@ -397,7 +399,7 @@ defineExpose({ focusSearch })
 
 .omni-search-container.is-focused {
   border-color: var(--color-accent);
-  box-shadow: 0 0 0 3px rgba(30, 102, 209, 0.14), 0 2px 8px rgba(0, 0, 0, 0.04);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 14%, transparent), 0 2px 8px rgba(0, 0, 0, 0.04);
 }
 
 .engine-dropdown {
@@ -413,10 +415,10 @@ defineExpose({ focusSearch })
   padding: 4px 6px;
   background: transparent;
   border: none;
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   cursor: pointer;
   color: var(--color-text-meta);
-  transition: background-color 0.15s ease;
+  transition: background-color var(--duration-feedback) ease-out;
 }
 
 .engine-trigger:hover {
@@ -440,7 +442,7 @@ defineExpose({ focusSearch })
   width: 140px;
   background: var(--color-background);
   border: 1px solid var(--color-border);
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   padding: 4px;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
   z-index: 100;
@@ -456,11 +458,11 @@ defineExpose({ focusSearch })
   align-items: center;
   gap: 8px;
   padding: 8px 10px;
-  border-radius: 6px;
-  font-size: 13px;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-caption);
   color: var(--color-text);
   cursor: pointer;
-  transition: background-color 0.15s ease;
+  transition: background-color var(--duration-feedback) ease-out;
 }
 
 .engine-menu-item:hover {
@@ -503,14 +505,14 @@ defineExpose({ focusSearch })
   border: none;
   background: transparent;
   outline: none;
-  font-size: 14px;
+  font-size: var(--text-body-md);
   color: var(--color-heading);
   padding: 6px 0;
 }
 
 .omni-input::placeholder {
   color: var(--color-text-subtle);
-  font-size: 13px;
+  font-size: var(--text-caption);
 }
 
 .clear-input-btn {
@@ -519,8 +521,8 @@ defineExpose({ focusSearch })
   color: var(--color-text-subtle);
   cursor: pointer;
   padding: 2px 6px;
-  font-size: 13px;
-  border-radius: 4px;
+  font-size: var(--text-caption);
+  border-radius: var(--radius-sm);
 }
 
 .clear-input-btn:hover {
@@ -529,10 +531,10 @@ defineExpose({ focusSearch })
 
 .shortcut-badge {
   font-family: inherit;
-  font-size: 11px;
+  font-size: var(--text-label-xs);
   font-weight: 600;
   padding: 2px 6px;
-  border-radius: 5px;
+  border-radius: var(--radius-sm);
   background: var(--color-background-mute);
   color: var(--color-text-subtle);
   border: 1px solid var(--color-border);
@@ -555,16 +557,16 @@ defineExpose({ focusSearch })
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   font-weight: 500;
   color: var(--color-heading);
   padding: 5px 10px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   background: var(--color-background);
   border: 1px solid var(--color-border);
   text-decoration: none;
   white-space: nowrap;
-  transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all var(--duration-feedback) ease-out;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.03);
 }
 
@@ -589,16 +591,16 @@ defineExpose({ focusSearch })
 }
 
 .update-link-text {
-  font-size: 12px;
+  font-size: var(--text-label-sm);
 }
 
 .catalog-date-pill {
-  font-size: 10.5px;
+  font-size: var(--text-label-xs);
   font-weight: 600;
   color: var(--color-text-meta);
   background: var(--color-background-soft);
   padding: 1px 6px;
-  border-radius: 4px;
+  border-radius: var(--radius-sm);
   border: 1px solid var(--color-border);
   letter-spacing: -0.2px;
 }
@@ -623,12 +625,12 @@ defineExpose({ focusSearch })
   justify-content: center;
   width: 36px;
   height: 36px;
-  border-radius: 9px;
+  border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
   background: var(--color-background);
   color: var(--color-text);
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .theme-toggle-btn:hover,
@@ -672,14 +674,14 @@ defineExpose({ focusSearch })
 
 .drawer-header h3 {
   margin: 0;
-  font-size: 16px;
+  font-size: var(--text-body-lg);
   color: var(--color-heading);
 }
 
 .drawer-close-btn {
   background: transparent;
   border: none;
-  font-size: 16px;
+  font-size: var(--text-body-lg);
   cursor: pointer;
   color: var(--color-text-meta);
 }
@@ -709,8 +711,8 @@ defineExpose({ focusSearch })
   align-items: center;
   gap: 10px;
   padding: 10px 12px;
-  border-radius: 8px;
-  font-size: 14px;
+  border-radius: var(--radius-md);
+  font-size: var(--text-body-md);
   color: var(--color-text);
   cursor: pointer;
 }
@@ -721,9 +723,9 @@ defineExpose({ focusSearch })
 
 .drawer-count {
   margin-left: auto;
-  font-size: 11px;
+  font-size: var(--text-label-xs);
   padding: 1px 6px;
-  border-radius: 8px;
+  border-radius: var(--radius-pill);
   background: var(--color-background-mute);
   color: var(--color-text-meta);
 }
@@ -741,27 +743,27 @@ defineExpose({ focusSearch })
   display: block;
   text-align: center;
   padding: 10px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   background: var(--color-background-mute);
   color: var(--color-heading);
   text-decoration: none;
-  font-size: 13.5px;
+  font-size: var(--text-body-md);
   font-weight: 500;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .drawer-amp-link {
   display: block;
   text-align: center;
   padding: 10px;
-  border-radius: 8px;
-  background: rgba(30, 102, 209, 0.08);
-  border: 1px solid rgba(30, 102, 209, 0.2);
+  border-radius: var(--radius-md);
+  background: color-mix(in srgb, var(--color-accent) 8%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 20%, transparent);
   color: var(--color-accent);
   text-decoration: none;
-  font-size: 13.5px;
+  font-size: var(--text-body-md);
   font-weight: 600;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .drawer-amp-link:hover {
@@ -809,7 +811,7 @@ defineExpose({ focusSearch })
   }
 
   .mobile-title {
-    font-size: 15px;
+    font-size: var(--text-body-lg);
     font-weight: 700;
   }
 
@@ -829,15 +831,15 @@ defineExpose({ focusSearch })
     justify-content: center;
     gap: 4px;
     padding: 5px 9px;
-    border-radius: 8px;
-    font-size: 11.5px;
+    border-radius: var(--radius-md);
+    font-size: var(--text-label-sm);
     font-weight: 600;
     color: var(--color-accent);
-    background: rgba(30, 102, 209, 0.08);
-    border: 1px solid rgba(30, 102, 209, 0.22);
+    background: color-mix(in srgb, var(--color-accent) 8%, transparent);
+    border: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
     text-decoration: none;
     line-height: 1;
-    transition: all 0.15s ease;
+    transition: all var(--duration-feedback) ease-out;
   }
 
   .search-box-wrapper {

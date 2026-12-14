@@ -233,7 +233,7 @@ const handleLogoError = (e) => {
 .logo {
   width: 32px;
   height: 32px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   object-fit: cover;
   flex-shrink: 0;
 }
@@ -246,8 +246,8 @@ const handleLogoError = (e) => {
 
 .site-title {
   margin: 0;
-  font-size: 15px;
-  font-weight: 800;
+  font-size: var(--text-body-lg);
+  font-weight: 600;
   color: var(--color-heading);
   line-height: 1.2;
   white-space: nowrap;
@@ -256,7 +256,7 @@ const handleLogoError = (e) => {
 }
 
 .site-tag {
-  font-size: 11px;
+  font-size: var(--text-label-sm);
   color: var(--color-text-subtle);
   font-weight: 500;
 }
@@ -269,13 +269,13 @@ const handleLogoError = (e) => {
   align-items: center;
   gap: 8px;
   padding: 7px 10px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
   cursor: pointer;
   font: inherit;
   text-align: left;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .sidebar-search-trigger:hover {
@@ -288,25 +288,25 @@ const handleLogoError = (e) => {
 }
 
 .search-trigger-icon {
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   color: var(--color-text-subtle);
 }
 
 .search-trigger-text {
   flex: 1;
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   color: var(--color-text-meta);
   font-weight: 600;
 }
 
 .sidebar-kbd {
-  font-size: 10px;
+  font-size: var(--text-label-xs);
   padding: 1px 4px;
-  border-radius: 4px;
+  border-radius: var(--radius-sm);
   background: var(--color-background);
   border: 1px solid var(--color-border);
   color: var(--color-text-subtle);
-  font-family: monospace;
+  font-family: var(--font-mono);
 }
 
 .category-nav {
@@ -341,11 +341,11 @@ const handleLogoError = (e) => {
   align-items: center;
   gap: 9px;
   padding: 8px 10px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
   color: var(--color-text-meta);
-  font-size: 13px;
+  font-size: var(--text-caption);
   font-weight: 500;
 }
 
@@ -358,24 +358,30 @@ const handleLogoError = (e) => {
   transform: scale(0.97);
 }
 
+/* 选中分类做成实心墨块：全站唯一的"黑"，作为年鉴版的视觉锚点 */
 .category-item.is-active {
-  background: var(--color-accent-bg);
-  color: var(--color-accent);
-  font-weight: 700;
+  background: var(--color-heading);
+  color: var(--color-background);
+  font-weight: 500;
+}
+
+.category-item.is-active:hover {
+  background: var(--color-heading);
+  color: var(--color-background);
 }
 
 .category-icon {
   width: 24px;
   height: 24px;
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  font-size: 13px;
+  font-size: var(--text-caption);
   flex-shrink: 0;
   background: var(--color-background-soft);
   color: var(--color-text-meta);
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .category-item:hover .category-icon {
@@ -384,8 +390,8 @@ const handleLogoError = (e) => {
 }
 
 .category-item.is-active .category-icon {
-  background: var(--color-accent-ring);
-  color: var(--color-accent);
+  background: transparent;
+  color: var(--color-background);
 }
 
 .category-name {
@@ -396,17 +402,18 @@ const handleLogoError = (e) => {
 }
 
 .category-count {
-  font-size: 11px;
+  font-size: var(--text-label-xs);
   padding: 1px 6px;
-  border-radius: 10px;
+  border-radius: var(--radius-pill);
   background: var(--color-background-soft);
   color: var(--color-text-subtle);
   font-weight: 600;
 }
 
 .category-item.is-active .category-count {
-  background: var(--color-accent-ring);
-  color: var(--color-accent);
+  background: color-mix(in srgb, var(--color-background) 20%, transparent);
+  color: var(--color-background);
+  font-weight: 500;
 }
 
 /* 精选专区入口卡片 */
@@ -425,7 +432,7 @@ const handleLogoError = (e) => {
 }
 
 .divider-label {
-  font-size: 11px;
+  font-size: var(--text-label-sm);
   font-weight: 700;
   color: var(--color-text-subtle);
   text-transform: uppercase;
@@ -437,11 +444,11 @@ const handleLogoError = (e) => {
   align-items: center;
   gap: 9px;
   padding: 8px 10px;
-  border-radius: 10px;
+  border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
   cursor: pointer;
-  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all var(--duration-feedback) ease-out;
   text-decoration: none;
   color: inherit;
 }
@@ -467,7 +474,7 @@ const handleLogoError = (e) => {
 .entry-icon-wrap {
   width: 28px;
   height: 28px;
-  border-radius: 7px;
+  border-radius: var(--radius-sm);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -499,15 +506,15 @@ const handleLogoError = (e) => {
 }
 
 .entry-title {
-  font-size: 12.5px;
+  font-size: var(--text-label-sm);
   font-weight: 700;
   color: var(--color-heading);
 }
 
 .entry-count-pill {
-  font-size: 10px;
+  font-size: var(--text-label-xs);
   padding: 1px 5px;
-  border-radius: 8px;
+  border-radius: var(--radius-pill);
   font-weight: 700;
 }
 
@@ -522,7 +529,7 @@ const handleLogoError = (e) => {
 }
 
 .entry-desc {
-  font-size: 10.5px;
+  font-size: var(--text-label-sm);
   color: var(--color-text-subtle);
   white-space: nowrap;
   overflow: hidden;
@@ -530,9 +537,9 @@ const handleLogoError = (e) => {
 }
 
 .entry-arrow {
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   color: var(--color-text-subtle);
-  transition: transform 0.15s ease;
+  transition: transform var(--duration-feedback) ease-out;
 }
 
 .showcase-entry-card:hover .entry-arrow {
@@ -556,13 +563,13 @@ const handleLogoError = (e) => {
   display: flex;
   align-items: center;
   justify-content: center;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   color: var(--color-text-meta);
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
   text-decoration: none;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .footer-link:hover {

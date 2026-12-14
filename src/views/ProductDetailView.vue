@@ -568,7 +568,7 @@ watch(
 .product-detail-action-button.is-pinned {
   border-color: var(--color-pin-fill);
   color: var(--color-pin);
-  background: rgba(250, 219, 20, 0.1);
+  background: color-mix(in srgb, var(--color-pin-fill) 10%, transparent);
 }
 
 .product-detail-back-button:active,
@@ -678,15 +678,15 @@ watch(
   font-weight: 600;
   padding: 3px 10px;
   border-radius: 6px;
-  background: rgba(99, 102, 241, 0.12);
+  background: var(--color-tag-indigo-bg);
   color: var(--color-tag-indigo);
-  border: 1px solid rgba(99, 102, 241, 0.25);
+  border: 1px solid var(--color-tag-indigo-border);
 }
 
 .product-tag-badge.tag-bot {
-  background: var(--tag-bot-bg, rgba(16, 185, 129, 0.12));
+  background: var(--tag-bot-bg, color-mix(in srgb, var(--color-success) 12%, transparent));
   color: var(--tag-bot-text, var(--color-success));
-  border-color: var(--tag-bot-border, rgba(16, 185, 129, 0.28));
+  border-color: var(--tag-bot-border, color-mix(in srgb, var(--color-success) 28%, transparent));
 }
 
 .product-detail-summary {
@@ -824,12 +824,12 @@ watch(
   padding: 2px 8px;
   border-radius: 6px;
   font-size: 12px;
-  background: rgba(82, 196, 26, 0.1);
+  background: color-mix(in srgb, var(--color-success) 10%, transparent);
   color: var(--color-success);
 }
 
 .repository-status.is-archived {
-  background: rgba(250, 173, 20, 0.1);
+  background: var(--color-warning-bg);
   color: var(--color-warning);
 }
 

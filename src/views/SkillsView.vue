@@ -44,7 +44,6 @@
             <div class="view-mode-toggle" role="group" aria-label="视图模式切换">
               <button
                 type="button"
-                class="view-toggle-btn"
                 :class="{ 'is-active': viewMode === 'grid' }"
                 title="全景 Bento 网格画廊模式"
                 @click="setViewMode('grid')"
@@ -54,7 +53,6 @@
               </button>
               <button
                 type="button"
-                class="view-toggle-btn"
                 :class="{ 'is-active': viewMode === 'split' }"
                 title="左右分栏对比工作台模式"
                 @click="setViewMode('split')"
@@ -822,46 +820,6 @@ onUnmounted(() => {
   color: var(--color-domain-ui);
 }
 
-/* 视图模式切换器 */
-.view-mode-toggle {
-  display: flex;
-  background: var(--color-background-soft);
-  padding: 3px;
-  border-radius: 8px;
-  border: 1px solid var(--color-border);
-  gap: 2px;
-}
-
-.view-toggle-btn {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-  padding: 5px 10px;
-  border-radius: 6px;
-  border: none;
-  background: transparent;
-  color: var(--color-text-meta);
-  font-size: 12.5px;
-  font-weight: 500;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.view-toggle-btn:hover {
-  color: var(--color-heading);
-}
-
-.view-toggle-btn:active {
-  transform: scale(0.96);
-}
-
-.view-toggle-btn.is-active {
-  background: var(--color-background);
-  color: var(--color-domain-ui);
-  font-weight: 700;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-}
-
 /* ==========================================================================
    模式 A：全景 Bento 网格画廊模式 (Gallery Grid)
    ========================================================================== */
@@ -897,10 +855,10 @@ onUnmounted(() => {
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
 }
 
-.gallery-bento-card.theme-ui:hover { border-color: var(--color-domain-ui); box-shadow: 0 8px 24px rgba(139, 92, 246, 0.12); }
-.gallery-bento-card.theme-search:hover { border-color: var(--color-domain-search); box-shadow: 0 8px 24px rgba(14, 165, 233, 0.12); }
-.gallery-bento-card.theme-dev:hover { border-color: var(--color-success); box-shadow: 0 8px 24px rgba(16, 185, 129, 0.12); }
-.gallery-bento-card.theme-strategy:hover { border-color: var(--color-warning); box-shadow: 0 8px 24px rgba(245, 158, 11, 0.12); }
+.gallery-bento-card.theme-ui:hover { border-color: var(--color-domain-ui); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-domain-ui) 12%, transparent); }
+.gallery-bento-card.theme-search:hover { border-color: var(--color-domain-search); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-domain-search) 12%, transparent); }
+.gallery-bento-card.theme-dev:hover { border-color: var(--color-success); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-success) 12%, transparent); }
+.gallery-bento-card.theme-strategy:hover { border-color: var(--color-warning); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-pin-fill) 12%, transparent); }
 
 .card-header-bar {
   display: flex;
@@ -947,10 +905,10 @@ onUnmounted(() => {
   font-weight: 600;
 }
 
-.category-badge.badge-ui { background: rgba(139, 92, 246, 0.12); color: var(--color-domain-ui); }
-.category-badge.badge-search { background: rgba(14, 165, 233, 0.12); color: var(--color-domain-search); }
-.category-badge.badge-dev { background: rgba(16, 185, 129, 0.12); color: var(--color-success); }
-.category-badge.badge-strategy { background: rgba(245, 158, 11, 0.12); color: var(--color-warning); }
+.category-badge.badge-ui { background: color-mix(in srgb, var(--color-domain-ui) 12%, transparent); color: var(--color-domain-ui); }
+.category-badge.badge-search { background: color-mix(in srgb, var(--color-domain-search) 12%, transparent); color: var(--color-domain-search); }
+.category-badge.badge-dev { background: color-mix(in srgb, var(--color-success) 12%, transparent); color: var(--color-success); }
+.category-badge.badge-strategy { background: color-mix(in srgb, var(--color-pin-fill) 12%, transparent); color: var(--color-warning); }
 
 .card-summary {
   margin: 0;
@@ -1038,7 +996,7 @@ onUnmounted(() => {
 
 .cmd-snippet-bar:hover {
   background: var(--color-background-mute);
-  border-color: rgba(139, 92, 246, 0.4);
+  border-color: color-mix(in srgb, var(--color-domain-ui) 40%, transparent);
 }
 
 .cmd-snippet-bar:active {
@@ -1046,7 +1004,7 @@ onUnmounted(() => {
 }
 
 .cmd-snippet-bar.is-copied {
-  background: rgba(16, 185, 129, 0.12);
+  background: color-mix(in srgb, var(--color-success) 12%, transparent);
   border-color: var(--color-success);
 }
 
@@ -1093,13 +1051,13 @@ onUnmounted(() => {
 
 .cmd-snippet-bar:hover .cmd-copy-btn {
   color: var(--color-domain-ui);
-  border-color: rgba(139, 92, 246, 0.3);
+  border-color: color-mix(in srgb, var(--color-domain-ui) 30%, transparent);
 }
 
 .cmd-snippet-bar.is-copied .cmd-copy-btn {
   color: var(--color-success);
   border-color: var(--color-success);
-  background: rgba(16, 185, 129, 0.15);
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
 }
 
 /* 底部操作按钮行 */
@@ -1140,7 +1098,7 @@ onUnmounted(() => {
 }
 
 .action-copy-prompt.is-copied {
-  background: rgba(16, 185, 129, 0.15);
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
   color: var(--color-success);
   border-color: var(--color-success);
 }
@@ -1243,7 +1201,7 @@ onUnmounted(() => {
   font-size: 11px;
   padding: 2px 8px;
   border-radius: 10px;
-  background: rgba(139, 92, 246, 0.15);
+  background: color-mix(in srgb, var(--color-domain-ui) 15%, transparent);
   color: var(--color-domain-ui);
   font-weight: 700;
 }
@@ -1279,22 +1237,22 @@ onUnmounted(() => {
 
 .skill-bento-card.theme-ui.is-selected {
   border-color: var(--color-domain-ui);
-  background: rgba(139, 92, 246, 0.05);
+  background: color-mix(in srgb, var(--color-domain-ui) 5%, transparent);
   box-shadow: 0 0 0 1.5px var(--color-domain-ui);
 }
 .skill-bento-card.theme-search.is-selected {
   border-color: var(--color-domain-search);
-  background: rgba(14, 165, 233, 0.05);
+  background: color-mix(in srgb, var(--color-domain-search) 5%, transparent);
   box-shadow: 0 0 0 1.5px var(--color-domain-search);
 }
 .skill-bento-card.theme-dev.is-selected {
   border-color: var(--color-success);
-  background: rgba(16, 185, 129, 0.05);
+  background: color-mix(in srgb, var(--color-success) 5%, transparent);
   box-shadow: 0 0 0 1.5px var(--color-success);
 }
 .skill-bento-card.theme-strategy.is-selected {
   border-color: var(--color-warning);
-  background: rgba(245, 158, 11, 0.05);
+  background: color-mix(in srgb, var(--color-pin-fill) 5%, transparent);
   box-shadow: 0 0 0 1.5px var(--color-warning);
 }
 
@@ -1341,10 +1299,10 @@ onUnmounted(() => {
   font-weight: 600;
 }
 
-.pill-ui { background: rgba(139, 92, 246, 0.12); color: var(--color-domain-ui); }
-.pill-search { background: rgba(14, 165, 233, 0.12); color: var(--color-domain-search); }
-.pill-dev { background: rgba(16, 185, 129, 0.12); color: var(--color-success); }
-.pill-strategy { background: rgba(245, 158, 11, 0.12); color: var(--color-warning); }
+.pill-ui { background: color-mix(in srgb, var(--color-domain-ui) 12%, transparent); color: var(--color-domain-ui); }
+.pill-search { background: color-mix(in srgb, var(--color-domain-search) 12%, transparent); color: var(--color-domain-search); }
+.pill-dev { background: color-mix(in srgb, var(--color-success) 12%, transparent); color: var(--color-success); }
+.pill-strategy { background: color-mix(in srgb, var(--color-pin-fill) 12%, transparent); color: var(--color-warning); }
 
 .card-desc {
   margin: 0;
@@ -1400,10 +1358,10 @@ onUnmounted(() => {
   flex-shrink: 0;
 }
 
-.icon-bg-ui { background: rgba(139, 92, 246, 0.1); border: 1px solid rgba(139, 92, 246, 0.2); }
-.icon-bg-search { background: rgba(14, 165, 233, 0.1); border: 1px solid rgba(14, 165, 233, 0.2); }
-.icon-bg-dev { background: rgba(16, 185, 129, 0.1); border: 1px solid rgba(16, 185, 129, 0.2); }
-.icon-bg-strategy { background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.2); }
+.icon-bg-ui { background: color-mix(in srgb, var(--color-domain-ui) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-domain-ui) 20%, transparent); }
+.icon-bg-search { background: color-mix(in srgb, var(--color-domain-search) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-domain-search) 20%, transparent); }
+.icon-bg-dev { background: color-mix(in srgb, var(--color-success) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-success) 20%, transparent); }
+.icon-bg-strategy { background: color-mix(in srgb, var(--color-pin-fill) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-pin-fill) 20%, transparent); }
 
 .header-text-block {
   flex: 1;
@@ -1429,10 +1387,10 @@ onUnmounted(() => {
   font-weight: 700;
 }
 
-.badge-ui { background: rgba(139, 92, 246, 0.15); color: var(--color-domain-ui); }
-.badge-search { background: rgba(14, 165, 233, 0.15); color: var(--color-domain-search); }
-.badge-dev { background: rgba(16, 185, 129, 0.15); color: var(--color-success); }
-.badge-strategy { background: rgba(245, 158, 11, 0.15); color: var(--color-warning); }
+.badge-ui { background: color-mix(in srgb, var(--color-domain-ui) 15%, transparent); color: var(--color-domain-ui); }
+.badge-search { background: color-mix(in srgb, var(--color-domain-search) 15%, transparent); color: var(--color-domain-search); }
+.badge-dev { background: color-mix(in srgb, var(--color-success) 15%, transparent); color: var(--color-success); }
+.badge-strategy { background: color-mix(in srgb, var(--color-pin-fill) 15%, transparent); color: var(--color-warning); }
 
 .badge-sop {
   font-size: 11px;
@@ -1452,8 +1410,8 @@ onUnmounted(() => {
 
 /* 核心准则卡片 */
 .principles-box {
-  background: rgba(16, 185, 129, 0.04);
-  border-color: rgba(16, 185, 129, 0.25);
+  background: color-mix(in srgb, var(--color-success) 4%, transparent);
+  border-color: color-mix(in srgb, var(--color-success) 25%, transparent);
 }
 
 .principles-list {
@@ -1519,7 +1477,7 @@ onUnmounted(() => {
 .btn-color-strategy { color: var(--color-warning); }
 
 .btn-copy-action:hover {
-  background: rgba(139, 92, 246, 0.12);
+  background: color-mix(in srgb, var(--color-domain-ui) 12%, transparent);
 }
 
 .code-box-single {

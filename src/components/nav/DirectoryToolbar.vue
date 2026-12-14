@@ -34,11 +34,11 @@
         </div>
 
         <!-- 视图切换 (网格/列表) -->
-        <div class="directory-view-toggle" role="group" aria-label="查看方式">
+        <div class="view-mode-toggle" role="group" aria-label="查看方式">
           <button
             type="button"
-            class="view-btn"
             :class="{ 'is-active': viewMode === 'grid' }"
+            :aria-pressed="viewMode === 'grid'"
             aria-label="网格查看"
             title="网格查看"
             @click="$emit('update:viewMode', 'grid')"
@@ -49,8 +49,8 @@
           </button>
           <button
             type="button"
-            class="view-btn"
             :class="{ 'is-active': viewMode === 'list' }"
+            :aria-pressed="viewMode === 'list'"
             aria-label="列表查看"
             title="列表查看"
             @click="$emit('update:viewMode', 'list')"
@@ -216,11 +216,11 @@ defineEmits([
 }
 
 .hero-title {
-  font-size: 20px;
-  font-weight: 700;
+  font-size: var(--text-title-lg);
+  font-weight: 600;
   color: var(--color-heading);
   margin: 0;
-  letter-spacing: -0.4px;
+  letter-spacing: -0.015em;
 }
 
 .directory-stats-badge {
@@ -228,10 +228,10 @@ defineEmits([
   align-items: center;
   gap: 6px;
   padding: 4px 10px;
-  border-radius: 20px;
+  border-radius: var(--radius-pill);
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   color: var(--color-text-meta);
 }
 
@@ -256,12 +256,11 @@ defineEmits([
 .directory-toolbar {
   background: var(--color-background);
   border: 1px solid var(--color-border);
-  border-radius: 12px;
+  border-radius: var(--radius-lg);
   padding: 10px 14px;
   display: flex;
   flex-direction: column;
   gap: 8px;
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
 }
 
 .quick-filters-row {
@@ -280,14 +279,14 @@ defineEmits([
 
 .filter-pill {
   padding: 5px 12px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
   color: var(--color-text-meta);
-  font-size: 12.5px;
+  font-size: var(--text-label-sm);
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.15s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .filter-pill:hover {
@@ -301,43 +300,10 @@ defineEmits([
 }
 
 .filter-pill.is-active {
-  background: var(--color-accent-fill);
-  border-color: var(--color-accent-fill);
-  color: var(--color-on-primary);
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent);
   font-weight: 600;
-  box-shadow: 0 1px 4px var(--color-accent-ring);
-}
-
-.directory-view-toggle {
-  display: flex;
-  background: var(--color-background-soft);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
-  padding: 2px;
-  gap: 2px;
-}
-
-.view-btn {
-  padding: 5px 8px;
-  border-radius: 6px;
-  border: none;
-  background: transparent;
-  color: var(--color-text-subtle);
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition: all 0.15s ease;
-}
-
-.view-btn:hover {
-  color: var(--color-heading);
-}
-
-.view-btn.is-active {
-  background: var(--color-background);
-  color: var(--color-heading);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
 }
 
 /* 能力标签行 */
@@ -351,7 +317,7 @@ defineEmits([
 }
 
 .pills-label {
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   font-weight: 700;
   color: var(--color-text-subtle);
   text-transform: uppercase;
@@ -366,14 +332,14 @@ defineEmits([
 
 .cap-pill {
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: var(--radius-md);
   border: 1px solid transparent;
   background: var(--color-background-soft);
   color: var(--color-text-meta);
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   font-weight: 500;
   cursor: pointer;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .cap-pill:hover {
@@ -408,17 +374,17 @@ defineEmits([
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 12.5px;
+  font-size: var(--text-label-sm);
   color: var(--color-text-meta);
 }
 
 .toolbar-select {
   padding: 5px 10px;
-  border-radius: 6px;
+  border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
   color: var(--color-heading);
-  font-size: 12.5px;
+  font-size: var(--text-label-sm);
   font-weight: 500;
   outline: none;
   cursor: pointer;
@@ -430,14 +396,14 @@ defineEmits([
 
 .clear-filters-btn {
   padding: 4px 10px;
-  border-radius: 6px;
+  border-radius: var(--radius-md);
   border: 1px dashed var(--color-border);
   background: transparent;
   color: var(--color-text-subtle);
-  font-size: 12px;
+  font-size: var(--text-label-sm);
   cursor: pointer;
   margin-left: auto;
-  transition: all 0.15s ease;
+  transition: all var(--duration-feedback) ease-out;
 }
 
 .clear-filters-btn:hover {
@@ -457,14 +423,14 @@ defineEmits([
   }
 
   .hero-title {
-    font-size: 18px;
+    font-size: var(--text-title-md);
     line-height: 1.3;
   }
 
   .directory-toolbar {
     padding: 12px;
     gap: 10px;
-    border-radius: 12px;
+    border-radius: var(--radius-lg);
   }
 
   .quick-filters-row {
@@ -488,10 +454,10 @@ defineEmits([
   .filter-pill {
     flex-shrink: 0;
     padding: 5px 12px;
-    font-size: 12px;
+    font-size: var(--text-label-sm);
   }
 
-  .directory-view-toggle {
+  .view-mode-toggle {
     align-self: flex-start;
   }
 
@@ -518,7 +484,7 @@ defineEmits([
   .cap-pill {
     flex-shrink: 0;
     padding: 4px 8px;
-    font-size: 11.5px;
+    font-size: var(--text-label-sm);
   }
 
   .filter-dropdowns-row {
@@ -530,12 +496,12 @@ defineEmits([
   .toolbar-select-label {
     flex: 1;
     min-width: 120px;
-    font-size: 12px;
+    font-size: var(--text-label-sm);
   }
 
   .toolbar-select {
     width: 100%;
-    font-size: 13px;
+    font-size: var(--text-caption);
     padding: 6px 8px;
   }
 

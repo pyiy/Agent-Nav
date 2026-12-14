@@ -93,7 +93,7 @@
 
           <!-- AI Agents 分类卡片列表 -->
           <section
-            v-for="category in displayedCategories"
+            v-for="(category, categoryIndex) in displayedCategories"
             :key="category.id"
             class="category-section"
             :class="{ 'is-featured-section': category.id === 'featured-agents' }"
@@ -101,6 +101,7 @@
           >
             <div class="category-section-header">
               <div class="header-left-title">
+                <span class="cat-ordinal" aria-hidden="true">{{ String(categoryIndex + 1).padStart(2, '0') }}</span>
                 <span class="cat-icon">{{ category.icon }}</span>
                 <h2 class="cat-name">{{ category.name }}</h2>
                 <span v-if="category.id === 'featured-agents'" class="featured-section-pill">
@@ -118,9 +119,10 @@
               :class="{ 'is-list-layout': viewMode === 'list' }"
             >
               <SiteCard
-                v-for="site in category.sites"
+                v-for="(site, siteIndex) in category.sites"
                 :key="site.id"
                 :site="site"
+                :entry-index="siteIndex + 1"
                 :category="category"
                 :view-mode="viewMode"
                 :is-pinned="isPinned(getProductKey(category, site))"
@@ -730,17 +732,30 @@ onUnmounted(() => {
 
 .header-left-title {
   display: flex;
-  align-items: center;
-  gap: 10px;
+  align-items: baseline;
+  gap: var(--space-sm);
+}
+
+/* 章节序号：年鉴的栏目编号，纯装饰，不承载信息 */
+.cat-ordinal {
+  font-family: var(--font-mono);
+  font-size: var(--text-display);
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--color-border-hover);
+  font-variant-numeric: tabular-nums;
 }
 
 .cat-icon {
-  font-size: 22px;
+  font-size: 20px;
+  align-self: center;
 }
 
 .cat-name {
-  font-size: 19px;
-  font-weight: 700;
+  font-size: var(--text-title-lg);
+  font-weight: 600;
+  line-height: 1.2;
   color: var(--color-heading);
   margin: 0;
 }
@@ -750,29 +765,32 @@ onUnmounted(() => {
   font-weight: 600;
   padding: 2px 8px;
   border-radius: 12px;
-  background: rgba(30, 102, 209, 0.1);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
   color: var(--color-accent);
-  border: 1px solid rgba(30, 102, 209, 0.22);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
   margin-left: 4px;
 }
 
 .category-section.is-featured-section .category-section-header {
-  border-bottom-color: rgba(30, 102, 209, 0.35);
+  border-bottom-color: color-mix(in srgb, var(--color-accent) 35%, transparent);
 }
 
 .cat-counter {
-  font-size: 12.5px;
-  color: var(--color-text-subtle);
+  font-size: var(--text-label-sm);
+  color: var(--color-text-meta);
 }
 
 .sites-container {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 16px;
+  gap: var(--space-md);
 }
 
+/* 目录行之间由 1px 分隔线定义节奏，不再用网格间距 */
 .sites-container.is-list-layout {
   grid-template-columns: 1fr;
+  gap: 0;
+  border-top: 1px solid var(--color-border);
 }
 
 /* FLIP 布局重排动效 */

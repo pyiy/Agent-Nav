@@ -907,7 +907,7 @@ const handleSave = async () => {
   background: var(--color-accent-bg);
   border-color: var(--color-accent);
   transform: rotate(3deg);
-  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.3);
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--color-accent) 30%, transparent);
 }
 
 .draggable-item.sortable-ghost {
@@ -933,7 +933,7 @@ const handleSave = async () => {
 
 .drag-handle:hover {
   color: var(--color-domain-search);
-  background: rgba(52, 152, 219, 0.1);
+  background: color-mix(in srgb, var(--color-accent) 10%, transparent);
 }
 
 .drag-handle:active {
