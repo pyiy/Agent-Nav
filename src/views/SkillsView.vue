@@ -64,14 +64,14 @@
           </div>
         </div>
       </div>
-        <div class="toolbar-filter-row flex flex-wrap items-center gap-2 pt-3" role="group" aria-label="来源筛选">
-          <span class="text-xs opacity-70">来源</span>
-          <button v-for="host in hostOptions" :key="host" type="button" class="rounded-full border px-3 py-1 text-xs transition-opacity" :class="activeHost === host ? 'border-current font-semibold' : 'opacity-70 hover:opacity-100'" :aria-pressed="activeHost === host" @click="activeHost = host">{{ host === 'all' ? '全部来源' : host }}</button>
+        <div class="filter-row" role="group" aria-label="来源筛选">
+          <span class="filter-row-label">来源</span>
+          <button v-for="host in hostOptions" :key="host" type="button" class="filter-tag" :class="{ 'is-active': activeHost === host }" :aria-pressed="activeHost === host" @click="activeHost = host">{{ host === 'all' ? '全部来源' : host }}</button>
         </div>
-        <div class="toolbar-filter-row flex flex-wrap items-center gap-2 pt-2" role="group" aria-label="触发场景筛选">
-          <span class="text-xs opacity-70">场景</span>
-          <button type="button" class="rounded-full border px-3 py-1 text-xs transition-opacity" :class="activeTrigger === '' ? 'border-current font-semibold' : 'opacity-70 hover:opacity-100'" :aria-pressed="activeTrigger === ''" @click="activeTrigger = ''">全部场景</button>
-          <button v-for="trigger in triggerOptions" :key="trigger" type="button" class="rounded-full border px-3 py-1 text-xs transition-opacity" :class="activeTrigger === trigger ? 'border-current font-semibold' : 'opacity-70 hover:opacity-100'" :aria-pressed="activeTrigger === trigger" @click="activeTrigger = trigger">{{ trigger }}</button>
+        <div class="filter-row" role="group" aria-label="触发场景筛选">
+          <span class="filter-row-label">场景</span>
+          <button type="button" class="filter-tag" :class="{ 'is-active': activeTrigger === '' }" :aria-pressed="activeTrigger === ''" @click="activeTrigger = ''">全部场景</button>
+          <button v-for="trigger in triggerOptions" :key="trigger" type="button" class="filter-tag" :class="{ 'is-active': activeTrigger === trigger }" :aria-pressed="activeTrigger === trigger" @click="activeTrigger = trigger">{{ trigger }}</button>
         </div>
     </header>
 
@@ -820,6 +820,54 @@ onUnmounted(() => {
   color: var(--color-domain-ui);
 }
 
+/* 筛选行。此前这里用的是 Tailwind 工具类（flex / gap-2 / px-3 …），
+   但项目并未安装 Tailwind，布局完全没生效：标签无间距、无内边距，
+   在窄行里挤成一片。这里补上真正的实现。 */
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs);
+  margin-top: var(--space-sm);
+}
+
+.filter-row-label {
+  margin-right: var(--space-xs);
+  color: var(--color-text-subtle);
+  font-size: var(--text-label-sm);
+  letter-spacing: 0.02em;
+}
+
+.filter-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px var(--space-sm);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-pill);
+  background: var(--color-background);
+  color: var(--color-text-meta);
+  font-size: var(--text-label-sm);
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: color var(--duration-feedback) ease-out,
+              background-color var(--duration-feedback) ease-out,
+              border-color var(--duration-feedback) ease-out;
+}
+
+.filter-tag:hover {
+  background: var(--color-background-mute);
+  border-color: var(--color-border-hover);
+  color: var(--color-heading);
+}
+
+.filter-tag.is-active {
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent-border);
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
 /* ==========================================================================
    模式 A：全景 Bento 网格画廊模式 (Gallery Grid)
    ========================================================================== */
@@ -858,7 +906,7 @@ onUnmounted(() => {
 .gallery-bento-card.theme-ui:hover { border-color: var(--color-domain-ui); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-domain-ui) 12%, transparent); }
 .gallery-bento-card.theme-search:hover { border-color: var(--color-domain-search); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-domain-search) 12%, transparent); }
 .gallery-bento-card.theme-dev:hover { border-color: var(--color-success); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-success) 12%, transparent); }
-.gallery-bento-card.theme-strategy:hover { border-color: var(--color-warning); box-shadow: 0 8px 24px color-mix(in srgb, var(--color-pin-fill) 12%, transparent); }
+.gallery-bento-card.theme-strategy:hover { border-color: var(--color-warning); box-shadow: 0 8px 24px var(--color-domain-strategy-bg); }
 
 .card-header-bar {
   display: flex;
@@ -908,7 +956,7 @@ onUnmounted(() => {
 .category-badge.badge-ui { background: color-mix(in srgb, var(--color-domain-ui) 12%, transparent); color: var(--color-domain-ui); }
 .category-badge.badge-search { background: color-mix(in srgb, var(--color-domain-search) 12%, transparent); color: var(--color-domain-search); }
 .category-badge.badge-dev { background: color-mix(in srgb, var(--color-success) 12%, transparent); color: var(--color-success); }
-.category-badge.badge-strategy { background: color-mix(in srgb, var(--color-pin-fill) 12%, transparent); color: var(--color-warning); }
+.category-badge.badge-strategy { background: var(--color-domain-strategy-bg); color: var(--color-warning); }
 
 .card-summary {
   margin: 0;
@@ -1252,7 +1300,7 @@ onUnmounted(() => {
 }
 .skill-bento-card.theme-strategy.is-selected {
   border-color: var(--color-warning);
-  background: color-mix(in srgb, var(--color-pin-fill) 5%, transparent);
+  background: color-mix(in srgb, var(--color-domain-strategy) 5%, transparent);
   box-shadow: 0 0 0 1.5px var(--color-warning);
 }
 
@@ -1302,7 +1350,7 @@ onUnmounted(() => {
 .pill-ui { background: color-mix(in srgb, var(--color-domain-ui) 12%, transparent); color: var(--color-domain-ui); }
 .pill-search { background: color-mix(in srgb, var(--color-domain-search) 12%, transparent); color: var(--color-domain-search); }
 .pill-dev { background: color-mix(in srgb, var(--color-success) 12%, transparent); color: var(--color-success); }
-.pill-strategy { background: color-mix(in srgb, var(--color-pin-fill) 12%, transparent); color: var(--color-warning); }
+.pill-strategy { background: var(--color-domain-strategy-bg); color: var(--color-warning); }
 
 .card-desc {
   margin: 0;
@@ -1361,7 +1409,7 @@ onUnmounted(() => {
 .icon-bg-ui { background: color-mix(in srgb, var(--color-domain-ui) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-domain-ui) 20%, transparent); }
 .icon-bg-search { background: color-mix(in srgb, var(--color-domain-search) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-domain-search) 20%, transparent); }
 .icon-bg-dev { background: color-mix(in srgb, var(--color-success) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-success) 20%, transparent); }
-.icon-bg-strategy { background: color-mix(in srgb, var(--color-pin-fill) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-pin-fill) 20%, transparent); }
+.icon-bg-strategy { background: color-mix(in srgb, var(--color-domain-strategy) 10%, transparent); border: 1px solid color-mix(in srgb, var(--color-domain-strategy) 20%, transparent); }
 
 .header-text-block {
   flex: 1;
@@ -1390,7 +1438,7 @@ onUnmounted(() => {
 .badge-ui { background: color-mix(in srgb, var(--color-domain-ui) 15%, transparent); color: var(--color-domain-ui); }
 .badge-search { background: color-mix(in srgb, var(--color-domain-search) 15%, transparent); color: var(--color-domain-search); }
 .badge-dev { background: color-mix(in srgb, var(--color-success) 15%, transparent); color: var(--color-success); }
-.badge-strategy { background: color-mix(in srgb, var(--color-pin-fill) 15%, transparent); color: var(--color-warning); }
+.badge-strategy { background: color-mix(in srgb, var(--color-domain-strategy) 15%, transparent); color: var(--color-warning); }
 
 .badge-sop {
   font-size: 11px;
