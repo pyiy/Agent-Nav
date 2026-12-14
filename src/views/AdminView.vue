@@ -455,22 +455,13 @@ onMounted(async () => {
 
 <style scoped>
 .shadcn-admin-root {
-  --bg: var(--bg);
-  --surface: var(--color-on-primary);
-  --surface-border: var(--surface-border);
-  --text-main: var(--text-muted);
-  --text-muted: var(--text-muted);
-  --primary: var(--primary);
-  --primary-hover: var(--text-muted);
-  --surface-subtle: var(--surface-subtle);
-  --surface-hover: rgba(0, 0, 0, 0.04);
-  --border-subtle: var(--surface-border);
-  --input-bg: var(--color-on-primary);
-  --card-bg: var(--color-on-primary);
-  --tag-bg: rgba(37, 99, 235, 0.08);
-  --tag-text: var(--primary);
-  --stat-box-bg: var(--bg);
-  --chip-bg: var(--surface-subtle);
+  /* --bg / --surface / --text-main / --text-muted / --primary / --tag-* / --stat-box-bg
+     等已由 base.css 的 Workspace & Admin 别名提供，并统一指向 --color-*（含深色），
+     这里只补后台专属令牌，不要再重定义第二套色值。 */
+
+  /* 实心主按钮专用底色：两种主题下都能承载白色文字（--primary 在深色下是浅蓝，只适合做文字与描边） */
+  --primary-fill: var(--color-accent-fill);
+  --primary-fill-hover: color-mix(in srgb, var(--color-accent-fill) 85%, var(--color-accent-strong));
 
   --color-success: var(--color-success-light);
   --color-success-bg: var(--color-success-bg-light);
@@ -495,23 +486,7 @@ onMounted(async () => {
 
 .shadcn-admin-root.dark,
 :global(.dark) .shadcn-admin-root {
-  --bg: var(--bg);
-  --surface: var(--surface);
-  --surface-border: var(--surface-border);
-  --text-main: var(--bg);
-  --text-muted: var(--text-muted);
-  --primary: var(--primary);
-  --primary-hover: var(--color-domain-search);
-  --surface-subtle: rgba(255, 255, 255, 0.03);
-  --surface-hover: rgba(255, 255, 255, 0.06);
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --input-bg: rgba(255, 255, 255, 0.04);
-  --card-bg: var(--surface);
-  --tag-bg: rgba(56, 189, 248, 0.15);
-  --tag-text: var(--primary);
-  --stat-box-bg: rgba(255, 255, 255, 0.02);
-  --chip-bg: rgba(255, 255, 255, 0.05);
-
+  /* 浅深差异已由 --color-* 在 .dark 中切换，此处只保留后台自己的状态色映射 */
   --color-success: var(--color-success-dark);
   --color-success-bg: var(--color-success-bg-dark);
   --color-success-border: var(--color-success-border-dark);
@@ -534,7 +509,7 @@ onMounted(async () => {
   align-items: center;
   justify-content: center;
   padding: 24px;
-  background: radial-gradient(circle at 50% 20%, rgba(37, 99, 235, 0.12) 0%, transparent 60%), var(--bg, var(--color-background-soft));
+  background: radial-gradient(circle at 50% 20%, color-mix(in srgb, var(--color-accent) 12%, transparent) 0%, transparent 60%), var(--bg, var(--color-background-soft));
 }
 
 .login-card {
@@ -562,8 +537,8 @@ onMounted(async () => {
   width: 48px;
   height: 48px;
   border-radius: 12px;
-  background: rgba(59, 130, 246, 0.15);
-  border: 1px solid rgba(59, 130, 246, 0.3);
+  background: color-mix(in srgb, var(--color-accent) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-accent) 30%, transparent);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -634,7 +609,7 @@ onMounted(async () => {
 .form-input:focus {
   border-color: var(--primary, var(--color-accent));
   background: var(--input-bg, rgba(255, 255, 255, 0.07));
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-domain-search) 20%, transparent);
 }
 
 .toggle-eye-btn {
@@ -655,7 +630,7 @@ onMounted(async () => {
 }
 
 .submit-login-btn {
-  background: var(--primary);
+  background: var(--primary-fill);
   color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
@@ -667,13 +642,13 @@ onMounted(async () => {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--color-accent) 35%, transparent);
   transition: all 0.15s;
 }
 
 .submit-login-btn:hover:not(:disabled) {
-  background: var(--text-muted);
-  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.5);
+  background: var(--primary-fill-hover);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--color-accent) 50%, transparent);
 }
 
 .submit-login-btn:disabled {
@@ -683,8 +658,8 @@ onMounted(async () => {
 
 .login-error-alert {
   padding: 10px 14px;
-  background: rgba(239, 68, 68, 0.15);
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  background: color-mix(in srgb, var(--color-danger) 15%, transparent);
+  border: 1px solid color-mix(in srgb, var(--color-danger) 30%, transparent);
   color: var(--color-danger);
   border-radius: 8px;
   font-size: 13px;
@@ -744,7 +719,7 @@ onMounted(async () => {
 .loading-state-overlay {
   position: absolute;
   inset: 0;
-  background: rgba(11, 15, 25, 0.7);
+  background: color-mix(in srgb, var(--overlay-backdrop) 88%, transparent);
   backdrop-filter: blur(4px);
   z-index: 50;
   display: flex;
@@ -846,11 +821,11 @@ onMounted(async () => {
 }
 
 :deep(.add-btn) {
-  background: var(--primary) !important;
+  background: var(--primary-fill) !important;
   color: var(--color-on-primary) !important;
 }
 :deep(.add-btn:hover) {
-  background: var(--text-muted) !important;
+  background: var(--primary-fill-hover) !important;
 }
 
 :deep(.save-btn), :deep(.save-title-btn) {
@@ -888,8 +863,8 @@ onMounted(async () => {
 }
 
 :deep(.stat-info), :deep(.drag-tip) {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.08)) !important;
-  border: 1px solid var(--border-subtle, rgba(59, 130, 246, 0.25)) !important;
+  background: var(--tag-bg, color-mix(in srgb, var(--color-accent) 8%, transparent)) !important;
+  border: 1px solid var(--border-subtle, color-mix(in srgb, var(--color-accent) 25%, transparent)) !important;
   border-radius: 8px !important;
   color: var(--primary, var(--color-accent)) !important;
   padding: 12px 16px !important;
@@ -907,7 +882,7 @@ onMounted(async () => {
 }
 
 :deep(.site-item:hover), :deep(.category-item:hover) {
-  border-color: var(--primary, rgba(56, 189, 248, 0.4)) !important;
+  border-color: var(--primary, color-mix(in srgb, var(--color-domain-search) 40%, transparent)) !important;
   transform: translateY(-1px) !important;
 }
 
@@ -923,7 +898,7 @@ onMounted(async () => {
 }
 
 :deep(.site-category) {
-  background: var(--tag-bg, rgba(59, 130, 246, 0.15)) !important;
+  background: var(--tag-bg, color-mix(in srgb, var(--color-accent) 15%, transparent)) !important;
   color: var(--tag-text, var(--color-accent)) !important;
   border-radius: 4px !important;
   font-size: 11px !important;
@@ -946,8 +921,8 @@ onMounted(async () => {
 }
 
 :deep(.delete-btn) {
-  background: rgba(239, 68, 68, 0.12) !important;
-  border: 1px solid rgba(239, 68, 68, 0.25) !important;
+  background: color-mix(in srgb, var(--color-danger) 12%, transparent) !important;
+  border: 1px solid color-mix(in srgb, var(--color-danger) 25%, transparent) !important;
   color: var(--color-danger) !important;
   border-radius: 6px !important;
   padding: 6px 12px !important;
@@ -956,7 +931,7 @@ onMounted(async () => {
 }
 
 :deep(.delete-btn:hover) {
-  background: rgba(239, 68, 68, 0.2) !important;
+  background: color-mix(in srgb, var(--color-danger) 20%, transparent) !important;
 }
 
 :deep(.modal-content) {
@@ -980,31 +955,31 @@ onMounted(async () => {
 }
 
 .shadcn-admin-root {
-  --color-info-bg: rgba(37, 99, 235, 0.1);
-  --color-info-border: rgba(37, 99, 235, 0.26);
-  --color-purple-bg: rgba(139, 92, 246, 0.1);
-  --color-purple-border: rgba(139, 92, 246, 0.28);
-  --color-pink-bg: rgba(236, 72, 153, 0.1);
-  --color-pink-border: rgba(236, 72, 153, 0.28);
-  --focus-ring: rgba(37, 99, 235, 0.2);
-  --banner-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(99, 102, 241, 0.06) 100%);
-  --glow-primary: 0 4px 14px rgba(37, 99, 235, 0.28);
+  --color-info-bg: color-mix(in srgb, var(--color-accent) 10%, transparent);
+  --color-info-border: color-mix(in srgb, var(--color-accent) 26%, transparent);
+  --color-purple-bg: color-mix(in srgb, var(--color-domain-ui) 10%, transparent);
+  --color-purple-border: color-mix(in srgb, var(--color-domain-ui) 28%, transparent);
+  --color-pink-bg: color-mix(in srgb, var(--color-domain-ui) 10%, transparent);
+  --color-pink-border: color-mix(in srgb, var(--color-domain-ui) 28%, transparent);
+  --focus-ring: color-mix(in srgb, var(--color-accent) 20%, transparent);
+  --banner-bg: linear-gradient(135deg, color-mix(in srgb, var(--color-accent) 8%, transparent) 0%, color-mix(in srgb, var(--color-accent) 6%, transparent) 100%);
+  --glow-primary: 0 4px 14px color-mix(in srgb, var(--color-accent) 28%, transparent);
 }
 
 :global(.dark) .shadcn-admin-root {
   --color-background-mute: rgba(255, 255, 255, 0.06);
-  --color-info-bg: rgba(59, 130, 246, 0.15);
-  --color-info-border: rgba(59, 130, 246, 0.3);
-  --color-purple-bg: rgba(139, 92, 246, 0.15);
-  --color-purple-border: rgba(139, 92, 246, 0.3);
-  --color-pink-bg: rgba(236, 72, 153, 0.15);
-  --color-pink-border: rgba(236, 72, 153, 0.3);
+  --color-info-bg: color-mix(in srgb, var(--color-accent) 15%, transparent);
+  --color-info-border: color-mix(in srgb, var(--color-accent) 30%, transparent);
+  --color-purple-bg: color-mix(in srgb, var(--color-domain-ui) 15%, transparent);
+  --color-purple-border: color-mix(in srgb, var(--color-domain-ui) 30%, transparent);
+  --color-pink-bg: color-mix(in srgb, var(--color-domain-ui) 15%, transparent);
+  --color-pink-border: color-mix(in srgb, var(--color-domain-ui) 30%, transparent);
   --color-neutral-btn: rgba(255, 255, 255, 0.1);
   --color-neutral-btn-hover: rgba(255, 255, 255, 0.16);
   --color-disabled-bg: rgba(255, 255, 255, 0.12);
-  --focus-ring: rgba(56, 189, 248, 0.2);
-  --banner-bg: linear-gradient(135deg, rgba(37, 99, 235, 0.14) 0%, rgba(99, 102, 241, 0.1) 100%);
-  --glow-primary: 0 4px 14px rgba(37, 99, 235, 0.35);
+  --focus-ring: color-mix(in srgb, var(--color-domain-search) 20%, transparent);
+  --banner-bg: linear-gradient(135deg, color-mix(in srgb, var(--color-accent) 14%, transparent) 0%, color-mix(in srgb, var(--color-accent) 10%, transparent) 100%);
+  --glow-primary: 0 4px 14px color-mix(in srgb, var(--color-accent) 35%, transparent);
 }
 
 .conflict-banner {

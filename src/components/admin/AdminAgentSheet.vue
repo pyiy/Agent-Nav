@@ -436,7 +436,7 @@ const handleImgErr = (e) => {
 }
 
 .fetch-btn {
-  background: var(--primary);
+  background: var(--primary-fill);
   color: var(--color-on-primary);
   border: none;
   border-radius: 6px;
@@ -452,7 +452,7 @@ const handleImgErr = (e) => {
 }
 
 .fetch-btn:hover:not(:disabled) {
-  background: var(--text-muted);
+  background: var(--primary-fill-hover);
 }
 
 .fetch-btn:disabled {
@@ -467,15 +467,15 @@ const handleImgErr = (e) => {
 }
 
 .fetch-alert.error {
-  background: rgba(239, 68, 68, 0.15);
+  background: color-mix(in srgb, var(--color-danger) 15%, transparent);
   color: var(--color-danger);
-  border: 1px solid rgba(239, 68, 68, 0.3);
+  border: 1px solid color-mix(in srgb, var(--color-danger) 30%, transparent);
 }
 
 .fetch-alert.success {
-  background: rgba(16, 185, 129, 0.15);
+  background: color-mix(in srgb, var(--color-success) 15%, transparent);
   color: var(--color-success);
-  border: 1px solid rgba(16, 185, 129, 0.3);
+  border: 1px solid color-mix(in srgb, var(--color-success) 30%, transparent);
 }
 
 /* Forms */
@@ -517,7 +517,7 @@ const handleImgErr = (e) => {
 .form-input:focus, .form-select:focus, .form-textarea:focus {
   border-color: var(--primary, var(--color-accent));
   background: var(--input-bg, rgba(255, 255, 255, 0.07));
-  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+  box-shadow: 0 0 0 2px color-mix(in srgb, var(--color-domain-search) 20%, transparent);
 }
 
 .icon-input-wrap {
@@ -602,7 +602,7 @@ const handleImgErr = (e) => {
 }
 
 .del-feat-btn:hover {
-  background: rgba(239, 68, 68, 0.15);
+  background: color-mix(in srgb, var(--color-danger) 15%, transparent);
   color: var(--color-danger);
 }
 
@@ -641,7 +641,7 @@ const handleImgErr = (e) => {
 }
 
 .btn-submit {
-  background: var(--primary);
+  background: var(--primary-fill);
   color: var(--color-on-primary);
   border: none;
   padding: 8px 22px;
@@ -653,8 +653,8 @@ const handleImgErr = (e) => {
 }
 
 .btn-submit:hover {
-  background: var(--text-muted);
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+  background: var(--primary-fill-hover);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--color-accent) 35%, transparent);
 }
 
 .spin-icon {

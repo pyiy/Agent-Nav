@@ -297,7 +297,7 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary {
-  background: var(--primary);
+  background: var(--primary-fill);
   color: var(--color-on-primary);
   border: none;
   border-radius: 8px;
@@ -309,8 +309,8 @@ const handleImgErr = (e) => {
 }
 
 .btn-primary:hover {
-  background: var(--text-muted);
-  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.35);
+  background: var(--primary-fill-hover);
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--color-accent) 35%, transparent);
 }
 
 .btn-outline {
@@ -409,7 +409,7 @@ const handleImgErr = (e) => {
 }
 
 .kpi-pill {
-  background: rgba(99, 102, 241, 0.15);
+  background: color-mix(in srgb, var(--color-accent) 15%, transparent);
   color: var(--color-tag-indigo);
   padding: 1px 6px;
   border-radius: 4px;
@@ -548,7 +548,7 @@ const handleImgErr = (e) => {
   font-size: 10px;
   padding: 1px 6px;
   border-radius: 4px;
-  background: rgba(59, 130, 246, 0.12);
+  background: color-mix(in srgb, var(--color-accent) 12%, transparent);
   color: var(--color-accent);
   white-space: nowrap;
 }
