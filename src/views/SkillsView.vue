@@ -66,12 +66,35 @@
       </div>
         <div class="filter-row" role="group" aria-label="来源筛选">
           <span class="filter-row-label">来源</span>
-          <button v-for="host in hostOptions" :key="host" type="button" class="filter-tag" :class="{ 'is-active': activeHost === host }" :aria-pressed="activeHost === host" @click="activeHost = host">{{ host === 'all' ? '全部来源' : host }}</button>
-        </div>
-        <div class="filter-row" role="group" aria-label="触发场景筛选">
-          <span class="filter-row-label">场景</span>
-          <button type="button" class="filter-tag" :class="{ 'is-active': activeTrigger === '' }" :aria-pressed="activeTrigger === ''" @click="activeTrigger = ''">全部场景</button>
-          <button v-for="trigger in triggerOptions" :key="trigger" type="button" class="filter-tag" :class="{ 'is-active': activeTrigger === trigger }" :aria-pressed="activeTrigger === trigger" @click="activeTrigger = trigger">{{ trigger }}</button>
+          <button
+            type="button"
+            class="filter-tag"
+            :class="{ 'is-active': activeHost === 'all' }"
+            :aria-pressed="activeHost === 'all'"
+            @click="activeHost = 'all'"
+          >
+            全部来源
+          </button>
+          <button
+            v-for="host in visibleHostOptions"
+            :key="host"
+            type="button"
+            class="filter-tag"
+            :class="{ 'is-active': activeHost === host }"
+            :aria-pressed="activeHost === host"
+            @click="activeHost = host"
+          >
+            {{ host }}
+          </button>
+          <button
+            v-if="hiddenHostCount > 0"
+            type="button"
+            class="filter-tag is-more"
+            :aria-expanded="showAllHosts"
+            @click="showAllHosts = !showAllHosts"
+          >
+            {{ showAllHosts ? '收起' : `更多 ${hiddenHostCount} 个` }}
+          </button>
         </div>
     </header>
 
@@ -377,6 +400,15 @@
                 </div>
               </div>
 
+              <!-- 适用场景：这些词回答的是「什么时候该用它」，
+                   做成顶部筛选时每个都只通向一条结果，放到详情里才成立 -->
+              <div v-if="drawerSkill.triggers?.length" class="drawer-scenario">
+                <span class="drawer-scenario-label">适用场景</span>
+                <div class="drawer-scenario-tags">
+                  <span v-for="trigger in drawerSkill.triggers" :key="trigger" class="scenario-tag">{{ trigger }}</span>
+                </div>
+              </div>
+
               <!-- 核心准则清单 -->
               <div v-if="drawerSkill.keyPrinciples?.length" class="workbench-box-card principles-box">
                 <div class="box-header-row">
@@ -513,21 +545,24 @@ const categoryTabOptions = computed(() => [
 ])
 
 const activeHost = ref('all')
-const activeTrigger = ref('')
+const showAllHosts = ref(false)
+// 来源按覆盖面排序：Antigravity / Claude Code / Codex / Cursor 各覆盖 12–15 个技能，
+// 其余八个来源各自只对应 1 个技能。全部摊开会把首屏内容推下去，所以默认只露前四个。
 const hostOptions = computed(() => {
-  const hosts = new Set()
+  const counter = new Map()
   allSkills.value.forEach((skill) => {
-    ;(skill.ecosystem || []).forEach((host) => hosts.add(host))
+    ;(skill.ecosystem || []).forEach((host) => counter.set(host, (counter.get(host) || 0) + 1))
   })
-  return ['all', ...Array.from(hosts)]
+  return [...counter.entries()].sort((a, b) => b[1] - a[1]).map(([host]) => host)
 })
-const triggerOptions = computed(() => {
-  const triggers = new Set()
-  allSkills.value.forEach((skill) => {
-    ;(skill.triggers || []).forEach((trigger) => triggers.add(trigger))
-  })
-  return Array.from(triggers)
+const visibleHostOptions = computed(() => {
+  if (showAllHosts.value) return hostOptions.value
+  const top = hostOptions.value.slice(0, 4)
+  // 当前选中的来源必须始终可见，否则收起后看不到自己筛了什么
+  if (activeHost.value !== 'all' && !top.includes(activeHost.value)) top.push(activeHost.value)
+  return top
 })
+const hiddenHostCount = computed(() => Math.max(0, hostOptions.value.length - visibleHostOptions.value.length))
 
 // 支持 ?skill / ?mcp / ?id 深链：进入页面或 query 变化时打开对应详情
 const applyDeepLink = () => {
@@ -543,7 +578,6 @@ const applyDeepLink = () => {
     if (match) {
       activeCategory.value = 'all'
       activeHost.value = 'all'
-      activeTrigger.value = ''
       searchQuery.value = ''
       drawerSkill.value = match
       isDrawerOpen.value = true
@@ -583,7 +617,6 @@ const filteredSkills = computed(() => {
       if (parentCat?.id !== catId) return false
     }
     if (activeHost.value !== 'all' && !(skill.ecosystem || []).includes(activeHost.value)) return false
-    if (activeTrigger.value && !(skill.triggers || []).includes(activeTrigger.value)) return false
 
     // 2. 搜索关键字过滤 (技能名、描述、分类标签、核心准则、GitHub 仓库、Prompt 全文)
     if (!query) return true
@@ -641,7 +674,6 @@ const setViewMode = (mode) => {
 const clearAllFilters = () => {
   activeCategory.value = 'all'
   activeHost.value = 'all'
-  activeTrigger.value = ''
   searchQuery.value = ''
 }
 
@@ -866,6 +898,51 @@ onUnmounted(() => {
   border-color: var(--color-accent-border);
   color: var(--color-accent);
   font-weight: 600;
+}
+
+/* 「更多 N 个」是展开动作，不是筛选条件，用虚线区分开 */
+.filter-tag.is-more {
+  background: transparent;
+  border-style: dashed;
+  border-color: var(--color-border);
+  color: var(--color-text-subtle);
+}
+
+.filter-tag.is-more:hover {
+  background: transparent;
+  border-color: var(--color-border-hover);
+  color: var(--color-heading);
+}
+
+/* 详情抽屉：适用场景 */
+.drawer-scenario {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-md);
+}
+
+.drawer-scenario-label {
+  flex-shrink: 0;
+  padding-top: 3px;
+  color: var(--color-text-subtle);
+  font-size: var(--text-label-sm);
+  letter-spacing: 0.02em;
+}
+
+.drawer-scenario-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.scenario-tag {
+  padding: 2px var(--space-sm);
+  border-radius: var(--radius-pill);
+  background: var(--color-background-mute);
+  color: var(--color-text-meta);
+  font-size: var(--text-label-sm);
+  line-height: 1.5;
 }
 
 /* ==========================================================================
