@@ -28,11 +28,16 @@ if (!fs.existsSync(designMdPath)) {
   hasErrors = true
 } else {
   const designMdContent = fs.readFileSync(designMdPath, 'utf8')
+  // 与 google-labs-code/design.md 规范的章节顺序保持一致
   const requiredSections = [
-    '核心优先级原则',
-    '两速阅读动线设计',
-    '标准公共类名基座',
-    '严禁 AI 默认套路清单',
+    '## Overview',
+    '## Colors',
+    '## Typography',
+    '## Layout',
+    '## Components',
+    "## Do's and Don'ts",
+    '两速阅读',
+    '.nav-card-shell',
   ]
   for (const sec of requiredSections) {
     if (!designMdContent.includes(sec)) {
@@ -130,9 +135,52 @@ for (const violation of designViolations.styleHex) {
   hasErrors = true
 }
 
+for (const violation of designViolations.styleFunctionColors) {
+  console.error(`❌ [Hardcoded Color] ${violation.file}:${violation.line} 使用函数式颜色字面量 ${violation.color}，必须改用 design token`)
+  hasErrors = true
+}
+
+for (const violation of designViolations.selfReferencingVars) {
+  console.error(`❌ [Self Reference] ${violation.file}:${violation.line} ${violation.name} 引用了自身，运行时会变成无效值`)
+  hasErrors = true
+}
+
 for (const violation of designViolations.iconButtons) {
   console.error(`❌ [A11y] ${violation.file}:${violation.line} 纯图标按钮缺少 aria-label 或 title -> ${violation.snippet}`)
   hasErrors = true
+}
+
+const scaleBaselinePath = path.join(__dirname, 'design-scale-baseline.json')
+if (!fs.existsSync(scaleBaselinePath)) {
+  console.error(`❌ [Scale Literal] 缺少基线文件 scripts/design-scale-baseline.json`)
+  hasErrors = true
+} else {
+  const legacyFiles = new Set(JSON.parse(fs.readFileSync(scaleBaselinePath, 'utf8')).legacyFiles)
+  const scannedFiles = new Set(designViolations.files.map((filePath) => path.relative(rootDir, filePath).replaceAll(path.sep, '/')))
+  const legacyLiteralCounts = new Map()
+  let newLiteralCount = 0
+
+  for (const violation of designViolations.scaleLiterals) {
+    if (legacyFiles.has(violation.file)) {
+      legacyLiteralCounts.set(violation.file, (legacyLiteralCounts.get(violation.file) || 0) + 1)
+      continue
+    }
+    newLiteralCount += 1
+    console.error(`❌ [Scale Literal] ${violation.file}:${violation.line} ${violation.kind}: ${violation.value} 应改为引用 design.md 令牌`)
+    hasErrors = true
+  }
+
+  for (const file of legacyFiles) {
+    if (!scannedFiles.has(file)) {
+      console.error(`❌ [Scale Literal] 基线中的文件已不存在，请从 legacyFiles 移除: ${file}`)
+      hasErrors = true
+    } else if (!legacyLiteralCounts.has(file)) {
+      console.log(`[Scale Literal] ${file} 已不再使用字面量，可从 design-scale-baseline.json 的 legacyFiles 中移除`)
+    }
+  }
+
+  const legacyLiteralTotal = [...legacyLiteralCounts.values()].reduce((total, count) => total + count, 0)
+  console.log(`[Scale Literal] 新增字面量 ${newLiteralCount} 处；旧文件遗留 ${legacyLiteralTotal} 处（分布在 ${legacyLiteralCounts.size} 个文件）`)
 }
 
 console.log(`✅ [Design Scan] 已扫描 ${designViolations.files.length} 个 Vue 单文件组件`)

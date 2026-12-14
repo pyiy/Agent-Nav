@@ -1,0 +1,27 @@
+{
+  "legacyFiles": [
+    "src/components/PlatformSupport.vue",
+    "src/components/admin/AdminAgentSheet.vue",
+    "src/components/admin/AdminCommandPalette.vue",
+    "src/components/admin/AdminDashboard.vue",
+    "src/components/admin/AdminHeader.vue",
+    "src/components/admin/AdminSidebar.vue",
+    "src/components/admin/AdminSyncCenter.vue",
+    "src/components/admin/CategoryManager.vue",
+    "src/components/admin/CustomDialog.vue",
+    "src/components/admin/SiteManager.vue",
+    "src/components/admin/SystemSettings.vue",
+    "src/components/common/GlobalCommandPalette.vue",
+    "src/components/common/StandaloneTopNav.vue",
+    "src/components/nav/CompareDrawer.vue",
+    "src/components/nav/LockOverlay.vue",
+    "src/components/nav/PinnedFavorites.vue",
+    "src/views/AdminView.vue",
+    "src/views/LegalInfoView.vue",
+    "src/views/McpView.vue",
+    "src/views/NavHomeView.vue",
+    "src/views/ProductDetailView.vue",
+    "src/views/SkillsView.vue",
+    "src/views/UpdateHistoryView.vue"
+  ]
+}

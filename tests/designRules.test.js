@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { collectDesignViolations } from '../scripts/designRulesUtils.mjs'
+import { collectDesignViolations, findSelfReferencingVarViolations, findStyleFunctionColorViolations, findStyleScaleLiterals } from '../scripts/designRulesUtils.mjs'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -104,6 +104,56 @@ test('Vue style blocks must use design tokens instead of hardcoded hex colors', 
   assert.deepEqual(styleHex, [], `hardcoded hex colors found in Vue style blocks:\n${details}`)
 })
 
+test('Vue style blocks must not use chromatic function color literals', () => {
+  const { styleFunctionColors } = collectDesignViolations(rootDir)
+
+  const details = styleFunctionColors
+    .map(({ file, line, color }) => `${file}:${line} ${color}`)
+    .join('\n')
+
+  assert.deepEqual(styleFunctionColors, [], `chromatic color literals must reference design tokens:\n${details}`)
+})
+
+test('neutral shadows are allowed but chromatic literals are flagged', () => {
+  const source = [
+    '<style scoped>',
+    '.a { box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08); }',
+    '.b { color: color-mix(in srgb, var(--color-accent) 10%, transparent); }',
+    '.c { background: rgba(30, 102, 209, 0.1); }',
+    '.d { background: hsl(10 80% 50%); }',
+    '</style>',
+  ].join('\n')
+
+  assert.deepEqual(findStyleFunctionColorViolations(source), [
+    { line: 4, color: 'rgba(30, 102, 209, 0.1)' },
+    { line: 5, color: 'hsl(10 80% 50%)' },
+  ])
+})
+
+test('self-referencing custom properties are flagged, longer names are not', () => {
+  const source = [
+    '<style scoped>',
+    '.a { --primary: var(--primary); --tag-text: var( --tag-text, #000 ); }',
+    '.b { --color-success: var(--color-success-light); }',
+    '</style>',
+  ].join('\n')
+
+  assert.deepEqual(findSelfReferencingVarViolations(source), [
+    { line: 2, name: '--primary' },
+    { line: 2, name: '--tag-text' },
+  ])
+})
+
+test('Vue style blocks must not contain self-referencing custom properties', () => {
+  const { selfReferencingVars } = collectDesignViolations(rootDir)
+
+  const details = selfReferencingVars
+    .map(({ file, line, name }) => `${file}:${line} ${name}`)
+    .join('\n')
+
+  assert.deepEqual(selfReferencingVars, [], `custom properties referencing themselves:\n${details}`)
+})
+
 test('icon-only buttons must expose aria-label or title', () => {
   const { iconButtons } = collectDesignViolations(rootDir)
 
@@ -112,4 +162,33 @@ test('icon-only buttons must expose aria-label or title', () => {
     .join('\n')
 
   assert.deepEqual(iconButtons, [], `icon-only buttons missing accessible names:\n${details}`)
+})
+
+test('off-scale font sizes, radii and durations are flagged while token references pass', () => {
+  const source = [
+    '<style scoped>',
+    '.a { font-size: 12.5px; border-radius: 6px; transition: all 0.15s ease; }',
+    '.b { font-size: var(--text-label-sm); border-radius: var(--radius-md); transition: color var(--duration-feedback) ease-out; }',
+    '.c { font-size: 100%; border-radius: 50%; transition: none; animation: spin 1s linear infinite; }',
+    '</style>',
+  ].join('\n')
+
+  assert.deepEqual(findStyleScaleLiterals(source), [
+    { line: 2, kind: 'font-size', value: '12.5px' },
+    { line: 2, kind: 'border-radius', value: '6px' },
+    { line: 2, kind: 'duration', value: 'all 0.15s ease' },
+    { line: 4, kind: 'duration', value: 'spin 1s linear infinite' },
+  ])
+})
+
+test('files outside the legacy allowlist use design tokens for size, radius and duration', () => {
+  const { scaleLiterals } = collectDesignViolations(rootDir)
+  const baseline = JSON.parse(fs.readFileSync(path.join(rootDir, 'scripts', 'design-scale-baseline.json'), 'utf8'))
+  const legacyFiles = new Set(baseline.legacyFiles)
+
+  const details = scaleLiterals
+    .filter(({ file }) => !legacyFiles.has(file))
+    .map(({ file, line, kind, value }) => `${file}:${line} ${kind}: ${value}`)
+
+  assert.deepEqual(details, [], `off-scale literals outside the legacy allowlist:\n${details.join('\n')}`)
 })

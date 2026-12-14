@@ -39,6 +39,11 @@ jobs:
       - name: Check design tokens
         run: npm run check:design
 
+      # design.md follows the google-labs-code/design.md format; its official linter
+      # catches broken token references and WCAG contrast regressions.
+      - name: Lint design.md
+        run: npm run design:lint
+
       - name: Lint
         run: npm run lint
 
