@@ -33,10 +33,12 @@
   --color-heading: var(--vt-c-text-light-1);
   --color-text: var(--vt-c-text-light-1);
 
-  /* 文字层级：正文 / 元信息 / 弱化标签，均已按 APCA 校验 */
+  /* 文字层级：正文 / 元信息 / 装饰标注。
+     body 与 meta 在白底和 --color-background-soft 上都满足 WCAG AA（不低于 4.5:1）；
+     subtle 只用于图标、占位符、分隔符这类非承载信息的元素，需要阅读的文案一律用 meta。 */
   --color-text-body: #565e69;
-  --color-text-meta: #6b7480;
-  --color-text-subtle: #78818c;
+  --color-text-meta: #666e7a;
+  --color-text-subtle: #6b7380;
 
   /* 强调色：全站只保留一个蓝色含义 */
   --color-accent: #1e66d1;
@@ -49,7 +51,7 @@
   --color-on-primary: #ffffff;
 
   /* 语义状态与层级 Token */
-  --color-success: #059669;
+  --color-success: #047857;
   --color-success-bg: rgba(16, 185, 129, 0.12);
   --color-success-border: rgba(16, 185, 129, 0.28);
   --color-warning: #b45309;
@@ -63,7 +65,7 @@
   --shadow-elevated: 0 16px 40px rgba(0, 0, 0, 0.16);
   --overlay-backdrop: rgba(15, 23, 42, 0.58);
 
-  --color-success-light: #059669;
+  --color-success-light: #047857;
   --color-success-dark: #34d399;
   --color-success-bg-light: rgba(16, 185, 129, 0.12);
   --color-success-bg-dark: rgba(16, 185, 129, 0.18);
@@ -103,15 +105,16 @@
   --color-domain-ui-fill: #7c3aed;
   --color-domain-ui-bg: rgba(139, 92, 246, 0.12);
   --color-domain-ui-border: rgba(139, 92, 246, 0.3);
-  --color-domain-search: #0284c7;
+  --color-domain-search: #0369a1;
   --color-domain-search-fill: #0284c7;
   --color-domain-search-bg: rgba(14, 165, 233, 0.12);
   --color-domain-search-border: rgba(14, 165, 233, 0.3);
-  --color-domain-dev: #059669;
+  /* 分类色必须与语义状态色可区分：dev 用纯绿，与 success 的青绿分开；strategy 用黄褐，与 warning 的橙褐分开 */
+  --color-domain-dev: #15803d;
   --color-domain-dev-fill: #059669;
   --color-domain-dev-bg: rgba(16, 185, 129, 0.12);
   --color-domain-dev-border: rgba(16, 185, 129, 0.3);
-  --color-domain-strategy: #d97706;
+  --color-domain-strategy: #a16207;
   --color-domain-strategy-fill: #d97706;
   --color-domain-strategy-bg: rgba(245, 158, 11, 0.12);
   --color-domain-strategy-border: rgba(245, 158, 11, 0.3);
@@ -123,26 +126,29 @@
 
   --section-gap: 160px;
 
-  /* Workspace & Admin design tokens (Light Mode 浅色基准) */
-  --bg: #f8fafc;
-  --surface: #ffffff;
-  --surface-border: #e2e8f0;
-  --text-main: #0f172a;
-  --text-muted: #64748b;
-  --primary: #2563eb;
-  --primary-hover: #1d4ed8;
-  --surface-subtle: #f1f5f9;
+  /* Workspace & Admin：不再维护第二套色值，全部别名到上面的语义令牌。
+     深浅模式的差异由 --color-* 自己切换，这里只做名字映射。 */
+  --bg: var(--color-background);
+  --surface: var(--color-background-soft);
+  --surface-border: var(--color-border);
+  --text-main: var(--color-heading);
+  --text-muted: var(--color-text-meta);
+  --primary: var(--color-accent);
+  --primary-hover: var(--color-accent-strong);
+  --surface-subtle: var(--color-background-mute);
+  --input-bg: var(--color-background);
+  --card-bg: var(--color-background-soft);
+  --tag-bg: var(--color-accent-bg);
+  --tag-text: var(--color-accent);
+  --tag-bot-bg: var(--color-success-bg);
+  --tag-bot-text: var(--color-success);
+  --tag-bot-border: var(--color-success-border);
+  --stat-box-bg: var(--color-background-soft);
+  --chip-bg: var(--color-background-mute);
+
+  /* 中性叠加层不承载色相，深浅模式各给一个值 */
   --surface-hover: rgba(0, 0, 0, 0.04);
-  --border-subtle: #e2e8f0;
-  --input-bg: #ffffff;
-  --card-bg: #ffffff;
-  --tag-bg: rgba(37, 99, 235, 0.08);
-  --tag-text: #2563eb;
-  --tag-bot-bg: rgba(16, 185, 129, 0.12);
-  --tag-bot-text: #059669;
-  --tag-bot-border: rgba(16, 185, 129, 0.28);
-  --stat-box-bg: #f8fafc;
-  --chip-bg: #f1f5f9;
+  --border-subtle: var(--color-border);
 }
 
 /* 暗色模式 CSS Variables */
@@ -201,11 +207,11 @@
   --color-domain-search-fill: #0284c7;
   --color-domain-search-bg: rgba(56, 189, 248, 0.18);
   --color-domain-search-border: rgba(56, 189, 248, 0.35);
-  --color-domain-dev: #34d399;
+  --color-domain-dev: #4ade80;
   --color-domain-dev-fill: #059669;
   --color-domain-dev-bg: rgba(16, 185, 129, 0.18);
   --color-domain-dev-border: rgba(52, 211, 153, 0.35);
-  --color-domain-strategy: #fbbf24;
+  --color-domain-strategy: #fcd34d;
   --color-domain-strategy-fill: #d97706;
   --color-domain-strategy-bg: rgba(245, 158, 11, 0.18);
   --color-domain-strategy-border: rgba(251, 191, 36, 0.35);
@@ -215,26 +221,9 @@
   --color-chip-compact-bg: #20262b;
   --color-chip-compact-border: #3b4650;
 
-  /* Workspace & Admin design tokens (Dark Mode 深色基准) */
-  --bg: #0b0f19;
-  --surface: #111827;
-  --surface-border: #1f293d;
-  --text-main: #f8fafc;
-  --text-muted: #94a3b8;
-  --primary: #38bdf8;
-  --primary-hover: #0284c7;
-  --surface-subtle: rgba(255, 255, 255, 0.03);
+  /* Workspace & Admin：--bg / --surface / --text-main / --primary 等已在根作用域
+     别名到 --color-*，深色只需要覆盖中性叠加层，不再重复定义一套色值。 */
   --surface-hover: rgba(255, 255, 255, 0.06);
-  --border-subtle: rgba(255, 255, 255, 0.08);
-  --input-bg: rgba(255, 255, 255, 0.04);
-  --card-bg: #111827;
-  --tag-bg: rgba(56, 189, 248, 0.15);
-  --tag-text: #38bdf8;
-  --tag-bot-bg: rgba(16, 185, 129, 0.18);
-  --tag-bot-text: #34d399;
-  --tag-bot-border: rgba(52, 211, 153, 0.32);
-  --stat-box-bg: rgba(255, 255, 255, 0.02);
-  --chip-bg: rgba(255, 255, 255, 0.05);
 }
 
 *,
@@ -272,29 +261,61 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* 排版、间距、圆角与动效刻度：与 design.md 的令牌一一对应 */
+:root {
+  --font-ui: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
+
+  --text-label-xs: 11px;
+  --text-label-sm: 12px;
+  --text-caption: 13px;
+  --text-body-md: 14px;
+  --text-body-lg: 16px;
+  --text-title-md: 18px;
+  --text-title-lg: 24px;
+  --text-display: 32px;
+
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-pill: 9999px;
+
+  --duration-feedback: 150ms;
+  --duration-content: 200ms;
+  --ease-content: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 数值一律等宽数字，保证个位与十位纵向对齐 */
+.numeric,
+.category-count,
+.entry-count-pill,
+.site-card-footer {
+  font-variant-numeric: tabular-nums;
+}
+
 /* ==========================================================================
    Design Primitives API (参考 design.md 公共规范)
    ========================================================================== */
 
-/* 标准卡片外壳 */
+/* 标准卡片外壳：纸面白底加一圈细描边，悬浮时才出现极淡的投影 */
 .nav-card-shell {
   position: relative;
-  background: var(--color-background-soft);
+  background: var(--color-background);
   border: 1px solid var(--color-border);
-  border-radius: 12px;
-  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-              box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1),
-              border-color 0.2s ease;
+  border-radius: var(--radius-lg);
+  transition: border-color var(--duration-feedback) ease-out,
+              box-shadow var(--duration-feedback) ease-out;
 }
 
 .nav-card-shell:hover {
-  transform: translateY(-2px);
   border-color: var(--color-border-hover);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-}
-
-.dark .nav-card-shell:hover {
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  box-shadow: var(--shadow-card);
 }
 
 /* 终端 CLI 命令行胶囊 */
@@ -302,14 +323,14 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
-  background: var(--color-background-mute);
+  gap: var(--space-sm);
+  background: var(--color-background-soft);
   border: 1px solid var(--color-border);
-  border-radius: 6px;
-  padding: 6px 10px;
-  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-  font-size: 12px;
-  line-height: 1.4;
+  border-radius: var(--radius-md);
+  padding: var(--space-sm);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  line-height: 20px;
   overflow-x: auto;
   white-space: nowrap;
 }
@@ -323,27 +344,21 @@ body {
 .tag-pill {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
-  font-size: 11px;
-  line-height: 1.2;
-  padding: 3px 8px;
-  border-radius: 9999px;
+  gap: var(--space-xs);
+  font-size: var(--text-label-xs);
+  line-height: 16px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-pill);
   background: var(--color-background-mute);
-  color: var(--color-text-meta);
+  color: var(--color-heading);
   border: 1px solid var(--color-border);
   font-weight: 500;
   white-space: nowrap;
 }
 
 .tag-pill.accent {
-  background: rgba(30, 102, 209, 0.08);
-  border-color: rgba(30, 102, 209, 0.25);
-  color: var(--color-accent);
-}
-
-.dark .tag-pill.accent {
-  background: rgba(140, 185, 254, 0.12);
-  border-color: rgba(140, 185, 254, 0.3);
+  background: var(--color-accent-bg);
+  border-color: var(--color-accent-border);
   color: var(--color-accent);
 }
 
@@ -395,15 +410,44 @@ body {
   background: var(--color-background-soft);
 }
 
-/* 视图模式分段切换器 */
+/* 视图模式分段切换器：选中项实色填充 */
 .view-mode-toggle {
   display: inline-flex;
   align-items: center;
   padding: 3px;
-  border-radius: 8px;
+  border-radius: var(--radius-lg);
   background: var(--color-background-mute);
   border: 1px solid var(--color-border);
   gap: 2px;
+}
+
+.view-mode-toggle > button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  border: none;
+  border-radius: var(--radius-md);
+  background: transparent;
+  color: var(--color-text-meta);
+  font: inherit;
+  font-size: var(--text-label-sm);
+  font-weight: 500;
+  cursor: pointer;
+  transition: color var(--duration-feedback) ease-out,
+              background-color var(--duration-feedback) ease-out;
+}
+
+.view-mode-toggle > button:hover {
+  background: var(--color-background);
+  color: var(--color-heading);
+}
+
+.view-mode-toggle > button.is-active,
+.view-mode-toggle > button.is-active:hover {
+  background: var(--color-accent-fill);
+  color: var(--color-on-primary);
 }
 
 /* ==========================================================================

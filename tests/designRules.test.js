@@ -9,15 +9,34 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 const rootDir = path.resolve(__dirname, '..')
 
-test('design.md must exist and contain core sections from Vercel specification', () => {
-  const designMdPath = path.join(rootDir, 'design.md')
-  assert.ok(fs.existsSync(designMdPath), 'design.md should exist in project root')
+test('design.md must follow the google-labs-code/design.md section order', () => {
+  const content = fs.readFileSync(path.join(rootDir, 'design.md'), 'utf8')
+  const headings = [...content.matchAll(/^## (.+)$/gm)].map((m) => m[1])
+  assert.deepEqual(headings, [
+    'Overview',
+    'Colors',
+    'Typography',
+    'Layout',
+    'Elevation & Depth',
+    'Shapes',
+    'Motion & Micro-interaction',
+    'Voice & Content Strategy',
+    'Components',
+    "Do's and Don'ts",
+  ])
+  assert.ok(content.includes('两速阅读'), 'design.md must specify Two Reading Speeds')
+  assert.ok(content.includes('.nav-card-shell'), 'design.md must document the public CSS primitives')
+})
 
-  const content = fs.readFileSync(designMdPath, 'utf8')
-  assert.ok(content.includes('核心优先级原则'), 'design.md must specify Priority Order')
-  assert.ok(content.includes('两速阅读动线设计'), 'design.md must specify Two Reading Speeds')
-  assert.ok(content.includes('标准公共类名基座'), 'design.md must document Public CSS Primitives API')
-  assert.ok(content.includes('严禁 AI 默认套路清单'), 'design.md must document Anti-AI Slop Blacklist')
+test('design.md color tokens must stay in sync with base.css', () => {
+  const content = fs.readFileSync(path.join(rootDir, 'design.md'), 'utf8')
+  const baseCss = fs.readFileSync(path.join(rootDir, 'src', 'assets', 'base.css'), 'utf8').toLowerCase()
+  const colorsBlock = content.match(/```yaml\ncolors:\n([\s\S]*?)```/)
+  assert.ok(colorsBlock, 'design.md must define a colors token block')
+
+  const hexTokens = [...colorsBlock[1].matchAll(/#[0-9A-Fa-f]{6}\b/g)].map((m) => m[0].toLowerCase())
+  const missing = [...new Set(hexTokens)].filter((hex) => !baseCss.includes(hex))
+  assert.ok(missing.length === 0, `colors defined in design.md but absent from base.css: ${missing.join(', ')}`)
 })
 
 test('base.css must define standard design tokens and primitives', () => {

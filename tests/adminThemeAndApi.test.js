@@ -8,9 +8,9 @@ const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 const rootDir = path.resolve(__dirname, '..')
 
-test('base.css must define complete admin & workspace tokens for light and dark modes', () => {
+test('base.css must expose admin & workspace tokens that resolve differently in light and dark modes', () => {
   const baseCssPath = path.join(rootDir, 'src', 'assets', 'base.css')
-  const css = fs.readFileSync(baseCssPath, 'utf8')
+  const css = fs.readFileSync(baseCssPath, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
 
   const expectedTokens = [
     '--bg',
@@ -26,15 +26,39 @@ test('base.css must define complete admin & workspace tokens for light and dark 
     '--tag-text',
   ]
 
-  for (const token of expectedTokens) {
-    assert.ok(css.includes(token), `base.css should declare token ${token}`)
+  // base.css 里 :root 分了多段（primitive / semantic / 版式令牌），要合并后再查。
+  const readBlock = (selector) => {
+    const escaped = selector.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+    const matches = [...css.matchAll(new RegExp(`(?:^|\\n)${escaped}\\s*\\{([^}]*)\\}`, 'g'))]
+    assert.ok(matches.length > 0, `${selector} rule block should exist in base.css`)
+    const tokens = new Map()
+    for (const match of matches) {
+      for (const decl of match[1].matchAll(/(--[\w-]+)\s*:\s*([^;]+);/g)) {
+        tokens.set(decl[1], decl[2].trim())
+      }
+    }
+    return tokens
   }
 
-  // Ensure both light and dark blocks have these declarations
-  const darkBlockMatch = css.match(/\.dark\s*\{([\s\S]*?)\}/)
-  assert.ok(darkBlockMatch, '.dark rule block should exist in base.css')
-  assert.ok(darkBlockMatch[1].includes('--surface: #111827'), 'Dark mode should declare dark surface')
-  assert.ok(css.includes('--surface: #ffffff'), 'Light mode should declare white surface')
+  const rootTokens = readBlock(':root')
+  const darkTokens = readBlock('.dark')
+
+  for (const token of expectedTokens) {
+    assert.ok(rootTokens.has(token), `base.css should declare ${token} in :root`)
+
+    // 只要值是对语义色的别名，就必须保证该语义色在深色下确实换了一档，
+    // 否则“深浅两套主题”只是名义上的。这里断言行为，不锁死具体色值。
+    const alias = rootTokens.get(token).match(/var\((--[\w-]+)\)/)
+    if (!alias) continue
+    const semantic = alias[1]
+    assert.ok(rootTokens.has(semantic), `${token} aliases unknown token ${semantic}`)
+    assert.ok(darkTokens.has(semantic), `${semantic} should be redefined in .dark`)
+    assert.notEqual(
+      rootTokens.get(semantic),
+      darkTokens.get(semantic),
+      `${semantic} should differ between light and dark`,
+    )
+  }
 })
 
 test('AdminView.vue must have self-contained light and dark mode definitions and session invalidation on 401', () => {
