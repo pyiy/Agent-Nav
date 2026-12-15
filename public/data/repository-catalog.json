@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T13:18:06.150Z",
-  "repositoryCount": 291,
-  "successfulCount": 289,
+  "generatedAt": "2026-12-15T13:29:31.303Z",
+  "repositoryCount": 295,
+  "successfulCount": 293,
   "failedRepositories": [
     {
       "repository": "hpbrn/creed",
@@ -776,6 +776,77 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-14T05:13:09Z",
+      "contentSource": "github-readme"
+    },
+    "agentrail-co/software-factory": {
+      "repository": "agentrail-co/software-factory",
+      "htmlUrl": "https://github.com/agentrail-co/software-factory",
+      "homepage": "https://factory.agentrail.co/",
+      "pushedAt": "2026-12-15T07:59:10Z",
+      "fetchedAt": "2026-12-15T13:29:31.303Z",
+      "stars": 89,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "ai-security",
+        "ci-cd",
+        "claude-code",
+        "code-review",
+        "codex",
+        "coding-agent",
+        "developer-tools",
+        "devsecops",
+        "gemini-cli",
+        "github-actions",
+        "human-in-the-loop",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "sandbox",
+        "self-hosted",
+        "software-factory",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v0.2.1",
+        "name": "Software Factory v0.2.1",
+        "publishedAt": "2026-12-13T08:34:44Z",
+        "htmlUrl": "https://github.com/agentrail-co/software-factory/releases/tag/v0.2.1"
+      },
+      "shortDescription": "面向团队的本地优先「软件工厂」控制平面：把 Claude Code、Codex、Gemini CLI 等编码 Agent 关进零写权限的沙箱，离线门禁验证通过后由人批准精确的 commit 才允许合并。",
+      "detailedDescription": "Software Factory 是一款面向团队的本地优先「软件工厂」控制平面：把 Claude Code、Codex、Gemini CLI 等编码 Agent 关进零写权限的沙箱，离线门禁验证通过后由人批准精确的 commit 才允许合并。 在具体应用场景中，不仅支持离线确定性门禁：每个待合并提交都会在全新的 --network=none 验证容器里重新检出并跑测试、diff 限额、受保护路径与密钥扫描，再交由人审批，还可协同完成Factory as code：工作流、门禁、CEL 风险规则与 Agent 指令都写在 .factory/ 目录，配 JSON Schema 补全、factory plan 生成 PR diff 与浏览器端 Config Studio。 在运行环境与生态集成方面，Rule of Two 安全模型：Agent 沙箱内没有任何 GitHub token、SSH 私钥或上游模型密钥，网络出口默认拒绝，只能走受控的模型、git 与 MCP 代理，同时团队治理与多渠道审批：共享审批收件箱、版本化 Team Policy、CODEOWNERS 与职责分离规则，可在 Web UI、GitHub Reviews 与 Slack 卡片上批准精确 SHA，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "Rule of Two 安全模型：Agent 沙箱内没有任何 GitHub token、SSH 私钥或上游模型密钥，网络出口默认拒绝，只能走受控的模型、git 与 MCP 代理",
+        "离线确定性门禁：每个待合并提交都会在全新的 --network=none 验证容器里重新检出并跑测试、diff 限额、受保护路径与密钥扫描，再交由人审批",
+        "团队治理与多渠道审批：共享审批收件箱、版本化 Team Policy、CODEOWNERS 与职责分离规则，可在 Web UI、GitHub Reviews 与 Slack 卡片上批准精确 SHA",
+        "Factory as code：工作流、门禁、CEL 风险规则与 Agent 指令都写在 .factory/ 目录，配 JSON Schema 补全、factory plan 生成 PR diff 与浏览器端 Config Studio",
+        "从单机到自托管：本地 SQLite 单进程起步，经 Tailscale / Headscale 加 peer worker 与只读副本，或用 apps/hosted 的 Postgres RLS 多租户部署，按次与按日预算封顶花费"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：2. From the extracted directory run ./bin/factory up --demo on macOS or Linux, or .\\bin\\factory.exe up --demo in Windows PowerShell.",
+          "Release：factory-0.2.1-windows-arm64.zip"
+        ],
+        "macos": [
+          "README：2. From the extracted directory run ./bin/factory up --demo on macOS or Linux, or .\\bin\\factory.exe up --demo in Windows PowerShell.",
+          "README：Mac app Building and running the macOS app against a local engine, team coordinator, or hosted server"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：Built by AgentRail ( factory CLI, web app, and self-hosted server). One open-source codebase runs locally with SQLite, across a team over Tailscale/Headscale, or self-hosted with P"
+        ]
+      },
+      "sourcePushedAt": "2026-12-15T07:59:10Z",
       "contentSource": "github-readme"
     },
     "agentscope-ai/agentscope": {
@@ -6402,6 +6473,71 @@
       "sourcePushedAt": "2026-09-21T22:47:27Z",
       "contentSource": "github-readme"
     },
+    "i-need-token/orchbee": {
+      "repository": "i-need-token/orchbee",
+      "htmlUrl": "https://github.com/i-need-token/orchbee",
+      "homepage": "https://orchbee.com",
+      "pushedAt": "2026-12-14T23:23:59Z",
+      "fetchedAt": "2026-12-15T13:29:21.728Z",
+      "stars": 42,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ade",
+        "agent-orchestration",
+        "agy",
+        "ai",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "gemini-cli",
+        "multiplexer",
+        "omp",
+        "opencode",
+        "terminal",
+        "terminal-multiplexer",
+        "tmux",
+        "tui"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.0-beta.33",
+        "name": "v0.1.0-beta.33",
+        "publishedAt": "2026-12-14T23:18:35Z",
+        "htmlUrl": "https://github.com/i-need-token/orchbee/releases/tag/v0.1.0-beta.33"
+      },
+      "shortDescription": "把 Claude Code、Codex、Antigravity CLI 等 30 多款 Agent CLI 放进同一空间的终端编排器，让人和 Agent 在同一个会话里并行干活、互相派活。",
+      "detailedDescription": "Orchbee 专注于把 Claude Code、Codex、Antigravity CLI 等 30 多款 Agent CLI 放进同一空间的终端编排器，让人和 Agent 在同一个会话里并行干活、互相派活。 在具体应用场景中，不仅支持Agent 之间互相编排：一个 Agent 可以拉起其他 Agent、给每个分派一部分工作并等待汇总，人从 human-in-the-loop 转为 human-on-the-loop，只在需要时介入，还可协同完成识别 30 多款 Agent CLI：Claude Code、Codex、Antigravity CLI、OpenCode、Pi 等开箱可用，沿用各自账号与配置，无遥测、无数据上传。 在运行环境与生态集成方面，每个子 Agent 独占一个终端：子 Agent 跑在父 Panel 的子终端里，侧栏按项目列出它们的运行状态，等你的会排在最前，同时一个 Session 三种入口：同一会话可同时从桌面应用、终端界面与 orchbee 命令行接入，关掉窗口 Agent 仍在后台继续跑，SSH 远程机器也可作为 workspace 接入，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "Agent 之间互相编排：一个 Agent 可以拉起其他 Agent、给每个分派一部分工作并等待汇总，人从 human-in-the-loop 转为 human-on-the-loop，只在需要时介入",
+        "每个子 Agent 独占一个终端：子 Agent 跑在父 Panel 的子终端里，侧栏按项目列出它们的运行状态，等你的会排在最前",
+        "一个 Session 三种入口：同一会话可同时从桌面应用、终端界面与 orchbee 命令行接入，关掉窗口 Agent 仍在后台继续跑，SSH 远程机器也可作为 workspace 接入",
+        "终端内核来自 Ghostty：基于 Ghostty 核心与 Rust、Zig 实现，Agent 无需改造即可原样运行，另配文件栏、逐条 diff 审阅与全局搜索",
+        "识别 30 多款 Agent CLI：Claude Code、Codex、Antigravity CLI、OpenCode、Pi 等开箱可用，沿用各自账号与配置，无遥测、无数据上传"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Download for Windows, macOS and Linux",
+          "README：Orchbee runs on Windows (x86 64), on macOS 13 or later (Apple silicon and Intel) and on Linux"
+        ],
+        "macos": [
+          "README：Download for Windows, macOS and Linux",
+          "README：Orchbee runs on Windows (x86 64), on macOS 13 or later (Apple silicon and Intel) and on Linux"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-14T23:23:59Z",
+      "contentSource": "github-readme"
+    },
     "iAmCorey/Wake": {
       "repository": "iAmCorey/Wake",
       "htmlUrl": "https://github.com/iAmCorey/Wake",
@@ -9114,6 +9250,69 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-08T11:57:42Z",
+      "contentSource": "github-readme"
+    },
+    "moltis-org/moltis": {
+      "repository": "moltis-org/moltis",
+      "htmlUrl": "https://github.com/moltis-org/moltis",
+      "homepage": "https://moltis.org",
+      "pushedAt": "2026-12-15T06:46:24Z",
+      "fetchedAt": "2026-12-15T13:29:17.214Z",
+      "stars": 3010,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "clawdbot",
+        "llm",
+        "mcp",
+        "openclaw",
+        "rust",
+        "sandbox",
+        "self-hosted",
+        "single-binary",
+        "telegram-bot",
+        "voice-assistant"
+      ],
+      "latestRelease": {
+        "tagName": "20261023.01",
+        "name": "20261023.01",
+        "publishedAt": "2026-10-23T19:29:03Z",
+        "htmlUrl": "https://github.com/moltis-org/moltis/releases/tag/20261023.01"
+      },
+      "shortDescription": "用 Rust 写的安全持久化个人 Agent 服务器：单个二进制自带沙箱执行、多模型接入、语音与长期记忆，并通过 Telegram、WhatsApp、Slack 等十余个渠道随叫随到，数据留在自己的机器上。",
+      "detailedDescription": "Moltis 专注于用 Rust 写的安全持久化个人 Agent 服务器：单个二进制自带沙箱执行、多模型接入、语音与长期记忆，并通过 Telegram、WhatsApp、Slack 等十余个渠道随叫随到，数据留在自己的机器上。 在具体应用场景中，不仅支持多渠道常驻对话：Telegram、WhatsApp、Signal、Discord、Slack、Microsoft Teams、Matrix、Nostr 等网关集中在一个进程，配 8 种 TTS 与 7 种 STT 做语音进出，还可协同完成记忆与会话延续：SQLite 加向量与全文混合检索，按 Agent 划分记忆工作区，会话自动压缩并支持跨会话回忆，上下文文件写入前先做安全扫描。 在运行环境与生态集成方面，单二进制 Rust 服务：59 个 workspace crate 编译成约 27 万行 Rust 的一个可执行文件，同时提供 Web UI、TUI 与原生桌面客户端，不依赖 Node 或 Python 运行时，同时沙箱与凭证隔离：Docker、Podman、Apple Container 与 WASM 四类执行后端按会话隔离，密码、Passkey（WebAuthn）与 API Key 三重认证，密钥存进 XChaCha20-Poly1305 加密库，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "单二进制 Rust 服务：59 个 workspace crate 编译成约 27 万行 Rust 的一个可执行文件，同时提供 Web UI、TUI 与原生桌面客户端，不依赖 Node 或 Python 运行时",
+        "沙箱与凭证隔离：Docker、Podman、Apple Container 与 WASM 四类执行后端按会话隔离，密码、Passkey（WebAuthn）与 API Key 三重认证，密钥存进 XChaCha20-Poly1305 加密库",
+        "多渠道常驻对话：Telegram、WhatsApp、Signal、Discord、Slack、Microsoft Teams、Matrix、Nostr 等网关集中在一个进程，配 8 种 TTS 与 7 种 STT 做语音进出",
+        "记忆与会话延续：SQLite 加向量与全文混合检索，按 Agent 划分记忆工作区，会话自动压缩并支持跨会话回忆，上下文文件写入前先做安全扫描",
+        "可迁移可扩展：支持从 OpenClaw 导入既有配置，具备 MCP（stdio 与 HTTP/SSE）、Skills 体系与 15 类生命周期 Hook，另有 Android 与 iOS 客户端"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：moltis-20261023.01-x86 64-pc-windows-msvc.exe",
+          "Release：moltis-20261023.01-x86 64-pc-windows-msvc.exe.asc"
+        ],
+        "macos": [
+          "README：- Beta builds — Signed desktop and CLI downloads from successful main builds, including the notarized universal Moltis DMG for macOS.",
+          "README：- Desktop App — Native Moonframe client (drag-to-Applications DMG on macOS, illustrated native onboarding with an editable summary and optional separate local assistant, All-in-One"
+        ],
+        "android": [
+          "README：- Android sessions . A native client for saved HTTPS servers, streaming chat, file attachments, session-scoped execution approvals, reconnect, opt-in alerts and offline pairing inv"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-15T06:46:24Z",
       "contentSource": "github-readme"
     },
     "Mouseww/Prometheus": {
@@ -12319,6 +12518,69 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-15T04:02:28Z",
+      "contentSource": "github-readme"
+    },
+    "sheprd-labs/sheprd": {
+      "repository": "sheprd-labs/sheprd",
+      "htmlUrl": "https://github.com/sheprd-labs/sheprd",
+      "homepage": "https://sheprd.org",
+      "pushedAt": "2026-12-15T10:11:33Z",
+      "fetchedAt": "2026-12-15T13:29:25.779Z",
+      "stars": 2445,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "desktop-app",
+        "developer-tools",
+        "git-worktrees",
+        "gpui",
+        "herdr",
+        "macos",
+        "rust",
+        "terminal"
+      ],
+      "latestRelease": {
+        "tagName": "v20261211.129",
+        "name": "Sheprd 20261211.129",
+        "publishedAt": "2026-12-11T14:35:43Z",
+        "htmlUrl": "https://github.com/sheprd-labs/sheprd/releases/tag/v20261211.129"
+      },
+      "shortDescription": "用 Rust 与 GPUI 原生实现的开发者工作台，把终端、Git worktree、Agent 会话与代码审阅收进同一个窗口，并可在本地与 SSH 远程机器之间整体搬迁工作现场。",
+      "detailedDescription": "Sheprd 专注于用 Rust 与 GPUI 原生实现的开发者工作台，把终端、Git worktree、Agent 会话与代码审阅收进同一个窗口，并可在本地与 SSH 远程机器之间整体搬迁工作现场。 在核心能力方面，系统能够高效支持workspace 与 worktree 为一等公民：侧栏按仓库整理 worktree、标签页与分屏，右键即可新建、fan out、重命名、检查点或删除 checkout，每个 Agent 带闲置／工作／等你的状态点与Teleport 跨机迁移：把 worktree 连同提交、未提交改动、标签页、分屏、运行中的程序与 Agent 会话一起搬到另一台主机，再搬回来，并针对像审 PR 一样审 Agent 改动：Review 面板按行留编号意见后一键 Send to agent；浏览器标签页可框选元素或区域加注回传给对应 Agent进行了深度打磨。 在运行环境与生态集成方面，原生渲染而非 Electron：Rust + GPUI 自绘界面，终端按 daemon 的单元格直接绘制，可在设置里切换 Herdr 1、Herdr 2（herdr-core）或 tmux 作为后端，同时多入口多形态：macOS / Linux / Windows 桌面端，sheprd 命令行，可供 Claude Desktop、Cursor、Codex 调用的 MCP 服务，以及 iPhone / iPad 的 TestFlight 版本，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "原生渲染而非 Electron：Rust + GPUI 自绘界面，终端按 daemon 的单元格直接绘制，可在设置里切换 Herdr 1、Herdr 2（herdr-core）或 tmux 作为后端",
+        "workspace 与 worktree 为一等公民：侧栏按仓库整理 worktree、标签页与分屏，右键即可新建、fan out、重命名、检查点或删除 checkout，每个 Agent 带闲置／工作／等你的状态点",
+        "Teleport 跨机迁移：把 worktree 连同提交、未提交改动、标签页、分屏、运行中的程序与 Agent 会话一起搬到另一台主机，再搬回来",
+        "像审 PR 一样审 Agent 改动：Review 面板按行留编号意见后一键 Send to agent；浏览器标签页可框选元素或区域加注回传给对应 Agent",
+        "多入口多形态：macOS / Linux / Windows 桌面端，sheprd 命令行，可供 Claude Desktop、Cursor、Codex 调用的 MCP 服务，以及 iPhone / iPad 的 TestFlight 版本"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (PowerShell) irm \\ iex",
+          "Release：Sheprd-20261211.129-aarch64-pc-windows-msvc-setup.exe"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：macOS brew install sheprd-labs/tap/sheprd"
+        ],
+        "android": [
+          "README：Android Google Play closed beta"
+        ],
+        "ios": [
+          "README：iPhone and iPad TestFlight · App Store"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-15T10:11:33Z",
       "contentSource": "github-readme"
     },
     "ship-studio/ship-studio": {
