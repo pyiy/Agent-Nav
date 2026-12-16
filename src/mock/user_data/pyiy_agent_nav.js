@@ -368,20 +368,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "happy",
-          "name": "Happy Engineering",
-          "url": "https://happy.engineering/",
-          "description": "开源统一的 AI 编码智能体编排桌面与移动应用，复用你已订阅的 Claude、Codex、Grok、Gemini 与 ACP 运行时。",
-          "icon": "https://github.com/slopus.png?size=128",
-          "githubRepo": "slopus/happy",
-          "features": [
-            "多模型与 ACP 统一编排：将 Claude、Codex、Grok、Gemini（Antigravity）与 OpenCode 等自由分配给子智能体协作",
-            "零额外加价复用订阅：直接使用已有 Claude、Codex、Grok 订阅与各自官方登录态，代码始终留在本地普通目录",
-            "端到端加密移动端接力：提供 iOS 与 Android 原生 App，离开桌面后通过加密通道实时查看与接管会话",
-            "原生多人协同操作：支持邀请同事或好友进入同一会话窗口，共同观摩并随时引导 Agent 执行（MIT 开源）"
-          ]
-        },
-        {
           "id": "langbot",
           "name": "LangBot",
           "url": "https://langbot.app",
@@ -394,6 +380,20 @@ export const mockData = {
             "工作流 + Agent + 知识库 + 插件系统，可视化画布编排，也能直接对接 Dify、n8n、Langflow、Coze 的既有流程",
             "多模型自由切换：ChatGPT、Claude、Gemini、DeepSeek、GLM、Ollama、SiliconFlow、Kimi 等",
             "一行 lbctl 脚本或 Docker Compose 自托管，也可直接用官方云托管与插件市场"
+          ]
+        },
+        {
+          "id": "happy",
+          "name": "Happy Engineering",
+          "url": "https://happy.engineering/",
+          "description": "开源统一的 AI 编码智能体编排桌面与移动应用，复用你已订阅的 Claude、Codex、Grok、Gemini 与 ACP 运行时。",
+          "icon": "https://github.com/slopus.png?size=128",
+          "githubRepo": "slopus/happy",
+          "features": [
+            "多模型与 ACP 统一编排：将 Claude、Codex、Grok、Gemini（Antigravity）与 OpenCode 等自由分配给子智能体协作",
+            "零额外加价复用订阅：直接使用已有 Claude、Codex、Grok 订阅与各自官方登录态，代码始终留在本地普通目录",
+            "端到端加密移动端接力：提供 iOS 与 Android 原生 App，离开桌面后通过加密通道实时查看与接管会话",
+            "原生多人协同操作：支持邀请同事或好友进入同一会话窗口，共同观摩并随时引导 Agent 执行（MIT 开源）"
           ]
         },
         {
@@ -931,6 +931,22 @@ export const mockData = {
           ]
         },
         {
+          "id": "moltis",
+          "name": "Moltis",
+          "url": "https://www.moltis.org",
+          "tag": "Claw",
+          "description": "用 Rust 写的安全持久化个人 Agent 服务器：单个二进制自带沙箱执行、多模型接入、语音与长期记忆，并通过 Telegram、WhatsApp、Slack 等十余个渠道随叫随到，数据留在自己的机器上。",
+          "icon": "https://github.com/moltis-org.png?size=128",
+          "githubRepo": "moltis-org/moltis",
+          "features": [
+            "单二进制 Rust 服务：59 个 workspace crate 编译成约 27 万行 Rust 的一个可执行文件，同时提供 Web UI、TUI 与原生桌面客户端，不依赖 Node 或 Python 运行时",
+            "沙箱与凭证隔离：Docker、Podman、Apple Container 与 WASM 四类执行后端按会话隔离，密码、Passkey（WebAuthn）与 API Key 三重认证，密钥存进 XChaCha20-Poly1305 加密库",
+            "多渠道常驻对话：Telegram、WhatsApp、Signal、Discord、Slack、Microsoft Teams、Matrix、Nostr 等网关集中在一个进程，配 8 种 TTS 与 7 种 STT 做语音进出",
+            "记忆与会话延续：SQLite 加向量与全文混合检索，按 Agent 划分记忆工作区，会话自动压缩并支持跨会话回忆，上下文文件写入前先做安全扫描",
+            "可迁移可扩展：支持从 OpenClaw 导入既有配置，具备 MCP（stdio 与 HTTP/SSE）、Skills 体系与 15 类生命周期 Hook，另有 Android 与 iOS 客户端"
+          ]
+        },
+        {
           "id": "pinvou-agent",
           "name": "Pinvou Agent",
           "url": "https://pinvou.com/",
@@ -941,20 +957,6 @@ export const mockData = {
             "围绕工具、文件与知识组织 Agent 工作",
             "通过工作流生成可直接使用的交付成果",
             "采用 Rust 与 Tauri 构建本地优先桌面体验"
-          ]
-        },
-        {
-          "id": "opencode-rune",
-          "name": "OpenCode (Rune)",
-          "url": "https://opencode.ai",
-          "description": "以 Rust 与 Rune 引擎从零重写的桌面客户端，抛弃 Electron 与 Chromium，原生覆盖 macOS / Windows / Linux，并可经 WebGPU 在浏览器中运行，官方称比原版轻快 10–100 倍。",
-          "icon": "https://github.com/anomalyco.png?size=128",
-          "githubRepo": "anomalyco/opencode-rune",
-          "features": [
-            "Rust + Rune 原生重写：不启动 Chromium、不依赖 DOM，启动与渲染开销大幅下降，官方称比原版快 10–100 倍且更省资源",
-            "Windfoil GPU 文字渲染：直接从字形矢量轮廓在 GPU 上计算覆盖度，缩放与滚动时文字始终锐利",
-            "原生引擎栈：Ghostty-VT 终端标签、虚拟化语法高亮与分屏 diff、GPU 生成式 UI 与矢量流程图、Office 预览、Hex 本地语音听写",
-            "一套代码多端运行：macOS / Windows / Linux 安装包 + 浏览器 WebGPU 版，内置 63 种语言含 RTL，Psychoscript 插件支持热重载"
           ]
         },
         {
@@ -1134,6 +1136,20 @@ export const mockData = {
             "自动化缺陷诊断与修复：自主分析错误堆栈、定位代码漏洞并实施修复与自动化回归验证",
             "交互式与 Headless 双模运行：既可在开发过程中人机协同交互，也可在 CI/CD 中以无头模式批量自动处理任务",
             "智能测试用例生成：根据业务逻辑自动推导边界条件并生成覆盖度高的单元测试代码"
+          ]
+        },
+        {
+          "id": "fastclaw",
+          "name": "FastClaw",
+          "url": "https://fastclaw.ai",
+          "tag": "Claw",
+          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
+          "icon": "https://github.com/fastclaw-ai.png?size=128",
+          "githubRepo": "fastclaw-ai/fastclaw",
+          "features": [
+            "提供多 Agent 运行时与协同机制",
+            "支持快速构建自定义 Agent",
+            "以 Go 实现可部署的服务核心"
           ]
         },
         {
@@ -1371,20 +1387,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "yoji",
-          "name": "yoji",
-          "url": "https://yoji.sh",
-          "description": "把任务、日历、收件箱与 AI Agent 收进同一个桌面工作台的极简办公空间，数据存在自己的 Convex 部署里。",
-          "icon": "https://github.com/firecrawl.png?size=128",
-          "githubRepo": "firecrawl/yoji",
-          "features": [
-            "键盘优先的任务列表：状态分组、优先级、标签、项目、子任务，任意应用里按 ⌃Space 快速添加",
-            "日历编排工作时段：把任务拖进时间格规划，侧边并行显示并编辑 Google 日历事件",
-            "统一收件箱：Slack 私信/提及与 Asana 任务评论一处处理，可回复、归档、延后或一键转成任务",
-            "Agent 侧栏：与 Capy Captains 对话、审 PR 与决策；数据落在自己的 Convex 部署，早期版本仅支持 Apple Silicon"
-          ]
-        },
-        {
           "id": "tarobird",
           "name": "TaroBird",
           "url": "https://cloveric.github.io/tarobird-site/",
@@ -1396,6 +1398,20 @@ export const mockData = {
             "ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务",
             "多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件",
             "原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机"
+          ]
+        },
+        {
+          "id": "yoji",
+          "name": "yoji",
+          "url": "https://yoji.sh",
+          "description": "把任务、日历、收件箱与 AI Agent 收进同一个桌面工作台的极简办公空间，数据存在自己的 Convex 部署里。",
+          "icon": "https://github.com/firecrawl.png?size=128",
+          "githubRepo": "firecrawl/yoji",
+          "features": [
+            "键盘优先的任务列表：状态分组、优先级、标签、项目、子任务，任意应用里按 ⌃Space 快速添加",
+            "日历编排工作时段：把任务拖进时间格规划，侧边并行显示并编辑 Google 日历事件",
+            "统一收件箱：Slack 私信/提及与 Asana 任务评论一处处理，可回复、归档、延后或一键转成任务",
+            "Agent 侧栏：与 Capy Captains 对话、审 PR 与决策；数据落在自己的 Convex 部署，早期版本仅支持 Apple Silicon"
           ]
         },
         {
@@ -1945,6 +1961,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "orchbee",
+          "name": "Orchbee",
+          "url": "https://orchbee.com",
+          "description": "把 Claude Code、Codex、Antigravity CLI 等 30 多款 Agent CLI 放进同一空间的终端编排器，让人和 Agent 在同一个会话里并行干活、互相派活。",
+          "icon": "https://github.com/i-need-token.png?size=128",
+          "githubRepo": "i-need-token/orchbee",
+          "features": [
+            "Agent 之间互相编排：一个 Agent 可以拉起其他 Agent、给每个分派一部分工作并等待汇总，人从 human-in-the-loop 转为 human-on-the-loop，只在需要时介入",
+            "每个子 Agent 独占一个终端：子 Agent 跑在父 Panel 的子终端里，侧栏按项目列出它们的运行状态，等你的会排在最前",
+            "一个 Session 三种入口：同一会话可同时从桌面应用、终端界面与 orchbee 命令行接入，关掉窗口 Agent 仍在后台继续跑，SSH 远程机器也可作为 workspace 接入",
+            "终端内核来自 Ghostty：基于 Ghostty 核心与 Rust、Zig 实现，Agent 无需改造即可原样运行，另配文件栏、逐条 diff 审阅与全局搜索",
+            "识别 30 多款 Agent CLI：Claude Code、Codex、Antigravity CLI、OpenCode、Pi 等开箱可用，沿用各自账号与配置，无遥测、无数据上传"
+          ]
+        },
+        {
           "id": "lumi",
           "name": "Lumi",
           "url": "https://letlumi.com",
@@ -2267,48 +2298,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "moltis",
-          "name": "Moltis",
-          "url": "https://www.moltis.org",
-          "tag": "Claw",
-          "description": "用 Rust 写的安全持久化个人 Agent 服务器：单个二进制自带沙箱执行、多模型接入、语音与长期记忆，并通过 Telegram、WhatsApp、Slack 等十余个渠道随叫随到，数据留在自己的机器上。",
-          "icon": "https://github.com/moltis-org.png?size=128",
-          "githubRepo": "moltis-org/moltis",
+          "id": "opencode-rune",
+          "name": "OpenCode (Rune)",
+          "url": "https://opencode.ai",
+          "description": "以 Rust 与 Rune 引擎从零重写的桌面客户端，抛弃 Electron 与 Chromium，原生覆盖 macOS / Windows / Linux，并可经 WebGPU 在浏览器中运行，官方称比原版轻快 10–100 倍。",
+          "icon": "https://github.com/anomalyco.png?size=128",
+          "githubRepo": "anomalyco/opencode-rune",
           "features": [
-            "单二进制 Rust 服务：59 个 workspace crate 编译成约 27 万行 Rust 的一个可执行文件，同时提供 Web UI、TUI 与原生桌面客户端，不依赖 Node 或 Python 运行时",
-            "沙箱与凭证隔离：Docker、Podman、Apple Container 与 WASM 四类执行后端按会话隔离，密码、Passkey（WebAuthn）与 API Key 三重认证，密钥存进 XChaCha20-Poly1305 加密库",
-            "多渠道常驻对话：Telegram、WhatsApp、Signal、Discord、Slack、Microsoft Teams、Matrix、Nostr 等网关集中在一个进程，配 8 种 TTS 与 7 种 STT 做语音进出",
-            "记忆与会话延续：SQLite 加向量与全文混合检索，按 Agent 划分记忆工作区，会话自动压缩并支持跨会话回忆，上下文文件写入前先做安全扫描",
-            "可迁移可扩展：支持从 OpenClaw 导入既有配置，具备 MCP（stdio 与 HTTP/SSE）、Skills 体系与 15 类生命周期 Hook，另有 Android 与 iOS 客户端"
-          ]
-        },
-        {
-          "id": "orchbee",
-          "name": "Orchbee",
-          "url": "https://orchbee.com",
-          "description": "把 Claude Code、Codex、Antigravity CLI 等 30 多款 Agent CLI 放进同一空间的终端编排器，让人和 Agent 在同一个会话里并行干活、互相派活。",
-          "icon": "https://github.com/i-need-token.png?size=128",
-          "githubRepo": "i-need-token/orchbee",
-          "features": [
-            "Agent 之间互相编排：一个 Agent 可以拉起其他 Agent、给每个分派一部分工作并等待汇总，人从 human-in-the-loop 转为 human-on-the-loop，只在需要时介入",
-            "每个子 Agent 独占一个终端：子 Agent 跑在父 Panel 的子终端里，侧栏按项目列出它们的运行状态，等你的会排在最前",
-            "一个 Session 三种入口：同一会话可同时从桌面应用、终端界面与 orchbee 命令行接入，关掉窗口 Agent 仍在后台继续跑，SSH 远程机器也可作为 workspace 接入",
-            "终端内核来自 Ghostty：基于 Ghostty 核心与 Rust、Zig 实现，Agent 无需改造即可原样运行，另配文件栏、逐条 diff 审阅与全局搜索",
-            "识别 30 多款 Agent CLI：Claude Code、Codex、Antigravity CLI、OpenCode、Pi 等开箱可用，沿用各自账号与配置，无遥测、无数据上传"
-          ]
-        },
-        {
-          "id": "fastclaw",
-          "name": "FastClaw",
-          "url": "https://fastclaw.ai",
-          "tag": "Claw",
-          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
-          "icon": "https://github.com/fastclaw-ai.png?size=128",
-          "githubRepo": "fastclaw-ai/fastclaw",
-          "features": [
-            "提供多 Agent 运行时与协同机制",
-            "支持快速构建自定义 Agent",
-            "以 Go 实现可部署的服务核心"
+            "Rust + Rune 原生重写：不启动 Chromium、不依赖 DOM，启动与渲染开销大幅下降，官方称比原版快 10–100 倍且更省资源",
+            "Windfoil GPU 文字渲染：直接从字形矢量轮廓在 GPU 上计算覆盖度，缩放与滚动时文字始终锐利",
+            "原生引擎栈：Ghostty-VT 终端标签、虚拟化语法高亮与分屏 diff、GPU 生成式 UI 与矢量流程图、Office 预览、Hex 本地语音听写",
+            "一套代码多端运行：macOS / Windows / Linux 安装包 + 浏览器 WebGPU 版，内置 63 种语言含 RTL，Psychoscript 插件支持热重载"
           ]
         }
       ]
@@ -2432,6 +2432,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "pibot",
+          "name": "Pi Bot",
+          "url": "https://pibot.space",
+          "description": "基于 Pi 内核打造的开源本地优先桌面 AI 智能体团队，支持多 Agent 群聊协作、Computer Use 屏幕操作、浏览器自动化与 MCP 协议扩展。",
+          "icon": "https://github.com/w01fb0ss.png?size=128",
+          "githubRepo": "w01fb0ss/PiBot",
+          "tag": "Bot",
+          "features": [
+            "基于 Pi 智能体内核：轻量灵活的微内核架构，支持多 Named Agent 在群聊中多工协同",
+            "Computer Use 屏幕与终端控制：支持自主规划、运行终端命令、编辑本地文件与桌面图形交互",
+            "MCP 标准协议支持：无缝接入 Model Context Protocol 工具生态与外部数据源扩展",
+            "安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android"
+          ]
+        },
+        {
           "id": "pi-pocket",
           "name": "Pi Pocket",
           "url": "https://tannermidd.github.io/pi-pocket/",
@@ -2470,21 +2485,6 @@ export const mockData = {
             "下载后即可开始使用，无需配置开发环境",
             "提供接近 Claude Code 的桌面编码体验",
             "支持跨平台安装与项目操作"
-          ]
-        },
-        {
-          "id": "pibot",
-          "name": "Pi Bot",
-          "url": "https://pibot.space",
-          "description": "基于 Pi 内核打造的开源本地优先桌面 AI 智能体团队，支持多 Agent 群聊协作、Computer Use 屏幕操作、浏览器自动化与 MCP 协议扩展。",
-          "icon": "https://github.com/w01fb0ss.png?size=128",
-          "githubRepo": "w01fb0ss/PiBot",
-          "tag": "Bot",
-          "features": [
-            "基于 Pi 智能体内核：轻量灵活的微内核架构，支持多 Named Agent 在群聊中多工协同",
-            "Computer Use 屏幕与终端控制：支持自主规划、运行终端命令、编辑本地文件与桌面图形交互",
-            "MCP 标准协议支持：无缝接入 Model Context Protocol 工具生态与外部数据源扩展",
-            "安全执行审批与跨平台：高风险操作强制人工审批，覆盖 macOS、Windows、Linux 与 Android"
           ]
         },
         {
@@ -2923,6 +2923,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "sheprd",
+          "name": "Sheprd",
+          "url": "https://sheprd.org",
+          "description": "用 Rust 与 GPUI 原生实现的开发者工作台，把终端、Git worktree、Agent 会话与代码审阅收进同一个窗口，并可在本地与 SSH 远程机器之间整体搬迁工作现场。",
+          "icon": "https://github.com/sheprd-labs.png?size=128",
+          "githubRepo": "sheprd-labs/sheprd",
+          "features": [
+            "原生渲染而非 Electron：Rust + GPUI 自绘界面，终端按 daemon 的单元格直接绘制，可在设置里切换 Herdr 1、Herdr 2（herdr-core）或 tmux 作为后端",
+            "workspace 与 worktree 为一等公民：侧栏按仓库整理 worktree、标签页与分屏，右键即可新建、fan out、重命名、检查点或删除 checkout，每个 Agent 带闲置／工作／等你的状态点",
+            "Teleport 跨机迁移：把 worktree 连同提交、未提交改动、标签页、分屏、运行中的程序与 Agent 会话一起搬到另一台主机，再搬回来",
+            "像审 PR 一样审 Agent 改动：Review 面板按行留编号意见后一键 Send to agent；浏览器标签页可框选元素或区域加注回传给对应 Agent",
+            "多入口多形态：macOS / Linux / Windows 桌面端，sheprd 命令行，可供 Claude Desktop、Cursor、Codex 调用的 MCP 服务，以及 iPhone / iPad 的 TestFlight 版本"
+          ]
+        },
+        {
           "id": "memmy-agent",
           "name": "Memmy Agent",
           "url": "https://memmy.bot",
@@ -3193,6 +3208,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "software-factory",
+          "name": "Software Factory",
+          "url": "https://factory.agentrail.co",
+          "description": "面向团队的本地优先「软件工厂」控制平面：把 Claude Code、Codex、Gemini CLI 等编码 Agent 关进零写权限的沙箱，离线门禁验证通过后由人批准精确的 commit 才允许合并。",
+          "icon": "https://github.com/agentrail-co.png?size=128",
+          "githubRepo": "agentrail-co/software-factory",
+          "features": [
+            "Rule of Two 安全模型：Agent 沙箱内没有任何 GitHub token、SSH 私钥或上游模型密钥，网络出口默认拒绝，只能走受控的模型、git 与 MCP 代理",
+            "离线确定性门禁：每个待合并提交都会在全新的 --network=none 验证容器里重新检出并跑测试、diff 限额、受保护路径与密钥扫描，再交由人审批",
+            "团队治理与多渠道审批：共享审批收件箱、版本化 Team Policy、CODEOWNERS 与职责分离规则，可在 Web UI、GitHub Reviews 与 Slack 卡片上批准精确 SHA",
+            "Factory as code：工作流、门禁、CEL 风险规则与 Agent 指令都写在 .factory/ 目录，配 JSON Schema 补全、factory plan 生成 PR diff 与浏览器端 Config Studio",
+            "从单机到自托管：本地 SQLite 单进程起步，经 Tailscale / Headscale 加 peer worker 与只读副本，或用 apps/hosted 的 Postgres RLS 多租户部署，按次与按日预算封顶花费"
+          ]
+        },
+        {
           "id": "datafoundry",
           "name": "DataFoundry",
           "url": "https://datagallery-lab.github.io/datafoundry/",
@@ -3300,36 +3330,6 @@ export const mockData = {
             "全链路证据溯源与零幻觉校验：内置 Citation Validator 与来源健康度监控，每条研报结论均可反向追查原始行情、公告与新闻依据",
             "A 股真实摩擦量化回测：事件驱动回测引擎严格模拟 T+1、手续费、滑点与防未来函数约束，并提供合规免责与零 Key Demo 体验",
             "FastAPI + React 19 本地优先架构：支持 20 源自动注册与三级降级、AES-GCM 密钥加密，提供 Windows 一键安装包及 Docker 部署"
-          ]
-        },
-        {
-          "id": "sheprd",
-          "name": "Sheprd",
-          "url": "https://sheprd.org",
-          "description": "用 Rust 与 GPUI 原生实现的开发者工作台，把终端、Git worktree、Agent 会话与代码审阅收进同一个窗口，并可在本地与 SSH 远程机器之间整体搬迁工作现场。",
-          "icon": "https://github.com/sheprd-labs.png?size=128",
-          "githubRepo": "sheprd-labs/sheprd",
-          "features": [
-            "原生渲染而非 Electron：Rust + GPUI 自绘界面，终端按 daemon 的单元格直接绘制，可在设置里切换 Herdr 1、Herdr 2（herdr-core）或 tmux 作为后端",
-            "workspace 与 worktree 为一等公民：侧栏按仓库整理 worktree、标签页与分屏，右键即可新建、fan out、重命名、检查点或删除 checkout，每个 Agent 带闲置／工作／等你的状态点",
-            "Teleport 跨机迁移：把 worktree 连同提交、未提交改动、标签页、分屏、运行中的程序与 Agent 会话一起搬到另一台主机，再搬回来",
-            "像审 PR 一样审 Agent 改动：Review 面板按行留编号意见后一键 Send to agent；浏览器标签页可框选元素或区域加注回传给对应 Agent",
-            "多入口多形态：macOS / Linux / Windows 桌面端，sheprd 命令行，可供 Claude Desktop、Cursor、Codex 调用的 MCP 服务，以及 iPhone / iPad 的 TestFlight 版本"
-          ]
-        },
-        {
-          "id": "software-factory",
-          "name": "Software Factory",
-          "url": "https://factory.agentrail.co",
-          "description": "面向团队的本地优先「软件工厂」控制平面：把 Claude Code、Codex、Gemini CLI 等编码 Agent 关进零写权限的沙箱，离线门禁验证通过后由人批准精确的 commit 才允许合并。",
-          "icon": "https://github.com/agentrail-co.png?size=128",
-          "githubRepo": "agentrail-co/software-factory",
-          "features": [
-            "Rule of Two 安全模型：Agent 沙箱内没有任何 GitHub token、SSH 私钥或上游模型密钥，网络出口默认拒绝，只能走受控的模型、git 与 MCP 代理",
-            "离线确定性门禁：每个待合并提交都会在全新的 --network=none 验证容器里重新检出并跑测试、diff 限额、受保护路径与密钥扫描，再交由人审批",
-            "团队治理与多渠道审批：共享审批收件箱、版本化 Team Policy、CODEOWNERS 与职责分离规则，可在 Web UI、GitHub Reviews 与 Slack 卡片上批准精确 SHA",
-            "Factory as code：工作流、门禁、CEL 风险规则与 Agent 指令都写在 .factory/ 目录，配 JSON Schema 补全、factory plan 生成 PR diff 与浏览器端 Config Studio",
-            "从单机到自托管：本地 SQLite 单进程起步，经 Tailscale / Headscale 加 peer worker 与只读副本，或用 apps/hosted 的 Postgres RLS 多租户部署，按次与按日预算封顶花费"
           ]
         }
       ]
