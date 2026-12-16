@@ -670,20 +670,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openminis",
-          "name": "OpenMinis",
-          "url": "https://openminis.app",
-          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
-          "icon": "https://github.com/OpenMinis.png?size=128",
-          "githubRepo": "OpenMinis/OpenMinis",
-          "features": [
-            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
-            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
-            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
-            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
-          ]
-        },
-        {
           "id": "oh-my-hermes",
           "name": "oh-my-hermes",
           "url": "https://omher.app",
@@ -695,6 +681,20 @@ export const mockData = {
             "自适应多模型通道路由：每条工作通道按任务类别（ultrabrain、deep、quick 等）智能匹配模型与推理强度",
             "100+ 按需专家技能扩展：内置全栈工程、Rust、安全审计等专业技能库，路由器按需自动接入协同",
             "可信长期记忆与原生 TUI：提供带理由审计的记忆召回机制与可视化终端控制台，确保完成前必先有检验证据"
+          ]
+        },
+        {
+          "id": "openminis",
+          "name": "OpenMinis",
+          "url": "https://openminis.app",
+          "description": "开源全平台 AI Agent 客户端应用，提供优雅的原生体验、多模型接入与自动化生产力工具。",
+          "icon": "https://github.com/OpenMinis.png?size=128",
+          "githubRepo": "OpenMinis/OpenMinis",
+          "features": [
+            "原生跨平台支持：基于 Swift 打造精美高性能的原生交互体验，资源占用极低",
+            "多模型与智能体接入：自由聚合前沿商业与开源模型，支持自定义 System Prompt 与角色设定",
+            "完全自由且开源：零商业捆绑，个人数据纯本地存储，安全透明可自托管",
+            "沉浸式对话与生产力流转：支持代码高亮渲染、上下文分支管理与快捷操作面板"
           ]
         },
         {
@@ -1181,6 +1181,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "kettu",
+          "name": "Kettu",
+          "url": "https://www.kettu.sh",
+          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
+          "icon": "https://raw.githubusercontent.com/KettuAI/Kettu/main/build/icon.png",
+          "githubRepo": "KettuAI/Kettu",
+          "features": [
+            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
+            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
+            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
+            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
+          ]
+        },
+        {
           "id": "orbital",
           "name": "Orbital",
           "url": "https://orbital.top/",
@@ -1206,20 +1220,6 @@ export const mockData = {
             "额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交",
             "委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话",
             "全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI"
-          ]
-        },
-        {
-          "id": "kettu",
-          "name": "Kettu",
-          "url": "https://www.kettu.sh",
-          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
-          "icon": "https://raw.githubusercontent.com/KettuAI/Kettu/main/build/icon.png",
-          "githubRepo": "KettuAI/Kettu",
-          "features": [
-            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
-            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
-            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
-            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
           ]
         },
         {
@@ -2447,6 +2447,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "pi-agent-desktop",
+          "name": "Pi Agent Desktop",
+          "url": "https://pi.348580.xyz",
+          "description": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。",
+          "icon": "https://github.com/abcwyc.png?size=128",
+          "githubRepo": "abcwyc/pi-agent-desktop",
+          "features": [
+            "下载后即可开始使用，无需配置开发环境",
+            "提供接近 Claude Code 的桌面编码体验",
+            "支持跨平台安装与项目操作"
+          ]
+        },
+        {
           "id": "pi-pocket",
           "name": "Pi Pocket",
           "url": "https://tannermidd.github.io/pi-pocket/",
@@ -2472,19 +2485,6 @@ export const mockData = {
             "在同一工作区切换 Pi、OMP 与 Prime Agent",
             "整合项目、Git、终端、浏览器与并行会话",
             "支持定时任务、MCP、技能及语音输入"
-          ]
-        },
-        {
-          "id": "pi-agent-desktop",
-          "name": "Pi Agent Desktop",
-          "url": "https://pi.348580.xyz",
-          "description": "无需配置环境或终端命令即可使用的跨平台 Pi 编码 Agent。",
-          "icon": "https://github.com/abcwyc.png?size=128",
-          "githubRepo": "abcwyc/pi-agent-desktop",
-          "features": [
-            "下载后即可开始使用，无需配置开发环境",
-            "提供接近 Claude Code 的桌面编码体验",
-            "支持跨平台安装与项目操作"
           ]
         },
         {
@@ -2882,19 +2882,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "agentero",
-          "name": "Agentero",
-          "url": "https://github.com/poco-ai/Agentero",
-          "description": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
-          "icon": "https://github.com/poco-ai.png?size=128",
-          "githubRepo": "poco-ai/Agentero",
-          "features": [
-            "以 Agent 友好的结构管理文献资料",
-            "辅助提取、检索和引用论文内容",
-            "连接研究资料与智能工作流"
-          ]
-        },
-        {
           "id": "mrnote",
           "name": "MRNote",
           "url": "https://mr-note.com",
@@ -2906,6 +2893,19 @@ export const mockData = {
             "无限画布：笔记、白板、便签与可编辑的 Office 窗口并排摆放，支持多人实时协作",
             "数据库与日历：带类型字段的表格，提供表格/看板/日历/时间线/画廊视图，含表单、关联与自动化",
             "AI 就地改稿：圈选后直接改段落、单元格、公式、形状与幻灯片，改动先预览可撤销，并以记忆图谱积累上下文"
+          ]
+        },
+        {
+          "id": "agentero",
+          "name": "Agentero",
+          "url": "https://github.com/poco-ai/Agentero",
+          "description": "为 AI Agent 读取、组织和使用学术文献设计的文献管理工具。",
+          "icon": "https://github.com/poco-ai.png?size=128",
+          "githubRepo": "poco-ai/Agentero",
+          "features": [
+            "以 Agent 友好的结构管理文献资料",
+            "辅助提取、检索和引用论文内容",
+            "连接研究资料与智能工作流"
           ]
         },
         {
@@ -3769,19 +3769,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "dsh-im",
-          "name": "DSH-IM",
-          "url": "https://github.com/xmanrui/dsh-im",
-          "description": "将飞书、微信、钉钉等九种 IM 渠道连接到 DeepSeek Harness 的插件。",
-          "icon": "https://github.com/xmanrui.png?size=128",
-          "githubRepo": "xmanrui/dsh-im",
-          "features": [
-            "通过扫码、App Manifest 或凭据接入多个 IM 机器人",
-            "支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 与 WhatsApp",
-            "提供 AI Office Connector、流式回复与文件回传"
-          ]
-        },
-        {
           "id": "agents-anywhere",
           "name": "Agents Anywhere",
           "url": "https://www.agents-anywhere.com",
@@ -3793,6 +3780,19 @@ export const mockData = {
             "多 Agent 广泛兼容：深度接入 Codex、Claude Code 与 DeepSeek Harness，支持会话漫游与工作区管理",
             "实时交互与权限审批：实时查看执行上下文、一键回复用户确认与权限请求（Permission Prompts），调度文件与终端",
             "开源自托管支持：提供 Connector CLI、官方 Web 云端与完整 Docker 自托管部署方案，采用安全 MeshCall 通信"
+          ]
+        },
+        {
+          "id": "dsh-im",
+          "name": "DSH-IM",
+          "url": "https://github.com/xmanrui/dsh-im",
+          "description": "将飞书、微信、钉钉等九种 IM 渠道连接到 DeepSeek Harness 的插件。",
+          "icon": "https://github.com/xmanrui.png?size=128",
+          "githubRepo": "xmanrui/dsh-im",
+          "features": [
+            "通过扫码、App Manifest 或凭据接入多个 IM 机器人",
+            "支持飞书、微信、钉钉、企业微信、QQ、Slack、Telegram、Discord 与 WhatsApp",
+            "提供 AI Office Connector、流式回复与文件回传"
           ]
         },
         {
