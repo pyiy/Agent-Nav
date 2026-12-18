@@ -1139,20 +1139,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "fastclaw",
-          "name": "FastClaw",
-          "url": "https://fastclaw.ai",
-          "tag": "Claw",
-          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
-          "icon": "https://github.com/fastclaw-ai.png?size=128",
-          "githubRepo": "fastclaw-ai/fastclaw",
-          "features": [
-            "提供多 Agent 运行时与协同机制",
-            "支持快速构建自定义 Agent",
-            "以 Go 实现可部署的服务核心"
-          ]
-        },
-        {
           "id": "kettu",
           "name": "Kettu",
           "url": "https://www.kettu.sh",
@@ -1164,6 +1150,20 @@ export const mockData = {
             "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
             "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
             "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
+          ]
+        },
+        {
+          "id": "fastclaw",
+          "name": "FastClaw",
+          "url": "https://fastclaw.ai",
+          "tag": "Claw",
+          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
+          "icon": "https://github.com/fastclaw-ai.png?size=128",
+          "githubRepo": "fastclaw-ai/fastclaw",
+          "features": [
+            "提供多 Agent 运行时与协同机制",
+            "支持快速构建自定义 Agent",
+            "以 Go 实现可部署的服务核心"
           ]
         },
         {
@@ -1195,20 +1195,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "orbital",
-          "name": "Orbital",
-          "url": "https://orbital.top/",
-          "description": "开源跨 Agent 项目上下文管家，让所有编码智能体在同一份项目上下文上工作，智能体额度耗尽可无缝切换由下一个 Agent 直接接手。",
-          "icon": "https://raw.githubusercontent.com/zqiren/Orbital/main/docs/screenshots/orbital-logo.png",
-          "githubRepo": "zqiren/Orbital",
-          "features": [
-            "会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行",
-            "项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用",
-            "多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”",
-            "提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游"
-          ]
-        },
-        {
           "id": "antumi",
           "name": "Antumi",
           "url": "https://github.com/flyhero/antumi",
@@ -1220,6 +1206,20 @@ export const mockData = {
             "额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交",
             "委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话",
             "全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI"
+          ]
+        },
+        {
+          "id": "orbital",
+          "name": "Orbital",
+          "url": "https://orbital.top/",
+          "description": "开源跨 Agent 项目上下文管家，让所有编码智能体在同一份项目上下文上工作，智能体额度耗尽可无缝切换由下一个 Agent 直接接手。",
+          "icon": "https://raw.githubusercontent.com/zqiren/Orbital/main/docs/screenshots/orbital-logo.png",
+          "githubRepo": "zqiren/Orbital",
+          "features": [
+            "会话无缝接力：当 Claude Code 或 Codex 额度耗尽时，一键切换智能体在原对话上下文继续执行",
+            "项目级统一上下文管理：维护项目全局知识与决策沉淀，任何 Agent 的工作成果均向团队透明复用",
+            "多编码 Agent 自由插拔：解耦项目与具体智能体实现，实现“上下文归你，Agent 可随时替换”",
+            "提供 Windows 与 macOS 原生客户端，支持可视化上下文审计与记忆漫游"
           ]
         },
         {
@@ -1237,19 +1237,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "agentspace",
-          "name": "AgentSpace",
-          "url": "https://hire-an-agent.online/",
-          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
-          "icon": "https://github.com/HKUDS.png?size=128",
-          "githubRepo": "HKUDS/AgentSpace",
-          "features": [
-            "在统一空间组织人与 Agent 团队",
-            "支持协作分工与共享任务上下文",
-            "面向多智能体项目提供工作台"
-          ]
-        },
-        {
           "id": "superhive",
           "name": "SuperHive",
           "url": "https://wangrongding.github.io/SuperHive/en/",
@@ -1261,6 +1248,19 @@ export const mockData = {
             "会话与权限严格留驻本地：公共消息在房间共享，但各 Agent 的源码文件、终端与读写权限始终保留在各自所属电脑",
             "飞书与个人微信移动协同：支持扫码接入飞书与个人微信，在手机上实时接收确认卡片与任务播报并切换房间指挥",
             "桌面开箱与云端自托管：提供 macOS（Apple Silicon）与 Windows 桌面应用，亦可部署到局域网、VPN 或 HTTPS 云主机"
+          ]
+        },
+        {
+          "id": "agentspace",
+          "name": "AgentSpace",
+          "url": "https://hire-an-agent.online/",
+          "description": "让人与多个 AI Agent 在同一空间组队协作的工作平台。",
+          "icon": "https://github.com/HKUDS.png?size=128",
+          "githubRepo": "HKUDS/AgentSpace",
+          "features": [
+            "在统一空间组织人与 Agent 团队",
+            "支持协作分工与共享任务上下文",
+            "面向多智能体项目提供工作台"
           ]
         },
         {
@@ -1611,6 +1611,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "botark",
+          "name": "BotArk",
+          "url": "https://qybaihe.github.io/botark/",
+          "description": "对标 Grok Bot 的定制化多 Personal Agent 原生桌面工作台，在一个 macOS / Windows 窗口集成 6 大个人智能体并支持多 Bot 协作室。",
+          "icon": "https://raw.githubusercontent.com/qybaihe/botark/main/docs/assets/logo.png",
+          "githubRepo": "qybaihe/botark",
+          "tag": "Bot",
+          "features": [
+            "六大 Personal Agent 一站收拢：同框并排驱动 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark 与开源 Hermes",
+            "多 Agent 协作室与账号车队导入：支持一键浏览器授权、Cookie/Token 导入及 Meta Muse / Dot 多账号批量车队接入",
+            "定制化 Sand 原生桌面美学：拒绝简陋网页套壳，采用手绘双色调矢量图标、弹簧物理交互与全原生三栏工作区",
+            "macOS 与 Windows 原生支持：提供苹果官方签名公证的 Apple Silicon / Intel .dmg 及 Windows 安装包"
+          ]
+        },
+        {
           "id": "monet",
           "name": "Monet",
           "url": "https://github.com/zenolab124/monet/releases",
@@ -1636,21 +1651,6 @@ export const mockData = {
             "结构化任务与依赖推进：支持创建父子任务、指派执行人与验收人，前置完成后自动流转",
             "长期记忆与上下文治理：沉淀核心铁律笔记、实时展示上下文容量并支持自动或手动摘要压缩",
             "人机协同与多端沙盒：实时活动流查看推理与 Token，支持一键急停插话、Docker 沙盒与桌面/Web 部署"
-          ]
-        },
-        {
-          "id": "botark",
-          "name": "BotArk",
-          "url": "https://qybaihe.github.io/botark/",
-          "description": "对标 Grok Bot 的定制化多 Personal Agent 原生桌面工作台，在一个 macOS / Windows 窗口集成 6 大个人智能体并支持多 Bot 协作室。",
-          "icon": "https://raw.githubusercontent.com/qybaihe/botark/main/docs/assets/logo.png",
-          "githubRepo": "qybaihe/botark",
-          "tag": "Bot",
-          "features": [
-            "六大 Personal Agent 一站收拢：同框并排驱动 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark 与开源 Hermes",
-            "多 Agent 协作室与账号车队导入：支持一键浏览器授权、Cookie/Token 导入及 Meta Muse / Dot 多账号批量车队接入",
-            "定制化 Sand 原生桌面美学：拒绝简陋网页套壳，采用手绘双色调矢量图标、弹簧物理交互与全原生三栏工作区",
-            "macOS 与 Windows 原生支持：提供苹果官方签名公证的 Apple Silicon / Intel .dmg 及 Windows 安装包"
           ]
         },
         {
@@ -3087,6 +3087,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "nova-image-studio",
+          "name": "Nova Image Studio",
+          "url": "https://github.com/tianjiangqiji/nova-image-studio",
+          "description": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
+          "icon": "https://github.com/tianjiangqiji.png?size=128",
+          "githubRepo": "tianjiangqiji/nova-image-studio",
+          "features": [
+            "在无限画布中组织图像生成与编辑流程",
+            "通过 Agent 辅助完成复杂视觉创作",
+            "支持自托管与 PWA 跨设备访问"
+          ]
+        },
+        {
           "id": "flowix",
           "name": "Flowix",
           "url": "https://flowix-memo.com/",
@@ -3098,19 +3111,6 @@ export const mockData = {
             "通过 MCP 与 CLI 让 Codex、Claude Code、OpenCode、Hermes 等 Agent 共享同一份上下文",
             "支持在笔记中调用 Agent，并把结果写回可编辑、可复用的原文",
             "内置 dsh-flowix-memory 插件，将 DeepSeek Harness 接入本地笔记"
-          ]
-        },
-        {
-          "id": "nova-image-studio",
-          "name": "Nova Image Studio",
-          "url": "https://github.com/tianjiangqiji/nova-image-studio",
-          "description": "集 Agent、PWA 与无限画布于一体的自托管 AI 图像工作台。",
-          "icon": "https://github.com/tianjiangqiji.png?size=128",
-          "githubRepo": "tianjiangqiji/nova-image-studio",
-          "features": [
-            "在无限画布中组织图像生成与编辑流程",
-            "通过 Agent 辅助完成复杂视觉创作",
-            "支持自托管与 PWA 跨设备访问"
           ]
         },
         {
@@ -3264,19 +3264,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "personacli",
-          "name": "Persona",
-          "url": "https://jayamitkatariya.github.io/personacli/",
-          "description": "用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。",
-          "icon": "https://github.com/jayamitkatariya.png?size=128",
-          "githubRepo": "jayamitkatariya/personacli",
-          "features": [
-            "以普通 Markdown 文件保存笔记、任务与项目资料",
-            "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
-            "内置看板、语音输入及可供其他 Agent 使用的 MCP 服务"
-          ]
-        },
-        {
           "id": "tisty",
           "name": "Tisty",
           "url": "https://www.tisty.app",
@@ -3288,6 +3275,19 @@ export const mockData = {
             "15 个本地 MCP 工具：可规划与记录工作，但无权关闭任务或删除文档，最终由你决定",
             "任务保留解决过程：步骤、Eisenhower 矩阵、自然语言日期与重复，三层归档可回溯「当初怎么解决」",
             "纯 Markdown 文档：章节、Mermaid、KaTeX、自动求和表格与内嵌 HTML/CSS 组件；无账号、无遥测、无服务器"
+          ]
+        },
+        {
+          "id": "personacli",
+          "name": "Persona",
+          "url": "https://jayamitkatariya.github.io/personacli/",
+          "description": "用纯 Markdown 管理笔记和任务，并让本地 AI 理解个人文件的离线工作区。",
+          "icon": "https://github.com/jayamitkatariya.png?size=128",
+          "githubRepo": "jayamitkatariya/personacli",
+          "features": [
+            "以普通 Markdown 文件保存笔记、任务与项目资料",
+            "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
+            "内置看板、语音输入及可供其他 Agent 使用的 MCP 服务"
           ]
         },
         {
