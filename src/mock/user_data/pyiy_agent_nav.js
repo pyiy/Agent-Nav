@@ -794,19 +794,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "desktop-cc-gui",
-          "name": "MossX",
-          "url": "https://www.mossx.ai/download",
-          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
-          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
-          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
-          "features": [
-            "统一接入多种 AI 编程引擎",
-            "基于 Tauri 提供跨平台桌面体验",
-            "支持 DeepSeek Harness 等扩展生态"
-          ]
-        },
-        {
           "id": "nanomuse",
           "name": "nanoMuse",
           "url": "https://nanomuse.cn/",
@@ -819,6 +806,19 @@ export const mockData = {
             "不可撤销前先停一下：删除、发送、付款之前会拦一次，可只放行这一次、本会话或永远；密码与验证码始终由你自己输入，登录和 CAPTCHA 交回给你，点「完成」再继续（iOS 受系统限制不开放屏幕接管）",
             "App 关掉也在跑：按日程检查目标、在应用关闭时执行例行任务、每天早上生成一份为你写好的资讯流；它是什么、知道你的什么、什么时候醒来都是可读可改的 Markdown 文件，也能常驻飞书、钉钉、企业微信和 Telegram 回话",
             "模型与自托管都归你：社区 relay 送一段免费额度，也可填自己在 31 家服务商的 key（百炼、OpenRouter、OpenAI、Gemini、DeepSeek 等）或直接用已付费的 ChatGPT / Claude / Kimi；relay 能一条命令跑在自己的 VPS 上，GPL-3.0-or-later 且完全不依赖厂商云"
+          ]
+        },
+        {
+          "id": "desktop-cc-gui",
+          "name": "MossX",
+          "url": "https://www.mossx.ai/download",
+          "description": "把 Claude Code、Codex、Gemini 等引擎放进同一桌面客户端。",
+          "icon": "https://github.com/zhukunpenglinyutong.png?size=128",
+          "githubRepo": "zhukunpenglinyutong/desktop-cc-gui",
+          "features": [
+            "统一接入多种 AI 编程引擎",
+            "基于 Tauri 提供跨平台桌面体验",
+            "支持 DeepSeek Harness 等扩展生态"
           ]
         },
         {
@@ -1359,20 +1359,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "lexora",
-          "name": "Lexora",
-          "url": "https://uselexora.app/",
-          "description": "在真实桌面实践中自我演化的本地优先个人 AI Agent 工作台，集结伙伴小队、专业 NPC、对话分支与自建插件协同推进编码、创作、Office 文档整理与日常任务。",
-          "icon": "https://raw.githubusercontent.com/useLexora/Lexora/master/apps/website/src/public/favicon.png",
-          "githubRepo": "useLexora/Lexora",
-          "features": [
-            "伙伴小队与专业 NPC 协作：让不同伙伴与探索、研究、执行、审查类 NPC 分工联动，支持对话分支画布与执行中插话澄清",
-            "本地模型与端侧生图：支持搜索下载 Hugging Face 等本地模型，直接在本机完成对话、识图、语音与图像生成",
-            "Office 文档整理与源码协同：集中处理文档、表格、演示文稿与 PDF，并支持引用 Word 段落及读写本地代码工作区",
-            "Skills、MCP 与对话造插件：将流程沉淀为可复用 Skills，接入外部 MCP 服务，或通过对话生成界面面板、定时与工具插件"
-          ]
-        },
-        {
           "id": "tarobird",
           "name": "TaroBird",
           "url": "https://cloveric.github.io/tarobird-site/",
@@ -1384,6 +1370,20 @@ export const mockData = {
             "ADHD 多面板并行视图：桌面端同屏并行展开最多 12 个独立智能体会话面板，按话题或按 Bot 互不干扰地推进任务",
             "多 Bot 群聊与 Agent Bus：支持单次委派、并行分工、交叉验证与研究团队等 5 种可视化协作流编排，支持跨主机传文件",
             "原生 CLI 与私有网络互联：直接驱动 Codex、Claude Code、Kimi Code、DeepSeek Harness 与 Pi，数据完全留在自有主机"
+          ]
+        },
+        {
+          "id": "lexora",
+          "name": "Lexora",
+          "url": "https://uselexora.app/",
+          "description": "在真实桌面实践中自我演化的本地优先个人 AI Agent 工作台，集结伙伴小队、专业 NPC、对话分支与自建插件协同推进编码、创作、Office 文档整理与日常任务。",
+          "icon": "https://raw.githubusercontent.com/useLexora/Lexora/master/apps/website/src/public/favicon.png",
+          "githubRepo": "useLexora/Lexora",
+          "features": [
+            "伙伴小队与专业 NPC 协作：让不同伙伴与探索、研究、执行、审查类 NPC 分工联动，支持对话分支画布与执行中插话澄清",
+            "本地模型与端侧生图：支持搜索下载 Hugging Face 等本地模型，直接在本机完成对话、识图、语音与图像生成",
+            "Office 文档整理与源码协同：集中处理文档、表格、演示文稿与 PDF，并支持引用 Word 段落及读写本地代码工作区",
+            "Skills、MCP 与对话造插件：将流程沉淀为可复用 Skills，接入外部 MCP 服务，或通过对话生成界面面板、定时与工具插件"
           ]
         },
         {
@@ -1498,20 +1498,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "autoloom",
-          "name": "Autoloom",
-          "url": "https://autoloom.codes/",
-          "description": "面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。",
-          "icon": "https://raw.githubusercontent.com/GanyuanRan/Autoloom/main/assets/autoloom-logo.png",
-          "githubRepo": "GanyuanRan/Autoloom",
-          "features": [
-            "Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核",
-            "透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置",
-            "本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务",
-            "Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商"
-          ]
-        },
-        {
           "id": "intent",
           "name": "Intent",
           "url": "https://intentapp.dev",
@@ -1526,6 +1512,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "autoloom",
+          "name": "Autoloom",
+          "url": "https://autoloom.codes/",
+          "description": "面向 Coding Agent 的工程治理桌面客户端，将 Aegis 方法论与 DeepSeek Harness 运行时结合，实现需求依据校验、结构防熵与证据驱动交付。",
+          "icon": "https://raw.githubusercontent.com/GanyuanRan/Autoloom/main/assets/autoloom-logo.png",
+          "githubRepo": "GanyuanRan/Autoloom",
+          "features": [
+            "Aegis 工程治理融入运行时：内置第一性原理必要性检查、反熵复杂度审计、反证因果诊断与实施一致性复核",
+            "透明治理影响与决策留档：变更前展示治理影响摘要，留存项目目标/约束基线并支持测试优先与复杂度阈值配置",
+            "本地与 SSH 远端项目协同：覆盖文件树、代码差异、停靠式交互终端与内置 Parallel/Exa 公共检索 MCP 服务",
+            "Windows 桌面端与自备模型：基于 DeepSeek Harness 与 Cordis 插件打造免费桌面客户端，兼容自选模型供应商"
+          ]
+        },
+        {
           "id": "open-session",
           "name": "Open Session",
           "url": "https://opensession.com",
@@ -1536,6 +1536,20 @@ export const mockData = {
             "通过 Web 界面在独立 Git worktree 中管理编码会话",
             "接入 Slack、Linear、Plain 与 GitHub Agent 工作流",
             "支持多个 Codex、Claude 订阅及模型 API，并可部署到自有主机或隔离沙箱"
+          ]
+        },
+        {
+          "id": "vibex",
+          "name": "Vibex",
+          "url": "https://vibex.peatboy.com",
+          "description": "基于 ACP 协议的原生本地优先 AI 编程工作台，以 Rust + GPUI 构建，整合多 Agent 会话、Git Worktree 并行开发、内置浏览器与移动端远程操控。",
+          "icon": "https://github.com/vibex-ai.png?size=128",
+          "githubRepo": "vibex-ai/vibex",
+          "features": [
+            "多 Agent 与并行 Worktree：支持 Codex、Claude Code、ZCode、OpenCode 与 ACP 智能体在独立 Git Worktree 中并发开发与 Diff 审查",
+            "主子 Agent 团队委派：主智能体可自主或按引导将任务分派给不同 Harness 的子智能体，实现跨 Agent 协同",
+            "共享供应商与本地协议网关：支持在 OpenAI、Anthropic 与 Gemini 协议间实时转换并故障转移，统一接入多家模型",
+            "跨端原生操控（桌面 / 终端 / 手机）：提供 Mac/Win/Linux 原生客户端及 iOS/Android 移动伴侣，支持端到端加密 Relay 远程续接"
           ]
         },
         {
@@ -1554,17 +1568,18 @@ export const mockData = {
           ]
         },
         {
-          "id": "vibex",
-          "name": "Vibex",
-          "url": "https://vibex.peatboy.com",
-          "description": "基于 ACP 协议的原生本地优先 AI 编程工作台，以 Rust + GPUI 构建，整合多 Agent 会话、Git Worktree 并行开发、内置浏览器与移动端远程操控。",
-          "icon": "https://github.com/vibex-ai.png?size=128",
-          "githubRepo": "vibex-ai/vibex",
+          "id": "botark",
+          "name": "BotArk",
+          "url": "https://qybaihe.github.io/botark/",
+          "description": "对标 Grok Bot 的定制化多 Personal Agent 原生桌面工作台，在一个 macOS / Windows 窗口集成 6 大个人智能体并支持多 Bot 协作室。",
+          "icon": "https://raw.githubusercontent.com/qybaihe/botark/main/docs/assets/logo.png",
+          "githubRepo": "qybaihe/botark",
+          "tag": "Bot",
           "features": [
-            "多 Agent 与并行 Worktree：支持 Codex、Claude Code、ZCode、OpenCode 与 ACP 智能体在独立 Git Worktree 中并发开发与 Diff 审查",
-            "主子 Agent 团队委派：主智能体可自主或按引导将任务分派给不同 Harness 的子智能体，实现跨 Agent 协同",
-            "共享供应商与本地协议网关：支持在 OpenAI、Anthropic 与 Gemini 协议间实时转换并故障转移，统一接入多家模型",
-            "跨端原生操控（桌面 / 终端 / 手机）：提供 Mac/Win/Linux 原生客户端及 iOS/Android 移动伴侣，支持端到端加密 Relay 远程续接"
+            "六大 Personal Agent 一站收拢：同框并排驱动 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark 与开源 Hermes",
+            "多 Agent 协作室与账号车队导入：支持一键浏览器授权、Cookie/Token 导入及 Meta Muse / Dot 多账号批量车队接入",
+            "定制化 Sand 原生桌面美学：拒绝简陋网页套壳，采用手绘双色调矢量图标、弹簧物理交互与全原生三栏工作区",
+            "macOS 与 Windows 原生支持：提供苹果官方签名公证的 Apple Silicon / Intel .dmg 及 Windows 安装包"
           ]
         },
         {
@@ -1608,21 +1623,6 @@ export const mockData = {
             "长期协作记忆：队员之间留存重要决定、分歧与合作习惯，越协作越有默契",
             "营地与世界地图视图：支持 Camp 会话执行台与探索林地、审阅塔、记忆馆等探索地图",
             "跨平台桌面原生体验：基于 Rust + Node 构建，原生提供 macOS (.dmg) 与 Windows 安装包"
-          ]
-        },
-        {
-          "id": "botark",
-          "name": "BotArk",
-          "url": "https://qybaihe.github.io/botark/",
-          "description": "对标 Grok Bot 的定制化多 Personal Agent 原生桌面工作台，在一个 macOS / Windows 窗口集成 6 大个人智能体并支持多 Bot 协作室。",
-          "icon": "https://raw.githubusercontent.com/qybaihe/botark/main/docs/assets/logo.png",
-          "githubRepo": "qybaihe/botark",
-          "tag": "Bot",
-          "features": [
-            "六大 Personal Agent 一站收拢：同框并排驱动 Grok Bot、Google Antigravity、ChatGPT Dot、Meta Muse、Hark 与开源 Hermes",
-            "多 Agent 协作室与账号车队导入：支持一键浏览器授权、Cookie/Token 导入及 Meta Muse / Dot 多账号批量车队接入",
-            "定制化 Sand 原生桌面美学：拒绝简陋网页套壳，采用手绘双色调矢量图标、弹簧物理交互与全原生三栏工作区",
-            "macOS 与 Windows 原生支持：提供苹果官方签名公证的 Apple Silicon / Intel .dmg 及 Windows 安装包"
           ]
         },
         {
@@ -1738,19 +1738,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "gold-band",
-          "name": "Gold Band",
-          "url": "https://github.com/diodeme/Gold-Band",
-          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
-          "icon": "https://github.com/diodeme.png?size=128",
-          "githubRepo": "diodeme/Gold-Band",
-          "features": [
-            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
-            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
-            "支持可恢复会话、附件产物、权限管理与运行时观测"
-          ]
-        },
-        {
           "id": "friday-code",
           "name": "Friday Code",
           "url": "https://www.tryfridaywork.com",
@@ -1762,6 +1749,19 @@ export const mockData = {
             "隔离副本与跨模型交叉验收：各 Agent 在独立仓库副本作业避免冲突，完成后由另一模型自动检查确认质量",
             "复用本地已有模型订阅：完全基于你本机已登录订阅运行在本地电脑，开源（MIT）透明可控",
             "开箱即用全平台覆盖：提供 macOS（Apple Silicon/Intel）、Windows 与 Linux 安装包，并支持 npx 快速启动"
+          ]
+        },
+        {
+          "id": "gold-band",
+          "name": "Gold Band",
+          "url": "https://github.com/diodeme/Gold-Band",
+          "description": "面向本地 Coding Agent 的桌面客户端，融合直接对话、固定工作流和 AI 编排。",
+          "icon": "https://github.com/diodeme.png?size=128",
+          "githubRepo": "diodeme/Gold-Band",
+          "features": [
+            "通过 ACP 统一连接 Claude Code、Codex 等本地 Agent",
+            "提供 DIRECT、WORKFLOW 与 AUTO 三种任务运行模式",
+            "支持可恢复会话、附件产物、权限管理与运行时观测"
           ]
         },
         {
@@ -3194,20 +3194,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "reviu",
-          "name": "Reviu",
-          "url": "https://reviu.dev",
-          "description": "专为智能体编程打造的原生 AI 代码审查（Code Review）桌面应用，深度闭环审查 Agent 生成的每一行代码与 Git 变更。",
-          "icon": "https://github.com/reviu-dev.png?size=128",
-          "githubRepo": "reviu-dev/reviu",
-          "features": [
-            "【核心：AI 代码审查 (Code Review)】针对 Claude Code、Codex、Gemini CLI 等智能体生成的代码进行逐行审查、差异对比与行级反馈",
-            "无缝融入真实 Git 工作流：直接在桌面端完成分支切换、Diff 审阅、Stage 暂存、Rebase 与 Commit 提交",
-            "ACP 协议与多 Agent 联动：兼容 Agent Control Protocol，统一在一个原生应用中监控会话与分发审查建议",
-            "Rust + GPUI 极速原生桌面体验：轻量、秒级响应，为专业开发者打造低延迟的 Agent 代码审查工作台"
-          ]
-        },
-        {
           "id": "software-factory",
           "name": "Software Factory",
           "url": "https://factory.agentrail.co",
@@ -3220,6 +3206,20 @@ export const mockData = {
             "团队治理与多渠道审批：共享审批收件箱、版本化 Team Policy、CODEOWNERS 与职责分离规则，可在 Web UI、GitHub Reviews 与 Slack 卡片上批准精确 SHA",
             "Factory as code：工作流、门禁、CEL 风险规则与 Agent 指令都写在 .factory/ 目录，配 JSON Schema 补全、factory plan 生成 PR diff 与浏览器端 Config Studio",
             "从单机到自托管：本地 SQLite 单进程起步，经 Tailscale / Headscale 加 peer worker 与只读副本，或用 apps/hosted 的 Postgres RLS 多租户部署，按次与按日预算封顶花费"
+          ]
+        },
+        {
+          "id": "reviu",
+          "name": "Reviu",
+          "url": "https://reviu.dev",
+          "description": "专为智能体编程打造的原生 AI 代码审查（Code Review）桌面应用，深度闭环审查 Agent 生成的每一行代码与 Git 变更。",
+          "icon": "https://github.com/reviu-dev.png?size=128",
+          "githubRepo": "reviu-dev/reviu",
+          "features": [
+            "【核心：AI 代码审查 (Code Review)】针对 Claude Code、Codex、Gemini CLI 等智能体生成的代码进行逐行审查、差异对比与行级反馈",
+            "无缝融入真实 Git 工作流：直接在桌面端完成分支切换、Diff 审阅、Stage 暂存、Rebase 与 Commit 提交",
+            "ACP 协议与多 Agent 联动：兼容 Agent Control Protocol，统一在一个原生应用中监控会话与分发审查建议",
+            "Rust + GPUI 极速原生桌面体验：轻量、秒级响应，为专业开发者打造低延迟的 Agent 代码审查工作台"
           ]
         },
         {
