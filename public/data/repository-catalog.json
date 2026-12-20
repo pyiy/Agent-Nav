@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T20:15:16.268Z",
-  "repositoryCount": 295,
-  "successfulCount": 292,
+  "generatedAt": "2026-12-20T11:24:12.201Z",
+  "repositoryCount": 297,
+  "successfulCount": 294,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -4108,6 +4108,59 @@
       "sourcePushedAt": "2026-12-18T22:05:13Z",
       "contentSource": "github-readme"
     },
+    "Eas00000n/OpenFish": {
+      "repository": "Eas00000n/OpenFish",
+      "htmlUrl": "https://github.com/Eas00000n/OpenFish",
+      "homepage": "",
+      "pushedAt": "2026-12-20T05:49:24Z",
+      "fetchedAt": "2026-12-20T11:24:12.201Z",
+      "stars": 186,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.6.0",
+        "name": "OpenFish v0.6.0",
+        "publishedAt": "2026-12-20T05:49:24Z",
+        "htmlUrl": "https://github.com/Eas00000n/OpenFish/releases/tag/v0.6.0"
+      },
+      "shortDescription": "本地优先的个人 Agent Harness，可以养一条有自己作息和长期记忆的数字鱼，也可以自定义其他角色。",
+      "detailedDescription": "OpenFish 通过问答生成角色的性格、习惯和作息。角色会主动发消息，记住聊天中的偏好和约定，还可以写日记、发动态、和其他角色群聊。聊天和记忆保存在本机，可查看、修改或删除。除桌面端外，也可以用浏览器配对访问，或在 Android 设备上独立运行。",
+      "features": [
+        "角色养成：通过问答设定性格和作息，角色会随天气换衣服，也会主动发消息",
+        "长期记忆：记住偏好和约定，可查看、修改或删除记忆，还能生成每日成长日记",
+        "多角色互动：每个角色保留独立记忆，可加入群聊、互相传话或评论彼此的动态",
+        "默认使用 DeepSeek，也可接入本地模型和 MCP 工具，支持桌面、网页和 Android 客户端"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 10 或 Windows 11（64 位） OpenFish-版本号-win-x64.exe",
+          "README：1. 打开「下载」文件夹，双击 OpenFish-…-win-x64.exe 。"
+        ],
+        "macos": [
+          "README：Mac，M1 / M2 / M3 / M4 这类苹果芯片 OpenFish-版本号-mac-arm64.dmg",
+          "README：1. 打开「下载」文件夹，双击刚下好的 OpenFish-…-mac-arm64.dmg 。"
+        ],
+        "android": [
+          "README：- 双端体验优化（ 12 ）： 电脑离线时一键切换至 Android 本机独立模式；支持便携式 JSON 存档导出 / 导入，以及一键将局域网数据备份同步到手机独立模式。",
+          "README：- 在手机上找她（Android 客户端 & 网页配对）。 除了在手机浏览器里扫码配对（同 Wi-Fi），现在还提供 Android 客户端 （ OpenFish-0.6.0-android.apk ）：既支持 手机本机独立运行 （不用开电脑），也支持 局域网同步模式 （连接电脑，同步全部鱼、群聊和记忆），同样内置 4 种语言和交互式教程。"
+        ],
+        "ios": [],
+        "web": [
+          "README：在手机上聊：直接安装 Android 客户端（支持独立模式和局域网同步），或在电脑上打开「设置 → 手机配对」用手机浏览器扫码连接。"
+        ]
+      },
+      "sourcePushedAt": "2026-12-20T05:49:24Z",
+      "contentSource": "github-readme"
+    },
     "edison7009/EchoBird": {
       "repository": "edison7009/EchoBird",
       "htmlUrl": "https://github.com/edison7009/EchoBird",
@@ -7683,6 +7736,60 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-19T18:56:24Z",
+      "contentSource": "github-readme"
+    },
+    "ldjx7/multi-agent-account-manager": {
+      "repository": "ldjx7/multi-agent-account-manager",
+      "htmlUrl": "https://github.com/ldjx7/multi-agent-account-manager",
+      "homepage": "https://diehao.ldjx7.qzz.io",
+      "pushedAt": "2026-12-19T14:44:27Z",
+      "fetchedAt": "2026-12-20T11:24:12.201Z",
+      "stars": 1504,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.9.5",
+        "name": "叠号 v0.9.5",
+        "publishedAt": "2026-12-19T15:05:12Z",
+        "htmlUrl": "https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.5"
+      },
+      "shortDescription": "跨平台 AI 助手工作台，支持多账号隔离，能让不同平台的 Agent 在同一个群聊里分工、讨论和评审。",
+      "detailedDescription": "叠号（Multi-Agent Account Manager）把不同平台的 AI 助手放进同一个工作台，各账号的会话彼此隔离。你可以让多个助手分别回答同一个问题、互相评审，或指定一名成员拆解任务并汇总结果。桌面端支持通过 MCP 接入外部工具，手机和电脑之间可以同步聊天记录和笔记。",
+      "features": [
+        "多账号管理：分别查看 Muse、Hark、Cue、ChatGPT 和豆包等服务的会话与剩余额度",
+        "群聊协作：让多个 Agent 并行讨论、接力完成任务，或指定一名成员分派任务并汇总结果",
+        "桌面工具：在授权范围内操作浏览器、读写文件，也能通过 MCP 接入外部工具",
+        "跨端同步：在 Windows、macOS、Android 和 iOS 之间同步聊天与笔记"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows",
+          "README：Windows account-manager-windows-x64-setup.exe x64（Windows 10 / 11）"
+        ],
+        "macos": [
+          "README：macOS",
+          "README：macOS account-manager-macos-universal.dmg Apple Silicon & Intel（macOS 14.0+）"
+        ],
+        "android": [
+          "README：基于 Tauri 2 构建的跨平台（macOS / Windows / Android / iOS）AI 助手多账号隔离、多智能体群聊编排与本地/远程桌面操控工作台，安装后应用名称为 叠号 。",
+          "README：- 原生级多账号隔离 ：macOS 与 iOS（iOS 17+）使用独立 UUID WKWebsiteDataStore ，Windows 使用独立 WebView2 UserDataFolder ，Android 使用独立 WebView MULTI PROFILE 。"
+        ],
+        "ios": [
+          "README：基于 Tauri 2 构建的跨平台（macOS / Windows / Android / iOS）AI 助手多账号隔离、多智能体群聊编排与本地/远程桌面操控工作台，安装后应用名称为 叠号 。",
+          "README：- 原生级多账号隔离 ：macOS 与 iOS（iOS 17+）使用独立 UUID WKWebsiteDataStore ，Windows 使用独立 WebView2 UserDataFolder ，Android 使用独立 WebView MULTI PROFILE 。"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-19T14:44:27Z",
       "contentSource": "github-readme"
     },
     "lencx/Minke": {

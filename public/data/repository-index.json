@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-15T13:29:31.303Z",
-  "repositoryCount": 295,
+  "generatedAt": "2026-12-20T11:24:12.201Z",
+  "repositoryCount": 297,
   "repositories": {
     "0xfe-project/eta": {
       "repository": "0xfe-project/eta",
@@ -3068,6 +3068,40 @@
       "sourcePushedAt": "2026-12-15T00:17:39Z",
       "contentSource": "github-readme"
     },
+    "Eas00000n/OpenFish": {
+      "repository": "Eas00000n/OpenFish",
+      "htmlUrl": "https://github.com/Eas00000n/OpenFish",
+      "homepage": "",
+      "pushedAt": "2026-12-20T05:49:24Z",
+      "fetchedAt": "2026-12-20T11:24:12.201Z",
+      "stars": 186,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.6.0",
+        "name": "OpenFish v0.6.0",
+        "publishedAt": "2026-12-20T05:49:24Z",
+        "htmlUrl": "https://github.com/Eas00000n/OpenFish/releases/tag/v0.6.0"
+      },
+      "shortDescription": "本地优先的个人 Agent Harness，可以养一条有自己作息和长期记忆的数字鱼，也可以自定义其他角色。",
+      "features": [
+        "角色养成：通过问答设定性格和作息，角色会随天气换衣服，也会主动发消息",
+        "长期记忆：记住偏好和约定，可查看、修改或删除记忆，还能生成每日成长日记",
+        "多角色互动：每个角色保留独立记忆，可加入群聊、互相传话或评论彼此的动态",
+        "默认使用 DeepSeek，也可接入本地模型和 MCP 工具，支持桌面、网页和 Android 客户端"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "web"
+      ],
+      "sourcePushedAt": "2026-12-20T05:49:24Z",
+      "contentSource": "github-readme"
+    },
     "edison7009/EchoBird": {
       "repository": "edison7009/EchoBird",
       "htmlUrl": "https://github.com/edison7009/EchoBird",
@@ -5746,6 +5780,40 @@
         "macos"
       ],
       "sourcePushedAt": "2026-12-15T13:17:02Z",
+      "contentSource": "github-readme"
+    },
+    "ldjx7/multi-agent-account-manager": {
+      "repository": "ldjx7/multi-agent-account-manager",
+      "htmlUrl": "https://github.com/ldjx7/multi-agent-account-manager",
+      "homepage": "https://diehao.ldjx7.qzz.io",
+      "pushedAt": "2026-12-19T14:44:27Z",
+      "fetchedAt": "2026-12-20T11:24:12.201Z",
+      "stars": 1504,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.9.5",
+        "name": "叠号 v0.9.5",
+        "publishedAt": "2026-12-19T15:05:12Z",
+        "htmlUrl": "https://github.com/ldjx7/multi-agent-account-manager/releases/tag/v0.9.5"
+      },
+      "shortDescription": "跨平台 AI 助手工作台，支持多账号隔离，能让不同平台的 Agent 在同一个群聊里分工、讨论和评审。",
+      "features": [
+        "多账号管理：分别查看 Muse、Hark、Cue、ChatGPT 和豆包等服务的会话与剩余额度",
+        "群聊协作：让多个 Agent 并行讨论、接力完成任务，或指定一名成员分派任务并汇总结果",
+        "桌面工具：在授权范围内操作浏览器、读写文件，也能通过 MCP 接入外部工具",
+        "跨端同步：在 Windows、macOS、Android 和 iOS 之间同步聊天与笔记"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "sourcePushedAt": "2026-12-19T14:44:27Z",
       "contentSource": "github-readme"
     },
     "lencx/Minke": {

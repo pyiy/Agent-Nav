@@ -2310,6 +2310,21 @@ export const mockData = {
             "原生引擎栈：Ghostty-VT 终端标签、虚拟化语法高亮与分屏 diff、GPU 生成式 UI 与矢量流程图、Office 预览、Hex 本地语音听写",
             "一套代码多端运行：macOS / Windows / Linux 安装包 + 浏览器 WebGPU 版，内置 63 种语言含 RTL，Psychoscript 插件支持热重载"
           ]
+        },
+        {
+          "id": "multi-agent-account-manager",
+          "name": "叠号",
+          "url": "https://diehao.ldjx7.qzz.io",
+          "tag": "Bot",
+          "description": "跨平台 AI 助手工作台，支持多账号隔离，能让不同平台的 Agent 在同一个群聊里分工、讨论和评审。",
+          "icon": "https://github.com/ldjx7.png?size=128",
+          "githubRepo": "ldjx7/multi-agent-account-manager",
+          "features": [
+            "多账号管理：分别查看 Muse、Hark、Cue、ChatGPT 和豆包等服务的会话与剩余额度",
+            "群聊协作：让多个 Agent 并行讨论、接力完成任务，或指定一名成员分派任务并汇总结果",
+            "桌面工具：在授权范围内操作浏览器、读写文件，也能通过 MCP 接入外部工具",
+            "跨端同步：在 Windows、macOS、Android 和 iOS 之间同步聊天与笔记"
+          ]
         }
       ]
     },
@@ -4026,6 +4041,20 @@ export const mockData = {
             "支持 Desktop、Web 与插件市场扩展",
             "注意：上游 GitHub 仓库已设为只读归档（Archived）状态"
           ]
+        },
+        {
+          "id": "openfish",
+          "name": "OpenFish",
+          "url": "https://github.com/Eas00000n/OpenFish",
+          "description": "本地优先的个人 Agent Harness，可以养一条有自己作息和长期记忆的数字鱼，也可以自定义其他角色。",
+          "icon": "https://raw.githubusercontent.com/Eas00000n/OpenFish/main/docs/logo.png",
+          "githubRepo": "Eas00000n/OpenFish",
+          "features": [
+            "角色养成：通过问答设定性格和作息，角色会随天气换衣服，也会主动发消息",
+            "长期记忆：记住偏好和约定，可查看、修改或删除记忆，还能生成每日成长日记",
+            "多角色互动：每个角色保留独立记忆，可加入群聊、互相传话或评论彼此的动态",
+            "默认使用 DeepSeek，也可接入本地模型和 MCP 工具，支持桌面、网页和 Android 客户端"
+          ]
         }
       ]
     },
@@ -4310,6 +4339,40 @@ export const mockData = {
             "台前单一入口、幕后团队协作：复杂任务自动拆解给研究、写作与绘图专员协同完成，直接交付海报、图表与成稿回聊天窗",
             "绑定个人电脑本地干活：在 My devices 授权关联个人电脑后，可将代码编写与文件命令交由本机 Claude Code 或 Codex 经审批执行",
             "跨会话持续记忆偏好：自动记住用户身份、进行中的工作与沟通偏好，每次唤醒无需重复交代背景"
+          ]
+        },
+        {
+          "id": "metaphor",
+          "name": "Metaphor",
+          "url": "https://withmetaphor.com/",
+          "description": "面向云端软件开发的商业 Coding Agent，在云端工作区中执行编码任务，支持查看变更、直接编辑文件与使用终端，从任意地点持续推进代码交付。",
+          "icon": "https://withmetaphor.com/favicon.ico",
+          "features": [
+            "云端编码工作区：在云端启动编码任务，像本地工作区一样浏览项目并推进开发",
+            "变更逐行审阅：查看 Agent 产生的文件增删、留下评论并决定哪些修改可以提交",
+            "在线文件编辑：直接浏览项目文件树并编辑文件内容，便于快速修复和协作",
+            "内置终端：运行测试、安装依赖或检查 Git 状态，直接操作云端工作区"
+          ]
+        },
+        {
+          "id": "nubobot",
+          "name": "NuboBot",
+          "url": "https://siteglade.com/zh/NuboBot",
+          "tag": "Bot",
+          "description": "Siteglade 的 AI 机器人应用，每个机器人都有独立的云端电脑和浏览器，能搜索网页、创建文件并在聊天中汇报进度。",
+          "icon": "https://siteglade.com/favicon.ico",
+          "platforms": [
+            "windows",
+            "macos",
+            "android",
+            "ios",
+            "web"
+          ],
+          "features": [
+            "云端电脑：实时查看机器人的浏览器操作，需要时可接管，本机关机后任务仍能继续",
+            "任务分工：把制作网站、应用、幻灯片或视频交给 Siteglade 智能体，成果直接发回聊天窗口",
+            "自动执行：按日程启动任务，或在收到新邮件、网页内容变化时触发任务",
+            "工具接入：提供 130 多种集成，也能通过 MCP 或 API 连接团队内部工具"
           ]
         }
       ]
