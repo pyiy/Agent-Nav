@@ -16,10 +16,7 @@
       aria-label="打开全站指令搜索面板"
       @click="openCommandPalette"
     >
-      <svg class="search-trigger-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-      </svg>
+      <MdiIcon class="search-trigger-icon" :path="mdiMagnify" :size="13" />
       <span class="search-trigger-text">全站指令搜索</span>
       <kbd class="sidebar-kbd">⌘K</kbd>
     </button>
@@ -35,12 +32,7 @@
         @click="$emit('select-category', 'all')"
       >
         <span class="category-icon" aria-hidden="true">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
-            <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
-            <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
-            <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
-          </svg>
+          <MdiIcon :path="mdiViewGrid" :size="14" />
         </span>
         <span class="category-name">全站 Agents 总览</span>
         <span class="category-count">{{ totalSitesCount }}</span>
@@ -60,7 +52,9 @@
             :aria-pressed="highlightId === String(category.id)"
             @click="$emit('select-category', category.id)"
           >
-            <span class="category-icon" aria-hidden="true">{{ category.icon }}</span>
+            <span class="category-icon" aria-hidden="true">
+              <MdiIcon :path="categoryIconPath(category.id)" :size="14" />
+            </span>
             <span class="category-name">{{ category.name }}</span>
             <span class="category-count">{{ category.sites?.length || 0 }}</span>
           </button>
@@ -79,9 +73,7 @@
           class="showcase-entry-card skill-entry"
         >
           <div class="entry-icon-wrap skill-icon-wrap">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
-            </svg>
+            <MdiIcon :path="mdiLightningBolt" :size="14" />
           </div>
           <div class="entry-text">
             <div class="entry-title-row">
@@ -90,9 +82,7 @@
             </div>
             <span class="entry-desc">Prompt SOP 与行动规范</span>
           </div>
-          <svg class="entry-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
+          <MdiIcon class="entry-arrow" :path="mdiChevronRight" :size="12" />
         </router-link>
 
         <!-- 🔌 MCP 独立页面入口 -->
@@ -101,10 +91,7 @@
           class="showcase-entry-card mcp-entry"
         >
           <div class="entry-icon-wrap mcp-icon-wrap">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <path d="M12 2v6m0 8v6M2 12h6m8 0h6"/>
-              <circle cx="12" cy="12" r="3" fill="currentColor"/>
-            </svg>
+            <MdiIcon :path="mdiPlus" :size="14" />
           </div>
           <div class="entry-text">
             <div class="entry-title-row">
@@ -113,9 +100,7 @@
             </div>
             <span class="entry-desc">多客户端 JSON 配置生成</span>
           </div>
-          <svg class="entry-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <polyline points="9 18 15 12 9 6"></polyline>
-          </svg>
+          <MdiIcon class="entry-arrow" :path="mdiChevronRight" :size="12" />
         </router-link>
       </div>
     </nav>
@@ -130,36 +115,23 @@
         :title="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
         @click="themeStore.toggleTheme"
       >
-        <svg v-if="!themeStore.isDarkMode" width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 18C8.68629 18 6 15.3137 6 12C6 8.68629 8.68629 6 12 6C15.3137 6 18 8.68629 18 12C18 15.3137 15.3137 18 12 18ZM12 16C14.2091 16 16 14.2091 16 12C16 9.79086 14.2091 8 12 8C9.79086 8 8 9.79086 8 12C8 14.2091 9.79086 16 12 16ZM11 1H13V4H11V1ZM11 20H13V23H11V20ZM3.51472 4.92893L4.92893 3.51472L7.05025 5.63604L5.63604 7.05025L3.51472 4.92893ZM16.9497 18.364L18.364 16.9497L20.4853 19.0711L19.0711 20.4853L16.9497 18.364ZM19.0711 3.51472L20.4853 4.92893L18.364 7.05025L16.9497 5.63604L19.0711 3.51472ZM5.63604 16.9497L7.05025 18.364L4.92893 20.4853L3.51472 19.0711L5.63604 16.9497ZM23 11V13H20V11H23ZM4 11V13H1V11H4Z"/>
-        </svg>
-        <svg v-else width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M10 7C10 10.866 13.134 14 17 14C18.9584 14 20.729 13.1957 21.9995 11.8995C22 11.933 22 11.9665 22 12C22 17.5228 17.5228 22 12 22C6.47715 22 2 17.5228 2 12C2 6.47715 6.47715 2 12 2C12.0335 2 12.067 2 12.1005 2.00049C10.8043 3.27098 10 5.04157 10 7ZM4 12C4 16.4183 7.58172 20 12 20C15.0583 20 17.7158 18.2839 19.062 15.7621C18.3945 15.9187 17.7035 16 17 16C12.0294 16 8 11.9706 8 7C8 6.29648 8.08133 5.60547 8.2379 4.938C5.71611 6.28423 4 8.9417 4 12Z"/>
-        </svg>
+        <MdiIcon v-if="!themeStore.isDarkMode" :path="mdiWhiteBalanceSunny" :size="15" />
+        <MdiIcon v-else :path="mdiWeatherNight" :size="15" />
       </button>
 
       <!-- 关于与收录标准入口 -->
       <router-link to="/about" class="footer-link info-link" aria-label="关于本站与收录标准" title="关于本站与收录标准">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="12" cy="12" r="10"></circle>
-          <line x1="12" y1="16" x2="12" y2="12"></line>
-          <line x1="12" y1="8" x2="12.01" y2="8"></line>
-        </svg>
+        <MdiIcon :path="mdiInformationOutline" :size="17" />
       </router-link>
 
       <!-- GitHub 源码与建议入口 -->
       <a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer" class="footer-link github-link" aria-label="GitHub 源码仓库与反馈" title="GitHub 源码仓库与反馈">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
-        </svg>
+        <MdiIcon :path="mdiGithub" :size="16" />
       </a>
 
       <!-- 管理后台入口 -->
       <router-link to="/admin" class="footer-link admin-link" aria-label="管理后台" title="管理后台">
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="12" cy="12" r="3"></circle>
-          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
-        </svg>
+        <MdiIcon :path="mdiCog" :size="17" />
       </router-link>
     </div>
   </aside>
@@ -167,8 +139,22 @@
 
 <script setup>
 import { computed } from 'vue'
+import {
+  mdiMagnify,
+  mdiViewGrid,
+  mdiLightningBolt,
+  mdiPlus,
+  mdiChevronRight,
+  mdiWhiteBalanceSunny,
+  mdiWeatherNight,
+  mdiInformationOutline,
+  mdiGithub,
+  mdiCog,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
 import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
+import { categoryIconPath } from '@/utils/categoryIcons.js'
 
 const themeStore = useThemeStore()
 

@@ -3,6 +3,7 @@ import { realpathSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { mockData } from '../src/mock/user_data/pyiy_agent_nav.js'
+import { matchCapabilities } from '../src/utils/capabilityPatterns.js'
 
 const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const outputPath = resolve(rootDirectory, 'public/data/repository-catalog.json')
@@ -685,18 +686,30 @@ export async function syncCatalog(options = {}) {
   await mkdir(dirname(catalogOutputPath), { recursive: true })
   await writeFile(catalogOutputPath, JSON.stringify(output, null, 2) + '\n')
 
-  // Slim index for first paint: the list/search views only need ranking and badge
-  // fields. `platformEvidence` (106KB) and `detailedDescription` (73KB) are audit
-  // payloads used by /admin and the product detail page, where the full catalog is
-  // fetched on demand instead of being forced onto every home page visit.
+  // Slim index for first paint: only ranking / badge / filter fields the home page,
+  // search and command palette actually read. Audit payloads (platformEvidence,
+  // detailedDescription, features, topics, latestRelease, …) stay in the full
+  // catalog, fetched on demand by /admin and the product detail page.
+  // `capabilities` is precomputed with the same patterns the browser uses, so the
+  // capability filter works identically on the slim index and the full catalog.
   const indexOutput = {
     generatedAt: output.generatedAt,
     repositoryCount: output.repositoryCount,
     repositories: Object.fromEntries(
       Object.entries(output.repositories).map(([key, record]) => {
-        const slim = { ...record }
-        delete slim.platformEvidence
-        delete slim.detailedDescription
+        const capabilityText = [
+          record.shortDescription,
+          ...(record.features || []),
+          ...(record.topics || []),
+          record.detailedDescription,
+        ].filter(Boolean).join(' ').toLowerCase()
+        const slim = {
+          stars: record.stars,
+          pushedAt: record.pushedAt,
+          language: record.language,
+          platforms: record.platforms,
+          capabilities: matchCapabilities(capabilityText),
+        }
         return [key, slim]
       }),
     ),

@@ -43,6 +43,13 @@ const listings = [
   { category: 'pi-agents', id: 'pi-flash', repo: 'danielbill/pi-flash' },
   { category: 'dsh-agents', id: 'openfish', repo: 'Eas00000n/OpenFish' },
   { category: 'closed-source-agents', id: 'nubobot', url: 'https://siteglade.com/zh/NuboBot', tag: 'Bot' },
+  { category: 'agents', id: 'matter', repo: 'current/matter' },
+  { category: 'agents', id: 'nuttle', repo: 'shiyue1250/nuttle' },
+  { category: 'agents', id: 'localmuse', repo: 'krewbot-organization/LocalMuse', tag: 'Bot' },
+  { category: 'pi-agents', id: 'pi-kit', repo: 'Soverius-AI/pi-kit' },
+  { category: 'vertical-agents', id: 'sive', repo: 'antvis/Sive' },
+  { category: 'closed-source-agents', id: 'aside', url: 'https://aside.com/' },
+  { category: 'closed-source-agents', id: 'today', url: 'https://today.ai/?international=1' },
 ]
 
 for (const { category, id, repo, url, tag } of listings) {

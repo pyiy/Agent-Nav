@@ -107,18 +107,22 @@
       </header>
 
       <div class="product-detail-scroll">
-        <!-- Hero 区域 -->
+        <!-- Hero 区域：年鉴书页式，左对齐，与首页同一套字阶与分隔线 -->
         <section class="product-detail-hero" aria-labelledby="product-detail-title">
-          <div class="product-detail-icon">
-            <img :src="product.icon" :alt="product.name" @error="handleImageError" />
-          </div>
-          <p class="product-detail-category">
-            <span>{{ category.icon }}</span>
-            <span>{{ category.name }}</span>
-          </p>
-          <div class="product-title-row">
-            <h1 id="product-detail-title">{{ product.name }}</h1>
-            <span v-if="product.tag" class="product-tag-badge" :class="'tag-' + product.tag.toLowerCase()">{{ product.tag }}</span>
+          <div class="hero-title-line">
+            <div class="product-detail-icon">
+              <img :src="product.icon" :alt="product.name" @error="handleImageError" />
+            </div>
+            <div class="hero-title-text">
+              <p class="product-detail-category">
+                <MdiIcon :path="categoryIconPath(category.id)" :size="13" />
+                <span>{{ category.name }}</span>
+              </p>
+              <div class="product-title-row">
+                <h1 id="product-detail-title">{{ product.name }}</h1>
+                <span v-if="product.tag" class="product-tag-badge" :class="'tag-' + product.tag.toLowerCase()">{{ product.tag }}</span>
+              </div>
+            </div>
           </div>
           <p class="product-detail-summary">{{ displayDescription }}</p>
 
@@ -141,9 +145,7 @@
               <MdiIcon :path="mdiOpenInNew" :size="13" />
             </a>
             <a v-if="updateInfo.htmlUrl || repository" :href="updateInfo.htmlUrl || `https://github.com/${repository}`" target="_blank" rel="noopener noreferrer" class="hero-github-link">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
-              </svg>
+              <MdiIcon :path="mdiGithub" :size="16" />
               <span>GitHub 仓库</span>
               <MdiIcon :path="mdiOpenInNew" :size="13" />
             </a>
@@ -159,7 +161,9 @@
                 <MdiIcon :path="mdiBookOpenVariant" :size="16" class="section-title-icon" />
                 产品介绍
               </h2>
-              <p class="product-detail-description">{{ detailedDescription }}</p>
+              <div class="product-detail-description">
+                <p v-for="(para, idx) in descriptionParagraphs" :key="idx">{{ para }}</p>
+              </div>
             </section>
 
             <section v-if="displayFeatures.length" class="detail-card-box" aria-labelledby="product-features-title">
@@ -311,6 +315,7 @@ import {
   mdiStarOutline,
   mdiWeatherNight,
   mdiWeatherSunny,
+  mdiGithub,
 } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
@@ -332,6 +337,8 @@ import {
   readCompareKeys,
   toggleCompareKey,
 } from '@/utils/catalogHelpers.js'
+import { formatIsoDate } from '@/utils/formatDate.js'
+import { categoryIconPath } from '@/utils/categoryIcons.js'
 
 const route = useRoute()
 const router = useRouter()
@@ -380,6 +387,20 @@ const repository = computed(() => getRepositoryForSite(product.value))
 const catalogInfo = computed(() => getRepositoryRecord(repository.value))
 const displayDescription = computed(() => getSiteShortDescription(product.value, catalogInfo.value, '暂未提供产品介绍。'))
 const detailedDescription = computed(() => catalogInfo.value?.detailedDescription || displayDescription.value)
+// 介绍按语义分段：优先用数据里的换行；单段长文按句号切分后每 2–3 句一段，
+// 避免 596 字一整块压在同一段里（年鉴书页的行宽与呼吸感）。
+const descriptionParagraphs = computed(() => {
+  const text = String(detailedDescription.value || '').trim()
+  if (!text) return []
+  if (text.includes('\n')) return text.split(/\n+/).map((s) => s.trim()).filter(Boolean)
+  const sentences = text.split(/(?<=[。！？；])/).map((s) => s.trim()).filter(Boolean)
+  if (sentences.length <= 3) return [text]
+  const paragraphs = []
+  for (let i = 0; i < sentences.length; i += 2) {
+    paragraphs.push(sentences.slice(i, i + 2).join(''))
+  }
+  return paragraphs
+})
 const displayFeatures = computed(() => (catalogInfo.value?.features?.length ? catalogInfo.value.features : (product.value?.features || [])))
 const displayPlatforms = computed(() => getSitePlatforms(product.value, catalogInfo.value))
 const displayCapabilities = computed(() => getSiteCapabilities(product.value, catalogInfo.value))
@@ -464,12 +485,7 @@ const lastUpdateLabel = computed(() => {
   return '未关联 GitHub'
 })
 
-const formatLastUpdate = (value) => {
-  if (!value) return '暂无记录'
-  const date = new Date(value)
-  if (Number.isNaN(date.getTime())) return '暂无记录'
-  return `${String(date.getDate()).padStart(2, '0')}/${String(date.getMonth() + 1).padStart(2, '0')}/${date.getFullYear()}`
-}
+const formatLastUpdate = (value) => formatIsoDate(value) || '暂无记录'
 
 const handleImageError = (event) => {
   event.target.src = '/logo.png'
@@ -724,33 +740,45 @@ watch(
   overflow-y: auto;
 }
 
+/* 年鉴书页式 hero：左对齐，与首页同一套字阶、分隔线与留白 */
 .product-detail-hero {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  max-width: 800px;
+  align-items: flex-start;
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 50px 20px 40px;
-  text-align: center;
+  padding: var(--space-lg) var(--space-lg) var(--space-md);
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.hero-title-line {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.hero-title-text {
+  min-width: 0;
 }
 
 .product-detail-icon {
-  width: 90px;
-  height: 90px;
-  border-radius: 22px;
+  width: 48px;
+  height: 48px;
+  min-width: 48px;
+  border-radius: var(--radius-md);
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-bottom: 20px;
   overflow: hidden;
 }
 
 .product-detail-icon img {
-  width: 58px;
-  height: 58px;
+  width: 32px;
+  height: 32px;
   object-fit: contain;
 }
 
@@ -758,38 +786,37 @@ watch(
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin: 0 0 8px;
-  font-size: 13px;
+  margin: 0 0 var(--space-xs);
+  font-size: var(--text-label-sm);
   color: var(--color-text-meta);
-  background: var(--color-background-soft);
-  padding: 3px 10px;
-  border-radius: 12px;
-  border: 1px solid var(--color-border);
 }
 
 .product-title-row {
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
   gap: 10px;
-  margin: 0 0 12px;
+  margin: 0;
 }
 
 .product-detail-hero h1 {
   margin: 0;
-  font-size: 32px;
-  font-weight: 800;
+  font-size: var(--text-title-lg);
+  font-weight: 600;
+  line-height: 32px;
   color: var(--color-heading);
-  letter-spacing: -0.02em;
+  letter-spacing: -0.015em;
 }
 
 .product-tag-badge {
   display: inline-flex;
   align-items: center;
-  font-size: 13px;
-  font-weight: 600;
-  padding: 3px 10px;
-  border-radius: 6px;
+  font-size: var(--text-label-xs);
+  font-weight: 500;
+  line-height: 16px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
   background: var(--color-tag-indigo-bg);
   color: var(--color-tag-indigo);
   border: 1px solid var(--color-tag-indigo-border);
@@ -802,53 +829,60 @@ watch(
 }
 
 .product-detail-summary {
-  margin: 0 0 24px;
-  font-size: 16px;
+  margin: 0 0 var(--space-md);
+  font-size: var(--text-body-lg);
   color: var(--color-text-body);
-  max-width: 600px;
-  line-height: 1.6;
+  max-width: 720px;
+  line-height: 26px;
 }
 
 .hero-actions {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: var(--space-sm);
 }
 
 .hero-primary-link {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 10px 22px;
-  border-radius: 10px;
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
   background: var(--color-accent-fill);
   color: var(--color-on-primary);
-  font-weight: 600;
-  font-size: 14px;
+  font-weight: 500;
+  font-size: var(--text-label-sm);
   text-decoration: none;
 }
 
 .hero-github-link {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 18px;
-  border-radius: 10px;
+  gap: var(--space-sm);
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
   color: var(--color-heading);
   font-weight: 500;
-  font-size: 14px;
+  font-size: var(--text-label-sm);
   text-decoration: none;
 }
 
 .product-detail-content {
   display: grid;
   grid-template-columns: minmax(0, 1.2fr) minmax(320px, 0.8fr);
-  gap: 28px;
+  gap: var(--space-xl);
   max-width: 1100px;
   margin: 0 auto;
-  padding: 0 24px 80px;
+  padding: var(--space-lg) var(--space-lg) 80px;
+}
+
+/* 右侧信息栏：年鉴的「版权页」，软底平铺、无外框 */
+.detail-right-column .detail-card-box {
+  background: var(--color-background-soft);
+  border-radius: var(--radius-lg);
+  padding: var(--space-md);
 }
 
 /* 年鉴翻页导航：上一款 / 下一款 + 等宽页码，像书页脚 */
@@ -923,21 +957,29 @@ watch(
   padding: 0 var(--space-xs);
 }
 
+/* 书页正文：纸面平铺，靠细分隔线划分章节，不嵌套带边框的小卡片 */
 .detail-card-box {
-  background: var(--color-background-soft);
-  border: 1px solid var(--color-border);
-  border-radius: 14px;
-  padding: 24px;
-  margin-bottom: 20px;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  margin-bottom: var(--space-lg);
+}
+
+.detail-left-column .detail-card-box + .detail-card-box {
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-lg);
 }
 
 .section-card-title {
   display: inline-flex;
   align-items: center;
   gap: var(--space-sm);
-  margin: 0 0 16px;
-  font-size: 16px;
-  font-weight: 700;
+  margin: 0 0 var(--space-md);
+  font-size: var(--text-title-md);
+  font-weight: 600;
+  line-height: 26px;
+  letter-spacing: -0.01em;
   color: var(--color-heading);
 }
 
@@ -948,10 +990,17 @@ watch(
 
 .product-detail-description {
   margin: 0;
-  font-size: 15px;
-  line-height: 1.8;
+  font-size: var(--text-body-md);
+  line-height: 22px;
   color: var(--color-text-body);
-  white-space: pre-wrap;
+}
+
+.product-detail-description p {
+  margin: 0 0 var(--space-sm);
+}
+
+.product-detail-description p:last-child {
+  margin-bottom: 0;
 }
 
 .product-detail-features {
@@ -967,9 +1016,9 @@ watch(
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  font-size: 14.5px;
+  font-size: var(--text-body-md);
   color: var(--color-text-body);
-  line-height: 1.6;
+  line-height: 22px;
 }
 
 .feature-bullet {
@@ -992,7 +1041,7 @@ watch(
   gap: 12px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--color-border);
-  font-size: 13.5px;
+  font-size: var(--text-caption);
 }
 
 .fact-row dt {
@@ -1091,25 +1140,25 @@ watch(
 .detail-tags {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  margin: -8px 0 24px;
+  align-items: flex-start;
+  gap: var(--space-sm);
+  margin: 0 0 var(--space-md);
 }
 
 .detail-tag-row {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px;
+  justify-content: flex-start;
+  gap: var(--space-sm);
 }
 
 .detail-tag {
   padding: 2px 9px;
-  border-radius: 6px;
+  border-radius: var(--radius-sm);
   border: 1px solid var(--color-border);
   background: var(--color-background-soft);
   color: var(--color-text-meta);
-  font-size: 12px;
+  font-size: var(--text-label-sm);
 }
 
 .detail-tag.is-capability {
@@ -1119,13 +1168,13 @@ watch(
 }
 
 .compare-inline-notice {
-  margin: 0 0 16px;
+  margin: 0 0 var(--space-md);
   padding: 6px 12px;
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   border: 1px solid var(--color-warning-border);
   background: var(--color-warning-bg);
   color: var(--color-warning);
-  font-size: 12.5px;
+  font-size: var(--text-label-sm);
 }
 
 .product-detail-facts .numeric-cell {
@@ -1143,11 +1192,12 @@ watch(
 
 @media (max-width: 640px) {
   .product-detail-hero {
-    padding: 24px 16px;
+    padding: var(--space-md) var(--space-md);
   }
 
   .product-detail-hero h1 {
-    font-size: 26px;
+    font-size: var(--text-title-md);
+    line-height: 26px;
   }
 
   .hero-actions {

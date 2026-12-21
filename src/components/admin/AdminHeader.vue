@@ -9,11 +9,7 @@
         @click="$emit('toggle-mobile-sidebar')"
         title="展开菜单"
       >
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
+        <MdiIcon :path="mdiMenu" :size="20" />
       </button>
 
       <!-- Breadcrumbs -->
@@ -31,10 +27,7 @@
         class="cmd-trigger-btn"
         @click="$emit('open-palette')"
       >
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
+        <MdiIcon :path="mdiMagnify" :size="15" />
         <span class="cmd-text">搜索智能体、分类或命令...</span>
         <kbd class="cmd-shortcut">⌘K</kbd>
       </button>
@@ -55,11 +48,7 @@
         @click="$emit('save-github')"
         title="将当前全量修改直接提交至 GitHub 仓库"
       >
-        <svg v-if="!isSaving" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
-          <polyline points="17 21 17 13 7 13 7 21"></polyline>
-          <polyline points="7 3 7 8 15 8"></polyline>
-        </svg>
+        <MdiIcon v-if="!isSaving" :path="mdiContentSave" :size="14" />
         <span v-else class="spin-loader"></span>
         <span>{{ isSaving ? '保存中...' : '提交 GitHub' }}</span>
       </button>
@@ -91,6 +80,8 @@
 
 <script setup>
 import { computed } from 'vue'
+import { mdiMenu, mdiMagnify, mdiContentSave } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
 
 const props = defineProps({

@@ -2,9 +2,7 @@
   <div id="main-content" class="legal-page-container">
     <header class="legal-header">
       <router-link to="/" class="back-link">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-          <polyline points="15 18 9 12 15 6"></polyline>
-        </svg>
+        <MdiIcon :path="mdiChevronLeft" :size="16" />
         返回首页
       </router-link>
       <div class="branding-wrap">
@@ -100,6 +98,7 @@
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import {
+  mdiChevronLeft,
   mdiEmailOutline,
   mdiFileDocumentOutline,
   mdiLinkVariant,

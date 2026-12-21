@@ -10,23 +10,10 @@
       >
         <div class="dialog-header">
           <div class="dialog-icon" :class="`is-${type}`">
-            <svg v-if="type === 'success'" class="icon-svg icon-success" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M22 11.08V12a10 10 0 11-5.93-9.14"></path>
-              <path d="M9 11l3 3L22 4"></path>
-            </svg>
-            <svg v-else-if="type === 'error'" class="icon-svg icon-error" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <path d="M15 9l-6 6"></path>
-              <path d="M9 9l6 6"></path>
-            </svg>
-            <svg v-else-if="type === 'loading'" class="icon-svg icon-loading" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9c.55 0 1.1.05 1.63.13"></path>
-            </svg>
-            <svg v-else class="icon-svg icon-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="12" cy="12" r="10"></circle>
-              <path d="M12 16v-4"></path>
-              <path d="M12 8h.01"></path>
-            </svg>
+            <MdiIcon v-if="type === 'success'" class="icon-svg icon-success" :path="mdiCheckCircleOutline" :size="22" />
+            <MdiIcon v-else-if="type === 'error'" class="icon-svg icon-error" :path="mdiCloseCircleOutline" :size="22" />
+            <MdiIcon v-else-if="type === 'loading'" class="icon-svg icon-loading" :path="mdiLoading" :size="22" />
+            <MdiIcon v-else class="icon-svg icon-info" :path="mdiInformationOutline" :size="22" />
           </div>
           <h3 id="custom-dialog-title" class="dialog-title">{{ title }}</h3>
         </div>
@@ -54,6 +41,8 @@
 
 <script setup>
 import { watch, onMounted, onBeforeUnmount } from 'vue'
+import { mdiCheckCircleOutline, mdiCloseCircleOutline, mdiLoading, mdiInformationOutline } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 
 const props = defineProps({
   visible: {

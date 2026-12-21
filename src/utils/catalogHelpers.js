@@ -1,4 +1,5 @@
 import { normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
+import { matchCapabilities } from '@/utils/capabilityPatterns.js'
 
 export const CAPABILITY_FILTERS = [
   '多 Agent',
@@ -14,18 +15,6 @@ export const CAPABILITY_FILTERS = [
 
 export const MAX_COMPARE_ITEMS = 4
 const COMPARE_STORAGE_KEY = 'agent_nav_compare_keys_v1'
-
-const CAPABILITY_PATTERNS = {
-  '多 Agent': /multi[- ]?agent|多 Agent|agent team|agent fleet|并行.*agent|多智能体/i,
-  'MCP 扩展': /\bmcp\b|model context protocol|插件|plugin|extension|技能|skills/i,
-  '长期记忆': /long[- ]term memory|memory|记忆|knowledge base|知识库|rag|研究/i,
-  '本地部署': /local[- ]first|local memory|offline|自托管|self[- ]?host|docker|on-prem|本地优先/i,
-  '终端工作流': /terminal|\btui\b|\bcli\b|command line|命令行|终端/i,
-  '写作/笔记': /writing|writer|novel|note|notebook|写作|小说|笔记/i,
-  '数据/研究': /data analys|analytics|research|数据|分析|研究/i,
-  '工作流自动化': /workflow|visual flow|automation|pipeline|工作流|自动化/i,
-  Bot: /\bbot\b|机器人|虚拟同事|virtual coworker/i,
-}
 
 export function getRepositoryForSite(site) {
   return normalizeGitHubRepository(site?.githubRepo || site?.github || site?.url || '')
@@ -51,6 +40,9 @@ export function getSiteShortDescription(site = {}, catalogInfo = null, fallback 
 
 export function getSiteCapabilities(site = {}, catalogInfo = null) {
   const info = catalogInfo || {}
+  // 瘦索引已带预计算 capabilities（sync 脚本用同一套正则生成）；
+  // 完整 catalog 或旧索引没有该字段时，回退到文本匹配。
+  const precomputed = Array.isArray(info.capabilities) ? info.capabilities : null
   const searchableText = [
     site?.name,
     site?.tag,
@@ -64,7 +56,10 @@ export function getSiteCapabilities(site = {}, catalogInfo = null) {
     .join(' ')
     .toLowerCase()
 
-  const matched = CAPABILITY_FILTERS.filter((capability) => CAPABILITY_PATTERNS[capability]?.test(searchableText))
+  const matched = precomputed
+    ? [...new Set([...precomputed, ...matchCapabilities(searchableText)])]
+    : matchCapabilities(searchableText)
+
   if (site?.tag && String(site.tag).toLowerCase() === 'bot' && !matched.includes('Bot')) {
     matched.push('Bot')
   }

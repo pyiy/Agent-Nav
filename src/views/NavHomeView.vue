@@ -84,10 +84,7 @@
           <!-- 无匹配结果空状态 -->
           <div v-if="!filteredSiteCount" class="empty-state">
             <div class="empty-icon-wrap">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
+              <MdiIcon :path="mdiMagnify" :size="32" />
             </div>
             <h3>未找到匹配的 Agent 工具</h3>
             <p>尝试调整搜索关键词或清除部分筛选条件</p>
@@ -105,7 +102,9 @@
             <div class="category-section-header">
               <div class="header-left-title">
                 <span class="cat-ordinal" aria-hidden="true">{{ String(categoryIndex + 1).padStart(2, '0') }}</span>
-                <span class="cat-icon">{{ category.icon }}</span>
+                <span class="cat-icon" aria-hidden="true">
+                  <MdiIcon :path="categoryIconPath(category.id)" :size="20" />
+                </span>
                 <h2 class="cat-name">{{ category.name }}</h2>
                 <span v-if="category.id === 'featured-agents'" class="featured-section-pill">
                   全球标杆精选
@@ -115,7 +114,10 @@
             </div>
 
             <!-- 卡片网格/列表 (带平滑 FLIP 布局重排过渡) -->
+            <!-- 章节懒渲染：进入视口附近才挂载卡片，未挂载时用估算高度占位，
+                 避免 343 张卡一次性产生 1.4 万 DOM 节点；搜索/筛选时全部立即挂载 -->
             <TransitionGroup
+              v-if="isCategoryMounted(category.id)"
               tag="div"
               name="agent-card-grid"
               class="sites-container"
@@ -139,7 +141,33 @@
                 @toggle-compare="toggleCompare"
               />
             </TransitionGroup>
+            <div
+              v-else
+              class="sites-placeholder"
+              :style="{ height: placeholderHeight(category) + 'px' }"
+              aria-hidden="true"
+            ></div>
           </section>
+
+          <!-- 备案信息与信任声明底部：放在滚动区内，随目录一起滚动，
+               对比抽屉展开时由滚动区底部余量保证可见 -->
+          <footer class="icp-footer">
+            <div class="footer-links-row">
+              <router-link to="/about">关于本站</router-link>
+              <span class="sep">·</span>
+              <router-link to="/privacy">隐私政策</router-link>
+              <span class="sep">·</span>
+              <router-link to="/updates">更新动态</router-link>
+              <span class="sep">·</span>
+              <a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
+              <span class="sep">·</span>
+              <a href="https://github.com/pyiy/Agent-Nav/issues" target="_blank" rel="noopener noreferrer">反馈建议</a>
+              <span v-if="icpNumber" class="sep">·</span>
+              <a v-if="icpNumber" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
+                {{ icpNumber }}
+              </a>
+            </div>
+          </footer>
         </div>
       </div>
 
@@ -150,25 +178,6 @@
         @remove-compare="removeCompare"
         @clear-compare="clearCompare"
       />
-
-      <!-- 备案信息与信任声明底部 -->
-      <footer class="icp-footer">
-        <div class="footer-links-row">
-          <router-link to="/about">关于本站</router-link>
-          <span class="sep">·</span>
-          <router-link to="/privacy">隐私政策</router-link>
-          <span class="sep">·</span>
-          <router-link to="/updates">更新动态</router-link>
-          <span class="sep">·</span>
-          <a href="https://github.com/pyiy/Agent-Nav" target="_blank" rel="noopener noreferrer">GitHub 仓库</a>
-          <span class="sep">·</span>
-          <a href="https://github.com/pyiy/Agent-Nav/issues" target="_blank" rel="noopener noreferrer">反馈建议</a>
-          <span v-if="icpNumber" class="sep">·</span>
-          <a v-if="icpNumber" href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">
-            {{ icpNumber }}
-          </a>
-        </div>
-      </footer>
     </main>
   </div>
 </template>
@@ -176,7 +185,7 @@
 <script setup>
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { mdiApple, mdiCellphone, mdiMicrosoftWindows, mdiWeb } from '@mdi/js'
+import { mdiApple, mdiCellphone, mdiMicrosoftWindows, mdiWeb, mdiMagnify } from '@mdi/js'
 import { useNavigation } from '@/apis/useNavigation.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { usePinnedFavorites } from '@/composables/usePinnedFavorites.js'
@@ -191,6 +200,9 @@ import {
   toggleCompareKey,
   writeCompareKeys,
 } from '@/utils/catalogHelpers.js'
+import { formatIsoDate } from '@/utils/formatDate.js'
+import { categoryIconPath } from '@/utils/categoryIcons.js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 
 // 导入重构拆分后的独立子组件
 import NavSidebar from '@/components/nav/NavSidebar.vue'
@@ -232,6 +244,73 @@ const contentAreaRef = ref(null)
 const compareSelection = ref(readCompareKeys())
 const compareNotice = ref('')
 let compareNoticeTimer = null
+
+// 章节懒渲染：只挂载视口附近的章节卡片，其余用估算高度占位。
+// 搜索 / 筛选 / 对比激活时全部立即挂载，保证结果与 FLIP 重排完整。
+const mountedCategoryIds = ref(new Set())
+// 已挂载章节的真实高度缓存（按视图模式区分）：再挂载时用真实值占位，避免估算误差引起滚动跳动
+const measuredSectionHeights = new Map()
+const heightKey = (categoryId) => `${viewMode.value}:${categoryId}`
+let sectionObserver = null
+
+const forceMountAll = computed(() =>
+  Boolean(directoryQuery.value.trim()) ||
+  activeQuickFilter.value !== 'all' ||
+  activeCapability.value !== 'all' ||
+  activeCategoryId.value !== 'all' ||
+  compareSelection.value.length > 0
+)
+
+const isCategoryMounted = (categoryId) =>
+  forceMountAll.value || mountedCategoryIds.value.has(String(categoryId))
+
+// 占位高度：优先用该章节挂载时测得的真实高度；首次按视图模式估算
+// （网格每行 3 列约 216px，列表每行 45px）
+const placeholderHeight = (category) => {
+  const measured = measuredSectionHeights.get(heightKey(category.id))
+  if (measured) return measured
+  const count = category.sites?.length || 0
+  if (viewMode.value === 'list') return count * 45
+  return Math.ceil(count / 3) * 216
+}
+
+const observeSections = () => {
+  if (typeof IntersectionObserver === 'undefined' || !contentAreaRef.value) {
+    // 不支持时退化为全量挂载
+    mountedCategoryIds.value = new Set(categories.value.map((c) => String(c.id)))
+    return
+  }
+  sectionObserver?.disconnect()
+  sectionObserver = new IntersectionObserver((entries) => {
+    let changed = false
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue
+      const id = entry.target.id.replace('category-', '')
+      if (!mountedCategoryIds.value.has(id)) {
+        mountedCategoryIds.value.add(id)
+        changed = true
+      }
+      sectionObserver.unobserve(entry.target)
+    }
+    if (changed) mountedCategoryIds.value = new Set(mountedCategoryIds.value)
+  }, { root: contentAreaRef.value, rootMargin: '600px 0px' })
+  for (const section of contentAreaRef.value.querySelectorAll('.category-section')) {
+    const id = section.id.replace('category-', '')
+    if (!mountedCategoryIds.value.has(id)) sectionObserver.observe(section)
+  }
+}
+
+// 章节挂载后记录真实高度（减去章节头），供占位使用
+watch(mountedCategoryIds, async () => {
+  await nextTick()
+  if (!contentAreaRef.value) return
+  for (const section of contentAreaRef.value.querySelectorAll('.category-section')) {
+    const id = section.id.replace('category-', '')
+    if (!mountedCategoryIds.value.has(id)) continue
+    const container = section.querySelector('.sites-container')
+    if (container) measuredSectionHeights.set(heightKey(id), Math.ceil(container.getBoundingClientRect().height))
+  }
+})
 
 // 锁定状态
 const isLocked = ref(import.meta.env.VITE_OPEN_LOCK === 'true')
@@ -544,15 +623,7 @@ const getSiteMatchLabel = (category, site) => {
   return rank?.matchedField ? `匹配: ${rank.matchedField}` : ''
 }
 
-const catalogLastFetchedLabel = computed(() => {
-  if (!catalogLastFetchedAt.value) return ''
-  try {
-    const date = new Date(catalogLastFetchedAt.value)
-    return date.toLocaleDateString()
-  } catch {
-    return ''
-  }
-})
+const catalogLastFetchedLabel = computed(() => formatIsoDate(catalogLastFetchedAt.value))
 
 // 密码解锁逻辑
 const handleUnlock = async (pwd) => {
@@ -649,6 +720,7 @@ watch(activeCategoryId, (categoryId) => {
 
 watch(displayedCategories, () => {
   nextTick(computeScrollSpy)
+  nextTick(observeSections)
 })
 
 onMounted(async () => {
@@ -673,6 +745,7 @@ onMounted(async () => {
 onUnmounted(() => {
   if (compareNoticeTimer) clearTimeout(compareNoticeTimer)
   if (spyRafId) cancelAnimationFrame(spyRafId)
+  sectionObserver?.disconnect()
   contentAreaRef.value?.removeEventListener('scroll', scheduleScrollSpy)
   if (typeof document !== 'undefined') {
     document.documentElement.dataset.appLocked = ''
@@ -777,6 +850,11 @@ onUnmounted(() => {
 .category-section {
   margin-bottom: 36px;
   scroll-margin-top: 0;
+}
+
+/* 未挂载章节的占位块：高度由脚本按视图模式估算，挂载后自然替换 */
+.sites-placeholder {
+  width: 100%;
 }
 
 /* 章节头吸顶：滚动阅读时像书页眉，始终标明当前章节。

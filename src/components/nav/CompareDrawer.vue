@@ -1,5 +1,5 @@
 <template>
-  <aside v-if="compareEntries.length || notice" class="compare-drawer" aria-label="产品对比">
+  <aside v-if="compareEntries.length || notice" ref="drawerRef" class="compare-drawer" aria-label="产品对比">
     <div v-if="notice" class="compare-notice-banner" role="status" aria-live="polite">
       <span>{{ notice }}</span>
     </div>
@@ -123,11 +123,13 @@
 </template>
 
 <script setup>
+import { onBeforeUnmount, onMounted, ref, watch, nextTick } from 'vue'
 import { mdiClose, mdiOpenInNew } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 import { formatStars } from '@/utils/catalogHelpers.js'
+import { formatIsoDate } from '@/utils/formatDate.js'
 
-defineProps({
+const props = defineProps({
   compareEntries: {
     type: Array,
     default: () => [],
@@ -140,12 +142,38 @@ defineProps({
 
 defineEmits(['remove-compare', 'clear-compare'])
 
-const formatLastUpdate = (val) => {
-  if (!val) return '暂无记录'
-  const d = new Date(val)
-  if (Number.isNaN(d.getTime())) return '暂无记录'
-  return `${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}/${d.getFullYear()}`
+// 抽屉实际高度写回 CSS 变量，让滚动区预留的底部余量始终等于抽屉高度，
+// 避免固定 340px 余量小于抽屉实际高度时末尾条目被遮挡。
+const drawerRef = ref(null)
+let resizeObserver = null
+
+const syncClearance = () => {
+  const el = drawerRef.value
+  const layout = el?.closest('.nav-layout')
+  if (!el || !layout) return
+  const height = Math.ceil(el.getBoundingClientRect().height)
+  layout.style.setProperty('--compare-drawer-clearance', `${height + 32}px`)
 }
+
+onMounted(() => {
+  syncClearance()
+  if (typeof ResizeObserver !== 'undefined') {
+    resizeObserver = new ResizeObserver(() => syncClearance())
+    if (drawerRef.value) resizeObserver.observe(drawerRef.value)
+  }
+})
+
+watch(() => [props.compareEntries.length, props.notice], async () => {
+  await nextTick()
+  if (drawerRef.value && resizeObserver) resizeObserver.observe(drawerRef.value)
+  syncClearance()
+})
+
+onBeforeUnmount(() => {
+  resizeObserver?.disconnect()
+})
+
+const formatLastUpdate = (val) => formatIsoDate(val) || '暂无记录'
 
 const handleImageError = (e) => {
   e.target.src = '/logo.png'

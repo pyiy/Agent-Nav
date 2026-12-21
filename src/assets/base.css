@@ -239,19 +239,7 @@ body {
     color 0.5s,
     background-color 0.5s;
   line-height: 1.6;
-  font-family:
-    Inter,
-    -apple-system,
-    BlinkMacSystemFont,
-    'Segoe UI',
-    Roboto,
-    Oxygen,
-    Ubuntu,
-    Cantarell,
-    'Fira Sans',
-    'Droid Sans',
-    'Helvetica Neue',
-    sans-serif;
+  font-family: var(--font-ui);
   font-size: 15px;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -260,7 +248,7 @@ body {
 
 /* 排版、间距、圆角与动效刻度：与 design.md 的令牌一一对应 */
 :root {
-  --font-ui: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-ui: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace;
 
   --text-label-xs: 11px;
@@ -286,6 +274,13 @@ body {
   --duration-feedback: 150ms;
   --duration-content: 200ms;
   --ease-content: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* 键盘焦点环：全站统一用强调色，替代浏览器默认的黑色细环。
+   只在 :focus-visible 生效，鼠标点击不出现。 */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 /* 数值一律等宽数字，保证个位与十位纵向对齐 */

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T07:39:28.224Z",
-  "repositoryCount": 318,
-  "successfulCount": 315,
+  "generatedAt": "2026-12-21T09:38:53.197Z",
+  "repositoryCount": 323,
+  "successfulCount": 320,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -1825,6 +1825,59 @@
       "sourcePushedAt": "2026-12-20T18:26:53Z",
       "contentSource": "github-readme"
     },
+    "antvis/Sive": {
+      "repository": "antvis/Sive",
+      "htmlUrl": "https://github.com/antvis/Sive",
+      "homepage": "https://sive.antv.vision",
+      "pushedAt": "2026-12-21T02:40:48Z",
+      "fetchedAt": "2026-12-21T09:38:53.197Z",
+      "stars": 79,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-native",
+        "antvis",
+        "ava",
+        "data-analysis",
+        "visualization"
+      ],
+      "latestRelease": {
+        "tagName": "v1.0.3",
+        "name": "v1.0.3",
+        "publishedAt": "2026-12-17T11:12:59Z",
+        "htmlUrl": "https://github.com/antvis/Sive/releases/tag/v1.0.3"
+      },
+      "shortDescription": "AntV 团队开源的本地数据管理与分析桌面工作台，内置 AVA 智能体：用自然语言完成多源数据接入、查询与可视化，数据分析全程留在本机。",
+      "detailedDescription": "Sive 专注于AntV 团队开源的本地数据管理与分析桌面工作台，内置 AVA 智能体：用自然语言完成多源数据接入、查询与可视化，数据分析全程留在本机。 在核心能力方面，系统能够高效支持多源数据联合分析：直连 CSV、JSON、Parquet、Excel、飞书多维表格、腾讯文档、GitHub 与 SQLite、MySQL、PostgreSQL、SQL Server、MongoDB、ClickHouse、Snowflake、Supabase 等 15+ 数据源，可在单次查询内跨源关联分析与可追溯的分析过程：每个结论都能回看背后的查询语句与执行结果，数据分析有据可查而非黑箱输出，并附公开基准测试衡量准确度，并针对智能可视化出图：根据分析问题与数据结构自动生成适配的图表，把数据洞察直观呈现进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "多源数据联合分析：直连 CSV、JSON、Parquet、Excel、飞书多维表格、腾讯文档、GitHub 与 SQLite、MySQL、PostgreSQL、SQL Server、MongoDB、ClickHouse、Snowflake、Supabase 等 15+ 数据源，可在单次查询内跨源关联分析",
+        "可追溯的分析过程：每个结论都能回看背后的查询语句与执行结果，数据分析有据可查而非黑箱输出，并附公开基准测试衡量准确度",
+        "智能可视化出图：根据分析问题与数据结构自动生成适配的图表，把数据洞察直观呈现",
+        "本地安全执行与 Agent 协作：分析引擎与模型服务均可自选，数据在本地执行不泄漏；编码智能体负责推理、AVA 负责执行数据分析工作流",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (x64) Sive- -Windows-x64-Setup.exe Run the installer and follow the setup instructions.",
+          "Release：Sive-1.0.3-Windows-x64-Setup.exe"
+        ],
+        "macos": [
+          "README：macOS (Apple Silicon, arm64) Sive- -macOS-arm64.dmg Open the disk image and drag Sive to Applications.",
+          "Release：Sive-1.0.3-macOS-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-21T02:40:48Z",
+      "contentSource": "github-readme"
+    },
     "anywhere-labs/Agents-Anywhere": {
       "repository": "anywhere-labs/Agents-Anywhere",
       "htmlUrl": "https://github.com/anywhere-labs/Agents-Anywhere",
@@ -3452,6 +3505,50 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-07T07:22:22Z",
+      "contentSource": "github-readme"
+    },
+    "current/matter": {
+      "repository": "current/matter",
+      "htmlUrl": "https://github.com/current/matter",
+      "homepage": "https://christopherdahl.com",
+      "pushedAt": "2026-12-21T05:50:18Z",
+      "fetchedAt": "2026-12-21T09:38:38.143Z",
+      "stars": 333,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": null,
+      "shortDescription": "专为 macOS 打造的原生编码智能体工作台，把 Claude Code、Codex、Cursor、OpenCode 等已订阅的 Agent 汇于同一窗口，并延伸到浏览器与 iPhone。",
+      "detailedDescription": "Matter 是一款专为 macOS 打造的原生编码智能体工作台，把 Claude Code、Codex、Cursor、OpenCode 等已订阅的 Agent 汇于同一窗口，并延伸到浏览器与 iPhone。 在核心能力方面，系统能够高效支持全 Agent 同一窗口与多账户并行：并排运行 Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、Pi 及任意 ACP 智能体，支持每个提供方多账号与独立 worktree与需要你优先与决策收件箱：时间线侧栏先列出待回答、待审批、待确认计划与失败运行；问题以字母/数字卡片呈现，计划一键批准，⌘⇧U 在等待你的会话间循环跳转，并针对跨订阅并行委派与用量看板：子代理自动分派到已登录账户并按剩余额度择优，某账户耗尽自动切换；状态栏常驻各提供方最紧限额与重置时间进行了深度打磨。 在运行环境与生态集成方面，Mac / Web / iPhone 三端接续：Mac 托管全部会话，浏览器与液态玻璃原生 iOS 26 应用经局域网或 Tailscale HTTPS 配对续接，支持任务看板、工件分享、语音模式、灵动岛与 Bot 常驻队友，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "全 Agent 同一窗口与多账户并行：并排运行 Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、Pi 及任意 ACP 智能体，支持每个提供方多账号与独立 worktree",
+        "需要你优先与决策收件箱：时间线侧栏先列出待回答、待审批、待确认计划与失败运行；问题以字母/数字卡片呈现，计划一键批准，⌘⇧U 在等待你的会话间循环跳转",
+        "跨订阅并行委派与用量看板：子代理自动分派到已登录账户并按剩余额度择优，某账户耗尽自动切换；状态栏常驻各提供方最紧限额与重置时间",
+        "Mac / Web / iPhone 三端接续：Mac 托管全部会话，浏览器与液态玻璃原生 iOS 26 应用经局域网或 Tailscale HTTPS 配对续接，支持任务看板、工件分享、语音模式、灵动岛与 Bot 常驻队友",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "macos",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "README：signed macOS arm64 builds are on releases. the app updates itself."
+        ],
+        "android": [],
+        "ios": [
+          "README：- app icon — luminous pearl or sunlit quartz on dark, sunlit quartz or pure jet ink on light, for the mac dock and the iphone home screen, independent of the theme.",
+          "README：iphone, ipad and duo"
+        ],
+        "web": [
+          "README：- desktop, browser and phone — the mac app hosts everything. pair a browser or phone with a link over your network or tailscale https, and the web app installs as a pwa."
+        ]
+      },
+      "sourcePushedAt": "2026-12-21T05:50:18Z",
       "contentSource": "github-readme"
     },
     "dandandujie/vibedesign": {
@@ -7993,6 +8090,74 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-20T09:15:58Z",
+      "contentSource": "github-readme"
+    },
+    "krewbot-organization/LocalMuse": {
+      "repository": "krewbot-organization/LocalMuse",
+      "htmlUrl": "https://github.com/krewbot-organization/LocalMuse",
+      "homepage": "https://krewbot.com",
+      "pushedAt": "2026-12-21T09:22:08Z",
+      "fetchedAt": "2026-12-21T09:38:46.160Z",
+      "stars": 32,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "apple-silicon",
+        "browser-automation",
+        "claude",
+        "ios",
+        "llama-cpp",
+        "llm",
+        "local-first",
+        "local-llm",
+        "mac-app",
+        "macos",
+        "mcp",
+        "muse-alternative",
+        "open-source",
+        "openai",
+        "personal-assistant",
+        "privacy",
+        "self-hosted",
+        "swiftui"
+      ],
+      "latestRelease": {
+        "tagName": "v1.7.5",
+        "name": "v1.7.5",
+        "publishedAt": "2026-12-18T01:31:03Z",
+        "htmlUrl": "https://github.com/krewbot-organization/LocalMuse/releases/tag/v1.7.5"
+      },
+      "shortDescription": "面向 Mac 与 iPhone 的开源个人智能体（KrewBot / LocalMuse），把邮箱、日历与浏览器交给住在自己电脑上的助理，支持在 Apple 芯片上完全本地跑模型。",
+      "detailedDescription": "KrewBot (LocalMuse) 是一款面向 Mac 与 iPhone 的开源个人智能体（KrewBot / LocalMuse），把邮箱、日历与浏览器交给住在自己电脑上的助理，支持在 Apple 芯片上完全本地跑模型。 在核心能力方面，系统能够高效支持跨邮箱与日历的主动助理：串联 Gmail、Microsoft 365、iCloud、Yahoo 与 IMAP/CalDAV，后台巡检新邮件、日程冲突与待回复事项，给出草稿与待办并在发送前请你确认与自带浏览器与电脑操作：复用本机已登录的 Chrome 会话并可视化接管，支持日历、提醒、联系人、备忘录、信息、文件与快捷指令，⌥Space 全局唤起 Quick Ask，并针对Apple 芯片本地推理：按内存档位一键推荐并下载本地模型（llama.cpp、lamq MLX、DwarfStar），也可复用 Claude / ChatGPT 订阅或任意 OpenAI 兼容端点，切换模型不丢记忆进行了深度打磨。 在运行环境与生态集成方面，本地 Markdown 记忆与可扩展：项目、偏好与联系人以可手改、可回溯的 Markdown 文件保存；支持 Skills、远程 MCP、Spaces、Library 与 Vault，可自托管于 Mac 或 Docker Linux，手机经端到端加密中继接入，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "跨邮箱与日历的主动助理：串联 Gmail、Microsoft 365、iCloud、Yahoo 与 IMAP/CalDAV，后台巡检新邮件、日程冲突与待回复事项，给出草稿与待办并在发送前请你确认",
+        "自带浏览器与电脑操作：复用本机已登录的 Chrome 会话并可视化接管，支持日历、提醒、联系人、备忘录、信息、文件与快捷指令，⌥Space 全局唤起 Quick Ask",
+        "Apple 芯片本地推理：按内存档位一键推荐并下载本地模型（llama.cpp、lamq MLX、DwarfStar），也可复用 Claude / ChatGPT 订阅或任意 OpenAI 兼容端点，切换模型不丢记忆",
+        "本地 Markdown 记忆与可扩展：项目、偏好与联系人以可手改、可回溯的 Markdown 文件保存；支持 Skills、远程 MCP、Spaces、Library 与 Vault，可自托管于 Mac 或 Docker Linux，手机经端到端加密中继接入",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "macos",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "GitHub 描述：Open-source Meta Muse alternative for Mac + iPhone. One-click supports the best local model for your Mac",
+          "GitHub Topics：macos"
+        ],
+        "android": [],
+        "ios": [
+          "GitHub 描述：Open-source Meta Muse alternative for Mac + iPhone. One-click supports the best local model for your Mac",
+          "GitHub Topics：ios"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-21T09:22:08Z",
       "contentSource": "github-readme"
     },
     "KunAgent/Kun": {
@@ -13570,6 +13735,76 @@
       "sourcePushedAt": "2026-11-27T18:49:35Z",
       "contentSource": "github-readme"
     },
+    "shiyue1250/nuttle": {
+      "repository": "shiyue1250/nuttle",
+      "htmlUrl": "https://github.com/shiyue1250/nuttle",
+      "homepage": "https://nuttle.dev/en/",
+      "pushedAt": "2026-12-19T15:01:23Z",
+      "fetchedAt": "2026-12-21T09:38:41.311Z",
+      "stars": 12,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "desktop-app",
+        "douyin",
+        "knowledge-base",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "open-source",
+        "personal-data",
+        "reddit",
+        "rust",
+        "tauri",
+        "twitter",
+        "wechat",
+        "xiaohongshu",
+        "youtube"
+      ],
+      "latestRelease": {
+        "tagName": "v0.5.21",
+        "name": "Nuttle 0.5.21",
+        "publishedAt": "2026-12-06T14:41:26Z",
+        "htmlUrl": "https://github.com/shiyue1250/nuttle/releases/tag/v0.5.21"
+      },
+      "shortDescription": "本地优先的桌面信息采集与任务助理（囤囤鼠）：把群聊、帖子、视频字幕与本地文件沉淀为可检索知识库，再交给 Claude Code 或 Codex 拆解执行、手机审批。",
+      "detailedDescription": "Nuttle (囤囤鼠) 专注于本地优先的桌面信息采集与任务助理（囤囤鼠）：把群聊、帖子、视频字幕与本地文件沉淀为可检索知识库，再交给 Claude Code 或 Codex 拆解执行、手机审批。 在核心能力方面，系统能够高效支持边浏览边沉淀的个人资料库：随手归档帖子全文与回复树、群聊（微信 / 飞书）、视频字幕、邮件与本地文件夹，数据留在本机、不发额外请求也不代你滚动与不只是聊天而是跑任务：内置 Bot 把需求拆成清单，在你自己登录的 Chrome 中读取资料并执行，产出落到 Outputs 并逐条附引用来源，可加运行时间做定时任务、把成功流程存成可复用方法，并针对项目与可分享产出：每个目标建一个项目，绑定文件夹、群聊与知识并运行 Claude Code / Codex 会话，按实际进展生成周报；产出分级 Draft / Ready / Sent，可加密只读分享并追踪浏览反馈进行了深度打磨。 在运行环境与生态集成方面，本地 MCP 与手机协同：应用开启即在 localhost 提供 MCP 服务，Claude Code、Cursor、Codex 均可直接调用资料库与浏览器；手机端扫码配对后可派任务、审批步骤与查看结果，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "边浏览边沉淀的个人资料库：随手归档帖子全文与回复树、群聊（微信 / 飞书）、视频字幕、邮件与本地文件夹，数据留在本机、不发额外请求也不代你滚动",
+        "不只是聊天而是跑任务：内置 Bot 把需求拆成清单，在你自己登录的 Chrome 中读取资料并执行，产出落到 Outputs 并逐条附引用来源，可加运行时间做定时任务、把成功流程存成可复用方法",
+        "项目与可分享产出：每个目标建一个项目，绑定文件夹、群聊与知识并运行 Claude Code / Codex 会话，按实际进展生成周报；产出分级 Draft / Ready / Sent，可加密只读分享并追踪浏览反馈",
+        "本地 MCP 与手机协同：应用开启即在 localhost 提供 MCP 服务，Claude Code、Cursor、Codex 均可直接调用资料库与浏览器；手机端扫码配对后可派任务、审批步骤与查看结果",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Nuttle 0.5.21 x64-setup.exe"
+        ],
+        "macos": [
+          "Release：Nuttle 0.5.21 aarch64.dmg"
+        ],
+        "android": [
+          "README：Mobile iPhone · Android"
+        ],
+        "ios": [
+          "README：Mobile iPhone · Android"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-19T15:01:23Z",
+      "contentSource": "github-readme"
+    },
     "simplexai-labs/linger": {
       "repository": "simplexai-labs/linger",
       "htmlUrl": "https://github.com/simplexai-labs/linger",
@@ -14078,6 +14313,53 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-17T04:09:41Z",
+      "contentSource": "github-readme"
+    },
+    "Soverius-AI/pi-kit": {
+      "repository": "Soverius-AI/pi-kit",
+      "htmlUrl": "https://github.com/Soverius-AI/pi-kit",
+      "homepage": "",
+      "pushedAt": "2026-12-20T15:22:41Z",
+      "fetchedAt": "2026-12-21T09:38:50.329Z",
+      "stars": 112,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v1.1.0",
+        "name": "pi-kit v1.1.0",
+        "publishedAt": "2026-12-20T14:56:06Z",
+        "htmlUrl": "https://github.com/Soverius-AI/pi-kit/releases/tag/v1.1.0"
+      },
+      "shortDescription": "面向 Pi 编码智能体的跨平台桌面客户端，基于 Electron、Angular、NestJS 与 AG-UI / CopilotKit 构建，在对话内完成项目开发、变更评审与工具执行。",
+      "detailedDescription": "pi-kit 是一款面向 Pi 编码智能体的跨平台桌面客户端，基于 Electron、Angular、NestJS 与 AG-UI / CopilotKit 构建，在对话内完成项目开发、变更评审与工具执行。 在具体应用场景中，不仅支持久化项目会话：按项目保留对话与历史，支持后台 Agent；可接 Anthropic API、OpenAI 登录或密钥、自定义 OpenAI 兼容端点、LiteLLM 与本地模型，还可协同完成Git worktree 并行任务：为并行任务自动创建工作树隔离改动，内置合并回主分支（merge-back）与结果追踪。 在运行环境与生态集成方面，对话旁的全套工程面板：文件树、Git 变更、代码评审、终端与桌面浏览器同屏协作，支持语音输入与截图附件，无需离开对话即可验收改动，同时MCP 工具与生成式 UI：接入 MCP 工具与应用、连接器、技能及提示词模板，经 AG-UI 把工具结果渲染成对话内交互界面；提供 macOS / Windows / Linux 安装包，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "持久化项目会话：按项目保留对话与历史，支持后台 Agent；可接 Anthropic API、OpenAI 登录或密钥、自定义 OpenAI 兼容端点、LiteLLM 与本地模型",
+        "对话旁的全套工程面板：文件树、Git 变更、代码评审、终端与桌面浏览器同屏协作，支持语音输入与截图附件，无需离开对话即可验收改动",
+        "Git worktree 并行任务：为并行任务自动创建工作树隔离改动，内置合并回主分支（merge-back）与结果追踪",
+        "MCP 工具与生成式 UI：接入 MCP 工具与应用、连接器、技能及提示词模板，经 AG-UI 把工具结果渲染成对话内交互界面；提供 macOS / Windows / Linux 安装包",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (x64 or ARM64) Run the matching installer .exe , or use the portable.exe without installing.",
+          "README：Unsigned builds may trigger macOS Gatekeeper or Windows SmartScreen warnings."
+        ],
+        "macos": [
+          "README：macOS (Apple Silicon) Open the mac-arm64.dmg and drag pi-kit to Applications.",
+          "README：macOS (Intel) Open the mac-x64.dmg and drag pi-kit to Applications."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-20T15:22:41Z",
       "contentSource": "github-readme"
     },
     "splashxmoon/friday-code": {

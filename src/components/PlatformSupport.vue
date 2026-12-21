@@ -11,9 +11,7 @@
       class="platform-support-item"
       :title="platform.label + '：检测到支持'"
     >
-      <svg viewBox="0 0 24 24" aria-hidden="true">
-        <path :d="platform.path" />
-      </svg>
+      <MdiIcon :path="platform.path" :size="compact ? 14 : 15" />
       <span v-if="!compact">{{ platform.label }}</span>
     </span>
   </div>
@@ -28,6 +26,7 @@ import {
   mdiMicrosoftWindows,
   mdiWeb,
 } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 
 const props = defineProps({
   platforms: {
@@ -80,11 +79,8 @@ const summaryLabel = computed(() => supportedLabels.value.length
   line-height: 1;
 }
 
-.platform-support-item svg {
-  width: 15px;
-  height: 15px;
+.platform-support-item .mdi-icon {
   flex: 0 0 auto;
-  fill: currentColor;
 }
 
 .platform-support.is-compact {
@@ -102,7 +98,7 @@ const summaryLabel = computed(() => supportedLabels.value.length
   background: var(--color-chip-compact-bg);
 }
 
-.is-compact .platform-support-item svg {
+.is-compact .platform-support-item .mdi-icon {
   width: 14px;
   height: 14px;
 }

@@ -66,11 +66,7 @@
 
         <!-- 匹配线索（若通过技术栈、Topic等搜索命中） -->
         <p v-if="searchMatchLabel" class="site-search-match">
-          <svg class="match-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <circle cx="12" cy="12" r="6"></circle>
-            <circle cx="12" cy="12" r="2"></circle>
-          </svg>
+          <MdiIcon class="match-icon" :path="mdiTarget" :size="12" />
           <span>{{ searchMatchLabel }}</span>
         </p>
 
@@ -95,24 +91,17 @@
         @click.stop
       >
         <span>访问官网</span>
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
-          <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-          <polyline points="15 3 21 3 21 9"/>
-          <line x1="10" y1="14" x2="21" y2="3"/>
-        </svg>
+        <MdiIcon :path="mdiOpenInNew" :size="12" />
       </a>
 
-      <!-- 仅在有有效维护/更新数据时展示 GitHub 更新徽标，避免无仓库商业产品出现灰色“未关联”报错感 -->
+      <!-- 更新徽标：有仓库数据显示日期；无仓库数据用「未关联」占位，保持 footer 三栏对齐 -->
       <div
-        v-if="hasValidUpdate"
         class="site-update-badge"
         :class="`is-${updateState}`"
-        :title="`最后更新: ${updateTimeLabel}`"
+        :title="hasValidUpdate ? `最后更新: ${updateTimeLabel}` : '未关联 GitHub 仓库'"
       >
-        <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor">
-          <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
-        </svg>
-        <span>{{ updateTimeLabel }}</span>
+        <MdiIcon :path="mdiUpdate" :size="12" />
+        <span>{{ hasValidUpdate ? updateTimeLabel : '未关联' }}</span>
       </div>
 
       <div class="footer-actions-group">
@@ -125,9 +114,7 @@
           :aria-label="isPinned ? '取消置顶收藏' : '置顶收藏到常用'"
           @click.stop="$emit('toggle-pin', productKey)"
         >
-          <svg width="15" height="15" viewBox="0 0 24 24" stroke-width="2" aria-hidden="true">
-            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-          </svg>
+          <MdiIcon :path="isPinned ? mdiStar : mdiStarOutline" :size="15" class="pin-star" />
         </button>
 
         <!-- 对比按钮 -->
@@ -139,9 +126,7 @@
           :aria-label="isCompareSelected ? '从对比中移除' : '加入多工具对比'"
           @click.stop="$emit('toggle-compare', category, site)"
         >
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-8 14H7v-2h4v2zm0-4H7v-2h4v2zm0-4H7V7h4v2zm6 8h-4v-2h4v2zm0-4h-4v-2h4v2zm0-4h-4V7h4v2z"/>
-          </svg>
+          <MdiIcon :path="mdiCompare" :size="14" />
           <span class="compare-btn-text">{{ isCompareSelected ? '已对比' : '对比' }}</span>
         </button>
       </div>
@@ -151,10 +136,11 @@
 
 <script setup>
 import { computed } from 'vue'
-import { mdiStar, mdiStarFourPoints } from '@mdi/js'
+import { mdiStar, mdiStarOutline, mdiStarFourPoints, mdiUpdate, mdiTarget, mdiOpenInNew, mdiCompare } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 import PlatformSupport from '@/components/PlatformSupport.vue'
 import { getSitePlatforms, getSiteShortDescription } from '@/utils/catalogHelpers.js'
+import { formatIsoDate } from '@/utils/formatDate.js'
 
 const props = defineProps({
   site: {
@@ -248,15 +234,7 @@ const updateTimeLabel = computed(() => {
   return '未关联'
 })
 
-const formatDate = (val) => {
-  if (!val) return '暂无记录'
-  const date = new Date(val)
-  if (Number.isNaN(date.getTime())) return '暂无记录'
-  const day = String(date.getDate()).padStart(2, '0')
-  const month = String(date.getMonth() + 1).padStart(2, '0')
-  const year = date.getFullYear()
-  return `${day}/${month}/${year}`
-}
+const formatDate = (val) => formatIsoDate(val) || '暂无记录'
 
 const handleImageError = (e) => {
   e.target.src = '/logo.png'
@@ -576,14 +554,12 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
               border-color var(--duration-feedback) ease-out;
 }
 
-.pin-btn svg {
-  fill: none;
-  stroke: currentColor;
+.pin-btn .pin-star {
+  color: currentColor;
 }
 
-.pin-btn.is-pinned svg {
-  fill: var(--color-pin-fill);
-  stroke: var(--color-pin);
+.pin-btn.is-pinned .pin-star {
+  color: var(--color-pin);
 }
 
 .pin-btn:hover {
@@ -659,6 +635,11 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 
 /* 章节头已经说明了分类，行内不再重复分类徽标，把宽度让给名称 */
 .site-card.is-list-view .site-category-badge {
+  display: none;
+}
+
+/* 「旗舰」章节里的每一行都是旗舰，行内徽标与章节语义重复，目录行里隐藏 */
+.site-card.is-list-view.is-featured .site-featured-badge {
   display: none;
 }
 

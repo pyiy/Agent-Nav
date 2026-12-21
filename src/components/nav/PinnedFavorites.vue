@@ -2,9 +2,7 @@
   <section v-if="pinnedSites.length" class="pinned-favorites-section" aria-labelledby="pinned-title">
     <div class="pinned-header">
       <div class="pinned-title-wrapper">
-        <svg class="star-icon" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
-          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-        </svg>
+        <MdiIcon class="star-icon" :path="mdiStar" :size="14" />
         <h2 id="pinned-title" class="pinned-title">常用置顶</h2>
         <span class="pinned-count">{{ pinnedSites.length }}</span>
       </div>
@@ -53,11 +51,7 @@
             :aria-label="`访问 ${item.site.name} 主页`"
             title="直达主页"
           >
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
-              <polyline points="15 3 21 3 21 9"/>
-              <line x1="10" y1="14" x2="21" y2="3"/>
-            </svg>
+            <MdiIcon :path="mdiOpenInNew" :size="12" />
           </a>
           <button
             type="button"
@@ -75,7 +69,7 @@
 </template>
 
 <script setup>
-import { mdiClose } from '@mdi/js'
+import { mdiClose, mdiStar, mdiOpenInNew } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 
 defineProps({
@@ -121,8 +115,7 @@ const handleImageError = (e) => {
 }
 
 .star-icon {
-  font-size: 15px;
-  fill: var(--color-pin-fill);
+  color: var(--color-pin);
 }
 
 .pinned-title {

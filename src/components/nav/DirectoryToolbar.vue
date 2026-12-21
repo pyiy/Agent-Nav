@@ -56,9 +56,7 @@
             title="网格查看"
             @click="$emit('update:viewMode', 'grid')"
           >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3 3h8v8H3V3zm0 10h8v8H3v-8zM13 3h8v8h-8V3zm0 10h8v8h-8v-8z"/>
-            </svg>
+            <MdiIcon :path="mdiViewGrid" :size="17" />
           </button>
           <button
             type="button"
@@ -68,9 +66,7 @@
             title="列表查看"
             @click="$emit('update:viewMode', 'list')"
           >
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M3 4h18v2H3V4zm0 7h18v2H3v-2zm0 7h18v2H3v-2z"/>
-            </svg>
+            <MdiIcon :path="mdiViewList" :size="17" />
           </button>
         </div>
       </div>
@@ -156,7 +152,7 @@
 
 <script setup>
 import { computed } from 'vue'
-import { mdiClose } from '@mdi/js'
+import { mdiClose, mdiViewGrid, mdiViewList } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 import pkg from '../../../package.json'
 
@@ -446,6 +442,11 @@ const editionLabel = computed(() => {
   color: var(--color-text-meta);
 }
 
+.toolbar-select-label .label-text {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
 .toolbar-select {
   padding: 5px 10px;
   border-radius: var(--radius-md);
@@ -525,11 +526,17 @@ const editionLabel = computed(() => {
   .filter-pill {
     flex-shrink: 0;
     padding: 5px 12px;
+    min-height: 36px;
     font-size: var(--text-label-sm);
   }
 
   .view-mode-toggle {
     align-self: flex-start;
+  }
+
+  .view-mode-toggle > button {
+    min-width: 40px;
+    min-height: 36px;
   }
 
   .capability-pills-row {
@@ -555,6 +562,7 @@ const editionLabel = computed(() => {
   .cap-pill {
     flex-shrink: 0;
     padding: 4px 8px;
+    min-height: 36px;
     font-size: var(--text-label-sm);
   }
 
@@ -566,7 +574,7 @@ const editionLabel = computed(() => {
 
   .toolbar-select-label {
     flex: 1;
-    min-width: 120px;
+    min-width: 0;
     font-size: var(--text-label-sm);
   }
 
@@ -574,6 +582,7 @@ const editionLabel = computed(() => {
     width: 100%;
     font-size: var(--text-caption);
     padding: 6px 8px;
+    min-height: 36px;
   }
 
   .clear-filters-btn {

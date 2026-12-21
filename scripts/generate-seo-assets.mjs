@@ -90,9 +90,11 @@ const formatStars = (num) => {
 }
 
 const getAmpIconUrl = (site) => {
+  // 本地图标（/icons/…）补全为绝对地址，AMP 与 OG 都要求绝对 URL
+  if (site.icon && site.icon.startsWith('/')) return siteUrl + site.icon
   if (site.icon && !site.icon.startsWith('data:')) return site.icon
   if (site.githubRepo) return `https://github.com/${site.githubRepo.split('/')[0]}.png?size=128`
-  return '/logo.png'
+  return siteUrl + '/logo.png'
 }
 
 const platformLabels = {
