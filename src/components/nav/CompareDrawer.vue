@@ -25,7 +25,7 @@
             title="关闭对比抽屉"
             @click="$emit('clear-compare')"
           >
-            ✕
+            <MdiIcon :path="mdiClose" :size="14" />
           </button>
         </div>
       </div>
@@ -46,7 +46,7 @@
             :title="`移除 ${entry.site.name}`"
             @click="$emit('remove-compare', entry.key)"
           >
-            ✕
+            <MdiIcon :path="mdiClose" :size="12" />
           </button>
         </span>
       </div>
@@ -66,7 +66,8 @@
                 <div class="tool-th-inner">
                   <span class="tool-th-name">{{ entry.site.name }}</span>
                   <a :href="entry.site.url" target="_blank" rel="noopener noreferrer" class="th-link">
-                    主页 ↗
+                    主页
+                    <MdiIcon :path="mdiOpenInNew" :size="11" />
                   </a>
                 </div>
               </th>
@@ -122,6 +123,8 @@
 </template>
 
 <script setup>
+import { mdiClose, mdiOpenInNew } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import { formatStars } from '@/utils/catalogHelpers.js'
 
 defineProps({
@@ -160,7 +163,7 @@ const handleImageError = (e) => {
   z-index: 1000;
   background: var(--color-background);
   border: 1px solid var(--color-border);
-  border-radius: 16px;
+  border-radius: var(--radius-lg);
   box-shadow: var(--shadow-elevated);
   backdrop-filter: blur(16px);
   animation: slideUp 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -351,6 +354,9 @@ const handleImageError = (e) => {
 }
 
 .th-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
   font-size: 11px;
   color: var(--color-accent);
   text-decoration: none;

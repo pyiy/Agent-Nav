@@ -71,7 +71,7 @@
             title="清空搜索 (Esc)"
             @click="$emit('update:modelValue', ''); focusSearch()"
           >
-            ✕
+            <MdiIcon :path="mdiClose" :size="14" />
           </button>
         </div>
 
@@ -150,7 +150,9 @@
       <div class="mobile-drawer" role="dialog" aria-modal="true" aria-label="全部分类与专区" @click.stop>
         <div class="drawer-header">
           <h3>全部分类与专区</h3>
-          <button type="button" class="drawer-close-btn" aria-label="关闭分类菜单" title="关闭分类菜单" @click="showMobileMenu = false">✕</button>
+          <button type="button" class="drawer-close-btn" aria-label="关闭分类菜单" title="关闭分类菜单" @click="showMobileMenu = false">
+            <MdiIcon :path="mdiClose" :size="18" />
+          </button>
         </div>
         <ul class="drawer-category-list">
           <li class="drawer-category-entry">
@@ -159,7 +161,7 @@
               class="drawer-category-item"
               @click="$emit('select-category', 'all'); showMobileMenu = false"
             >
-              <span class="drawer-icon" aria-hidden="true">🌐</span>
+              <MdiIcon :path="mdiWeb" :size="16" class="drawer-icon" />
               <span class="drawer-name">全站 Agents 总览</span>
             </button>
           </li>
@@ -181,19 +183,24 @@
         </ul>
         <div class="drawer-footer">
           <router-link to="/skills" class="drawer-updates-link" @click="showMobileMenu = false">
-            ⚡ 精选 Skills 专区
+            <MdiIcon :path="mdiLightningBolt" :size="15" />
+            精选 Skills 专区
           </router-link>
           <router-link to="/mcp" class="drawer-updates-link" @click="showMobileMenu = false">
-            🔌 精选 MCP 协议中心
+            <MdiIcon :path="mdiPowerPlug" :size="15" />
+            精选 MCP 协议中心
           </router-link>
           <router-link to="/updates" class="drawer-updates-link" @click="showMobileMenu = false">
-            📜 抓取更新记录
+            <MdiIcon :path="mdiScriptTextOutline" :size="15" />
+            抓取更新记录
           </router-link>
           <a href="/amp/" class="drawer-amp-link" @click="showMobileMenu = false">
-            ⚡ Google AMP 极速版
+            <MdiIcon :path="mdiLightningBolt" :size="15" />
+            Google AMP 极速版
           </a>
           <router-link to="/admin" class="drawer-admin-link" @click="showMobileMenu = false">
-            ⚙️ 管理后台
+            <MdiIcon :path="mdiCogOutline" :size="15" />
+            管理后台
           </router-link>
         </div>
       </div>
@@ -203,6 +210,15 @@
 
 <script setup>
 import { ref, computed, watch, onMounted, onUnmounted } from 'vue'
+import {
+  mdiClose,
+  mdiCogOutline,
+  mdiLightningBolt,
+  mdiPowerPlug,
+  mdiScriptTextOutline,
+  mdiWeb,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
 import googleLogo from '@/assets/google.png'
 import baiduLogo from '@/assets/baidu.png'
@@ -740,8 +756,10 @@ defineExpose({ focusSearch })
 
 .drawer-updates-link,
 .drawer-admin-link {
-  display: block;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
   padding: 10px;
   border-radius: var(--radius-md);
   background: var(--color-background-mute);
@@ -753,8 +771,10 @@ defineExpose({ focusSearch })
 }
 
 .drawer-amp-link {
-  display: block;
-  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
   padding: 10px;
   border-radius: var(--radius-md);
   background: color-mix(in srgb, var(--color-accent) 8%, transparent);

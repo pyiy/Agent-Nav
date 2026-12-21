@@ -2,6 +2,18 @@
   <div class="directory-toolbar-wrapper">
     <!-- 精炼紧凑的标题与指标区 -->
     <section class="directory-hero" aria-labelledby="directory-title">
+      <!-- 卷首版次行：年鉴的刊头，只承载版次、收录数与数据更新日 -->
+      <div class="masthead-line">
+        <span class="masthead-vol">Vol.{{ editionMajor }} · {{ editionLabel }}</span>
+        <span class="masthead-catalog">
+          收录 <strong>{{ totalSiteCount }}</strong> 款
+          <template v-if="lastUpdatedLabel">
+            <span class="masthead-sep">·</span>
+            数据更新 <strong>{{ lastUpdatedLabel }}</strong>
+          </template>
+        </span>
+      </div>
+
       <div class="hero-header-row">
         <h1 id="directory-title" class="hero-title">开源 AI Agent 智能体索引</h1>
         <div class="directory-stats-badge" aria-label="索引数据汇总">
@@ -29,6 +41,7 @@
             :aria-pressed="activeQuickFilter === filter.id"
             @click="$emit('update:activeQuickFilter', filter.id)"
           >
+            <MdiIcon v-if="filter.icon" :path="filter.icon" :size="15" />
             {{ filter.label }}
           </button>
         </div>
@@ -133,7 +146,8 @@
           class="clear-filters-btn"
           @click="$emit('clear-filters')"
         >
-          ✕ 清除筛选
+          <MdiIcon :path="mdiClose" :size="13" />
+          清除筛选
         </button>
       </div>
     </section>
@@ -141,6 +155,11 @@
 </template>
 
 <script setup>
+import { computed } from 'vue'
+import { mdiClose } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
+import pkg from '../../../package.json'
+
 defineProps({
   filteredSiteCount: {
     type: Number,
@@ -149,6 +168,14 @@ defineProps({
   visibleCategoryCount: {
     type: Number,
     default: 0,
+  },
+  totalSiteCount: {
+    type: Number,
+    default: 0,
+  },
+  lastUpdatedLabel: {
+    type: String,
+    default: '',
   },
   categories: {
     type: Array,
@@ -196,6 +223,17 @@ defineEmits([
   'update:viewMode',
   'clear-filters',
 ])
+
+// 刊头版次：主版本号作为卷号，当前年月作为刊期
+const editionMajor = computed(() => {
+  const major = Number(String(pkg.version).split('.')[0])
+  return Number.isFinite(major) && major > 0 ? major : 1
+})
+
+const editionLabel = computed(() => {
+  const now = new Date()
+  return `${now.getFullYear()}.${String(now.getMonth() + 1).padStart(2, '0')}`
+})
 </script>
 
 <style scoped>
@@ -205,6 +243,33 @@ defineEmits([
 
 .directory-hero {
   padding: 10px 0 8px;
+}
+
+/* 卷首版次行：年鉴刊头。等宽小字 + 表格数字 + 通栏细线，
+   只承载版次与真实数据，不做任何装饰 */
+.masthead-line {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-xs) var(--space-md);
+  padding: var(--space-xs) 2px 10px;
+  border-bottom: 1px solid var(--color-border);
+  font-family: var(--font-mono);
+  font-size: var(--text-label-xs);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+.masthead-line strong {
+  font-weight: 600;
+  color: var(--color-text-meta);
+}
+
+.masthead-sep {
+  color: var(--color-border-hover);
 }
 
 .hero-header-row {
@@ -278,6 +343,9 @@ defineEmits([
 }
 
 .filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
   padding: 5px 12px;
   border-radius: var(--radius-md);
   border: 1px solid var(--color-border);
@@ -395,6 +463,9 @@ defineEmits([
 }
 
 .clear-filters-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
   padding: 4px 10px;
   border-radius: var(--radius-md);
   border: 1px dashed var(--color-border);

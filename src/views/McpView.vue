@@ -17,14 +17,16 @@
 
             <!-- 搜索框 -->
             <div class="search-box">
-              <span class="search-icon">🔍</span>
+              <MdiIcon :path="mdiMagnify" :size="14" class="search-icon" />
               <input
                 v-model="searchQuery"
                 type="text"
                 placeholder="搜索 MCP 服务名称、Tools 或关键词..."
                 class="search-input"
               />
-              <button v-if="searchQuery" class="clear-search" aria-label="清空搜索" @click="searchQuery = ''">✕</button>
+              <button v-if="searchQuery" class="clear-search" aria-label="清空搜索" @click="searchQuery = ''">
+                <MdiIcon :path="mdiClose" :size="13" />
+              </button>
             </div>
 
             <!-- 协议筛选胶囊 -->
@@ -150,7 +152,8 @@
                   class="btn-copy-action-mcp"
                   @click="copyText(activeClientConfigJson, 'json')"
                 >
-                  {{ copiedTarget === 'json' ? '✓ 已复制配置' : '📋 复制 JSON 配置' }}
+                  <MdiIcon :path="copiedTarget === 'json' ? mdiCheck : mdiClipboardTextOutline" :size="13" />
+                  {{ copiedTarget === 'json' ? '已复制配置' : '复制 JSON 配置' }}
                 </button>
               </div>
 
@@ -160,7 +163,7 @@
               </div>
 
               <div class="config-guide-box">
-                <span class="guide-icon">💡</span>
+                <MdiIcon :path="mdiLightbulbOutline" :size="16" class="guide-icon" />
                 <span class="guide-text">
                   请将上述 JSON 配置直接粘贴至 <code>{{ clientConfigFilePath }}</code> 中并重启宿主应用即可生效。
                 </span>
@@ -177,8 +180,9 @@
                   rel="noopener noreferrer"
                   class="action-link-btn"
                 >
-                  <span>🐙 GitHub 源码</span>
-                  <span>↗</span>
+                  <MdiIcon :path="mdiGithub" :size="14" />
+                  <span>GitHub 源码</span>
+                  <MdiIcon :path="mdiOpenInNew" :size="12" />
                 </a>
                 <a
                   v-if="selectedMcp.url"
@@ -187,8 +191,9 @@
                   rel="noopener noreferrer"
                   class="action-link-btn"
                 >
-                  <span>🌐 协议文档</span>
-                  <span>↗</span>
+                  <MdiIcon :path="mdiBookOpenVariant" :size="14" />
+                  <span>协议文档</span>
+                  <MdiIcon :path="mdiOpenInNew" :size="12" />
                 </a>
               </div>
 
@@ -197,7 +202,8 @@
                 class="btn-hero-primary-mcp"
                 @click="copyText(activeClientConfigJson, 'full')"
               >
-                {{ copiedTarget === 'full' ? '✓ 配置已复制到剪贴板' : '一键复制当前客户端配置' }}
+                <MdiIcon :path="copiedTarget === 'full' ? mdiCheck : mdiClipboardTextOutline" :size="14" />
+                {{ copiedTarget === 'full' ? '配置已复制到剪贴板' : '一键复制当前客户端配置' }}
               </button>
             </div>
           </template>
@@ -210,6 +216,17 @@
 <script setup>
  import { computed, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import {
+  mdiBookOpenVariant,
+  mdiCheck,
+  mdiClipboardTextOutline,
+  mdiClose,
+  mdiGithub,
+  mdiLightbulbOutline,
+  mdiMagnify,
+  mdiOpenInNew,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import StandaloneTopNav from '@/components/common/StandaloneTopNav.vue'
 import { mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
 
@@ -769,6 +786,9 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
 }
 
 .btn-copy-action-mcp {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   background: transparent;
   border: none;
   color: var(--color-success);
@@ -851,6 +871,9 @@ watch(() => route.query, applyDeepLink, { immediate: true, flush: 'post' })
 }
 
 .btn-hero-primary-mcp {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   background: var(--color-success);
   color: white;
   border: none;

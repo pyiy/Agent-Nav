@@ -66,7 +66,7 @@
             title="取消置顶"
             @click="$emit('remove-pin', item.key)"
           >
-            ✕
+            <MdiIcon :path="mdiClose" :size="13" />
           </button>
         </div>
       </div>
@@ -75,6 +75,9 @@
 </template>
 
 <script setup>
+import { mdiClose } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
+
 defineProps({
   pinnedSites: {
     type: Array,

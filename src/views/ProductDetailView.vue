@@ -8,7 +8,7 @@
 
     <!-- 404状态 -->
     <div v-else-if="!product || !category" class="product-detail-state">
-      <div class="error-icon">🔍</div>
+      <MdiIcon :path="mdiMagnify" :size="28" class="error-icon" />
       <p>找不到该产品或分类已不存在。</p>
       <button type="button" class="product-detail-back-button" @click="goHome">返回导航首页</button>
     </div>
@@ -40,7 +40,7 @@
             :title="isProductPinned ? '取消置顶收藏' : '置顶收藏到首页'"
             @click="toggleProductPin"
           >
-            <span class="star-icon">{{ isProductPinned ? '★' : '☆' }}</span>
+            <MdiIcon :path="isProductPinned ? mdiStar : mdiStarOutline" :size="15" />
             <span>{{ isProductPinned ? '已收藏' : '收藏' }}</span>
           </button>
 
@@ -53,7 +53,7 @@
             :title="isCompared ? '从对比中移除' : '加入对比'"
             @click="toggleProductCompare"
           >
-            <span class="compare-icon" aria-hidden="true">⚖</span>
+            <MdiIcon :path="mdiScaleBalance" :size="15" class="compare-icon" />
             <span>{{ isCompared ? '已对比' : '加入对比' }}</span>
           </button>
 
@@ -64,7 +64,8 @@
             title="复制本页链接"
             @click="copyCurrentUrl"
           >
-            <span>{{ copied ? '已复制 ✓' : '分享 🔗' }}</span>
+            <MdiIcon :path="copied ? mdiCheck : mdiShareVariant" :size="13" />
+            <span>{{ copied ? '已复制' : '分享' }}</span>
           </button>
 
           <!-- 全局搜索 -->
@@ -74,7 +75,8 @@
             title="全局指令搜索 (Cmd+K / Ctrl+K)"
             @click="openCommandPalette"
           >
-            <span>🔍 搜索</span>
+            <MdiIcon :path="mdiMagnify" :size="14" />
+            <span>搜索</span>
             <kbd class="detail-kbd">⌘K</kbd>
           </button>
 
@@ -86,7 +88,7 @@
             :title="themeStore.isDarkMode ? '切换到日间模式' : '切换到夜间模式'"
             @click="themeStore.toggleTheme"
           >
-            <span aria-hidden="true">{{ themeStore.isDarkMode ? '☀' : '☾' }}</span>
+            <MdiIcon :path="themeStore.isDarkMode ? mdiWeatherSunny : mdiWeatherNight" :size="15" />
           </button>
 
           <!-- 直达官网 -->
@@ -99,7 +101,7 @@
             title="打开产品官网"
           >
             <span>访问官网</span>
-            <span aria-hidden="true">↗</span>
+            <MdiIcon :path="mdiOpenInNew" :size="13" />
           </a>
         </div>
       </header>
@@ -135,13 +137,15 @@
 
           <div class="hero-actions">
             <a :href="product.url" target="_blank" rel="noopener noreferrer" class="hero-primary-link">
-              访问产品官网 ↗
+              访问产品官网
+              <MdiIcon :path="mdiOpenInNew" :size="13" />
             </a>
             <a v-if="updateInfo.htmlUrl || repository" :href="updateInfo.htmlUrl || `https://github.com/${repository}`" target="_blank" rel="noopener noreferrer" class="hero-github-link">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
               </svg>
-              <span>GitHub 仓库 ↗</span>
+              <span>GitHub 仓库</span>
+              <MdiIcon :path="mdiOpenInNew" :size="13" />
             </a>
           </div>
         </section>
@@ -151,15 +155,21 @@
           <!-- 左侧：产品介绍与特性 -->
           <div class="detail-left-column">
             <section class="detail-card-box" aria-labelledby="product-intro-title">
-              <h2 id="product-intro-title" class="section-card-title">📖 产品介绍</h2>
+              <h2 id="product-intro-title" class="section-card-title">
+                <MdiIcon :path="mdiBookOpenVariant" :size="16" class="section-title-icon" />
+                产品介绍
+              </h2>
               <p class="product-detail-description">{{ detailedDescription }}</p>
             </section>
 
             <section v-if="displayFeatures.length" class="detail-card-box" aria-labelledby="product-features-title">
-              <h2 id="product-features-title" class="section-card-title">⚡ 主要特性</h2>
+              <h2 id="product-features-title" class="section-card-title">
+                <MdiIcon :path="mdiLightningBolt" :size="16" class="section-title-icon" />
+                主要特性
+              </h2>
               <ul class="product-detail-features">
                 <li v-for="feature in displayFeatures" :key="feature">
-                  <span class="feature-bullet">✓</span>
+                  <MdiIcon :path="mdiCheck" :size="14" class="feature-bullet" />
                   <span>{{ feature }}</span>
                 </li>
               </ul>
@@ -169,7 +179,10 @@
           <!-- 右侧：产品信息卡 -->
           <aside class="detail-right-column" aria-labelledby="product-facts-title">
             <div class="detail-card-box facts-card">
-              <h2 id="product-facts-title" class="section-card-title">ℹ️ 产品信息</h2>
+              <h2 id="product-facts-title" class="section-card-title">
+                <MdiIcon :path="mdiInformationOutline" :size="16" class="section-title-icon" />
+                产品信息
+              </h2>
               <dl class="product-detail-facts">
                 <div class="fact-row">
                   <dt>所属分类</dt>
@@ -236,14 +249,70 @@
             </div>
           </aside>
         </div>
+
+        <!-- 年鉴翻页导航：同一分类内上一款 / 下一款，像书的页码 -->
+        <nav
+          v-if="prevSite || nextSite"
+          class="detail-page-nav"
+          aria-label="同类产品翻页"
+        >
+          <router-link
+            v-if="prevSite"
+            :to="`/product/${category.id}/${prevSite.id}`"
+            class="page-nav-link page-nav-prev"
+            :title="`上一款：${prevSite.name}`"
+          >
+            <MdiIcon :path="mdiChevronLeft" :size="16" />
+            <span class="page-nav-body">
+              <span class="page-nav-label">上一款</span>
+              <span class="page-nav-name">{{ prevSite.name }}</span>
+            </span>
+          </router-link>
+          <span v-else class="page-nav-link is-empty" aria-hidden="true"></span>
+
+          <span class="page-nav-counter">
+            {{ String(siteIndex + 1).padStart(2, '0') }} / {{ String(siblingSites.length).padStart(2, '0') }}
+          </span>
+
+          <router-link
+            v-if="nextSite"
+            :to="`/product/${category.id}/${nextSite.id}`"
+            class="page-nav-link page-nav-next"
+            :title="`下一款：${nextSite.name}`"
+          >
+            <span class="page-nav-body">
+              <span class="page-nav-label">下一款</span>
+              <span class="page-nav-name">{{ nextSite.name }}</span>
+            </span>
+            <MdiIcon :path="mdiChevronRight" :size="16" />
+          </router-link>
+          <span v-else class="page-nav-link is-empty" aria-hidden="true"></span>
+        </nav>
       </div>
     </template>
   </main>
 </template>
 
 <script setup>
-import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import {
+  mdiBookOpenVariant,
+  mdiCheck,
+  mdiChevronLeft,
+  mdiChevronRight,
+  mdiInformationOutline,
+  mdiLightningBolt,
+  mdiMagnify,
+  mdiOpenInNew,
+  mdiScaleBalance,
+  mdiShareVariant,
+  mdiStar,
+  mdiStarOutline,
+  mdiWeatherNight,
+  mdiWeatherSunny,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
 import { fetchRepositoryUpdate } from '@/apis/useRepositoryUpdates.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
@@ -291,6 +360,22 @@ const product = computed(() => category.value?.sites?.find((item) =>
   (routeSiteId.value === 'hermes-studio' && item.id === 'ekko-studio') ||
   (routeSiteId.value === 'bitfun' && item.id === 'openbitfun')
 ) || null)
+
+// 年鉴翻页：同一分类内的上一款 / 下一款，按目录顺序翻页
+const siblingSites = computed(() => category.value?.sites || [])
+const siteIndex = computed(() => siblingSites.value.findIndex((item) =>
+  String(item.id) === routeSiteId.value ||
+  (routeSiteId.value === 'hermes-studio' && item.id === 'ekko-studio') ||
+  (routeSiteId.value === 'bitfun' && item.id === 'openbitfun')
+))
+const prevSite = computed(() => {
+  const index = siteIndex.value
+  return index > 0 ? siblingSites.value[index - 1] : null
+})
+const nextSite = computed(() => {
+  const index = siteIndex.value
+  return index >= 0 && index < siblingSites.value.length - 1 ? siblingSites.value[index + 1] : null
+})
 const repository = computed(() => getRepositoryForSite(product.value))
 const catalogInfo = computed(() => getRepositoryRecord(repository.value))
 const displayDescription = computed(() => getSiteShortDescription(product.value, catalogInfo.value, '暂未提供产品介绍。'))
@@ -453,10 +538,33 @@ const goBack = () => {
   }
 }
 
-onMounted(loadProduct)
+// 键盘翻页：← / → 在无输入焦点时翻阅同分类的上一款 / 下一款
+const handlePageTurnKeydown = (event) => {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return
+  const activeElement = document.activeElement
+  if (activeElement && activeElement !== document.body && activeElement !== document.documentElement) return
+  if (document.querySelector('.command-palette-backdrop, .drawer-overlay-backdrop')) return
+  const target = event.key === 'ArrowLeft' ? prevSite.value : nextSite.value
+  if (!target || !category.value) return
+  event.preventDefault()
+  router.push(`/product/${category.value.id}/${target.id}`)
+}
+
+// 翻页后回到页首，阅读从卷头开始
+watch(productKey, async () => {
+  await nextTick()
+  const scroller = document.querySelector('.product-detail-scroll')
+  if (scroller) scroller.scrollTop = 0
+})
+
+onMounted(() => {
+  loadProduct()
+  window.addEventListener('keydown', handlePageTurnKeydown)
+})
 onUnmounted(() => {
   resetLeaving()
   if (compareNoticeTimer) clearTimeout(compareNoticeTimer)
+  window.removeEventListener('keydown', handlePageTurnKeydown)
 })
 watch(productKey, loadProduct)
 watch(
@@ -487,6 +595,10 @@ watch(
   min-height: 60vh;
   gap: 16px;
   color: var(--color-text-meta);
+}
+
+.error-icon {
+  color: var(--color-text-subtle);
 }
 
 .product-detail-spinner {
@@ -739,6 +851,78 @@ watch(
   padding: 0 24px 80px;
 }
 
+/* 年鉴翻页导航：上一款 / 下一款 + 等宽页码，像书页脚 */
+.detail-page-nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: stretch;
+  gap: var(--space-md);
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px 64px;
+}
+
+.page-nav-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-background-soft);
+  color: var(--color-heading);
+  text-decoration: none;
+  transition: all var(--duration-feedback) ease-out;
+}
+
+.page-nav-link:hover {
+  border-color: var(--color-accent);
+  color: var(--color-accent);
+}
+
+.page-nav-link.is-empty {
+  background: transparent;
+  border-style: dashed;
+  pointer-events: none;
+}
+
+.page-nav-next {
+  justify-content: flex-end;
+  text-align: right;
+}
+
+.page-nav-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.page-nav-label {
+  font-size: var(--text-label-xs);
+  color: var(--color-text-subtle);
+}
+
+.page-nav-name {
+  font-size: var(--text-caption);
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.page-nav-counter {
+  align-self: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-label-sm);
+  letter-spacing: 0.05em;
+  color: var(--color-text-subtle);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  padding: 0 var(--space-xs);
+}
+
 .detail-card-box {
   background: var(--color-background-soft);
   border: 1px solid var(--color-border);
@@ -748,10 +932,18 @@ watch(
 }
 
 .section-card-title {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
   margin: 0 0 16px;
   font-size: 16px;
   font-weight: 700;
   color: var(--color-heading);
+}
+
+.section-title-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
 }
 
 .product-detail-description {
@@ -782,7 +974,8 @@ watch(
 
 .feature-bullet {
   color: var(--color-success);
-  font-weight: 700;
+  flex-shrink: 0;
+  margin-top: 4px;
 }
 
 .product-detail-facts {
@@ -975,6 +1168,21 @@ watch(
   .product-detail-content {
     padding: 0 16px calc(32px + env(safe-area-inset-bottom, 0px));
     gap: 20px;
+  }
+
+  /* 窄屏翻页只保留左右按钮与名称，页码居中于上方 */
+  .detail-page-nav {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 10px;
+    padding: 0 16px calc(32px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .page-nav-counter {
+    display: none;
+  }
+
+  .page-nav-link {
+    padding: 10px 12px;
   }
 }
 </style>

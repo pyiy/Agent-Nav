@@ -77,7 +77,7 @@
               aria-label="清空搜索"
               @click="searchKeyword = ''"
             >
-              ✕
+              <MdiIcon :path="mdiClose" :size="13" />
             </button>
           </div>
         </section>
@@ -90,7 +90,7 @@
 
         <!-- 加载失败状态 -->
         <div v-else-if="loadError" class="error-state">
-          <span class="empty-icon">⚠️</span>
+          <MdiIcon :path="mdiAlertOutline" :size="28" class="empty-icon" />
           <h3>更新记录加载失败</h3>
           <p>{{ loadError }}</p>
           <button type="button" class="retry-btn" @click="loadHistory">重新加载</button>
@@ -98,7 +98,7 @@
 
         <!-- 空状态 -->
         <div v-else-if="filteredList.length === 0" class="empty-state">
-          <span class="empty-icon">🔍</span>
+          <MdiIcon :path="mdiMagnify" :size="28" class="empty-icon" />
           <h3>未找到匹配的更新记录</h3>
           <p>请尝试更换搜索关键词或重置筛选条件。</p>
           <button type="button" class="reset-btn" @click="resetFilters">
@@ -117,8 +117,8 @@
             <!-- 时间轴左侧轴线与节点指示器 -->
             <div class="node-axis">
               <div class="node-bullet" :title="entry.type === 'major' ? '重大版本与收录更新' : '例行数据同步'">
-                <span v-if="entry.type === 'major'">★</span>
-                <span v-else>✓</span>
+                <MdiIcon v-if="entry.type === 'major'" :path="mdiStar" :size="11" />
+                <MdiIcon v-else :path="mdiCheck" :size="11" />
               </div>
               <div v-if="index < filteredList.length - 1" class="node-line"></div>
             </div>
@@ -223,6 +223,8 @@
 
 <script setup>
 import { ref, computed, onMounted } from 'vue'
+import { mdiAlertOutline, mdiCheck, mdiClose, mdiMagnify, mdiStar } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import StandaloneTopNav from '@/components/common/StandaloneTopNav.vue'
 import { mockData } from '@/mock/user_data/pyiy_agent_nav.js'
 
@@ -870,7 +872,7 @@ onMounted(() => {
 }
 
 .empty-icon {
-  font-size: 40px;
+  color: var(--color-text-subtle);
   margin-bottom: 12px;
   display: block;
 }

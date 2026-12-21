@@ -27,14 +27,16 @@
 
           <!-- 搜索输入框 -->
           <div class="search-box">
-            <span class="search-icon">🔍</span>
+            <MdiIcon :path="mdiMagnify" :size="14" class="search-icon" />
             <input
               v-model="searchQuery"
               type="text"
               placeholder="检索技能名称、核心准则或 Prompt 关键词..."
               class="search-input"
             />
-            <button v-if="searchQuery" class="clear-search" aria-label="清空搜索" @click="searchQuery = ''">✕</button>
+            <button v-if="searchQuery" class="clear-search" aria-label="清空搜索" @click="searchQuery = ''">
+              <MdiIcon :path="mdiClose" :size="13" />
+            </button>
           </div>
 
           <!-- 右侧统计与视图模式切换器 -->
@@ -48,7 +50,7 @@
                 title="全景 Bento 网格画廊模式"
                 @click="setViewMode('grid')"
               >
-                <span class="view-icon">🔲</span>
+                <MdiIcon :path="mdiViewGridOutline" :size="15" class="view-icon" />
                 <span class="view-text">全景网格</span>
               </button>
               <button
@@ -57,7 +59,7 @@
                 title="左右分栏对比工作台模式"
                 @click="setViewMode('split')"
               >
-                <span class="view-icon">📑</span>
+                <MdiIcon :path="mdiViewAgendaOutline" :size="15" class="view-icon" />
                 <span class="view-text">分栏工作台</span>
               </button>
             </div>
@@ -129,7 +131,10 @@
 
             <!-- 核心执行准则前瞻 (Key Principles Preview) -->
             <div v-if="skill.keyPrinciples?.length" class="card-principles-preview">
-              <div class="principles-badge-title">💡 核心准则精要:</div>
+              <div class="principles-badge-title">
+                <MdiIcon :path="mdiLightbulbOutline" :size="12" />
+                核心准则精要:
+              </div>
               <ul class="principles-mini-list">
                 <li v-for="(p, idx) in skill.keyPrinciples.slice(0, 2)" :key="idx" class="mini-principle-item">
                   <span class="bullet-dot">▸</span>
@@ -152,7 +157,8 @@
                   <code class="cmd-text">{{ skill.installCommand || `npx skills add ${skill.name}` }}</code>
                 </div>
                 <span class="cmd-copy-btn">
-                  {{ copiedTarget === `cmd-${skill.id}` ? '✓ 已复制' : '复制' }}
+                  <MdiIcon :path="copiedTarget === `cmd-${skill.id}` ? mdiCheck : mdiClipboardTextOutline" :size="13" />
+                  {{ copiedTarget === `cmd-${skill.id}` ? '已复制' : '复制' }}
                 </span>
               </div>
 
@@ -165,8 +171,8 @@
                   title="一键复制完整 Prompt SOP 规则"
                   @click="copyText(skill.promptSnippet, `prompt-${skill.id}`)"
                 >
-                  <span class="btn-icon">📋</span>
-                  <span>{{ copiedTarget === `prompt-${skill.id}` ? '✓ 已复制 Prompt' : '复制 Prompt' }}</span>
+                  <MdiIcon :path="copiedTarget === `prompt-${skill.id}` ? mdiCheck : mdiClipboardTextOutline" :size="14" class="btn-icon" />
+                  <span>{{ copiedTarget === `prompt-${skill.id}` ? '已复制 Prompt' : '复制 Prompt' }}</span>
                 </button>
 
                 <button
@@ -175,7 +181,8 @@
                   title="展开查看完整 SOP 规则与参数"
                   @click="openSkillDrawer(skill)"
                 >
-                  <span>SOP 详情 →</span>
+                  <span>SOP 详情</span>
+                  <MdiIcon :path="mdiChevronRight" :size="13" />
                 </button>
               </div>
             </div>
@@ -184,7 +191,7 @@
 
         <!-- 空状态提示 -->
         <div v-else class="empty-state-card">
-          <span class="empty-emoji">🔍</span>
+          <MdiIcon :path="mdiMagnify" :size="30" class="empty-emoji" />
           <h3 class="empty-title">未找到匹配的 Agent Skill</h3>
           <p class="empty-desc">请尝试调整搜索关键词或选择其它领域分类。</p>
           <button type="button" class="btn-empty-reset" @click="clearAllFilters">重置全部筛选条件</button>
@@ -259,7 +266,10 @@
             <!-- 核心执行准则清单 (Key Principles) -->
             <div v-if="selectedSkill.keyPrinciples?.length" class="workbench-box-card principles-box">
               <div class="box-header-row">
-                <span class="box-heading">💡 核心执行准则 & 规范要求</span>
+                <span class="box-heading">
+                  <MdiIcon :path="mdiLightbulbOutline" :size="14" />
+                  核心执行准则 & 规范要求
+                </span>
               </div>
               <ul class="principles-list">
                 <li v-for="(p, idx) in selectedSkill.keyPrinciples" :key="idx" class="principle-item">
@@ -279,7 +289,8 @@
                   :class="`btn-color-${selectedSkill.categoryTheme || 'ui'}`"
                   @click="copyText(selectedSkill.installCommand || `npx skills add ${selectedSkill.name}`, 'cmd')"
                 >
-                  {{ copiedTarget === 'cmd' ? '✓ 已复制命令' : '📋 复制安装指令' }}
+                  <MdiIcon :path="copiedTarget === 'cmd' ? mdiCheck : mdiClipboardTextOutline" :size="13" />
+                  {{ copiedTarget === 'cmd' ? '已复制命令' : '复制安装指令' }}
                 </button>
               </div>
               <div class="code-box-single">
@@ -297,7 +308,8 @@
                   :class="`btn-color-${selectedSkill.categoryTheme || 'ui'}`"
                   @click="copyText(selectedSkill.promptSnippet, 'prompt')"
                 >
-                  {{ copiedTarget === 'prompt' ? '✓ 已复制 Prompt' : '📋 一键复制完整 Prompt' }}
+                  <MdiIcon :path="copiedTarget === 'prompt' ? mdiCheck : mdiClipboardTextOutline" :size="13" />
+                  {{ copiedTarget === 'prompt' ? '已复制 Prompt' : '一键复制完整 Prompt' }}
                 </button>
               </div>
               <div class="code-box-editor">
@@ -315,8 +327,9 @@
                   rel="noopener noreferrer"
                   class="action-link-btn"
                 >
-                  <span>🐙 GitHub 源码</span>
-                  <span>↗</span>
+                  <MdiIcon :path="mdiGithub" :size="14" />
+                  <span>GitHub 源码</span>
+                  <MdiIcon :path="mdiOpenInNew" :size="12" />
                 </a>
                 <a
                   v-if="selectedSkill.url"
@@ -325,8 +338,9 @@
                   rel="noopener noreferrer"
                   class="action-link-btn"
                 >
-                  <span>🌐 官方指南</span>
-                  <span>↗</span>
+                  <MdiIcon :path="mdiBookOpenVariant" :size="14" />
+                  <span>官方指南</span>
+                  <MdiIcon :path="mdiOpenInNew" :size="12" />
                 </a>
               </div>
 
@@ -336,7 +350,8 @@
                 :class="`btn-bg-${selectedSkill.categoryTheme || 'ui'}`"
                 @click="copyText(selectedSkill.promptSnippet, 'full')"
               >
-                {{ copiedTarget === 'full' ? '✓ 规则已复制到剪贴板' : '一键复制完整 Skill 规则' }}
+                <MdiIcon :path="copiedTarget === 'full' ? mdiCheck : mdiClipboardTextOutline" :size="14" />
+                {{ copiedTarget === 'full' ? '规则已复制到剪贴板' : '一键复制完整 Skill 规则' }}
               </button>
             </div>
           </template>
@@ -359,7 +374,8 @@
                   title="查看上一个技能"
                   @click="navigateSkill(-1)"
                 >
-                  ← 上一个
+                  <MdiIcon :path="mdiChevronLeft" :size="13" />
+                  上一个
                 </button>
                 <button
                   type="button"
@@ -368,14 +384,15 @@
                   title="查看下一个技能"
                   @click="navigateSkill(1)"
                 >
-                  下一个 →
+                  下一个
+                  <MdiIcon :path="mdiChevronRight" :size="13" />
                 </button>
               </div>
 
               <div class="drawer-right-controls">
                 <kbd class="esc-kbd-hint">ESC 退出</kbd>
                 <button type="button" class="btn-drawer-close" aria-label="关闭抽屉" @click="closeSkillDrawer">
-                  ✕
+                  <MdiIcon :path="mdiClose" :size="16" />
                 </button>
               </div>
             </div>
@@ -412,7 +429,10 @@
               <!-- 核心准则清单 -->
               <div v-if="drawerSkill.keyPrinciples?.length" class="workbench-box-card principles-box">
                 <div class="box-header-row">
-                  <span class="box-heading">💡 核心执行准则 & 规范要求</span>
+                  <span class="box-heading">
+                    <MdiIcon :path="mdiLightbulbOutline" :size="14" />
+                    核心执行准则 & 规范要求
+                  </span>
                 </div>
                 <ul class="principles-list">
                   <li v-for="(p, idx) in drawerSkill.keyPrinciples" :key="idx" class="principle-item">
@@ -432,7 +452,8 @@
                     :class="`btn-color-${drawerSkill.categoryTheme || 'ui'}`"
                     @click="copyText(drawerSkill.installCommand || `npx skills add ${drawerSkill.name}`, 'drawer-cmd')"
                   >
-                    {{ copiedTarget === 'drawer-cmd' ? '✓ 已复制命令' : '📋 复制安装指令' }}
+                    <MdiIcon :path="copiedTarget === 'drawer-cmd' ? mdiCheck : mdiClipboardTextOutline" :size="13" />
+                    {{ copiedTarget === 'drawer-cmd' ? '已复制命令' : '复制安装指令' }}
                   </button>
                 </div>
                 <div class="code-box-single">
@@ -450,7 +471,8 @@
                     :class="`btn-color-${drawerSkill.categoryTheme || 'ui'}`"
                     @click="copyText(drawerSkill.promptSnippet, 'drawer-prompt')"
                   >
-                    {{ copiedTarget === 'drawer-prompt' ? '✓ 已复制 Prompt' : '📋 一键复制完整 Prompt' }}
+                    <MdiIcon :path="copiedTarget === 'drawer-prompt' ? mdiCheck : mdiClipboardTextOutline" :size="13" />
+                    {{ copiedTarget === 'drawer-prompt' ? '已复制 Prompt' : '一键复制完整 Prompt' }}
                   </button>
                 </div>
                 <div class="code-box-editor">
@@ -469,8 +491,9 @@
                   rel="noopener noreferrer"
                   class="action-link-btn"
                 >
-                  <span>🐙 GitHub 源码</span>
-                  <span>↗</span>
+                  <MdiIcon :path="mdiGithub" :size="14" />
+                  <span>GitHub 源码</span>
+                  <MdiIcon :path="mdiOpenInNew" :size="12" />
                 </a>
                 <a
                   v-if="drawerSkill.url"
@@ -479,8 +502,9 @@
                   rel="noopener noreferrer"
                   class="action-link-btn"
                 >
-                  <span>🌐 官方指南</span>
-                  <span>↗</span>
+                  <MdiIcon :path="mdiBookOpenVariant" :size="14" />
+                  <span>官方指南</span>
+                  <MdiIcon :path="mdiOpenInNew" :size="12" />
                 </a>
               </div>
 
@@ -490,7 +514,8 @@
                 :class="`btn-bg-${drawerSkill.categoryTheme || 'ui'}`"
                 @click="copyText(drawerSkill.promptSnippet, 'drawer-full')"
               >
-                {{ copiedTarget === 'drawer-full' ? '✓ 规则已复制到剪贴板' : '一键复制完整 Skill 规则' }}
+                <MdiIcon :path="copiedTarget === 'drawer-full' ? mdiCheck : mdiClipboardTextOutline" :size="14" />
+                {{ copiedTarget === 'drawer-full' ? '规则已复制到剪贴板' : '一键复制完整 Skill 规则' }}
               </button>
             </div>
           </div>
@@ -503,6 +528,21 @@
 <script setup>
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import {
+  mdiBookOpenVariant,
+  mdiCheck,
+  mdiChevronLeft,
+  mdiChevronRight,
+  mdiClipboardTextOutline,
+  mdiClose,
+  mdiGithub,
+  mdiLightbulbOutline,
+  mdiMagnify,
+  mdiOpenInNew,
+  mdiViewAgendaOutline,
+  mdiViewGridOutline,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import StandaloneTopNav from '@/components/common/StandaloneTopNav.vue'
 import { mcpCategories, skillCategories } from '@/mock/skills_and_mcp_seeds.js'
 
@@ -1058,6 +1098,9 @@ onUnmounted(() => {
 }
 
 .principles-badge-title {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
   font-size: 11.5px;
   font-weight: 700;
   color: var(--color-heading);
@@ -1162,6 +1205,9 @@ onUnmounted(() => {
 }
 
 .cmd-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-size: 11px;
   font-weight: 600;
   color: var(--color-text-subtle);
@@ -1247,7 +1293,7 @@ onUnmounted(() => {
 }
 
 .empty-emoji {
-  font-size: 40px;
+  color: var(--color-text-subtle);
 }
 
 .empty-title {
@@ -1580,12 +1626,18 @@ onUnmounted(() => {
 }
 
 .box-heading {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   font-size: 13.5px;
   font-weight: 700;
   color: var(--color-heading);
 }
 
 .btn-copy-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   background: transparent;
   border: none;
   font-size: 12.5px;
@@ -1676,6 +1728,9 @@ onUnmounted(() => {
 }
 
 .btn-hero-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   color: white;
   border: none;
   padding: 9px 20px;
@@ -1734,6 +1789,9 @@ onUnmounted(() => {
 }
 
 .btn-nav-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   background: var(--color-background);
   border: 1px solid var(--color-border);
   border-radius: 6px;

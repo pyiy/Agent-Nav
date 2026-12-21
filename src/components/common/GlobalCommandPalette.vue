@@ -10,7 +10,7 @@
         <div class="command-palette-modal" role="dialog" aria-modal="true" aria-label="全局指令搜索面板">
           <!-- 搜索输入栏 -->
           <div class="palette-input-row">
-            <span class="palette-search-icon" aria-hidden="true">🔍</span>
+            <MdiIcon :path="mdiMagnify" :size="18" class="palette-search-icon" />
             <input
               ref="inputRef"
               v-model="searchQuery"
@@ -44,7 +44,7 @@
               :aria-pressed="activeFilter === filter.id"
               @click="selectFilter(filter.id)"
             >
-              <span aria-hidden="true">{{ filter.icon }}</span>
+              <MdiIcon v-if="filter.iconPath" :path="filter.iconPath" :size="14" />
               <span>{{ filter.label }}</span>
             </button>
           </div>
@@ -54,7 +54,7 @@
             <template v-if="groupedResults.length">
               <div v-for="group in groupedResults" :key="group.title" class="result-group">
                 <div class="group-header">
-                  <span aria-hidden="true">{{ group.icon }}</span>
+                  <MdiIcon v-if="group.iconPath" :path="group.iconPath" :size="14" />
                   <span class="group-title">{{ group.title }}</span>
                   <span class="group-count">{{ group.items.length }}</span>
                 </div>
@@ -70,8 +70,9 @@
                   @click="handleItemClick(item)"
                 >
                   <span class="item-icon">
+                    <MdiIcon v-if="item.iconPath" :path="item.iconPath" :size="17" />
                     <img
-                      v-if="isImageIcon(item.icon) && !brokenIcons[item.uniqueKey]"
+                      v-else-if="isImageIcon(item.icon) && !brokenIcons[item.uniqueKey]"
                       :src="item.icon"
                       :alt="item.name"
                       class="item-icon-img"
@@ -100,7 +101,7 @@
 
             <!-- 无匹配提示 -->
             <div v-else class="palette-empty-state">
-              <span class="empty-icon" aria-hidden="true">🪐</span>
+              <MdiIcon :path="mdiTelescope" :size="34" class="empty-icon" />
               <p class="empty-title">未找到与 "{{ searchQuery }}" 相关的内容</p>
               <p class="empty-sub">尝试搜索其它 Agent 智能体、Skill SOP 或 MCP 协议</p>
             </div>
@@ -126,6 +127,21 @@
 <script setup>
 import { computed, nextTick, onMounted, onUnmounted, reactive, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
+import {
+  mdiClockOutline,
+  mdiCogOutline,
+  mdiInformationOutline,
+  mdiLightningBolt,
+  mdiMagnify,
+  mdiPowerPlug,
+  mdiRobotOutline,
+  mdiShieldCheckOutline,
+  mdiTelescope,
+  mdiWeatherNight,
+  mdiWeatherSunny,
+  mdiWeb,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
 import { useNavigation } from '@/apis/useNavigation.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
@@ -152,11 +168,11 @@ const listRef = ref(null)
 const brokenIcons = reactive({})
 
 const typeFilters = [
-  { id: 'all', label: '全部', icon: '🌐' },
-  { id: 'agent', label: 'AI Agents', icon: '🤖' },
-  { id: 'skill', label: 'Agent Skills', icon: '⚡' },
-  { id: 'mcp', label: 'MCP Servers', icon: '🔌' },
-  { id: 'action', label: '系统指令', icon: '⚙️' },
+  { id: 'all', label: '全部', iconPath: mdiWeb },
+  { id: 'agent', label: 'AI Agents', iconPath: mdiRobotOutline },
+  { id: 'skill', label: 'Agent Skills', iconPath: mdiLightningBolt },
+  { id: 'mcp', label: 'MCP Servers', iconPath: mdiPowerPlug },
+  { id: 'action', label: '系统指令', iconPath: mdiCogOutline },
 ]
 
 // 空查询默认视图必须始终暴露这四个系统指令入口
@@ -285,6 +301,7 @@ const systemActions = computed(() => [
     name: themeStore.isDarkMode ? '切换到亮色模式 (Light Theme)' : '切换到暗色模式 (Dark Theme)',
     description: '快速切换全站明暗主题视觉风格',
     icon: themeStore.isDarkMode ? '☀️' : '🌙',
+    iconPath: themeStore.isDarkMode ? mdiWeatherSunny : mdiWeatherNight,
     type: 'action',
     category: '系统控制',
     badge: '系统控制',
@@ -297,6 +314,7 @@ const systemActions = computed(() => [
     name: '返回 AI Agents 导航首页',
     description: `浏览全网 ${allAgents.value.length || ''} 款开源自主智能体与工作台`.trim(),
     icon: '🤖',
+    iconPath: mdiRobotOutline,
     type: 'action',
     category: '页面直达',
     badge: '页面直达',
@@ -309,6 +327,7 @@ const systemActions = computed(() => [
     name: '打开精选 Agent Skills 技能库',
     description: '查看 UI/设计、深度搜索、研发与架构 4 大分类 Prompt 工作台',
     icon: '⚡',
+    iconPath: mdiLightningBolt,
     type: 'action',
     category: '页面直达',
     badge: '页面直达',
@@ -321,6 +340,7 @@ const systemActions = computed(() => [
     name: '打开精选 MCP Servers 协议中心',
     description: '多客户端 JSON 配置生成器与 stdio/SSE 协议中心',
     icon: '🔌',
+    iconPath: mdiPowerPlug,
     type: 'action',
     category: '页面直达',
     badge: '页面直达',
@@ -333,6 +353,7 @@ const systemActions = computed(() => [
     name: '查看 GitHub 更新动态 (/updates)',
     description: '追踪全站开源项目每日同步历史与 Star 排名变动',
     icon: '🕒',
+    iconPath: mdiClockOutline,
     type: 'action',
     category: '页面直达',
     badge: '页面直达',
@@ -345,6 +366,7 @@ const systemActions = computed(() => [
     name: '关于本站与收录标准 (/about)',
     description: '了解开源项目收录原则、同步机制与反馈入口',
     icon: 'ℹ️',
+    iconPath: mdiInformationOutline,
     type: 'action',
     category: '页面直达',
     badge: '页面直达',
@@ -357,6 +379,7 @@ const systemActions = computed(() => [
     name: '隐私政策与免责声明 (/privacy)',
     description: '查看数据隐私承诺、本地存储说明与开源版权声明',
     icon: '🛡️',
+    iconPath: mdiShieldCheckOutline,
     type: 'action',
     category: '页面直达',
     badge: '页面直达',
@@ -369,6 +392,7 @@ const systemActions = computed(() => [
     name: '进入管理控制台 (/admin)',
     description: '管理导航分类、收录项目与 GitHub 数据同步',
     icon: '⚙️',
+    iconPath: mdiCogOutline,
     type: 'action',
     category: '系统管理',
     badge: '系统管理',
@@ -432,10 +456,10 @@ const groupedResults = computed(() => {
   const skillItems = items.filter((i) => i.type === 'skill').map((i) => ({ ...i, globalIndex: currentIndex++ }))
   const mcpItems = items.filter((i) => i.type === 'mcp').map((i) => ({ ...i, globalIndex: currentIndex++ }))
 
-  if (actionItems.length) groups.push({ title: '系统快捷指令', icon: '⚙️', items: actionItems })
-  if (agentItems.length) groups.push({ title: 'AI Agents 智能体', icon: '🤖', items: agentItems })
-  if (skillItems.length) groups.push({ title: 'Agent Skills 技能库', icon: '⚡', items: skillItems })
-  if (mcpItems.length) groups.push({ title: 'MCP Servers 协议中心', icon: '🔌', items: mcpItems })
+  if (actionItems.length) groups.push({ title: '系统快捷指令', iconPath: mdiCogOutline, items: actionItems })
+  if (agentItems.length) groups.push({ title: 'AI Agents 智能体', iconPath: mdiRobotOutline, items: agentItems })
+  if (skillItems.length) groups.push({ title: 'Agent Skills 技能库', iconPath: mdiLightningBolt, items: skillItems })
+  if (mcpItems.length) groups.push({ title: 'MCP Servers 协议中心', iconPath: mdiPowerPlug, items: mcpItems })
 
   return groups
 })
@@ -864,7 +888,7 @@ defineExpose({
 }
 
 .empty-icon {
-  font-size: 32px;
+  color: var(--color-text-subtle);
 }
 
 .empty-title {

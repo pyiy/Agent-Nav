@@ -14,6 +14,7 @@
       :title="title"
       :categories="categories"
       :active-category-id="activeCategoryId"
+      :highlight-category-id="spyCategoryId"
       @select-category="handleCategorySelect"
     />
 
@@ -53,6 +54,8 @@
           <DirectoryToolbar
             :filtered-site-count="filteredSiteCount"
             :visible-category-count="visibleCategoryCount"
+            :total-site-count="totalSitesCount"
+            :last-updated-label="catalogLastFetchedLabel"
             :categories="categories"
             v-model:active-category-id="activeCategoryId"
             v-model:active-quick-filter="activeQuickFilter"
@@ -173,6 +176,7 @@
 <script setup>
 import { computed, nextTick, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import { mdiApple, mdiCellphone, mdiMicrosoftWindows, mdiWeb } from '@mdi/js'
 import { useNavigation } from '@/apis/useNavigation.js'
 import { useRepositoryCatalog } from '@/apis/useRepositoryCatalog.js'
 import { usePinnedFavorites } from '@/composables/usePinnedFavorites.js'
@@ -207,10 +211,10 @@ const { pinnedKeys, isPinned, togglePin, removePin, clearAllPinned } = usePinned
 // 静态常量定义
 const quickFilters = [
   { id: 'all', label: '全部' },
-  { id: 'mac', label: '🍎 macOS' },
-  { id: 'win', label: '🪟 Windows' },
-  { id: 'web', label: '🌐 Web/云端' },
-  { id: 'mobile', label: '📱 移动端' },
+  { id: 'mac', label: 'macOS', icon: mdiApple },
+  { id: 'win', label: 'Windows', icon: mdiMicrosoftWindows },
+  { id: 'web', label: 'Web/云端', icon: mdiWeb },
+  { id: 'mobile', label: '移动端', icon: mdiCellphone },
 ]
 
 const capabilityFilters = CAPABILITY_FILTERS
@@ -377,6 +381,10 @@ const filteredSiteCount = computed(() =>
 
 const visibleCategoryCount = computed(() => displayedCategories.value.length)
 
+const totalSitesCount = computed(() =>
+  categories.value.reduce((total, category) => total + (category.sites?.length || 0), 0)
+)
+
 const hasActiveFilters = computed(
   () =>
     Boolean(directoryQuery.value.trim()) ||
@@ -484,6 +492,42 @@ const scrollToCategoryAnchor = async (categoryId) => {
 const handleCategorySelect = async (categoryId) => {
   activeCategoryId.value = String(categoryId)
   await scrollToCategoryAnchor(activeCategoryId.value)
+}
+
+// 年鉴目录跟随（Scroll-spy）：滚动阅读时，侧栏高亮当前章节，像书的目录页
+const spyCategoryId = ref('all')
+let spyRafId = 0
+
+const computeScrollSpy = () => {
+  // 分类筛选激活时只有一个章节，跟随筛选状态即可
+  if (activeCategoryId.value !== 'all') {
+    spyCategoryId.value = activeCategoryId.value
+    return
+  }
+  const root = contentAreaRef.value
+  if (!root) return
+  const sections = root.querySelectorAll('.category-section')
+  if (!sections.length) return
+  const rootTop = root.getBoundingClientRect().top
+  // 探测线放在吸顶章节头下方：章节头跨过这条线即视为进入本章
+  const probe = 96
+  let current = 'all'
+  for (const section of sections) {
+    if (section.getBoundingClientRect().top - rootTop <= probe) {
+      current = section.id.replace('category-', '')
+    } else {
+      break
+    }
+  }
+  spyCategoryId.value = current
+}
+
+const scheduleScrollSpy = () => {
+  if (spyRafId) return
+  spyRafId = requestAnimationFrame(() => {
+    spyRafId = 0
+    computeScrollSpy()
+  })
 }
 
 const openProductDetails = (siteOrPayload, maybeCategory) => {
@@ -597,8 +641,19 @@ watch(viewMode, (newMode) => {
   localStorage.setItem('nav_view_mode_v2', newMode)
 })
 
+// 筛选状态变化后，目录跟随立即回到筛选分类；布局重排（排序/搜索）后重新计算
+watch(activeCategoryId, (categoryId) => {
+  spyCategoryId.value = categoryId
+  nextTick(computeScrollSpy)
+})
+
+watch(displayedCategories, () => {
+  nextTick(computeScrollSpy)
+})
+
 onMounted(async () => {
   compareSelection.value = readCompareKeys()
+  contentAreaRef.value?.addEventListener('scroll', scheduleScrollSpy, { passive: true })
   // Category content is what the page renders; star counts and update badges are
   // decoration. Awaiting the catalog here delayed first paint on a 168KB(gzip) fetch,
   // so it now streams in and re-renders through the computed index when it lands.
@@ -612,10 +667,13 @@ onMounted(async () => {
     const target = document.getElementById(route.hash.slice(1))
     if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
+  nextTick(computeScrollSpy)
 })
 
 onUnmounted(() => {
   if (compareNoticeTimer) clearTimeout(compareNoticeTimer)
+  if (spyRafId) cancelAnimationFrame(spyRafId)
+  contentAreaRef.value?.removeEventListener('scroll', scheduleScrollSpy)
   if (typeof document !== 'undefined') {
     document.documentElement.dataset.appLocked = ''
   }
@@ -688,10 +746,10 @@ onUnmounted(() => {
   padding: 10px 16px;
   background: var(--color-accent-bg);
   border: 1px solid var(--color-accent-border);
-  border-radius: 8px;
+  border-radius: var(--radius-md);
   margin-bottom: 20px;
   color: var(--color-accent-strong);
-  font-size: 13.5px;
+  font-size: var(--text-caption);
 }
 
 .empty-state {
@@ -699,7 +757,7 @@ onUnmounted(() => {
   padding: 60px 20px;
   background: var(--color-background);
   border: 1px dashed var(--color-border);
-  border-radius: 16px;
+  border-radius: var(--radius-lg);
   margin: 20px 0;
 }
 
@@ -709,7 +767,7 @@ onUnmounted(() => {
   justify-content: center;
   width: 56px;
   height: 56px;
-  border-radius: 14px;
+  border-radius: var(--radius-lg);
   background: var(--color-background-soft);
   color: var(--color-text-subtle);
   margin-bottom: 14px;
@@ -718,16 +776,22 @@ onUnmounted(() => {
 
 .category-section {
   margin-bottom: 36px;
-  scroll-margin-top: 20px;
+  scroll-margin-top: 0;
 }
 
+/* 章节头吸顶：滚动阅读时像书页眉，始终标明当前章节。
+   桌面端在滚动容器内吸顶；移动端顶栏自己吸顶，章节头回归静态 */
 .category-section-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
   display: flex;
   align-items: center;
   justify-content: space-between;
   margin-bottom: 16px;
-  padding-bottom: 8px;
+  padding: 10px 0 8px;
   border-bottom: 1px solid var(--color-border);
+  background: var(--color-background);
 }
 
 .header-left-title {
@@ -761,10 +825,10 @@ onUnmounted(() => {
 }
 
 .featured-section-pill {
-  font-size: 11.5px;
+  font-size: var(--text-label-sm);
   font-weight: 600;
-  padding: 2px 8px;
-  border-radius: 12px;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-pill);
   background: color-mix(in srgb, var(--color-accent) 10%, transparent);
   color: var(--color-accent);
   border: 1px solid color-mix(in srgb, var(--color-accent) 22%, transparent);
@@ -797,7 +861,7 @@ onUnmounted(() => {
 .agent-card-grid-move,
 .agent-card-grid-enter-active,
 .agent-card-grid-leave-active {
-  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  transition: all var(--duration-content) var(--ease-content);
 }
 
 .agent-card-grid-enter-from,
@@ -850,6 +914,11 @@ onUnmounted(() => {
     display: block;
     width: 100%;
     min-height: 100vh;
+  }
+
+  /* 移动端顶栏（omni-header）自身吸顶，章节头回归静态书页标题 */
+  .category-section-header {
+    position: static;
   }
 
   .main-content {

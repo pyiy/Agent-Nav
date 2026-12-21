@@ -45,9 +45,11 @@
   --color-accent-strong: #17509f;
   /* 填充色：与白字配对，两种主题下均保持深色 */
   --color-accent-fill: #1e66d1;
-  --color-accent-bg: rgba(30, 102, 209, 0.08);
-  --color-accent-border: rgba(30, 102, 209, 0.25);
-  --color-accent-ring: rgba(30, 102, 209, 0.16);
+  /* 半透明强调色底与描边：一律从 --color-accent 经 color-mix() 派生，
+     深色模式下自动切换到较浅的强调色（design.md Colors 节） */
+  --color-accent-bg: color-mix(in srgb, var(--color-accent) 8%, transparent);
+  --color-accent-border: color-mix(in srgb, var(--color-accent) 25%, transparent);
+  --color-accent-ring: color-mix(in srgb, var(--color-accent) 16%, transparent);
   --color-on-primary: #ffffff;
 
   /* 语义状态与层级 Token */
@@ -118,13 +120,13 @@
   --color-domain-strategy-fill: #d97706;
   --color-domain-strategy-bg: rgba(245, 158, 11, 0.12);
   --color-domain-strategy-border: rgba(245, 158, 11, 0.3);
-  --color-chip-surface: #f3f7fa;
-  --color-chip-border: #cad7e5;
-  --color-chip-text: #263746;
-  --color-chip-compact-bg: #f0f4f7;
-  --color-chip-compact-border: #dbe3ea;
-
-  --section-gap: 160px;
+  /* 中性小胶囊（平台徽章等）：不定义独立色值，全部别名到语义令牌，
+     深浅模式随 --color-* 自动切换（design.md Colors 节） */
+  --color-chip-surface: var(--color-background-mute);
+  --color-chip-border: var(--color-border);
+  --color-chip-text: var(--color-heading);
+  --color-chip-compact-bg: var(--color-background-mute);
+  --color-chip-compact-border: var(--color-border);
 
   /* Workspace & Admin：不再维护第二套色值，全部别名到上面的语义令牌。
      深浅模式的差异由 --color-* 自己切换，这里只做名字映射。 */
@@ -170,9 +172,9 @@
   --color-accent: #8cb9fe;
   --color-accent-strong: #b0cfff;
   --color-accent-fill: #2563c9;
-  --color-accent-bg: rgba(140, 185, 254, 0.14);
-  --color-accent-border: rgba(140, 185, 254, 0.32);
-  --color-accent-ring: rgba(140, 185, 254, 0.24);
+  --color-accent-bg: color-mix(in srgb, var(--color-accent) 14%, transparent);
+  --color-accent-border: color-mix(in srgb, var(--color-accent) 32%, transparent);
+  --color-accent-ring: color-mix(in srgb, var(--color-accent) 24%, transparent);
   --color-on-primary: #ffffff;
 
   /* 语义状态与层级 Token (Dark Mode) */
@@ -215,11 +217,6 @@
   --color-domain-strategy-fill: #d97706;
   --color-domain-strategy-bg: rgba(245, 158, 11, 0.18);
   --color-domain-strategy-border: rgba(251, 191, 36, 0.35);
-  --color-chip-surface: #20262b;
-  --color-chip-border: #3b4650;
-  --color-chip-text: #d4dce3;
-  --color-chip-compact-bg: #20262b;
-  --color-chip-compact-border: #3b4650;
 
   /* Workspace & Admin：--bg / --surface / --text-main / --primary 等已在根作用域
      别名到 --color-*，深色只需要覆盖中性叠加层，不再重复定义一套色值。 */

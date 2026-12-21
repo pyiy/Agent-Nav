@@ -42,7 +42,10 @@
                 <template v-else>{{ seg.text }}</template>
               </template>
             </h3>
-            <span v-if="isFeatured" class="site-featured-badge" title="头部标杆精选 Agent">★ 旗舰</span>
+            <span v-if="isFeatured" class="site-featured-badge" title="头部标杆精选 Agent">
+              <MdiIcon :path="mdiStar" :size="11" />
+              旗舰
+            </span>
             <span v-if="site.tag" class="site-tag-badge" :class="'tag-' + site.tag.toLowerCase()">{{ site.tag }}</span>
           </div>
           <span v-if="showCategoryBadge" class="site-category-badge">{{ category.name }}</span>
@@ -57,7 +60,7 @@
 
         <!-- 核心特性亮点 (Feature Highlight Snippet) -->
         <div v-if="featureHighlight" class="site-feature-preview">
-          <span class="feature-spark" aria-hidden="true">✦</span>
+          <MdiIcon :path="mdiStarFourPoints" :size="12" class="feature-spark" />
           <span class="feature-text">{{ featureHighlight }}</span>
         </div>
 
@@ -148,6 +151,8 @@
 
 <script setup>
 import { computed } from 'vue'
+import { mdiStar, mdiStarFourPoints } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import PlatformSupport from '@/components/PlatformSupport.vue'
 import { getSitePlatforms, getSiteShortDescription } from '@/utils/catalogHelpers.js'
 

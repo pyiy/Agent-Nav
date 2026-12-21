@@ -17,7 +17,7 @@
           class="tab-link"
           :class="{ 'is-active': activeSection === 'agent' }"
         >
-          <span class="tab-icon" aria-hidden="true">🤖</span>
+          <MdiIcon :path="mdiRobotOutline" :size="15" class="tab-icon" />
           <span>AI Agents</span>
         </router-link>
 
@@ -26,7 +26,7 @@
           class="tab-link"
           :class="{ 'is-active': activeSection === 'skill' }"
         >
-          <span class="tab-icon" aria-hidden="true">⚡</span>
+          <MdiIcon :path="mdiLightningBolt" :size="15" class="tab-icon" />
           <span>Agent Skills</span>
           <span class="tab-badge skill-badge">{{ totalSkillsCount }}款</span>
         </router-link>
@@ -36,7 +36,7 @@
           class="tab-link"
           :class="{ 'is-active': activeSection === 'mcp' }"
         >
-          <span class="tab-icon" aria-hidden="true">🔌</span>
+          <MdiIcon :path="mdiPowerPlug" :size="15" class="tab-icon" />
           <span>MCP Servers</span>
           <span class="tab-badge mcp-badge">{{ totalMcpCount }}款</span>
         </router-link>
@@ -46,7 +46,7 @@
           class="tab-link"
           :class="{ 'is-active': activeSection === 'updates' }"
         >
-          <span class="tab-icon" aria-hidden="true">🕒</span>
+          <MdiIcon :path="mdiClockOutline" :size="15" class="tab-icon" />
           <span>更新记录</span>
         </router-link>
       </nav>
@@ -60,14 +60,15 @@
           title="打开全局指令搜索 (Cmd+K / Ctrl+K)"
           @click="openCommandPalette"
         >
-          <span class="search-btn-icon" aria-hidden="true">🔍</span>
+          <MdiIcon :path="mdiMagnify" :size="13" class="search-btn-icon" />
           <span class="search-btn-text">全局搜索</span>
           <kbd class="kbd-badge">⌘K</kbd>
         </button>
 
         <!-- 返回首页按钮 -->
         <router-link to="/" class="back-home-btn" title="返回首页 Agent 大厅">
-          <span>← Agents 大厅</span>
+          <MdiIcon :path="mdiArrowLeft" :size="13" />
+          <span>Agents 大厅</span>
         </router-link>
 
         <!-- 主题切换 -->
@@ -78,8 +79,7 @@
           :title="themeStore.isDarkMode ? '切换为亮色模式' : '切换为暗色模式'"
           @click="themeStore.toggleTheme"
         >
-          <span v-if="themeStore.isDarkMode" aria-hidden="true">☀️</span>
-          <span v-else aria-hidden="true">🌙</span>
+          <MdiIcon :path="themeStore.isDarkMode ? mdiWeatherSunny : mdiWeatherNight" :size="16" />
         </button>
       </div>
     </div>
@@ -88,6 +88,17 @@
 
 <script setup>
 import { computed } from 'vue'
+import {
+  mdiArrowLeft,
+  mdiClockOutline,
+  mdiLightningBolt,
+  mdiMagnify,
+  mdiPowerPlug,
+  mdiRobotOutline,
+  mdiWeatherNight,
+  mdiWeatherSunny,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
 import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
 

@@ -30,8 +30,8 @@
       <button
         type="button"
         class="category-item all-item"
-        :class="{ 'is-active': activeCategoryId === 'all' }"
-        :aria-pressed="activeCategoryId === 'all'"
+        :class="{ 'is-active': highlightId === 'all' }"
+        :aria-pressed="highlightId === 'all'"
         @click="$emit('select-category', 'all')"
       >
         <span class="category-icon" aria-hidden="true">
@@ -56,8 +56,8 @@
           <button
             type="button"
             class="category-item"
-            :class="{ 'is-active': activeCategoryId === String(category.id) }"
-            :aria-pressed="activeCategoryId === String(category.id)"
+            :class="{ 'is-active': highlightId === String(category.id) }"
+            :aria-pressed="highlightId === String(category.id)"
             @click="$emit('select-category', category.id)"
           >
             <span class="category-icon" aria-hidden="true">{{ category.icon }}</span>
@@ -193,9 +193,17 @@ const props = defineProps({
     type: String,
     default: 'all',
   },
+  // 目录跟随（Scroll-spy）提供的"当前章节"，优先于点击态用于高亮；
+  // 不传入时退化为点击态，行为与之前一致
+  highlightCategoryId: {
+    type: String,
+    default: null,
+  },
 })
 
 defineEmits(['select-category'])
+
+const highlightId = computed(() => props.highlightCategoryId ?? props.activeCategoryId)
 
 const totalSitesCount = computed(() => {
   return props.categories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)

@@ -1,7 +1,7 @@
 <template>
   <div class="lock-container" data-lock-overlay="true">
     <div class="lock-box">
-      <div class="lock-icon-badge">🔐</div>
+      <div class="lock-icon-badge"><MdiIcon :path="mdiLock" :size="24" /></div>
       <h2 class="lock-title">访问验证</h2>
       <p class="lock-description">此导航站已启用访问保护，请输入访问密钥进入</p>
       <form @submit.prevent="handleUnlock">
@@ -30,6 +30,8 @@
 
 <script setup>
 import { ref } from 'vue'
+import { mdiLock } from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 
 defineProps({
   unlocking: {
@@ -74,7 +76,15 @@ const handleUnlock = () => {
 }
 
 .lock-icon-badge {
-  font-size: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-lg);
+  background: var(--color-background-soft);
+  border: 1px solid var(--color-border);
+  color: var(--color-text-subtle);
   margin-bottom: 12px;
 }
 

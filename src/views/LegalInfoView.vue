@@ -22,14 +22,14 @@
         </p>
 
         <section class="content-section">
-          <h2>🎯 建站宗旨与使命</h2>
+          <h2><MdiIcon :path="mdiTarget" :size="17" class="section-h2-icon" />建站宗旨与使命</h2>
           <p>
             随着大语言模型与自主智能体（Autonomous Agents）技术的飞速发展，全球开源社区中涌现了大量高价值的工具与框架。本平台依托 GitHub 开放生态，每日自动追踪高星活跃项目，提炼中文核心介绍、适用操作系统与技术特性，为开发者、研究人员及企业团队提供透明、及时、客观的选型决策参考。
           </p>
         </section>
 
         <section class="content-section">
-          <h2>⚖️ 收录标准与原则</h2>
+          <h2><MdiIcon :path="mdiScaleBalance" :size="17" class="section-h2-icon" />收录标准与原则</h2>
           <ul>
             <li><strong>代码完全开源</strong>：项目需遵循主流开源许可协议（如 MIT、Apache-2.0、BSD、GPL 等），具备公开可访问的代码仓库。</li>
             <li><strong>工程架构完备</strong>：拥有清晰的架构设计、规范的文档与活跃的社区维护记录。</li>
@@ -38,7 +38,7 @@
         </section>
 
         <section class="content-section">
-          <h2>📬 开发者联络与社区反馈 (Contact)</h2>
+          <h2><MdiIcon :path="mdiEmailOutline" :size="17" class="section-h2-icon" />开发者联络与社区反馈 (Contact)</h2>
           <p>
             本平台完全开源并维护于 GitHub。如果你发现工具数据需要订正、希望推荐新的开源项目，或者对导航交互有任何改进建议，非常欢迎随时与我们联系：
           </p>
@@ -61,7 +61,7 @@
         </p>
 
         <section class="content-section">
-          <h2>🛡️ 隐私保护与零 Cookie 追踪</h2>
+          <h2><MdiIcon :path="mdiShieldCheckOutline" :size="17" class="section-h2-icon" />隐私保护与零 Cookie 追踪</h2>
           <p>
             AI Agent 导航高度重视您的隐私权利：
           </p>
@@ -72,7 +72,7 @@
         </section>
 
         <section class="content-section">
-          <h2>📄 开源数据与免责声明</h2>
+          <h2><MdiIcon :path="mdiFileDocumentOutline" :size="17" class="section-h2-icon" />开源数据与免责声明</h2>
           <p>
             本站收录的项目信息、GitHub Star 数量、主要开发语言与提交更新记录均同步自 GitHub 官方公开数据。所有项目的著作权与商标归原项目作者及权利人所有。
           </p>
@@ -82,7 +82,7 @@
         </section>
 
         <section class="content-section">
-          <h2>🔗 第三方外部链接</h2>
+          <h2><MdiIcon :path="mdiLinkVariant" :size="17" class="section-h2-icon" />第三方外部链接</h2>
           <p>
             本站提供了大量指向第三方官方主页与 GitHub 仓库的外部超链接。外部网站拥有其独立的隐私条款与运营规范，建议您在访问时查阅相应站点的规则。
           </p>
@@ -99,6 +99,15 @@
 <script setup>
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
+import {
+  mdiEmailOutline,
+  mdiFileDocumentOutline,
+  mdiLinkVariant,
+  mdiScaleBalance,
+  mdiShieldCheckOutline,
+  mdiTarget,
+} from '@mdi/js'
+import MdiIcon from '@/components/common/MdiIcon.vue'
 
 const route = useRoute()
 const isAboutPage = computed(() => route.path.startsWith('/about'))
@@ -187,10 +196,18 @@ const isAboutPage = computed(() => route.path.startsWith('/about'))
 }
 
 .content-section h2 {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
   font-size: 18px;
   font-weight: 700;
   color: var(--color-heading);
   margin-bottom: 12px;
+}
+
+.section-h2-icon {
+  color: var(--color-accent);
+  flex-shrink: 0;
 }
 
 .content-section p {
