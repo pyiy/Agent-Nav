@@ -270,7 +270,7 @@ const platformDefinitions = [
   {
     id: 'ios',
     patterns: [
-      /\bios\b|\biphone\b|\bipad(?:os)?\b|\bapp store\b/i,
+      /\bios\b|\biphone\b|\bipad(?:os)?\b/i,
       /\.ipa(?:\b|$)/i,
     ],
   },
@@ -297,6 +297,16 @@ const verifiedPlatformEvidence = {
   'caicaicai/agentpod': { web: ['README：内置 Vue 3 对话界面，通过浏览器访问服务'] },
   'different-ai/openwork': { web: [] },
   'jetbrains/thinkrail': { web: ['README：CLI 可在浏览器中打开与桌面版相同的 Pi Worktree IDE'] },
+  'microsoft/freehand': { web: ['README：freehand web 提供浏览器界面，与终端和桌面版共享会话及设置'] },
+  'juliakrivchikova/accordagents-desktop-app': { web: ['README：提供 mobile.accordagents.com 手机 Web 配套入口，用于查看进度与处理审批'] },
+  'codeany-ai/codeany': {
+    windows: ['README：Linux 与 Windows 构建提供 x64 Windows 安装程序与 ZIP 包'],
+    macos: ['README：提供 Apple Silicon 与 Intel 的 macOS 12 及以后版本安装包'],
+  },
+  'evenworkspace/even': {
+    windows: ['README：提供 Windows 桌面版下载'],
+    macos: ['README：提供 macOS 桌面版下载'],
+  },
   'wibus-wee/cradle-app': {
     windows: ['README：提供 Windows 桌面版下载'],
     macos: ['README：提供 macOS 桌面版下载'],
@@ -323,6 +333,12 @@ const verifiedUnsupportedPlatforms = {
   'msitarzewski/agency-agents': ['android', 'ios'],
   'wangzan101/mika': ['windows', 'macos', 'ios', 'web'],
   'paradevai/paradev': ['windows'],
+  'gi-dellav/zerostack': ['windows'],
+  'microsoft/freehand': ['windows'],
+  'henrykbrzoska/bebok': ['android', 'ios'],
+  'juliakrivchikova/accordagents-desktop-app': ['android', 'ios'],
+  'evenworkspace/even': ['android', 'ios'],
+  'bottomless/agent-duel': ['web'],
 }
 
 const cleanEvidence = (value) => value

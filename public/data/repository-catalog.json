@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T09:38:53.197Z",
-  "repositoryCount": 323,
-  "successfulCount": 320,
+  "generatedAt": "2026-12-21T12:47:30.307Z",
+  "repositoryCount": 333,
+  "successfulCount": 330,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -2440,6 +2440,74 @@
       "sourcePushedAt": "2026-12-20T20:31:29Z",
       "contentSource": "github-readme"
     },
+    "bottomless/agent-duel": {
+      "repository": "bottomless/agent-duel",
+      "htmlUrl": "https://github.com/bottomless/agent-duel",
+      "homepage": "https://agentduel.com",
+      "pushedAt": "2026-12-21T11:26:26Z",
+      "fetchedAt": "2026-12-21T12:46:21.190Z",
+      "stars": 112,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-evaluation",
+        "ai-agents",
+        "ai-coding",
+        "ai-evaluation",
+        "arena",
+        "blind-testing",
+        "coding-agents",
+        "desktop-app",
+        "developer-tools",
+        "leaderboard",
+        "llm",
+        "llm-arena",
+        "llm-benchmark",
+        "llm-comparison",
+        "llm-evaluation",
+        "model-comparison",
+        "model-evaluation",
+        "opencode",
+        "openrouter",
+        "pairwise-comparison"
+      ],
+      "latestRelease": {
+        "tagName": "v0.4.0-beta.33",
+        "name": "Agent Duel 0.4.0-beta.33",
+        "publishedAt": "2026-12-19T14:59:43Z",
+        "htmlUrl": "https://github.com/bottomless/agent-duel/releases/tag/v0.4.0-beta.33"
+      },
+      "shortDescription": "让两个编码 Agent 在隔离仓库副本中盲测对决的桌面应用，通过实机比较与投票选出结果，并从胜者的代码继续开发。",
+      "detailedDescription": "Agent Duel 专注于让两个编码 Agent 在隔离仓库副本中盲测对决的桌面应用，通过实机比较与投票选出结果，并从胜者的代码继续开发。 在核心能力方面，系统能够高效支持同题双 Agent 盲测：随机分配两个模型，在相同提示词、工具和系统规则下分别完成同一编码任务与隔离执行与结果比较：双方使用独立仓库副本，可查看差异摘要、修改文件并分别预览实际运行效果，并针对先投票再揭晓：在模型身份公开前选择胜者或平局，将胜方成果应用到项目并继续后续开发进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "同题双 Agent 盲测：随机分配两个模型，在相同提示词、工具和系统规则下分别完成同一编码任务",
+        "隔离执行与结果比较：双方使用独立仓库副本，可查看差异摘要、修改文件并分别预览实际运行效果",
+        "先投票再揭晓：在模型身份公开前选择胜者或平局，将胜方成果应用到项目并继续后续开发",
+        "公开排行榜与本地运行：投票汇总为模型排行榜，执行环境留在本机，官方桌面版的模型调用经过 Agent Duel 云服务",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Agent-Duel-Setup-0.4.0-beta.33-x64.exe",
+          "Release：Agent-Duel-Setup-0.4.0-beta.33-x64.exe.blockmap"
+        ],
+        "macos": [
+          "Release：Agent-Duel-0.4.0-beta.33-arm64.dmg",
+          "Release：Agent-Duel-0.4.0-beta.33-arm64.dmg.blockmap"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-21T11:26:26Z",
+      "contentSource": "github-readme"
+    },
     "Breeze-mi/deepseek-harness-desktop": {
       "repository": "Breeze-mi/deepseek-harness-desktop",
       "htmlUrl": "https://github.com/Breeze-mi/deepseek-harness-desktop",
@@ -3094,6 +3162,57 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-20T18:30:18Z",
+      "contentSource": "github-readme"
+    },
+    "codeany-ai/codeany": {
+      "repository": "codeany-ai/codeany",
+      "htmlUrl": "https://github.com/codeany-ai/codeany",
+      "homepage": "https://codeany.ai",
+      "pushedAt": "2026-12-14T13:33:25Z",
+      "fetchedAt": "2026-12-21T12:47:29.480Z",
+      "stars": 108,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "agent-workspace",
+        "local-first",
+        "multi-agent"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.30",
+        "name": "CodeAny 0.1.30",
+        "publishedAt": "2026-12-04T13:25:31Z",
+        "htmlUrl": "https://github.com/codeany-ai/codeany/releases/tag/v0.1.30"
+      },
+      "shortDescription": "本地优先的多编码 Agent 工作区，在跨平台桌面端统一运行 Claude Code、Codex、Gemini、OpenCode、Kimi 与 Cursor，并支持远程设备协作。",
+      "detailedDescription": "CodeAny 专注于本地优先的多编码 Agent 工作区，在跨平台桌面端统一运行 Claude Code、Codex、Gemini、OpenCode、Kimi 与 Cursor，并支持远程设备协作。 在运行环境与生态集成方面，多 Agent 统一工作区：集中管理 Claude Code、Codex、Gemini、OpenCode、Kimi、Cursor 等项目会话、审批与排队消息，同时完整研发桌面：独立编辑器窗口提供文件树、标签页编辑器、Git Diff 和终端，对话旁可打开浏览器、PR 等面板，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "多 Agent 统一工作区：集中管理 Claude Code、Codex、Gemini、OpenCode、Kimi、Cursor 等项目会话、审批与排队消息",
+        "完整研发桌面：独立编辑器窗口提供文件树、标签页编辑器、Git Diff 和终端，对话旁可打开浏览器、PR 等面板",
+        "跨设备远程执行：通过直连、SSH 或云端中继访问其他机器的工作区和会话，支持端到端加密设备配对",
+        "本地服务与开放接口：后台服务在关闭窗口后持续运行任务，并提供 CLI 与 MCP 接口用于脚本化调用",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Inno Setup installer ( setup.exe ) and a .zip for x64 Windows. These builds",
+          "README：and install a newer version from Settings → About (Windows: the installer, run"
+        ],
+        "macos": [
+          "README：Build the standalone binary from this checkout with cargo build --release --locked --no-default-features . Server releases include a checksum-verified installer for Linux and macOS",
+          "README：On macOS, use the following commands to build and preview the app."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-14T13:33:25Z",
       "contentSource": "github-readme"
     },
     "CopilotKit/OpenBot": {
@@ -5297,6 +5416,59 @@
       "sourcePushedAt": "2026-08-30T14:17:15Z",
       "contentSource": "github-readme"
     },
+    "evenworkspace/even": {
+      "repository": "evenworkspace/even",
+      "htmlUrl": "https://github.com/evenworkspace/even",
+      "homepage": "https://even.dev",
+      "pushedAt": "2026-12-15T13:26:59Z",
+      "fetchedAt": "2026-12-21T12:47:30.307Z",
+      "stars": 5,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "browser-automation",
+        "claude-code",
+        "desktop-app",
+        "developer-tools",
+        "local-llm",
+        "mcp",
+        "self-hosted",
+        "tauri",
+        "terminal"
+      ],
+      "latestRelease": null,
+      "shortDescription": "面向人与 Agent 并肩工作的桌面工作区，将真实终端、可驱动浏览器、本地模型、自托管服务与默认拒绝的权限治理收进同一窗口。",
+      "detailedDescription": "Even 是一款面向人与 Agent 并肩工作的桌面工作区，将真实终端、可驱动浏览器、本地模型、自托管服务与默认拒绝的权限治理收进同一窗口。 在核心能力方面，系统能够高效支持本地 AI 与服务栈：支持 llama.cpp 离线模型、本地虚拟机及 Docker 一键部署 n8n、Postgres、Ollama 等服务与凭据保险库与千款连接器：Vault 加密保存敏感信息，Even Connect 将 1000+ SaaS API 作为工具直接提供给 Agent，并针对默认安全治理：签名 Agent 包、默认拒绝能力、独立 Git worktree、凭据代理与哈希链审计记录进行了深度打磨。 在运行环境与生态集成方面，共享真实工具：多款编码 CLI 在真实终端窗格并行运行，Agent 可通过 MCP 操作完整标签页浏览器，同时采用本地优先设计并保留用户数据控制权，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "共享真实工具：多款编码 CLI 在真实终端窗格并行运行，Agent 可通过 MCP 操作完整标签页浏览器",
+        "本地 AI 与服务栈：支持 llama.cpp 离线模型、本地虚拟机及 Docker 一键部署 n8n、Postgres、Ollama 等服务",
+        "凭据保险库与千款连接器：Vault 加密保存敏感信息，Even Connect 将 1000+ SaaS API 作为工具直接提供给 Agent",
+        "默认安全治理：签名 Agent 包、默认拒绝能力、独立 Git worktree、凭据代理与哈希链审计记录",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- Download: even.dev/download (macOS, Windows, Linux)",
+          "README：Open beta (0.0.x). macOS and Windows builds ship from CI and update themselves. Linux builds are newer, so expect rough edges."
+        ],
+        "macos": [
+          "README：- Download: even.dev/download (macOS, Windows, Linux)",
+          "README：Open beta (0.0.x). macOS and Windows builds ship from CI and update themselves. Linux builds are newer, so expect rough edges."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-15T13:26:59Z",
+      "contentSource": "github-readme"
+    },
     "EverMind-AI/Raven": {
       "repository": "EverMind-AI/Raven",
       "htmlUrl": "https://github.com/EverMind-AI/Raven",
@@ -5907,6 +6079,64 @@
       "sourcePushedAt": "2026-11-08T09:25:37Z",
       "contentSource": "github-readme"
     },
+    "ftooling/fcode": {
+      "repository": "ftooling/fcode",
+      "htmlUrl": "https://github.com/ftooling/fcode",
+      "homepage": "https://ftooling.dev/fcode/",
+      "pushedAt": "2026-12-21T00:30:57Z",
+      "fetchedAt": "2026-12-21T12:03:13.560Z",
+      "stars": 198,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "ai",
+        "coding-agent",
+        "desktop",
+        "mcp",
+        "ratatui",
+        "rust",
+        "swarm",
+        "tauri",
+        "tui"
+      ],
+      "latestRelease": {
+        "tagName": "v1.0.3",
+        "name": "fcode v1.0.3",
+        "publishedAt": "2026-12-20T23:31:14Z",
+        "htmlUrl": "https://github.com/ftooling/fcode/releases/tag/v1.0.3"
+      },
+      "shortDescription": "原生 Rust 编程智能体 Harness，在 CLI、Ratatui TUI 与 Tauri 桌面端共享事件日志，支持多模型、MCP/ACP 和内置多 Agent 协作。",
+      "detailedDescription": "fcode 专注于原生 Rust 编程智能体 Harness，在 CLI、Ratatui TUI 与 Tauri 桌面端共享事件日志，支持多模型、MCP/ACP 和内置多 Agent 协作。 在核心功能上，系统支持多模型与本地推理：支持主流云端供应商、OpenAI 兼容网关及 Ollama、LM Studio、llama.cpp、vLLM 等本地服务。 在运行环境与生态集成方面，统一原生运行时：CLI、终端 TUI、Tauri 桌面端和 ACP 编辑器客户端共享守护进程及追加式 SQLite 会话日志，同时内置多 Agent 协作：通过 /swarm 协调规划、独立评审和隔离 Git worktree 中的工作线程，配合文件锁控制并行修改，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "统一原生运行时：CLI、终端 TUI、Tauri 桌面端和 ACP 编辑器客户端共享守护进程及追加式 SQLite 会话日志",
+        "多模型与本地推理：支持主流云端供应商、OpenAI 兼容网关及 Ollama、LM Studio、llama.cpp、vLLM 等本地服务",
+        "内置多 Agent 协作：通过 /swarm 协调规划、独立评审和隔离 Git worktree 中的工作线程，配合文件锁控制并行修改",
+        "可回溯文件编辑：按行号与内容哈希定位修改，写入前自动建立检查点，并通过 MCP 接入文件、Git、记忆、检索和诊断工具",
+        "跨平台桌面与终端体验：提供 Windows、macOS、Linux 安装方式，集成终端、WSL/SSH 会话、图像输入与主题切换"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (PowerShell)",
+          "README：Windows Desktop installer ( fcode 1.0.3 x64-setup.exe , bundling Desktop + fcode / fcode-daemon / fcode-tui / fcode-mcp with SHA256SUMS.txt ) is published under Releases."
+        ],
+        "macos": [
+          "Release：fcode 1.0.3 aarch64.dmg",
+          "Release：fcode 1.0.3 x64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-21T00:30:57Z",
+      "contentSource": "github-readme"
+    },
     "FuturixAI-and-Quantum-Works/Prism-Legal-OS": {
       "repository": "FuturixAI-and-Quantum-Works/Prism-Legal-OS",
       "htmlUrl": "https://github.com/FuturixAI-and-Quantum-Works/Prism-Legal-OS",
@@ -6210,6 +6440,60 @@
         ]
       },
       "sourcePushedAt": "2026-12-20T20:33:23Z",
+      "contentSource": "github-readme"
+    },
+    "gi-dellav/zerostack": {
+      "repository": "gi-dellav/zerostack",
+      "htmlUrl": "https://github.com/gi-dellav/zerostack",
+      "homepage": "https://gi-dellav.github.io/zerostack/",
+      "pushedAt": "2026-12-16T15:24:12Z",
+      "fetchedAt": "2026-12-21T12:13:36.698Z",
+      "stars": 1805,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "agentic-coding",
+        "agents",
+        "ai",
+        "claude-code",
+        "coding-agent",
+        "llm",
+        "rust",
+        "rust-lang"
+      ],
+      "latestRelease": {
+        "tagName": "v1.8.7",
+        "name": "v1.8.7",
+        "publishedAt": "2026-12-09T21:44:20Z",
+        "htmlUrl": "https://github.com/gi-dellav/zerostack/releases/tag/v1.8.7"
+      },
+      "shortDescription": "受 Pi 与 OpenCode 启发的轻量 Rust 终端编程智能体，支持多模型、可切换任务模式、Git worktree 与并行子 Agent。",
+      "detailedDescription": "zerostack 是一套受 Pi 与 OpenCode 启发的轻量 Rust 终端编程智能体，支持多模型、可切换任务模式、Git worktree 与并行子 Agent。 在核心能力方面，系统能够高效支持多模型接入：支持 OpenRouter、OpenAI、Anthropic、Gemini、Ollama 及自定义模型供应商与任务模式与提示链：在 code、plan、review、debug 等系统提示词模式间切换，并按配置衔接规划、实现与评审阶段，并针对并行子 Agent 与 Git worktree：分派代码探索任务，在独立工作区间切换，并支持长任务循环执行进行了深度打磨。 在运行环境与生态集成方面，会话与可选扩展：提供保存、恢复和上下文压缩，可按编译特性启用 MCP、ACP、持久记忆与生命周期 Hooks，同时轻量终端体验：Crossterm 界面支持 Markdown、滚动选择与推理显示，提供 macOS/Linux 构建，Windows 支持尚未测试，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "多模型接入：支持 OpenRouter、OpenAI、Anthropic、Gemini、Ollama 及自定义模型供应商",
+        "任务模式与提示链：在 code、plan、review、debug 等系统提示词模式间切换，并按配置衔接规划、实现与评审阶段",
+        "并行子 Agent 与 Git worktree：分派代码探索任务，在独立工作区间切换，并支持长任务循环执行",
+        "会话与可选扩展：提供保存、恢复和上下文压缩，可按编译特性启用 MCP、ACP、持久记忆与生命周期 Hooks",
+        "轻量终端体验：Crossterm 界面支持 Markdown、滚动选择与推理显示，提供 macOS/Linux 构建，Windows 支持尚未测试"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "README：Homebrew",
+          "README：alternative sandbox backend. bubblewrap is Linux only, so on macOS install"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-16T15:24:12Z",
       "contentSource": "github-readme"
     },
     "gloom-sh/gloomberb": {
@@ -6555,6 +6839,70 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-20T19:56:46Z",
+      "contentSource": "github-readme"
+    },
+    "henrykbrzoska/bebok": {
+      "repository": "henrykbrzoska/bebok",
+      "htmlUrl": "https://github.com/henrykbrzoska/bebok",
+      "homepage": "",
+      "pushedAt": "2026-12-20T20:38:29Z",
+      "fetchedAt": "2026-12-21T12:46:18.574Z",
+      "stars": 17,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-coding",
+        "ai-tools",
+        "angular",
+        "api-client",
+        "api-integration",
+        "claude-code",
+        "cline",
+        "cline-ai",
+        "llm",
+        "llm-agent",
+        "llm-agents",
+        "llm-tools",
+        "rust"
+      ],
+      "latestRelease": {
+        "tagName": "1.19.4",
+        "name": "1.19.4",
+        "publishedAt": "2026-12-20T21:05:33Z",
+        "htmlUrl": "https://github.com/henrykbrzoska/bebok/releases/tag/1.19.4"
+      },
+      "shortDescription": "Rust 构建的本地优先 AI 编程 Agent IDE，将多智能体编排、权限控制、代码编辑、终端与浏览器验证整合在同一桌面应用。",
+      "detailedDescription": "Bebok 专注于Rust 构建的本地优先 AI 编程 Agent IDE，将多智能体编排、权限控制、代码编辑、终端与浏览器验证整合在同一桌面应用。 在具体应用场景中，不仅支持本地 Agent 引擎与多智能体舰队：内置多种任务预设，支持并发子 Agent 委派、监督、看门狗与前端自动验证，还可协同完成多模型与 CLI Agent 接入：支持 12 种模型供应商及 OpenAI/Anthropic 兼容服务，也可调用 Claude Code、Codex 等本机 CLI。 在运行环境与生态集成方面，一体化 IDE 与安全控制：提供代码索引、编辑器、Git、终端、调试器和检查点回退，配合细粒度权限规则，同时浏览器、MCP 与远程协作：支持 Chromium 控制、双向 MCP、SSH 持久终端及会话链接或二维码共享，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "本地 Agent 引擎与多智能体舰队：内置多种任务预设，支持并发子 Agent 委派、监督、看门狗与前端自动验证",
+        "多模型与 CLI Agent 接入：支持 12 种模型供应商及 OpenAI/Anthropic 兼容服务，也可调用 Claude Code、Codex 等本机 CLI",
+        "一体化 IDE 与安全控制：提供代码索引、编辑器、Git、终端、调试器和检查点回退，配合细粒度权限规则",
+        "浏览器、MCP 与远程协作：支持 Chromium 控制、双向 MCP、SSH 持久终端及会话链接或二维码共享",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- Built-in cross-platform tools that behave the same on Windows (where bash",
+          "Release：bebok-1.19.4-windows-x64-portable.zip"
+        ],
+        "macos": [
+          "Release：bebok-server-1.19.4-macos-arm64",
+          "Release：bebok-server-1.19.4-macos-x64"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-20T20:38:29Z",
       "contentSource": "github-readme"
     },
     "hjxwz123/Aivory": {
@@ -7540,6 +7888,63 @@
         ]
       },
       "sourcePushedAt": "2026-12-20T19:33:55Z",
+      "contentSource": "github-readme"
+    },
+    "juliakrivchikova/AccordAgents-desktop-app": {
+      "repository": "juliakrivchikova/AccordAgents-desktop-app",
+      "htmlUrl": "https://github.com/juliakrivchikova/AccordAgents-desktop-app",
+      "homepage": "https://accordagents.com",
+      "pushedAt": "2026-12-21T07:46:10Z",
+      "fetchedAt": "2026-12-21T12:46:17.135Z",
+      "stars": 44,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "claude-code",
+        "codex-cli",
+        "desktop-app",
+        "electron",
+        "gemini",
+        "grok",
+        "grok-build",
+        "llm-council",
+        "multi-agent"
+      ],
+      "latestRelease": null,
+      "shortDescription": "让 Claude Code、Codex、Antigravity 与 Grok Build 在同一项目群聊中分工协作的开源桌面工作台。",
+      "detailedDescription": "AccordAgents 是一套让 Claude Code、Codex、Antigravity 与 Grok Build 在同一项目群聊中分工协作的开源桌面工作台。 在运行环境与生态集成方面，共享上下文的多 Agent 群聊：通过 @ 提及成员、复用角色与提示词，支持成员互相求助、讨论串和跨会话历史，同时细粒度权限与审批：按成员控制文件、终端和网络权限，提供单次或整段会话审批及自动运行模式，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "共享上下文的多 Agent 群聊：通过 @ 提及成员、复用角色与提示词，支持成员互相求助、讨论串和跨会话历史",
+        "细粒度权限与审批：按成员控制文件、终端和网络权限，提供单次或整段会话审批及自动运行模式",
+        "成果与研发工具沉淀：支持带版本、Diff 和签名的 Artifacts，并在对话旁提供文件预览、编辑器与终端",
+        "云端成员与手机接力：可在自有 AWS EC2 上运行成员，通过手机 Web 配套入口查看进度和处理审批",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub 描述：Desktop app for macOS and Windows where Claude Code, Codex, Grok Build and Antigravity (Gemini) work as one team in one project chat. Open models (GLM, Kimi, MiniMax, DeepSeek) wit",
+          "README：AccordAgents is an open-source desktop app for macOS and Windows that runs your"
+        ],
+        "macos": [
+          "GitHub 描述：Desktop app for macOS and Windows where Claude Code, Codex, Grok Build and Antigravity (Gemini) work as one team in one project chat. Open models (GLM, Kimi, MiniMax, DeepSeek) wit",
+          "README：AccordAgents is an open-source desktop app for macOS and Windows that runs your"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：提供 mobile.accordagents.com 手机 Web 配套入口，用于查看进度与处理审批"
+        ]
+      },
+      "sourcePushedAt": "2026-12-21T07:46:10Z",
       "contentSource": "github-readme"
     },
     "justhil/pi-app": {
@@ -9687,6 +10092,56 @@
       "sourcePushedAt": "2026-12-18T17:30:12Z",
       "contentSource": "github-readme"
     },
+    "microsoft/FreeHand": {
+      "repository": "microsoft/FreeHand",
+      "htmlUrl": "https://github.com/microsoft/FreeHand",
+      "homepage": "https://microsoft.github.io/FreeHand/",
+      "pushedAt": "2026-12-21T12:04:33Z",
+      "fetchedAt": "2026-12-21T12:13:41.531Z",
+      "stars": 13967,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent-harness",
+        "agentopt",
+        "ai-agents",
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
+      ],
+      "latestRelease": null,
+      "shortDescription": "微软开源的极简 Agent Harness，以单个 Bash 工具和精简提示词运行模型，支持自主上下文管理、会话续接及终端、Web 与桌面入口。",
+      "detailedDescription": "Freehand 专注于微软开源的极简 Agent Harness，以单个 Bash 工具和精简提示词运行模型，支持自主上下文管理、会话续接及终端、Web 与桌面入口。 在核心能力方面，系统能够高效支持极简执行框架：向模型提供约 200 词运行说明和一个 Bash 工具，由模型决定任务策略、工具组合与命令超时与自主上下文管理：模型按需整理历史记录，展示上下文、Token、费用与耗时，并提供可选自动压缩，并针对多模型与编辑器集成：接入 OpenAI、Anthropic、Bedrock、Azure、Vertex AI 等供应商，并通过 ACP v1 连接本地客户端进行了深度打磨。 在运行环境与生态集成方面，终端、Web 与桌面入口：共享会话和设置，支持续聊、逐轮撤销、HTML 导出，以及桌面文件、Git 和集成终端工作台，同时平台与版本状态：支持 macOS、Linux 及 WSL2 中的终端和 Web 界面，桌面版处于 Beta 阶段，原生 Windows 版尚未推出，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "极简执行框架：向模型提供约 200 词运行说明和一个 Bash 工具，由模型决定任务策略、工具组合与命令超时",
+        "自主上下文管理：模型按需整理历史记录，展示上下文、Token、费用与耗时，并提供可选自动压缩",
+        "终端、Web 与桌面入口：共享会话和设置，支持续聊、逐轮撤销、HTML 导出，以及桌面文件、Git 和集成终端工作台",
+        "多模型与编辑器集成：接入 OpenAI、Anthropic、Bedrock、Azure、Vertex AI 等供应商，并通过 ACP v1 连接本地客户端",
+        "平台与版本状态：支持 macOS、Linux 及 WSL2 中的终端和 Web 界面，桌面版处于 Beta 阶段，原生 Windows 版尚未推出"
+      ],
+      "platforms": [
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "README：Supported platforms: macOS and Linux . The CLI and web interface also run in Linux under WSL2.",
+          "README：Native Windows: coming soon. Desktop builds target macOS (Apple Silicon and Intel) and Linux (x64);"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：Supported platforms: macOS and Linux . The CLI and web interface also run in Linux under WSL2.",
+          "README：freehand web 提供浏览器界面，与终端和桌面版共享会话及设置"
+        ]
+      },
+      "sourcePushedAt": "2026-12-21T12:04:33Z",
+      "contentSource": "github-readme"
+    },
     "migsilva89/miolo": {
       "repository": "migsilva89/miolo",
       "htmlUrl": "https://github.com/migsilva89/miolo",
@@ -9951,6 +10406,53 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-20T06:27:40Z",
+      "contentSource": "github-readme"
+    },
+    "minghinmatthewlam/pi-gui": {
+      "repository": "minghinmatthewlam/pi-gui",
+      "htmlUrl": "https://github.com/minghinmatthewlam/pi-gui",
+      "homepage": "https://www.pi-gui.com/",
+      "pushedAt": "2026-11-02T16:26:34Z",
+      "fetchedAt": "2026-12-21T12:03:15.064Z",
+      "stars": 1558,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v1.0.1",
+        "name": "v1.0.1",
+        "publishedAt": "2026-09-26T22:08:40Z",
+        "htmlUrl": "https://github.com/minghinmatthewlam/pi-gui/releases/tag/v1.0.1"
+      },
+      "shortDescription": "基于 Pi 编程智能体运行时的跨平台桌面工作台，将并行任务线程、Git worktree、代码审查、终端与文件编辑整合在同一窗口。",
+      "detailedDescription": "pi-gui 是一款基于 Pi 编程智能体运行时的跨平台桌面工作台，将并行任务线程、Git worktree、代码审查、终端与文件编辑整合在同一窗口。 在核心能力方面，系统能够高效支持复用 Pi 原生运行时：与 Pi CLI 共享会话、模型、认证、工具和 Skills 配置，支持按线程选择供应商与推理强度与并行线程与隔离工作区：任务可在当前目录或独立 Git worktree 中运行，支持固定、分组、归档及线程间协作，并针对内置代码审查：查看未提交改动、分支对比或单轮修改，逐文件暂存与取消暂存，并支持会话分叉和回退进行了深度打磨。 在运行环境与生态集成方面，一体化工作台：在对话旁使用真实终端、文件浏览器、编辑器与扩展标签页，保留各任务的独立布局，同时定时任务与扩展：支持定时提示词任务、运行完成通知、Skills 与扩展管理，提供 macOS、Linux 和 Windows 安装包，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "复用 Pi 原生运行时：与 Pi CLI 共享会话、模型、认证、工具和 Skills 配置，支持按线程选择供应商与推理强度",
+        "并行线程与隔离工作区：任务可在当前目录或独立 Git worktree 中运行，支持固定、分组、归档及线程间协作",
+        "内置代码审查：查看未提交改动、分支对比或单轮修改，逐文件暂存与取消暂存，并支持会话分叉和回退",
+        "一体化工作台：在对话旁使用真实终端、文件浏览器、编辑器与扩展标签页，保留各任务的独立布局",
+        "定时任务与扩展：支持定时提示词任务、运行完成通知、Skills 与扩展管理，提供 macOS、Linux 和 Windows 安装包"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：pi-gui runs on macOS (Apple Silicon), Linux (x64) and Windows (x64).",
+          "README：Download the latest .dmg (macOS), .AppImage or .deb (Linux), or .exe (Windows) from the"
+        ],
+        "macos": [
+          "README：pi-gui runs on macOS (Apple Silicon), Linux (x64) and Windows (x64).",
+          "README：Download the latest .dmg (macOS), .AppImage or .deb (Linux), or .exe (Windows) from the"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-11-02T16:26:34Z",
       "contentSource": "github-readme"
     },
     "mobius-system/mobius": {
@@ -17451,6 +17953,74 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-10T02:57:00Z",
+      "contentSource": "github-readme"
+    },
+    "xibe-ai/xibe": {
+      "repository": "xibe-ai/xibe",
+      "htmlUrl": "https://github.com/xibe-ai/xibe",
+      "homepage": "https://xibe.ai",
+      "pushedAt": "2026-12-21T07:09:48Z",
+      "fetchedAt": "2026-12-21T12:03:17.226Z",
+      "stars": 577,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "C++",
+      "topics": [
+        "agentic-coding",
+        "ai-agent",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-code-alternative",
+        "cli",
+        "coding-agent",
+        "cpp",
+        "developer-tools",
+        "llm",
+        "mcp",
+        "ollama",
+        "openai",
+        "rag",
+        "retrieval-augmented-generation",
+        "sandbox",
+        "static-binary",
+        "terminal",
+        "tui"
+      ],
+      "latestRelease": {
+        "tagName": "v0.9.83",
+        "name": "v0.9.83",
+        "publishedAt": "2026-12-21T07:10:10Z",
+        "htmlUrl": "https://github.com/xibe-ai/xibe/releases/tag/v0.9.83"
+      },
+      "shortDescription": "以单个 C++ 原生可执行文件运行的终端编程智能体 Harness，支持多模型与本地推理，集成系统级沙箱、代码检索和 MCP/ACP 扩展。",
+      "detailedDescription": "xibe 专注于以单个 C++ 原生可执行文件运行的终端编程智能体 Harness，支持多模型与本地推理，集成系统级沙箱、代码检索和 MCP/ACP 扩展。 在核心能力方面，系统能够高效支持多模型自由接入：支持 Claude、ChatGPT、GitHub Copilot 等订阅登录、云端 API 和 Ollama 本地模型，会话中可切换供应商与默认系统级沙箱：通过操作系统隔离命令执行、隐藏凭据文件并限制工作区文件访问及网络目标，并针对本地检索与长期记忆：结合代码和文档检索、可选向量嵌入、Agent Skills 与跨会话记忆控制上下文开销进行了深度打磨。 在运行环境与生态集成方面，轻量原生终端体验：以单个静态可执行文件分发，提供 Linux、macOS 与 Windows 版本，并支持无头脚本和 CI 工作流，同时开放协议与任务编排：支持 MCP 工具接入及服务输出，通过 ACP 连接 Zed、JetBrains，并可分派子 Agent 和路由模型任务，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "轻量原生终端体验：以单个静态可执行文件分发，提供 Linux、macOS 与 Windows 版本，并支持无头脚本和 CI 工作流",
+        "多模型自由接入：支持 Claude、ChatGPT、GitHub Copilot 等订阅登录、云端 API 和 Ollama 本地模型，会话中可切换供应商",
+        "默认系统级沙箱：通过操作系统隔离命令执行、隐藏凭据文件并限制工作区文件访问及网络目标",
+        "本地检索与长期记忆：结合代码和文档检索、可选向量嵌入、Agent Skills 与跨会话记忆控制上下文开销",
+        "开放协议与任务编排：支持 MCP 工具接入及服务输出，通过 ACP 连接 Zed、JetBrains，并可分派子 Agent 和路由模型任务"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Every release is a single static executable for Linux (x86 64, aarch64), macOS and Windows.",
+          "Release：xibe-windows-x86 64.exe"
+        ],
+        "macos": [
+          "README：Every release is a single static executable for Linux (x86 64, aarch64), macOS and Windows.",
+          "Release：xibe-macos-arm64"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-21T07:09:48Z",
       "contentSource": "github-readme"
     },
     "xintaofei/codeg": {

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Even">
+  <rect width="512" height="512" rx="114" fill="#011423"/>
+  <g transform="translate(256 256) scale(0.5)" fill="#47ff9c">
+    <g transform="skewX(-13)">
+      <rect x="-240" y="-302" width="480" height="132" rx="66"/>
+      <rect x="-240" y="-66" width="480" height="132" rx="66"/>
+      <rect x="-240" y="170" width="480" height="132" rx="66"/>
+    </g>
+  </g>
+</svg>

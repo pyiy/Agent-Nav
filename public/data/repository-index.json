@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-21T09:38:53.197Z",
-  "repositoryCount": 323,
+  "generatedAt": "2026-12-21T12:47:30.307Z",
+  "repositoryCount": 333,
   "repositories": {
     "0xfe-project/eta": {
       "stars": 578,
@@ -629,6 +629,18 @@
         "工作流自动化"
       ]
     },
+    "bottomless/agent-duel": {
+      "stars": 112,
+      "pushedAt": "2026-12-21T11:26:26Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "工作流自动化"
+      ]
+    },
     "Breeze-mi/deepseek-harness-desktop": {
       "stars": 3,
       "pushedAt": "2026-08-24T17:50:04Z",
@@ -801,6 +813,22 @@
         "数据/研究",
         "工作流自动化",
         "Bot"
+      ]
+    },
+    "codeany-ai/codeany": {
+      "stars": 108,
+      "pushedAt": "2026-12-14T13:33:25Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化"
       ]
     },
     "CopilotKit/OpenBot": {
@@ -1362,6 +1390,23 @@
         "工作流自动化"
       ]
     },
+    "evenworkspace/even": {
+      "stars": 5,
+      "pushedAt": "2026-12-15T13:26:59Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "本地部署",
+        "终端工作流",
+        "数据/研究",
+        "工作流自动化"
+      ]
+    },
     "EverMind-AI/Raven": {
       "stars": 6468,
       "pushedAt": "2026-12-20T20:27:32Z",
@@ -1523,6 +1568,22 @@
         "工作流自动化"
       ]
     },
+    "ftooling/fcode": {
+      "stars": 198,
+      "pushedAt": "2026-12-21T00:30:57Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "长期记忆",
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
     "FuturixAI-and-Quantum-Works/Prism-Legal-OS": {
       "stars": 224,
       "pushedAt": "2026-10-03T13:26:06Z",
@@ -1594,6 +1655,21 @@
       ],
       "capabilities": [
         "多 Agent",
+        "工作流自动化"
+      ]
+    },
+    "gi-dellav/zerostack": {
+      "stars": 1805,
+      "pushedAt": "2026-12-16T15:24:12Z",
+      "language": "Rust",
+      "platforms": [
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "长期记忆",
+        "终端工作流",
         "工作流自动化"
       ]
     },
@@ -1681,6 +1757,22 @@
         "写作/笔记",
         "数据/研究",
         "Bot"
+      ]
+    },
+    "henrykbrzoska/bebok": {
+      "stars": 17,
+      "pushedAt": "2026-12-20T20:38:29Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化"
       ]
     },
     "hjxwz123/Aivory": {
@@ -1950,6 +2042,21 @@
       ],
       "capabilities": [
         "MCP 扩展",
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
+    "juliakrivchikova/AccordAgents-desktop-app": {
+      "stars": 44,
+      "pushedAt": "2026-12-21T07:46:10Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "capabilities": [
+        "多 Agent",
         "终端工作流",
         "工作流自动化"
       ]
@@ -2496,6 +2603,19 @@
         "工作流自动化"
       ]
     },
+    "microsoft/FreeHand": {
+      "stars": 13967,
+      "pushedAt": "2026-12-21T12:04:33Z",
+      "language": "Python",
+      "platforms": [
+        "macos",
+        "web"
+      ],
+      "capabilities": [
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
     "migsilva89/miolo": {
       "stars": 18,
       "pushedAt": "2026-12-19T16:50:21Z",
@@ -2574,6 +2694,20 @@
         "本地部署",
         "写作/笔记",
         "数据/研究",
+        "工作流自动化"
+      ]
+    },
+    "minghinmatthewlam/pi-gui": {
+      "stars": 1558,
+      "pushedAt": "2026-11-02T16:26:34Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "终端工作流",
         "工作流自动化"
       ]
     },
@@ -4517,6 +4651,21 @@
       "capabilities": [
         "MCP 扩展",
         "写作/笔记"
+      ]
+    },
+    "xibe-ai/xibe": {
+      "stars": 577,
+      "pushedAt": "2026-12-21T07:09:48Z",
+      "language": "C++",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "长期记忆",
+        "终端工作流",
+        "工作流自动化"
       ]
     },
     "xintaofei/codeg": {

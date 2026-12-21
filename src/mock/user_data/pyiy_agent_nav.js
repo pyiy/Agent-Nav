@@ -1823,6 +1823,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "fcode",
+          "name": "fcode",
+          "url": "https://ftooling.dev/fcode/",
+          "description": "原生 Rust 编程智能体 Harness，在 CLI、Ratatui TUI 与 Tauri 桌面端共享事件日志，支持多模型、MCP/ACP 和内置多 Agent 协作。",
+          "icon": "/icons/846e9382d1822e28.png",
+          "githubRepo": "ftooling/fcode",
+          "features": [
+            "统一原生运行时：CLI、终端 TUI、Tauri 桌面端和 ACP 编辑器客户端共享守护进程及追加式 SQLite 会话日志",
+            "多模型与本地推理：支持主流云端供应商、OpenAI 兼容网关及 Ollama、LM Studio、llama.cpp、vLLM 等本地服务",
+            "内置多 Agent 协作：通过 /swarm 协调规划、独立评审和隔离 Git worktree 中的工作线程，配合文件锁控制并行修改",
+            "可回溯文件编辑：按行号与内容哈希定位修改，写入前自动建立检查点，并通过 MCP 接入文件、Git、记忆、检索和诊断工具",
+            "跨平台桌面与终端体验：提供 Windows、macOS、Linux 安装方式，集成终端、WSL/SSH 会话、图像输入与主题切换"
+          ]
+        },
+        {
           "id": "hermes-conduit-desktop",
           "name": "Conduit (Hermes Desktop)",
           "url": "https://hermesconduit.app/desktop/",
@@ -2003,6 +2018,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "codeany",
+          "name": "CodeAny",
+          "url": "https://codeany.ai",
+          "description": "本地优先的多编码 Agent 工作区，在跨平台桌面端统一运行 Claude Code、Codex、Gemini、OpenCode、Kimi 与 Cursor，并支持远程设备协作。",
+          "icon": "/icons/7a2a5a2897beebfe.svg",
+          "githubRepo": "codeany-ai/codeany",
+          "features": [
+            "多 Agent 统一工作区：集中管理 Claude Code、Codex、Gemini、OpenCode、Kimi、Cursor 等项目会话、审批与排队消息",
+            "完整研发桌面：独立编辑器窗口提供文件树、标签页编辑器、Git Diff 和终端，对话旁可打开浏览器、PR 等面板",
+            "跨设备远程执行：通过直连、SSH 或云端中继访问其他机器的工作区和会话，支持端到端加密设备配对",
+            "本地服务与开放接口：后台服务在关闭窗口后持续运行任务，并提供 CLI 与 MCP 接口用于脚本化调用"
+          ]
+        },
+        {
           "id": "cradle",
           "name": "Cradle",
           "url": "https://cradle.wibus.ren",
@@ -2128,6 +2157,20 @@ export const mockData = {
             "GOD of Agents 顶层编排：在多个并发编码智能体之上提供全局任务分解、委派与协同调度",
             "本地优先与零遥测隐私：所有凭据与执行会话本地加密存储，仅在需要时按需连接团队云端",
             "跨平台跨架构支持：支持 macOS、Windows、Linux，提供轻量 Go 静态执行文件与自托管能力"
+          ]
+        },
+        {
+          "id": "accordagents",
+          "name": "AccordAgents",
+          "url": "https://accordagents.com",
+          "description": "让 Claude Code、Codex、Antigravity 与 Grok Build 在同一项目群聊中分工协作的开源桌面工作台。",
+          "icon": "/icons/15b35626246a59ca.png",
+          "githubRepo": "juliakrivchikova/AccordAgents-desktop-app",
+          "features": [
+            "共享上下文的多 Agent 群聊：通过 @ 提及成员、复用角色与提示词，支持成员互相求助、讨论串和跨会话历史",
+            "细粒度权限与审批：按成员控制文件、终端和网络权限，提供单次或整段会话审批及自动运行模式",
+            "成果与研发工具沉淀：支持带版本、Diff 和签名的 Artifacts，并在对话旁提供文件预览、编辑器与终端",
+            "云端成员与手机接力：可在自有 AWS EC2 上运行成员，通过手机 Web 配套入口查看进度和处理审批"
           ]
         },
         {
@@ -2286,6 +2329,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "bebok",
+          "name": "Bebok",
+          "url": "https://github.com/henrykbrzoska/bebok",
+          "description": "Rust 构建的本地优先 AI 编程 Agent IDE，将多智能体编排、权限控制、代码编辑、终端与浏览器验证整合在同一桌面应用。",
+          "icon": "/icons/cfea6c16d48e0096.png",
+          "githubRepo": "henrykbrzoska/bebok",
+          "features": [
+            "本地 Agent 引擎与多智能体舰队：内置多种任务预设，支持并发子 Agent 委派、监督、看门狗与前端自动验证",
+            "多模型与 CLI Agent 接入：支持 12 种模型供应商及 OpenAI/Anthropic 兼容服务，也可调用 Claude Code、Codex 等本机 CLI",
+            "一体化 IDE 与安全控制：提供代码索引、编辑器、Git、终端、调试器和检查点回退，配合细粒度权限规则",
+            "浏览器、MCP 与远程协作：支持 Chromium 控制、双向 MCP、SSH 持久终端及会话链接或二维码共享"
+          ]
+        },
+        {
           "id": "qunica",
           "name": "Qunica",
           "url": "https://qunica.cc/",
@@ -2367,6 +2424,20 @@ export const mockData = {
             "专注请求审批流：支持“仅看我的请求”过滤模式，快速审批智能体的高危权限申请",
             "系统托盘与桌面通知：Agent 完成任务时通过系统通知和胶囊指示器即时提醒",
             "基于 MyGo 跨平台底座：极低内存消耗，跨 macOS、Windows 和 Linux 一致体验"
+          ]
+        },
+        {
+          "id": "even",
+          "name": "Even",
+          "url": "https://even.dev",
+          "description": "面向人与 Agent 并肩工作的桌面工作区，将真实终端、可驱动浏览器、本地模型、自托管服务与默认拒绝的权限治理收进同一窗口。",
+          "icon": "/icons/2a88fc94205b488e.svg",
+          "githubRepo": "evenworkspace/even",
+          "features": [
+            "共享真实工具：多款编码 CLI 在真实终端窗格并行运行，Agent 可通过 MCP 操作完整标签页浏览器",
+            "本地 AI 与服务栈：支持 llama.cpp 离线模型、本地虚拟机及 Docker 一键部署 n8n、Postgres、Ollama 等服务",
+            "凭据保险库与千款连接器：Vault 加密保存敏感信息，Even Connect 将 1000+ SaaS API 作为工具直接提供给 Agent",
+            "默认安全治理：签名 Agent 包、默认拒绝能力、独立 Git worktree、凭据代理与哈希链审计记录"
           ]
         },
         {
@@ -2598,6 +2669,36 @@ export const mockData = {
             "理由驱动的专注子 Agent：只读 explorer、并行 writers、独立 verifier 各自独立进程并带模型 / Token / 成本 / 耗时实时卡片，父子可互相提问与回传结果",
             "Gentle Changes 与 Gentle Tower：alt+g 两栏查看会话仓库及全部子 Agent worktree 的 Git 状态与懒加载 diff，像素楼宇视图按楼层管理各会话成本与待办",
             "Normal / Auto / YOLO 三档权限：Auto 用独立推理核验动作，YOLO 给已定范围的长跑放行但破坏性操作仍需当场确认；Web 端只监听 127.0.0.1 且每次启动换新 token"
+          ]
+        },
+        {
+          "id": "zerostack",
+          "name": "zerostack",
+          "url": "https://gi-dellav.github.io/zerostack/",
+          "description": "受 Pi 与 OpenCode 启发的轻量 Rust 终端编程智能体，支持多模型、可切换任务模式、Git worktree 与并行子 Agent。",
+          "icon": "/icons/1720554af54ab463.png",
+          "githubRepo": "gi-dellav/zerostack",
+          "features": [
+            "多模型接入：支持 OpenRouter、OpenAI、Anthropic、Gemini、Ollama 及自定义模型供应商",
+            "任务模式与提示链：在 code、plan、review、debug 等系统提示词模式间切换，并按配置衔接规划、实现与评审阶段",
+            "并行子 Agent 与 Git worktree：分派代码探索任务，在独立工作区间切换，并支持长任务循环执行",
+            "会话与可选扩展：提供保存、恢复和上下文压缩，可按编译特性启用 MCP、ACP、持久记忆与生命周期 Hooks",
+            "轻量终端体验：Crossterm 界面支持 Markdown、滚动选择与推理显示，提供 macOS/Linux 构建，Windows 支持尚未测试"
+          ]
+        },
+        {
+          "id": "pi-gui",
+          "name": "pi-gui",
+          "url": "https://www.pi-gui.com/",
+          "description": "基于 Pi 编程智能体运行时的跨平台桌面工作台，将并行任务线程、Git worktree、代码审查、终端与文件编辑整合在同一窗口。",
+          "icon": "/icons/b1d19c0b16803454.png",
+          "githubRepo": "minghinmatthewlam/pi-gui",
+          "features": [
+            "复用 Pi 原生运行时：与 Pi CLI 共享会话、模型、认证、工具和 Skills 配置，支持按线程选择供应商与推理强度",
+            "并行线程与隔离工作区：任务可在当前目录或独立 Git worktree 中运行，支持固定、分组、归档及线程间协作",
+            "内置代码审查：查看未提交改动、分支对比或单轮修改，逐文件暂存与取消暂存，并支持会话分叉和回退",
+            "一体化工作台：在对话旁使用真实终端、文件浏览器、编辑器与扩展标签页，保留各任务的独立布局",
+            "定时任务与扩展：支持定时提示词任务、运行完成通知、Skills 与扩展管理，提供 macOS、Linux 和 Windows 安装包"
           ]
         },
         {
@@ -3342,6 +3443,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "xibe",
+          "name": "xibe",
+          "url": "https://xibe.ai",
+          "description": "以单个 C++ 原生可执行文件运行的终端编程智能体 Harness，支持多模型与本地推理，集成系统级沙箱、代码检索和 MCP/ACP 扩展。",
+          "icon": "/icons/2267dca003201e32.svg",
+          "githubRepo": "xibe-ai/xibe",
+          "features": [
+            "轻量原生终端体验：以单个静态可执行文件分发，提供 Linux、macOS 与 Windows 版本，并支持无头脚本和 CI 工作流",
+            "多模型自由接入：支持 Claude、ChatGPT、GitHub Copilot 等订阅登录、云端 API 和 Ollama 本地模型，会话中可切换供应商",
+            "默认系统级沙箱：通过操作系统隔离命令执行、隐藏凭据文件并限制工作区文件访问及网络目标",
+            "本地检索与长期记忆：结合代码和文档检索、可选向量嵌入、Agent Skills 与跨会话记忆控制上下文开销",
+            "开放协议与任务编排：支持 MCP 工具接入及服务输出，通过 ACP 连接 Zed、JetBrains，并可分派子 Agent 和路由模型任务"
+          ]
+        },
+        {
           "id": "invoice-downloader",
           "name": "Invoice-Downloader",
           "url": "https://github.com/EthanYoQ/Invoice-Downloader",
@@ -3519,6 +3635,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "agent-duel",
+          "name": "Agent Duel",
+          "url": "https://agentduel.com",
+          "description": "让两个编码 Agent 在隔离仓库副本中盲测对决的桌面应用，通过实机比较与投票选出结果，并从胜者的代码继续开发。",
+          "icon": "/icons/d4f4fce30ed57ba7.png",
+          "githubRepo": "bottomless/agent-duel",
+          "features": [
+            "同题双 Agent 盲测：随机分配两个模型，在相同提示词、工具和系统规则下分别完成同一编码任务",
+            "隔离执行与结果比较：双方使用独立仓库副本，可查看差异摘要、修改文件并分别预览实际运行效果",
+            "先投票再揭晓：在模型身份公开前选择胜者或平局，将胜方成果应用到项目并继续后续开发",
+            "公开排行榜与本地运行：投票汇总为模型排行榜，执行环境留在本机，官方桌面版的模型调用经过 Agent Duel 云服务"
+          ]
+        },
+        {
           "id": "datafoundry",
           "name": "DataFoundry",
           "url": "https://datagallery-lab.github.io/datafoundry/",
@@ -3692,6 +3822,21 @@ export const mockData = {
             "双向链接与网状知识图谱：支持卡片盒双链笔记法，自动建立知识节点间的关联网络，辅助知识涌现与深层思考",
             "面向 Agent 上下文深度优化：可作为外部 AI Agent 的长期记忆库与本地知识库（RAG）源，随时供智能体调用",
             "桌面优先与数据主权完全可控：本地优先存储，拒绝云端厂商锁定，支持 Git 统一版本控制与跨平台数据同步"
+          ]
+        },
+        {
+          "id": "freehand",
+          "name": "Freehand",
+          "url": "https://microsoft.github.io/FreeHand/",
+          "description": "微软开源的极简 Agent Harness，以单个 Bash 工具和精简提示词运行模型，支持自主上下文管理、会话续接及终端、Web 与桌面入口。",
+          "icon": "/icons/d297d830541e11b0.svg",
+          "githubRepo": "microsoft/FreeHand",
+          "features": [
+            "极简执行框架：向模型提供约 200 词运行说明和一个 Bash 工具，由模型决定任务策略、工具组合与命令超时",
+            "自主上下文管理：模型按需整理历史记录，展示上下文、Token、费用与耗时，并提供可选自动压缩",
+            "终端、Web 与桌面入口：共享会话和设置，支持续聊、逐轮撤销、HTML 导出，以及桌面文件、Git 和集成终端工作台",
+            "多模型与编辑器集成：接入 OpenAI、Anthropic、Bedrock、Azure、Vertex AI 等供应商，并通过 ACP v1 连接本地客户端",
+            "平台与版本状态：支持 macOS、Linux 及 WSL2 中的终端和 Web 界面，桌面版处于 Beta 阶段，原生 Windows 版尚未推出"
           ]
         },
         {
