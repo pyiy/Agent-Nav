@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T23:34:13.234Z",
-  "repositoryCount": 333,
-  "successfulCount": 330,
+  "generatedAt": "2026-12-22T03:42:51.372Z",
+  "repositoryCount": 336,
+  "successfulCount": 333,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -13476,6 +13476,73 @@
       "sourcePushedAt": "2026-11-27T13:22:22Z",
       "contentSource": "github-readme"
     },
+    "ramulus-ai/ramulus": {
+      "repository": "ramulus-ai/ramulus",
+      "htmlUrl": "https://github.com/ramulus-ai/ramulus",
+      "homepage": "https://ramulus.dev",
+      "pushedAt": "2026-12-22T02:56:40Z",
+      "fetchedAt": "2026-12-22T03:42:51.372Z",
+      "stars": 29,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "capacitor",
+        "claude-code",
+        "codex",
+        "electron",
+        "local-first",
+        "rust",
+        "typescript",
+        "workbench"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.3",
+        "name": "v0.1.3",
+        "publishedAt": "2026-12-21T20:13:28Z",
+        "htmlUrl": "https://github.com/ramulus-ai/ramulus/releases/tag/v0.1.3"
+      },
+      "shortDescription": "开源、本地优先的编码 Agent 工作台，统一管理工作区并编排多个编码 Agent，支持桌面、移动端与 Web 接续。",
+      "detailedDescription": "Ramulus 专注于开源、本地优先的编码 Agent 工作台，统一管理工作区并编排多个编码 Agent，支持桌面、移动端与 Web 接续。 在运行环境与生态集成方面，统一管理项目、工作区、Git worktree、对话、终端与浏览器会话，同时支持 21+ 编码 Agent 及 ACP Agent，多 Agent 委派、依赖图排程与并行开发，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "统一管理项目、工作区、Git worktree、对话、终端与浏览器会话",
+        "支持 21+ 编码 Agent 及 ACP Agent，多 Agent 委派、依赖图排程与并行开发",
+        "文件、终端和 Agent 均在本地主机运行，客户端可跨桌面、iOS、Android 与 Web 接续",
+        "可自托管 Host 与端到端加密 Relay，按工作区或 Agent 分配 Skills、MCP 与指令",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Ramulus-0.1.3-win-x64.exe",
+          "Release：Ramulus-0.1.3-win-x64.exe.blockmap"
+        ],
+        "macos": [
+          "Release：Ramulus-0.1.3-mac-arm64.dmg",
+          "Release：Ramulus-0.1.3-mac-x64.dmg"
+        ],
+        "android": [
+          "README：- Shared sessions — Desktop, iOS, Android and web clients connect to the same Host and share projects, conversations and running tasks.",
+          "Release：Ramulus-0.1.3-android.apk"
+        ],
+        "ios": [
+          "README：- Shared sessions — Desktop, iOS, Android and web clients connect to the same Host and share projects, conversations and running tasks."
+        ],
+        "web": [
+          "README：Connect from the web app · PWA and background setup · Headless Linux · Run from source"
+        ]
+      },
+      "sourcePushedAt": "2026-12-22T02:56:40Z",
+      "contentSource": "github-readme"
+    },
     "refactoringhq/tolaria": {
       "repository": "refactoringhq/tolaria",
       "htmlUrl": "https://github.com/refactoringhq/tolaria",
@@ -13838,6 +13905,53 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-21T17:59:17Z",
+      "contentSource": "github-readme"
+    },
+    "rokartur/rscode": {
+      "repository": "rokartur/rscode",
+      "htmlUrl": "https://github.com/rokartur/rscode",
+      "homepage": "https://rscode.app",
+      "pushedAt": "2026-12-21T21:41:17Z",
+      "fetchedAt": "2026-12-22T03:35:23.297Z",
+      "stars": 14567,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v1.151.0.5",
+        "name": "RSCode 1.151.0.5",
+        "publishedAt": "2026-12-21T09:03:08Z",
+        "htmlUrl": "https://github.com/rokartur/rscode/releases/tag/v1.151.0.5"
+      },
+      "shortDescription": "用 Rust 与 GPUI 重建的轻量 VS Code 工作台，兼顾原生桌面性能与 VS Code 扩展生态。",
+      "detailedDescription": "RSCode 是使用 Rust 与 GPUI 重建的原生代码编辑工作台，目标是在轻量桌面应用中提供熟悉的 VS Code 工作方式。项目通过 Bun 扩展宿主运行扩展，默认接入 Open VSX，并支持 macOS、Linux 与 Windows。RSCode 聚焦编辑器本身，不包含 AI 功能、遥测或 Microsoft 在线服务。",
+      "features": [
+        "基于 Rust 与 GPUI 构建，提供原生桌面代码编辑工作台",
+        "运行 Bun 扩展宿主，兼容 VS Code 扩展生态并默认使用 Open VSX",
+        "支持 macOS、Linux 与 Windows",
+        "专注编辑器核心体验，不包含 AI 功能、遥测及 Microsoft 在线服务",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- Platform services: files, configuration, keybindings, windows, updates · 65 verified, 4 with gaps, 43 left out",
+          "README：Windows PowerShell"
+        ],
+        "macos": [
+          "README：Does your team use RSCode or build extensions for VS Code? Sponsor RSCode on GitHub to help test extensions, catch performance regressions and ship releases for macOS, Linux and Wi",
+          "README：macOS Uses Homebrew when available. Otherwise, verifies the app signature and moves RSCode into Applications."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-21T21:41:17Z",
       "contentSource": "github-readme"
     },
     "RongleCat/grok-app": {
@@ -14939,6 +15053,64 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-21T22:16:53Z",
+      "contentSource": "github-readme"
+    },
+    "sqfcyily/deva": {
+      "repository": "sqfcyily/deva",
+      "htmlUrl": "https://github.com/sqfcyily/deva",
+      "homepage": "https://deva.chat",
+      "pushedAt": "2026-12-19T07:02:15Z",
+      "fetchedAt": "2026-12-22T03:42:34.556Z",
+      "stars": 2476,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-assistants",
+        "chatbot",
+        "coding-assistant",
+        "desktop-app",
+        "feishu",
+        "feishu-bot",
+        "feishu-robot",
+        "subagents",
+        "telegram-bot-ai-assistant"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.18",
+        "name": "v0.1.18",
+        "publishedAt": "2026-12-08T03:37:21Z",
+        "htmlUrl": "https://github.com/sqfcyily/deva/releases/tag/v0.1.18"
+      },
+      "shortDescription": "本地优先的桌面 AI Agent 协作工作台，以对话为入口组织角色与成员，让多智能体并行完成调研、开发和交付。",
+      "detailedDescription": "Deva 专注于本地优先的桌面 AI Agent 协作工作台，以对话为入口组织角色与成员，让多智能体并行完成调研、开发和交付。 在核心能力方面，系统能够高效支持按需组建协作成员并行处理任务，成员独立工作后由主 Agent 汇总交付与持模型配置、定时任务、子智能体、项目记忆与 Git 工作流，并针对供 Windows、macOS、Linux 桌面版本，数据保存在本机进行了深度打磨。 在运行环境与生态集成方面，本地优先的桌面 AI Agent，角色、任务、技能、MCP 与工作区均可通过对话管理，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "本地优先的桌面 AI Agent，角色、任务、技能、MCP 与工作区均可通过对话管理",
+        "按需组建协作成员并行处理任务，成员独立工作后由主 Agent 汇总交付",
+        "支持模型配置、定时任务、子智能体、项目记忆与 Git 工作流",
+        "提供 Windows、macOS、Linux 桌面版本，数据保存在本机",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows Deva-x.y.z-setup.exe （安装版）、 Deva-x.y.z-portable.zip （便携版）",
+          "Release：Deva-0.1.18-setup.exe"
+        ],
+        "macos": [
+          "README：macOS Deva-x.y.z-arm64.dmg （Apple Silicon）、 Deva-x.y.z-x64.dmg （Intel）",
+          "Release：Deva-0.1.18-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-19T07:02:15Z",
       "contentSource": "github-readme"
     },
     "stablyai/orca": {

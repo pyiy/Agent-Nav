@@ -1058,6 +1058,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "deva",
+          "name": "Deva",
+          "url": "https://github.com/sqfcyily/deva",
+          "description": "本地优先的桌面 AI Agent 协作工作台，以对话为入口组织角色与成员，让多智能体并行完成调研、开发和交付。",
+          "icon": "/icons/2f6283c0baee72c1.jpg",
+          "githubRepo": "sqfcyily/deva",
+          "features": [
+            "本地优先的桌面 AI Agent，角色、任务、技能、MCP 与工作区均可通过对话管理",
+            "按需组建协作成员并行处理任务，成员独立工作后由主 Agent 汇总交付",
+            "支持模型配置、定时任务、子智能体、项目记忆与 Git 工作流",
+            "提供 Windows、macOS、Linux 桌面版本，数据保存在本机"
+          ]
+        },
+        {
           "id": "synara",
           "name": "Synara",
           "url": "https://trysynara.com",
@@ -1722,20 +1736,6 @@ export const mockData = {
             "全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新",
             "本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出",
             "远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚"
-          ]
-        },
-        {
-          "id": "matter",
-          "name": "Matter",
-          "url": "https://github.com/current/matter",
-          "description": "专为 macOS 打造的原生编码智能体工作台，把 Claude Code、Codex、Cursor、OpenCode 等已订阅的 Agent 汇于同一窗口，并延伸到浏览器与 iPhone。",
-          "icon": "/icons/2c672f4e0d429269.jpg",
-          "githubRepo": "current/matter",
-          "features": [
-            "全 Agent 同一窗口与多账户并行：并排运行 Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、Pi 及任意 ACP 智能体，支持每个提供方多账号与独立 worktree",
-            "需要你优先与决策收件箱：时间线侧栏先列出待回答、待审批、待确认计划与失败运行；问题以字母/数字卡片呈现，计划一键批准，⌘⇧U 在等待你的会话间循环跳转",
-            "跨订阅并行委派与用量看板：子代理自动分派到已登录账户并按剩余额度择优，某账户耗尽自动切换；状态栏常驻各提供方最紧限额与重置时间",
-            "Mac / Web / iPhone 三端接续：Mac 托管全部会话，浏览器与液态玻璃原生 iOS 26 应用经局域网或 Tailscale HTTPS 配对续接，支持任务看板、工件分享、语音模式、灵动岛与 Bot 常驻队友"
           ]
         },
         {
@@ -3153,6 +3153,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "rscode",
+          "name": "RSCode",
+          "url": "https://rscode.app",
+          "description": "用 Rust 与 GPUI 重建的轻量 VS Code 工作台，兼顾原生桌面性能与 VS Code 扩展生态。",
+          "icon": "/icons/d814991162e9f753.jpg",
+          "githubRepo": "rokartur/rscode",
+          "features": [
+            "基于 Rust 与 GPUI 构建，提供原生桌面代码编辑工作台",
+            "运行 Bun 扩展宿主，兼容 VS Code 扩展生态并默认使用 Open VSX",
+            "支持 macOS、Linux 与 Windows",
+            "专注编辑器核心体验，不包含 AI 功能、遥测及 Microsoft 在线服务"
+          ]
+        },
+        {
           "id": "presenton",
           "name": "Presenton",
           "url": "https://presenton.ai",
@@ -3552,6 +3566,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "matter",
+          "name": "Matter",
+          "url": "https://github.com/current/matter",
+          "description": "专为 macOS 打造的原生编码智能体工作台，把 Claude Code、Codex、Cursor、OpenCode 等已订阅的 Agent 汇于同一窗口，并延伸到浏览器与 iPhone。",
+          "icon": "/icons/2c672f4e0d429269.jpg",
+          "githubRepo": "current/matter",
+          "features": [
+            "全 Agent 同一窗口与多账户并行：并排运行 Claude Code、Codex、Cursor、OpenCode、Grok Build、Antigravity、Kiro、Pi 及任意 ACP 智能体，支持每个提供方多账号与独立 worktree",
+            "需要你优先与决策收件箱：时间线侧栏先列出待回答、待审批、待确认计划与失败运行；问题以字母/数字卡片呈现，计划一键批准，⌘⇧U 在等待你的会话间循环跳转",
+            "跨订阅并行委派与用量看板：子代理自动分派到已登录账户并按剩余额度择优，某账户耗尽自动切换；状态栏常驻各提供方最紧限额与重置时间",
+            "Mac / Web / iPhone 三端接续：Mac 托管全部会话，浏览器与液态玻璃原生 iOS 26 应用经局域网或 Tailscale HTTPS 配对续接，支持任务看板、工件分享、语音模式、灵动岛与 Bot 常驻队友"
+          ]
+        },
+        {
           "id": "ship-studio",
           "name": "Ship Studio",
           "url": "https://www.ship.studio",
@@ -3728,6 +3756,20 @@ export const mockData = {
             "以普通 Markdown 文件保存笔记、任务与项目资料",
             "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
             "内置看板、语音输入及可供其他 Agent 使用的 MCP 服务"
+          ]
+        },
+        {
+          "id": "ramulus",
+          "name": "Ramulus",
+          "url": "https://ramulus.dev",
+          "description": "开源、本地优先的编码 Agent 工作台，统一管理工作区并编排多个编码 Agent，支持桌面、移动端与 Web 接续。",
+          "icon": "/icons/4f7bd70572a97bd9.png",
+          "githubRepo": "ramulus-ai/ramulus",
+          "features": [
+            "统一管理项目、工作区、Git worktree、对话、终端与浏览器会话",
+            "支持 21+ 编码 Agent 及 ACP Agent，多 Agent 委派、依赖图排程与并行开发",
+            "文件、终端和 Agent 均在本地主机运行，客户端可跨桌面、iOS、Android 与 Web 接续",
+            "可自托管 Host 与端到端加密 Relay，按工作区或 Agent 分配 Skills、MCP 与指令"
           ]
         },
         {
@@ -4984,58 +5026,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aways-api",
-          "name": "away's API",
-          "url": "https://api.hiing.net/",
-          "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
-          "icon": "/icons/83b89cbb0222b2a9.svg",
-          "features": [
-            "主流模型协议统一适配：兼容 OpenAI、Claude、Gemini 等标准接口格式，无缝对接各类开源与桌面客户端",
-            "多渠道负载均衡与故障转移：支持按权重分配上游通道与多 Key 轮询调度，提升高并发调用稳定性",
-            "精细化鉴权与请求安全过滤：内置 API 令牌分发、模型权限隔离与异常请求拦截，保障个人与团队网关安全",
-            "低延迟边缘代理与调用审计：优化跨区域 API 请求链路延迟，支持接口调用用量与消耗统计追踪"
-          ]
-        },
-        {
-          "id": "sublink-worker",
-          "name": "Sublink Worker",
-          "url": "https://sublink1.away.nyc.mn/",
-          "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
-          "icon": "/icons/1139a1aaf85e0935.ico",
-          "features": [
-            "Cloudflare Workers 边缘无服务器架构：依托全球边缘节点按需实时处理订阅请求，免维护独立后台服务器",
-            "主流客户端格式全面兼容：支持 Clash、Sing-box、Surge 等多种常见客户端配置文件解析与目标格式转换",
-            "灵活的节点过滤与分组策略：支持按地区关键词、正则匹配重命名、协议筛选及自定义策略组编排",
-            "可视化链接优化与即时导出：支持在线快速预览转换结果并生成可订阅链接，简化多设备配置维护流程"
-          ]
-        },
-        {
-          "id": "umami",
-          "name": "umami站点统计",
-          "url": "https://umami.hiing.net/",
-          "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
-          "icon": "/icons/2b7c14a90caee9eb.ico",
-          "features": [
-            "隐私友好且无 Cookie 追踪：不依赖跨站 Cookie 与指纹识别，默认符合 GDPR 等现代数据隐私合规要求",
-            "实时访客与核心指标看板：直观展示站点 PV、UV、跳出率、平均停留时长与热门受访页面排行",
-            "来源引荐与受众画像分析：清晰统计搜索引擎、社交媒体与外部链接引荐流量及访客设备、系统与地域分布",
-            "极简轻量化自托管部署：超低客户端脚本体积与服务端资源占用，不影响业务站点自身加载速度"
-          ]
-        },
-        {
-          "id": "online-paint",
-          "name": "在线画图",
-          "url": "https://draw.away.nyc.mn/",
-          "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
-          "icon": "/icons/8084948c1c2a1291.svg",
-          "features": [
-            "多模型 AI 图像生成：内置 Z-Image Turbo 与 Qwen 等图像生成模型，快速响应多样化风格出图需求",
-            "智能提示词优化辅助：内置提示词润色与扩展能力，帮助用户将简短灵感转化为高细节描述词",
-            "4 倍高清超分放大 (4x Upscaling)：支持对生成图像进行无损感官级清晰度增强，输出更锐利的高分辨率成品",
-            "深色创作界面与历史画廊：采用专注视觉呈现的暗色工作区，自动留存历史创作记录便于随时回溯与导出"
-          ]
-        },
-        {
           "id": "server-probe",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
@@ -5072,6 +5062,58 @@ export const mockData = {
             "多阶段自主发散与迭代检索：自动将复杂问题拆解为多条检索子路径，并根据中间结果动态追问补全盲区",
             "全流程思考链与证据可追溯：可视化展示检索关键词、已阅读信源列表与推理过程，降低黑箱幻觉风险",
             "结构化长篇综述研报输出：将多源信息去重、对比与交叉验证后，直接整理为逻辑清晰、带来源引用的研究报告"
+          ]
+        },
+        {
+          "id": "online-paint",
+          "name": "在线画图",
+          "url": "https://draw.away.nyc.mn/",
+          "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
+          "icon": "/icons/8084948c1c2a1291.svg",
+          "features": [
+            "多模型 AI 图像生成：内置 Z-Image Turbo 与 Qwen 等图像生成模型，快速响应多样化风格出图需求",
+            "智能提示词优化辅助：内置提示词润色与扩展能力，帮助用户将简短灵感转化为高细节描述词",
+            "4 倍高清超分放大 (4x Upscaling)：支持对生成图像进行无损感官级清晰度增强，输出更锐利的高分辨率成品",
+            "深色创作界面与历史画廊：采用专注视觉呈现的暗色工作区，自动留存历史创作记录便于随时回溯与导出"
+          ]
+        },
+        {
+          "id": "aways-api",
+          "name": "away's API",
+          "url": "https://api.hiing.net/",
+          "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
+          "icon": "/icons/83b89cbb0222b2a9.svg",
+          "features": [
+            "主流模型协议统一适配：兼容 OpenAI、Claude、Gemini 等标准接口格式，无缝对接各类开源与桌面客户端",
+            "多渠道负载均衡与故障转移：支持按权重分配上游通道与多 Key 轮询调度，提升高并发调用稳定性",
+            "精细化鉴权与请求安全过滤：内置 API 令牌分发、模型权限隔离与异常请求拦截，保障个人与团队网关安全",
+            "低延迟边缘代理与调用审计：优化跨区域 API 请求链路延迟，支持接口调用用量与消耗统计追踪"
+          ]
+        },
+        {
+          "id": "sublink-worker",
+          "name": "Sublink Worker",
+          "url": "https://sublink1.away.nyc.mn/",
+          "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
+          "icon": "/icons/1139a1aaf85e0935.ico",
+          "features": [
+            "Cloudflare Workers 边缘无服务器架构：依托全球边缘节点按需实时处理订阅请求，免维护独立后台服务器",
+            "主流客户端格式全面兼容：支持 Clash、Sing-box、Surge 等多种常见客户端配置文件解析与目标格式转换",
+            "灵活的节点过滤与分组策略：支持按地区关键词、正则匹配重命名、协议筛选及自定义策略组编排",
+            "可视化链接优化与即时导出：支持在线快速预览转换结果并生成可订阅链接，简化多设备配置维护流程"
+          ]
+        },
+        {
+          "id": "umami",
+          "name": "umami站点统计",
+          "url": "https://umami.hiing.net/",
+          "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
+          "icon": "/icons/2b7c14a90caee9eb.ico",
+          "features": [
+            "隐私友好且无 Cookie 追踪：不依赖跨站 Cookie 与指纹识别，默认符合 GDPR 等现代数据隐私合规要求",
+            "实时访客与核心指标看板：直观展示站点 PV、UV、跳出率、平均停留时长与热门受访页面排行",
+            "来源引荐与受众画像分析：清晰统计搜索引擎、社交媒体与外部链接引荐流量及访客设备、系统与地域分布",
+            "极简轻量化自托管部署：超低客户端脚本体积与服务端资源占用，不影响业务站点自身加载速度"
           ]
         }
       ]

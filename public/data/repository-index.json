@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-21T12:47:30.307Z",
-  "repositoryCount": 333,
+  "generatedAt": "2026-12-22T03:42:51.372Z",
+  "repositoryCount": 336,
   "repositories": {
     "0xfe-project/eta": {
-      "stars": 578,
-      "pushedAt": "2026-12-20T15:12:48Z",
+      "stars": 599,
+      "pushedAt": "2026-12-21T19:28:16Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -45,8 +45,8 @@
       ]
     },
     "1jehuang/jcode": {
-      "stars": 22993,
-      "pushedAt": "2026-12-20T19:34:52Z",
+      "stars": 23416,
+      "pushedAt": "2026-12-21T22:28:16Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -88,7 +88,7 @@
       ]
     },
     "666ghj/BettaFish": {
-      "stars": 42905,
+      "stars": 42904,
       "pushedAt": "2026-12-05T08:59:01Z",
       "language": "Python",
       "platforms": [],
@@ -100,7 +100,7 @@
       ]
     },
     "aaif-goose/goose": {
-      "stars": 57933,
+      "stars": 58003,
       "pushedAt": "2026-12-19T12:20:03Z",
       "language": "Rust",
       "platforms": [
@@ -129,8 +129,8 @@
       ]
     },
     "abcwyc/pi-agent-desktop": {
-      "stars": 1001,
-      "pushedAt": "2026-12-20T11:44:43Z",
+      "stars": 1003,
+      "pushedAt": "2026-12-21T03:07:27Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -157,7 +157,7 @@
       ]
     },
     "Abnerla/AI_paper": {
-      "stars": 810,
+      "stars": 809,
       "pushedAt": "2026-09-24T15:12:01Z",
       "language": "JavaScript",
       "platforms": [
@@ -171,7 +171,7 @@
     },
     "adirh3/Lumi": {
       "stars": 40,
-      "pushedAt": "2026-12-20T16:25:35Z",
+      "pushedAt": "2026-12-21T16:33:29Z",
       "language": "C#",
       "platforms": [
         "windows",
@@ -187,8 +187,8 @@
       ]
     },
     "Agentic-System-Lab/harness-relay": {
-      "stars": 73,
-      "pushedAt": "2026-12-20T16:45:27Z",
+      "stars": 74,
+      "pushedAt": "2026-12-21T23:05:28Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -204,8 +204,8 @@
       ]
     },
     "agentrail-co/software-factory": {
-      "stars": 133,
-      "pushedAt": "2026-12-19T13:18:15Z",
+      "stars": 137,
+      "pushedAt": "2026-12-21T08:26:34Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -222,8 +222,8 @@
       ]
     },
     "agentscope-ai/agentscope": {
-      "stars": 37793,
-      "pushedAt": "2026-12-18T04:20:21Z",
+      "stars": 37849,
+      "pushedAt": "2026-12-21T12:28:27Z",
       "language": "Python",
       "platforms": [],
       "capabilities": [
@@ -233,8 +233,8 @@
       ]
     },
     "agno-agi/agno": {
-      "stars": 43567,
-      "pushedAt": "2026-12-21T05:29:12Z",
+      "stars": 43575,
+      "pushedAt": "2026-12-21T23:09:43Z",
       "language": "Python",
       "platforms": [],
       "capabilities": [
@@ -281,8 +281,8 @@
       ]
     },
     "alexazhou/TogoSpace": {
-      "stars": 282,
-      "pushedAt": "2026-12-20T17:06:09Z",
+      "stars": 283,
+      "pushedAt": "2026-12-21T19:37:30Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -297,8 +297,8 @@
       ]
     },
     "alexsergivan/kwant": {
-      "stars": 725,
-      "pushedAt": "2026-12-20T20:13:33Z",
+      "stars": 735,
+      "pushedAt": "2026-12-21T23:30:32Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -315,7 +315,7 @@
       ]
     },
     "alfredxw/denova": {
-      "stars": 1106,
+      "stars": 1107,
       "pushedAt": "2026-12-11T04:08:47Z",
       "language": "Go",
       "platforms": [
@@ -331,8 +331,8 @@
       ]
     },
     "alookai/alook": {
-      "stars": 1685,
-      "pushedAt": "2026-12-20T20:29:39Z",
+      "stars": 1689,
+      "pushedAt": "2026-12-21T23:14:25Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -347,8 +347,8 @@
       ]
     },
     "alphaXiv/OpenResearch": {
-      "stars": 8885,
-      "pushedAt": "2026-12-20T11:27:43Z",
+      "stars": 8905,
+      "pushedAt": "2026-12-21T23:16:34Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -362,7 +362,7 @@
       ]
     },
     "am-will/gooey-pi": {
-      "stars": 985,
+      "stars": 988,
       "pushedAt": "2026-10-25T05:02:03Z",
       "language": "TypeScript",
       "platforms": [
@@ -391,8 +391,8 @@
       ]
     },
     "ANDRETRIPOL/OpenGhost": {
-      "stars": 589,
-      "pushedAt": "2026-12-13T20:40:09Z",
+      "stars": 593,
+      "pushedAt": "2026-12-21T09:36:38Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -405,8 +405,8 @@
       ]
     },
     "Anionex/banana-slides": {
-      "stars": 16239,
-      "pushedAt": "2026-12-20T05:00:46Z",
+      "stars": 16248,
+      "pushedAt": "2026-12-21T11:09:39Z",
       "language": "Python",
       "platforms": [],
       "capabilities": [
@@ -415,8 +415,8 @@
       ]
     },
     "anomalyco/opencode": {
-      "stars": 234765,
-      "pushedAt": "2026-12-20T20:33:18Z",
+      "stars": 235075,
+      "pushedAt": "2026-12-21T23:33:02Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -427,7 +427,7 @@
       ]
     },
     "anomalyco/opencode-rune": {
-      "stars": 2956,
+      "stars": 2950,
       "pushedAt": "2026-12-16T01:21:15Z",
       "language": "Rust",
       "platforms": [
@@ -441,8 +441,8 @@
       ]
     },
     "anomalyco/rune": {
-      "stars": 13348,
-      "pushedAt": "2026-12-20T20:34:16Z",
+      "stars": 13584,
+      "pushedAt": "2026-12-21T23:24:34Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -456,7 +456,7 @@
     },
     "anton-abyzov/specwithcode": {
       "stars": 31,
-      "pushedAt": "2026-12-20T18:26:53Z",
+      "pushedAt": "2026-12-21T23:13:06Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -471,8 +471,8 @@
       ]
     },
     "antvis/Sive": {
-      "stars": 79,
-      "pushedAt": "2026-12-21T02:40:48Z",
+      "stars": 80,
+      "pushedAt": "2026-12-21T13:45:31Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -484,8 +484,8 @@
       ]
     },
     "anywhere-labs/Agents-Anywhere": {
-      "stars": 4199,
-      "pushedAt": "2026-12-20T17:41:27Z",
+      "stars": 4216,
+      "pushedAt": "2026-12-21T20:09:06Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -501,8 +501,8 @@
       ]
     },
     "anywhere-labs/dsh-desktop": {
-      "stars": 38008,
-      "pushedAt": "2026-12-20T08:11:30Z",
+      "stars": 38049,
+      "pushedAt": "2026-12-21T18:48:56Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -516,8 +516,8 @@
       ]
     },
     "apache/maka": {
-      "stars": 6092,
-      "pushedAt": "2026-12-20T20:20:18Z",
+      "stars": 6115,
+      "pushedAt": "2026-12-21T19:28:33Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -532,8 +532,8 @@
       ]
     },
     "ApodexAI/FrontierAgent": {
-      "stars": 5081,
-      "pushedAt": "2026-12-20T20:21:10Z",
+      "stars": 5080,
+      "pushedAt": "2026-12-21T22:18:36Z",
       "language": "Python",
       "platforms": [
         "macos"
@@ -547,7 +547,7 @@
       ]
     },
     "AQBot-Desktop/AQBot": {
-      "stars": 963,
+      "stars": 964,
       "pushedAt": "2026-11-30T10:18:42Z",
       "language": "Rust",
       "platforms": [
@@ -560,7 +560,7 @@
       ]
     },
     "aspectly-labs/Mikka": {
-      "stars": 90,
+      "stars": 91,
       "pushedAt": "2026-12-18T20:50:35Z",
       "language": "TypeScript",
       "platforms": [
@@ -576,8 +576,8 @@
       ]
     },
     "ayuayue/PiDeck": {
-      "stars": 1290,
-      "pushedAt": "2026-12-20T17:01:42Z",
+      "stars": 1291,
+      "pushedAt": "2026-12-21T20:52:12Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -601,7 +601,7 @@
       ]
     },
     "binary-husky/gpt_academic": {
-      "stars": 71791,
+      "stars": 71788,
       "pushedAt": "2026-01-25T12:33:10Z",
       "language": "Python",
       "platforms": [
@@ -615,8 +615,8 @@
       ]
     },
     "block/buzz": {
-      "stars": 38181,
-      "pushedAt": "2026-12-20T20:31:29Z",
+      "stars": 38195,
+      "pushedAt": "2026-12-21T23:18:50Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -630,8 +630,8 @@
       ]
     },
     "bottomless/agent-duel": {
-      "stars": 112,
-      "pushedAt": "2026-12-21T11:26:26Z",
+      "stars": 115,
+      "pushedAt": "2026-12-21T20:00:10Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -653,8 +653,8 @@
       ]
     },
     "bytedance/deer-flow": {
-      "stars": 86650,
-      "pushedAt": "2026-12-20T14:29:01Z",
+      "stars": 86686,
+      "pushedAt": "2026-12-21T16:01:31Z",
       "language": "Python",
       "platforms": [],
       "capabilities": [
@@ -681,8 +681,8 @@
       ]
     },
     "can1357/oh-my-pi": {
-      "stars": 41609,
-      "pushedAt": "2026-12-21T07:20:43Z",
+      "stars": 41695,
+      "pushedAt": "2026-12-21T22:56:53Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -706,8 +706,8 @@
       ]
     },
     "ccch1mneyyy/dsh-go": {
-      "stars": 67166,
-      "pushedAt": "2026-12-20T20:30:17Z",
+      "stars": 68824,
+      "pushedAt": "2026-12-21T20:59:44Z",
       "language": "Dart",
       "platforms": [
         "windows",
@@ -722,8 +722,8 @@
       ]
     },
     "chaitin/MonkeyCode": {
-      "stars": 5564,
-      "pushedAt": "2026-12-20T11:46:07Z",
+      "stars": 5570,
+      "pushedAt": "2026-12-21T12:20:17Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -753,8 +753,8 @@
       ]
     },
     "CherryHQ/cherry-studio": {
-      "stars": 54640,
-      "pushedAt": "2026-12-20T20:17:28Z",
+      "stars": 54677,
+      "pushedAt": "2026-12-21T23:16:53Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -788,7 +788,7 @@
     },
     "cloudflare/vibesdk": {
       "stars": 5510,
-      "pushedAt": "2026-10-22T01:20:01Z",
+      "pushedAt": "2026-12-21T06:40:11Z",
       "language": "TypeScript",
       "platforms": [],
       "capabilities": [
@@ -796,8 +796,8 @@
       ]
     },
     "cloveric/tarobird": {
-      "stars": 800,
-      "pushedAt": "2026-12-20T18:30:18Z",
+      "stars": 826,
+      "pushedAt": "2026-12-21T23:10:55Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -832,8 +832,8 @@
       ]
     },
     "CopilotKit/OpenBot": {
-      "stars": 16585,
-      "pushedAt": "2026-12-20T20:31:39Z",
+      "stars": 16660,
+      "pushedAt": "2026-12-21T23:17:15Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -850,8 +850,8 @@
       ]
     },
     "CopilotKit/OpenMuse": {
-      "stars": 6722,
-      "pushedAt": "2026-12-20T13:22:29Z",
+      "stars": 6723,
+      "pushedAt": "2026-12-21T20:40:57Z",
       "language": "TypeScript",
       "platforms": [
         "android",
@@ -878,8 +878,8 @@
       ]
     },
     "cristicretu/diri": {
-      "stars": 629,
-      "pushedAt": "2026-12-20T20:29:32Z",
+      "stars": 635,
+      "pushedAt": "2026-12-21T21:33:43Z",
       "language": "Odin",
       "platforms": [
         "windows",
@@ -891,8 +891,8 @@
       ]
     },
     "crynta/terax-ai": {
-      "stars": 9527,
-      "pushedAt": "2026-12-20T17:03:46Z",
+      "stars": 9530,
+      "pushedAt": "2026-12-21T07:08:59Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -944,7 +944,7 @@
     },
     "current/matter": {
       "stars": 333,
-      "pushedAt": "2026-12-21T05:50:18Z",
+      "pushedAt": "2026-12-21T19:41:18Z",
       "language": "TypeScript",
       "platforms": [
         "macos",
@@ -974,7 +974,7 @@
     },
     "danielbill/pi-flash": {
       "stars": 97,
-      "pushedAt": "2026-12-21T01:01:25Z",
+      "pushedAt": "2026-12-21T23:33:40Z",
       "language": "Rust",
       "platforms": [
         "windows"
@@ -987,8 +987,8 @@
       ]
     },
     "dataelement/bisheng": {
-      "stars": 12657,
-      "pushedAt": "2026-12-18T15:50:12Z",
+      "stars": 12680,
+      "pushedAt": "2026-12-21T16:19:35Z",
       "language": "Python",
       "platforms": [],
       "capabilities": [
@@ -1000,8 +1000,8 @@
       ]
     },
     "dataelement/dsh-desktop": {
-      "stars": 20918,
-      "pushedAt": "2026-12-20T11:10:24Z",
+      "stars": 20983,
+      "pushedAt": "2026-12-21T09:48:48Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -1015,7 +1015,7 @@
     },
     "datagallery-ai/dataagent": {
       "stars": 666,
-      "pushedAt": "2026-12-19T02:15:31Z",
+      "pushedAt": "2026-12-21T11:15:29Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -1044,7 +1044,7 @@
       ]
     },
     "deer-flow/llm-space": {
-      "stars": 2210,
+      "stars": 2213,
       "pushedAt": "2026-11-09T08:51:52Z",
       "language": "TypeScript",
       "platforms": [
@@ -1081,8 +1081,8 @@
       ]
     },
     "different-ai/openwork": {
-      "stars": 24833,
-      "pushedAt": "2026-12-20T16:23:36Z",
+      "stars": 24844,
+      "pushedAt": "2026-12-21T23:32:40Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1114,7 +1114,7 @@
     },
     "dokyit/Trek": {
       "stars": 38,
-      "pushedAt": "2026-12-20T18:59:25Z",
+      "pushedAt": "2026-12-21T21:32:26Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -1141,8 +1141,8 @@
       ]
     },
     "dsh-tauri/deepseek-harness-desktop": {
-      "stars": 3713,
-      "pushedAt": "2026-12-19T21:18:17Z",
+      "stars": 3719,
+      "pushedAt": "2026-12-21T18:40:16Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -1155,7 +1155,7 @@
       ]
     },
     "earayu/Mingle": {
-      "stars": 234,
+      "stars": 235,
       "pushedAt": "2026-12-20T08:55:24Z",
       "language": "TypeScript",
       "platforms": [
@@ -1169,8 +1169,8 @@
       ]
     },
     "Eas00000n/OpenFish": {
-      "stars": 195,
-      "pushedAt": "2026-12-20T05:49:24Z",
+      "stars": 216,
+      "pushedAt": "2026-12-21T17:28:11Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1184,13 +1184,12 @@
       ]
     },
     "edison7009/EchoBird": {
-      "stars": 3634,
-      "pushedAt": "2026-12-20T18:28:24Z",
+      "stars": 3633,
+      "pushedAt": "2026-12-21T23:03:36Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
-        "macos",
-        "ios"
+        "macos"
       ],
       "capabilities": [
         "MCP 扩展",
@@ -1199,8 +1198,8 @@
       ]
     },
     "egoist/lorca": {
-      "stars": 399,
-      "pushedAt": "2026-12-20T04:12:33Z",
+      "stars": 401,
+      "pushedAt": "2026-12-21T04:43:00Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -1215,8 +1214,8 @@
       ]
     },
     "egoist/mygo": {
-      "stars": 8656,
-      "pushedAt": "2026-12-20T20:30:56Z",
+      "stars": 8704,
+      "pushedAt": "2026-12-21T23:21:31Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -1240,7 +1239,7 @@
       ]
     },
     "egoist/waku": {
-      "stars": 1639,
+      "stars": 1640,
       "pushedAt": "2026-12-04T09:08:48Z",
       "language": "Rust",
       "platforms": [
@@ -1253,8 +1252,8 @@
       ]
     },
     "EKKOLearnAI/ekko-studio": {
-      "stars": 12045,
-      "pushedAt": "2026-12-19T11:10:25Z",
+      "stars": 12065,
+      "pushedAt": "2026-12-21T08:51:51Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1269,8 +1268,8 @@
       ]
     },
     "elie222/rakazo": {
-      "stars": 12203,
-      "pushedAt": "2026-12-20T19:52:55Z",
+      "stars": 12318,
+      "pushedAt": "2026-12-21T22:10:15Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1290,7 +1289,7 @@
     },
     "Emanuele-web04/synara": {
       "stars": 2466,
-      "pushedAt": "2026-12-20T19:35:59Z",
+      "pushedAt": "2026-12-21T21:16:26Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1321,7 +1320,7 @@
       ]
     },
     "ericwang915/agent-hive": {
-      "stars": 33,
+      "stars": 34,
       "pushedAt": "2026-12-05T11:53:35Z",
       "language": "JavaScript",
       "platforms": [
@@ -1334,7 +1333,7 @@
       ]
     },
     "esengine/DeepSeek-Reasonix": {
-      "stars": 35919,
+      "stars": 35908,
       "pushedAt": "2026-11-12T08:30:31Z",
       "language": "Go",
       "platforms": [
@@ -1349,7 +1348,7 @@
       ]
     },
     "EthanYoQ/AI-Novel-Writer": {
-      "stars": 3449,
+      "stars": 3468,
       "pushedAt": "2026-12-20T14:12:59Z",
       "language": "TypeScript",
       "platforms": [
@@ -1408,8 +1407,8 @@
       ]
     },
     "EverMind-AI/Raven": {
-      "stars": 6468,
-      "pushedAt": "2026-12-20T20:27:32Z",
+      "stars": 6477,
+      "pushedAt": "2026-12-21T20:53:03Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -1423,7 +1422,7 @@
       ]
     },
     "fastclaw-ai/fastclaw": {
-      "stars": 1422,
+      "stars": 1423,
       "pushedAt": "2026-12-15T13:14:22Z",
       "language": "Go",
       "platforms": [
@@ -1446,8 +1445,8 @@
       ]
     },
     "Fei-Craft/DS-Bot": {
-      "stars": 10830,
-      "pushedAt": "2026-12-21T05:29:06Z",
+      "stars": 10856,
+      "pushedAt": "2026-12-21T23:21:01Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -1465,8 +1464,8 @@
       ]
     },
     "felinics/Memoh": {
-      "stars": 2848,
-      "pushedAt": "2026-12-20T19:36:32Z",
+      "stars": 2851,
+      "pushedAt": "2026-12-21T18:35:41Z",
       "language": "Go",
       "platforms": [],
       "capabilities": [
@@ -1478,8 +1477,8 @@
       ]
     },
     "ferretgeek/prokbot-plus": {
-      "stars": 201,
-      "pushedAt": "2026-12-20T09:18:47Z",
+      "stars": 203,
+      "pushedAt": "2026-12-21T20:07:59Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -1496,7 +1495,7 @@
     },
     "finchtoys/finch-releases": {
       "stars": 87,
-      "pushedAt": "2026-12-19T23:01:13Z",
+      "pushedAt": "2026-12-21T16:16:26Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1509,8 +1508,8 @@
       ]
     },
     "firecrawl/yoji": {
-      "stars": 697,
-      "pushedAt": "2026-12-14T16:30:13Z",
+      "stars": 698,
+      "pushedAt": "2026-12-21T19:56:14Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1523,8 +1522,8 @@
       ]
     },
     "FireSpoonYZ/PiBot": {
-      "stars": 59,
-      "pushedAt": "2026-12-20T14:11:27Z",
+      "stars": 60,
+      "pushedAt": "2026-12-21T07:37:50Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -1538,13 +1537,14 @@
       ]
     },
     "flyhero/antumi": {
-      "stars": 1345,
-      "pushedAt": "2026-12-20T16:02:07Z",
+      "stars": 1360,
+      "pushedAt": "2026-12-21T16:17:11Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
         "macos",
-        "android"
+        "android",
+        "ios"
       ],
       "capabilities": [
         "多 Agent",
@@ -1569,8 +1569,8 @@
       ]
     },
     "ftooling/fcode": {
-      "stars": 198,
-      "pushedAt": "2026-12-21T00:30:57Z",
+      "stars": 204,
+      "pushedAt": "2026-12-21T22:09:30Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -1580,12 +1580,13 @@
         "多 Agent",
         "MCP 扩展",
         "长期记忆",
+        "本地部署",
         "终端工作流",
         "工作流自动化"
       ]
     },
     "FuturixAI-and-Quantum-Works/Prism-Legal-OS": {
-      "stars": 224,
+      "stars": 223,
       "pushedAt": "2026-10-03T13:26:06Z",
       "language": "TypeScript",
       "platforms": [],
@@ -1595,7 +1596,7 @@
       ]
     },
     "GanyuanRan/Autoloom": {
-      "stars": 525,
+      "stars": 541,
       "pushedAt": "2026-12-17T10:01:36Z",
       "language": "JavaScript",
       "platforms": [
@@ -1609,8 +1610,8 @@
       ]
     },
     "GCWing/OpenBitFun": {
-      "stars": 4836,
-      "pushedAt": "2026-12-20T19:16:32Z",
+      "stars": 4845,
+      "pushedAt": "2026-12-21T21:47:45Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -1626,8 +1627,8 @@
       ]
     },
     "Gentleman-Programming/gentle-shell": {
-      "stars": 3512,
-      "pushedAt": "2026-12-20T09:55:59Z",
+      "stars": 3523,
+      "pushedAt": "2026-12-21T19:14:41Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1643,8 +1644,8 @@
       ]
     },
     "getpaseo/paseo": {
-      "stars": 28500,
-      "pushedAt": "2026-12-20T20:33:23Z",
+      "stars": 28572,
+      "pushedAt": "2026-12-21T23:30:13Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1659,8 +1660,8 @@
       ]
     },
     "gi-dellav/zerostack": {
-      "stars": 1805,
-      "pushedAt": "2026-12-16T15:24:12Z",
+      "stars": 1807,
+      "pushedAt": "2026-12-21T13:58:22Z",
       "language": "Rust",
       "platforms": [
         "macos"
@@ -1674,8 +1675,8 @@
       ]
     },
     "gloom-sh/gloomberb": {
-      "stars": 2945,
-      "pushedAt": "2026-12-20T13:51:25Z",
+      "stars": 2949,
+      "pushedAt": "2026-12-21T23:33:45Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -1690,7 +1691,7 @@
     },
     "gvenusleo/Atlas": {
       "stars": 0,
-      "pushedAt": "2026-12-20T15:58:01Z",
+      "pushedAt": "2026-12-21T10:38:17Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -1702,7 +1703,7 @@
       ]
     },
     "hAcKlyc/MyAgents": {
-      "stars": 601,
+      "stars": 607,
       "pushedAt": "2026-12-20T07:38:44Z",
       "language": "TypeScript",
       "platforms": [
@@ -1717,7 +1718,7 @@
       ]
     },
     "hanshuaikang/nezha": {
-      "stars": 1903,
+      "stars": 1902,
       "pushedAt": "2026-09-17T15:32:45Z",
       "language": "TypeScript",
       "platforms": [
@@ -1730,7 +1731,7 @@
       ]
     },
     "hardbeat920/monocode": {
-      "stars": 4505,
+      "stars": 4514,
       "pushedAt": "2026-11-12T08:35:54Z",
       "language": "Rust",
       "platforms": [
@@ -1743,8 +1744,8 @@
       ]
     },
     "HarnessMD/munder-difflin": {
-      "stars": 10691,
-      "pushedAt": "2026-12-20T19:56:46Z",
+      "stars": 10702,
+      "pushedAt": "2026-12-21T22:04:32Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -1761,7 +1762,7 @@
     },
     "henrykbrzoska/bebok": {
       "stars": 17,
-      "pushedAt": "2026-12-20T20:38:29Z",
+      "pushedAt": "2026-12-21T15:54:45Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -1777,7 +1778,7 @@
     },
     "hjxwz123/Aivory": {
       "stars": 125,
-      "pushedAt": "2026-12-20T04:04:09Z",
+      "pushedAt": "2026-12-21T09:59:04Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -1791,7 +1792,7 @@
       ]
     },
     "HKUDS/AgentSpace": {
-      "stars": 1043,
+      "stars": 1042,
       "pushedAt": "2026-07-24T03:40:37Z",
       "language": "TypeScript",
       "platforms": [
@@ -1804,8 +1805,8 @@
       ]
     },
     "HKUDS/DeepTutor": {
-      "stars": 68407,
-      "pushedAt": "2026-12-20T11:23:35Z",
+      "stars": 68595,
+      "pushedAt": "2026-12-21T21:11:25Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -1820,8 +1821,8 @@
       ]
     },
     "hongfaqiu/rokbot": {
-      "stars": 338,
-      "pushedAt": "2026-12-18T15:51:43Z",
+      "stars": 339,
+      "pushedAt": "2026-12-21T14:50:32Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -1894,8 +1895,8 @@
       ]
     },
     "iAmCorey/Wake": {
-      "stars": 1644,
-      "pushedAt": "2026-12-20T06:13:13Z",
+      "stars": 1647,
+      "pushedAt": "2026-12-21T10:02:48Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -1908,7 +1909,7 @@
       ]
     },
     "iflytek/astron-agent": {
-      "stars": 8952,
+      "stars": 8954,
       "pushedAt": "2026-12-16T09:40:18Z",
       "language": "Python",
       "platforms": [],
@@ -1921,8 +1922,8 @@
       ]
     },
     "intent-hq/intent": {
-      "stars": 522,
-      "pushedAt": "2026-12-20T19:42:16Z",
+      "stars": 523,
+      "pushedAt": "2026-12-21T23:03:06Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -1940,7 +1941,7 @@
       ]
     },
     "iOfficeAI/AionUi": {
-      "stars": 34949,
+      "stars": 34965,
       "pushedAt": "2026-11-05T05:31:20Z",
       "language": "TypeScript",
       "platforms": [
@@ -1971,7 +1972,7 @@
     },
     "J3n5en/EnsoCode": {
       "stars": 166,
-      "pushedAt": "2026-12-20T16:51:16Z",
+      "pushedAt": "2026-12-21T13:06:03Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2019,7 +2020,7 @@
     },
     "jerryfane/herdrup-desktop": {
       "stars": 6,
-      "pushedAt": "2026-12-20T19:08:20Z",
+      "pushedAt": "2026-12-21T19:51:18Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2032,8 +2033,8 @@
       ]
     },
     "JetBrains/thinkrail": {
-      "stars": 8631,
-      "pushedAt": "2026-12-20T19:33:55Z",
+      "stars": 8634,
+      "pushedAt": "2026-12-21T11:14:06Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2048,7 +2049,7 @@
     },
     "juliakrivchikova/AccordAgents-desktop-app": {
       "stars": 44,
-      "pushedAt": "2026-12-21T07:46:10Z",
+      "pushedAt": "2026-12-21T23:31:51Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2076,8 +2077,8 @@
       ]
     },
     "kaishi00/hermes-conduit-desktop": {
-      "stars": 195,
-      "pushedAt": "2026-12-20T20:31:10Z",
+      "stars": 209,
+      "pushedAt": "2026-12-21T20:46:05Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2087,13 +2088,15 @@
       "capabilities": [
         "多 Agent",
         "MCP 扩展",
+        "本地部署",
+        "数据/研究",
         "工作流自动化",
         "Bot"
       ]
     },
     "KettuAI/Kettu": {
-      "stars": 1560,
-      "pushedAt": "2026-12-20T20:32:58Z",
+      "stars": 1612,
+      "pushedAt": "2026-12-21T23:08:24Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2110,7 +2113,7 @@
       ]
     },
     "khoj-ai/khoj": {
-      "stars": 38504,
+      "stars": 38514,
       "pushedAt": "2026-12-20T06:51:54Z",
       "language": "Python",
       "platforms": [
@@ -2125,7 +2128,7 @@
     },
     "kkkk2323/droi": {
       "stars": 15,
-      "pushedAt": "2026-12-20T09:26:00Z",
+      "pushedAt": "2026-12-21T13:21:49Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -2152,8 +2155,8 @@
       ]
     },
     "KnockOutEZ/wigolo": {
-      "stars": 5733,
-      "pushedAt": "2026-12-20T10:46:44Z",
+      "stars": 5732,
+      "pushedAt": "2026-12-21T12:55:07Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2179,8 +2182,8 @@
       ]
     },
     "Kohaku-Lab/KohakuTerrarium": {
-      "stars": 565,
-      "pushedAt": "2026-12-20T09:15:58Z",
+      "stars": 566,
+      "pushedAt": "2026-12-21T18:59:07Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -2195,11 +2198,12 @@
       ]
     },
     "krewbot-organization/LocalMuse": {
-      "stars": 32,
-      "pushedAt": "2026-12-21T09:22:08Z",
+      "stars": 33,
+      "pushedAt": "2026-12-21T22:55:24Z",
       "language": "TypeScript",
       "platforms": [
         "macos",
+        "android",
         "ios"
       ],
       "capabilities": [
@@ -2211,8 +2215,8 @@
       ]
     },
     "KunAgent/Kun": {
-      "stars": 6400,
-      "pushedAt": "2026-12-20T10:45:36Z",
+      "stars": 6399,
+      "pushedAt": "2026-12-21T12:11:34Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2230,7 +2234,7 @@
       ]
     },
     "l0ng-ai/tty7": {
-      "stars": 1614,
+      "stars": 1619,
       "pushedAt": "2026-12-19T21:25:59Z",
       "language": "Rust",
       "platforms": [
@@ -2243,8 +2247,8 @@
       ]
     },
     "langbot-app/LangBot": {
-      "stars": 26281,
-      "pushedAt": "2026-12-20T18:59:05Z",
+      "stars": 26534,
+      "pushedAt": "2026-12-21T19:24:11Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -2259,8 +2263,8 @@
       ]
     },
     "ldjx7/multi-agent-account-manager": {
-      "stars": 1553,
-      "pushedAt": "2026-12-20T17:02:21Z",
+      "stars": 1664,
+      "pushedAt": "2026-12-21T17:03:53Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -2292,8 +2296,8 @@
       ]
     },
     "letta-ai/letta-code": {
-      "stars": 4045,
-      "pushedAt": "2026-12-20T17:13:02Z",
+      "stars": 4052,
+      "pushedAt": "2026-12-21T23:27:58Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2308,8 +2312,8 @@
       ]
     },
     "lfnovo/open-notebook": {
-      "stars": 43036,
-      "pushedAt": "2026-12-18T12:52:32Z",
+      "stars": 43063,
+      "pushedAt": "2026-12-20T21:42:41Z",
       "language": "TypeScript",
       "platforms": [],
       "capabilities": [
@@ -2321,8 +2325,8 @@
       ]
     },
     "lidge-jun/opencodex": {
-      "stars": 19152,
-      "pushedAt": "2026-12-20T18:02:00Z",
+      "stars": 19163,
+      "pushedAt": "2026-12-21T23:25:20Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2370,7 +2374,7 @@
       ]
     },
     "linyqh/NarratoAI": {
-      "stars": 12158,
+      "stars": 12178,
       "pushedAt": "2026-10-24T17:22:04Z",
       "language": "Python",
       "platforms": [
@@ -2383,8 +2387,8 @@
       ]
     },
     "lobehub/lobehub": {
-      "stars": 86796,
-      "pushedAt": "2026-12-20T18:36:53Z",
+      "stars": 86812,
+      "pushedAt": "2026-12-21T23:25:03Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2397,8 +2401,8 @@
       ]
     },
     "LodyAI/Lody": {
-      "stars": 1958,
-      "pushedAt": "2026-12-20T16:22:18Z",
+      "stars": 1960,
+      "pushedAt": "2026-12-21T23:33:33Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2415,8 +2419,8 @@
       ]
     },
     "looplj/reveric": {
-      "stars": 1213,
-      "pushedAt": "2026-12-20T16:03:04Z",
+      "stars": 1219,
+      "pushedAt": "2026-12-21T18:02:20Z",
       "language": "Dart",
       "platforms": [
         "windows",
@@ -2431,8 +2435,8 @@
       ]
     },
     "loopx-project/loopx": {
-      "stars": 6880,
-      "pushedAt": "2026-12-20T20:27:13Z",
+      "stars": 6885,
+      "pushedAt": "2026-12-21T23:28:53Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -2447,8 +2451,8 @@
       ]
     },
     "lsdefine/GenericAgent": {
-      "stars": 14589,
-      "pushedAt": "2026-12-19T01:25:38Z",
+      "stars": 14592,
+      "pushedAt": "2026-12-21T03:08:00Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -2501,8 +2505,8 @@
       ]
     },
     "mainplane-ai/mainplane": {
-      "stars": 1055,
-      "pushedAt": "2026-12-20T15:37:48Z",
+      "stars": 1059,
+      "pushedAt": "2026-12-21T22:11:59Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -2517,8 +2521,8 @@
       ]
     },
     "makecindy/cindy": {
-      "stars": 11342,
-      "pushedAt": "2026-12-20T20:27:07Z",
+      "stars": 11371,
+      "pushedAt": "2026-12-21T23:32:28Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2534,8 +2538,8 @@
       ]
     },
     "makeplane/plane": {
-      "stars": 64460,
-      "pushedAt": "2026-12-19T14:02:45Z",
+      "stars": 64501,
+      "pushedAt": "2026-12-21T23:33:12Z",
       "language": "TypeScript",
       "platforms": [],
       "capabilities": [
@@ -2545,8 +2549,8 @@
       ]
     },
     "Mangi-11/Eta": {
-      "stars": 3771,
-      "pushedAt": "2026-12-17T11:26:51Z",
+      "stars": 3800,
+      "pushedAt": "2026-12-21T13:00:54Z",
       "language": "Kotlin",
       "platforms": [
         "android"
@@ -2573,7 +2577,7 @@
     },
     "MayDay-wpf/snow-app": {
       "stars": 180,
-      "pushedAt": "2026-12-20T11:01:56Z",
+      "pushedAt": "2026-12-21T13:52:28Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2587,8 +2591,8 @@
       ]
     },
     "MemTensor/memmy-agent": {
-      "stars": 2415,
-      "pushedAt": "2026-12-18T17:30:12Z",
+      "stars": 2416,
+      "pushedAt": "2026-12-21T12:07:37Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2604,8 +2608,8 @@
       ]
     },
     "microsoft/FreeHand": {
-      "stars": 13967,
-      "pushedAt": "2026-12-21T12:04:33Z",
+      "stars": 14053,
+      "pushedAt": "2026-12-21T21:33:15Z",
       "language": "Python",
       "platforms": [
         "macos",
@@ -2618,7 +2622,7 @@
     },
     "migsilva89/miolo": {
       "stars": 18,
-      "pushedAt": "2026-12-19T16:50:21Z",
+      "pushedAt": "2026-12-21T21:01:59Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2635,8 +2639,8 @@
       ]
     },
     "milind-soni/OpenMausBot": {
-      "stars": 32954,
-      "pushedAt": "2026-12-20T17:10:32Z",
+      "stars": 33025,
+      "pushedAt": "2026-12-21T14:59:55Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2652,7 +2656,7 @@
     },
     "mindfn/hostlet": {
       "stars": 9,
-      "pushedAt": "2026-12-20T11:34:12Z",
+      "pushedAt": "2026-12-21T16:05:42Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2669,7 +2673,7 @@
       ]
     },
     "mindfold-ai/Trellis": {
-      "stars": 15204,
+      "stars": 15216,
       "pushedAt": "2026-09-29T12:35:32Z",
       "language": "TypeScript",
       "platforms": [],
@@ -2698,7 +2702,7 @@
       ]
     },
     "minghinmatthewlam/pi-gui": {
-      "stars": 1558,
+      "stars": 1563,
       "pushedAt": "2026-11-02T16:26:34Z",
       "language": "TypeScript",
       "platforms": [
@@ -2713,7 +2717,7 @@
     },
     "mobius-system/mobius": {
       "stars": 157,
-      "pushedAt": "2026-12-09T11:27:15Z",
+      "pushedAt": "2026-12-21T15:52:28Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2741,8 +2745,8 @@
       ]
     },
     "moltis-org/moltis": {
-      "stars": 3028,
-      "pushedAt": "2026-12-20T20:12:03Z",
+      "stars": 3031,
+      "pushedAt": "2026-12-21T22:07:11Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -2760,8 +2764,8 @@
       ]
     },
     "Mouseww/Prometheus": {
-      "stars": 174,
-      "pushedAt": "2026-12-20T06:32:57Z",
+      "stars": 176,
+      "pushedAt": "2026-12-21T07:38:29Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2779,7 +2783,7 @@
       ]
     },
     "mrnote-ai/MRNote": {
-      "stars": 3841,
+      "stars": 3953,
       "pushedAt": "2026-12-20T16:28:04Z",
       "language": "TypeScript",
       "platforms": [
@@ -2794,7 +2798,7 @@
       ]
     },
     "msitarzewski/agency-agents": {
-      "stars": 177049,
+      "stars": 177174,
       "pushedAt": "2026-12-20T03:12:39Z",
       "language": "Shell",
       "platforms": [
@@ -2809,8 +2813,8 @@
       ]
     },
     "multica-ai/multica": {
-      "stars": 61056,
-      "pushedAt": "2026-12-20T20:27:44Z",
+      "stars": 61202,
+      "pushedAt": "2026-12-21T19:11:03Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -2827,7 +2831,7 @@
     },
     "murray17/rovai-ai": {
       "stars": 297,
-      "pushedAt": "2026-12-20T13:52:19Z",
+      "pushedAt": "2026-12-21T16:58:46Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -2853,8 +2857,8 @@
       ]
     },
     "nano-muse/nanoMuse": {
-      "stars": 4748,
-      "pushedAt": "2026-12-20T03:22:22Z",
+      "stars": 4782,
+      "pushedAt": "2026-12-21T03:25:01Z",
       "language": "Kotlin",
       "platforms": [
         "windows",
@@ -2869,7 +2873,7 @@
       ]
     },
     "Narcooo/inkos": {
-      "stars": 11828,
+      "stars": 11841,
       "pushedAt": "2026-12-13T06:29:32Z",
       "language": "TypeScript",
       "platforms": [],
@@ -2891,8 +2895,8 @@
       ]
     },
     "netease-youdao/LobsterAI": {
-      "stars": 6803,
-      "pushedAt": "2026-12-18T14:50:14Z",
+      "stars": 6813,
+      "pushedAt": "2026-12-21T15:06:08Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2907,8 +2911,8 @@
       ]
     },
     "NeuralNomadsAI/CodeNomad": {
-      "stars": 2714,
-      "pushedAt": "2026-12-21T07:37:13Z",
+      "stars": 2717,
+      "pushedAt": "2026-12-21T23:29:35Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -2921,7 +2925,7 @@
       ]
     },
     "nexu-io/nexu": {
-      "stars": 3296,
+      "stars": 3297,
       "pushedAt": "2026-04-26T13:40:30Z",
       "language": "TypeScript",
       "platforms": [
@@ -2937,8 +2941,8 @@
       ]
     },
     "nexu-io/open-design": {
-      "stars": 112904,
-      "pushedAt": "2026-12-20T18:04:52Z",
+      "stars": 113033,
+      "pushedAt": "2026-12-21T18:04:24Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2954,8 +2958,8 @@
       ]
     },
     "Niko1221/Strata": {
-      "stars": 66979,
-      "pushedAt": "2026-12-20T23:42:34Z",
+      "stars": 67371,
+      "pushedAt": "2026-12-21T18:00:09Z",
       "language": "C++",
       "platforms": [
         "windows",
@@ -2978,7 +2982,7 @@
     },
     "nuwax-ai/nuwax": {
       "stars": 930,
-      "pushedAt": "2026-12-19T02:51:41Z",
+      "pushedAt": "2026-12-21T12:59:50Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -2993,8 +2997,8 @@
       ]
     },
     "odysseus-dev/odysseus": {
-      "stars": 96493,
-      "pushedAt": "2026-12-18T09:38:13Z",
+      "stars": 96515,
+      "pushedAt": "2026-12-21T20:30:09Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -3007,8 +3011,8 @@
       ]
     },
     "omnigent-ai/omnigent": {
-      "stars": 11876,
-      "pushedAt": "2026-12-20T20:24:19Z",
+      "stars": 11890,
+      "pushedAt": "2026-12-21T23:31:29Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -3021,15 +3025,17 @@
       ]
     },
     "omnimind-ai/OmniBot": {
-      "stars": 2145,
-      "pushedAt": "2026-12-17T13:32:40Z",
+      "stars": 2146,
+      "pushedAt": "2026-12-21T17:29:50Z",
       "language": "Dart",
       "platforms": [
         "android"
       ],
       "capabilities": [
         "MCP 扩展",
+        "本地部署",
         "终端工作流",
+        "数据/研究",
         "工作流自动化",
         "Bot"
       ]
@@ -3048,8 +3054,8 @@
       ]
     },
     "open-pencil/open-pencil": {
-      "stars": 10924,
-      "pushedAt": "2026-12-20T16:31:47Z",
+      "stars": 10962,
+      "pushedAt": "2026-12-21T13:41:01Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3064,7 +3070,7 @@
       ]
     },
     "OpenBB-finance/OpenBB": {
-      "stars": 76655,
+      "stars": 76730,
       "pushedAt": "2026-11-29T20:31:11Z",
       "language": "Python",
       "platforms": [
@@ -3080,8 +3086,8 @@
       ]
     },
     "openchamber/openchamber": {
-      "stars": 13902,
-      "pushedAt": "2026-12-20T20:29:32Z",
+      "stars": 13939,
+      "pushedAt": "2026-12-21T22:48:07Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3095,7 +3101,7 @@
       ]
     },
     "OpenCoworkAI/open-codesign": {
-      "stars": 8365,
+      "stars": 8367,
       "pushedAt": "2026-12-19T19:24:02Z",
       "language": "TypeScript",
       "platforms": [
@@ -3109,8 +3115,8 @@
       ]
     },
     "openfilm/openfilm": {
-      "stars": 11003,
-      "pushedAt": "2026-12-20T17:53:24Z",
+      "stars": 11046,
+      "pushedAt": "2026-12-21T18:51:00Z",
       "language": "JavaScript",
       "platforms": [
         "windows",
@@ -3122,8 +3128,8 @@
       ]
     },
     "OpenHands/OpenHands": {
-      "stars": 95953,
-      "pushedAt": "2026-12-20T14:14:44Z",
+      "stars": 96044,
+      "pushedAt": "2026-12-21T23:19:18Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3136,7 +3142,7 @@
       ]
     },
     "OpenMinis/OpenMinis": {
-      "stars": 6782,
+      "stars": 6805,
       "pushedAt": "2026-12-13T15:42:16Z",
       "language": "Swift",
       "platforms": [
@@ -3150,7 +3156,7 @@
       ]
     },
     "openocta/openocta": {
-      "stars": 3252,
+      "stars": 3254,
       "pushedAt": "2026-09-16T07:28:57Z",
       "language": "TypeScript",
       "platforms": [
@@ -3179,7 +3185,7 @@
       ]
     },
     "openteams-lab/openteams": {
-      "stars": 593,
+      "stars": 594,
       "pushedAt": "2026-12-18T05:48:47Z",
       "language": "TypeScript",
       "platforms": [
@@ -3194,8 +3200,8 @@
       ]
     },
     "openvetta/open-vetta": {
-      "stars": 879,
-      "pushedAt": "2026-12-20T08:53:12Z",
+      "stars": 884,
+      "pushedAt": "2026-12-21T10:05:10Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3226,8 +3232,8 @@
       ]
     },
     "OrdalieTech/orb": {
-      "stars": 13,
-      "pushedAt": "2026-12-20T20:31:04Z",
+      "stars": 15,
+      "pushedAt": "2026-12-21T23:17:12Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -3255,8 +3261,8 @@
       ]
     },
     "paperclipai/paperclip": {
-      "stars": 123294,
-      "pushedAt": "2026-12-20T20:25:12Z",
+      "stars": 123544,
+      "pushedAt": "2026-12-21T23:27:22Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3269,8 +3275,8 @@
       ]
     },
     "ParadevAI/Paradev": {
-      "stars": 17576,
-      "pushedAt": "2026-12-20T16:17:01Z",
+      "stars": 17621,
+      "pushedAt": "2026-12-21T22:56:50Z",
       "language": "TypeScript",
       "platforms": [
         "macos",
@@ -3285,8 +3291,8 @@
       ]
     },
     "penpot/penpot": {
-      "stars": 63648,
-      "pushedAt": "2026-12-19T07:59:34Z",
+      "stars": 63674,
+      "pushedAt": "2026-12-21T22:55:20Z",
       "language": "Clojure",
       "platforms": [],
       "capabilities": [
@@ -3308,8 +3314,8 @@
       ]
     },
     "pingdotgg/t3code": {
-      "stars": 106536,
-      "pushedAt": "2026-12-20T20:28:52Z",
+      "stars": 107728,
+      "pushedAt": "2026-12-21T23:30:28Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3325,8 +3331,8 @@
       ]
     },
     "Pinvou/pinvou-agent": {
-      "stars": 2941,
-      "pushedAt": "2026-12-20T20:10:40Z",
+      "stars": 2943,
+      "pushedAt": "2026-12-21T17:22:33Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -3341,8 +3347,8 @@
       ]
     },
     "pmndre/pine": {
-      "stars": 872,
-      "pushedAt": "2026-12-20T20:05:59Z",
+      "stars": 876,
+      "pushedAt": "2026-12-21T19:24:03Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3360,8 +3366,8 @@
       ]
     },
     "poco-ai/Agentero": {
-      "stars": 3312,
-      "pushedAt": "2026-12-20T17:41:36Z",
+      "stars": 3324,
+      "pushedAt": "2026-12-21T17:01:44Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3378,7 +3384,7 @@
       ]
     },
     "poco-ai/poco-claw": {
-      "stars": 1358,
+      "stars": 1357,
       "pushedAt": "2026-10-19T02:42:53Z",
       "language": "Python",
       "platforms": [],
@@ -3390,7 +3396,7 @@
       ]
     },
     "pphboy/pidone": {
-      "stars": 73,
+      "stars": 75,
       "pushedAt": "2026-12-20T04:25:06Z",
       "language": "TypeScript",
       "platforms": [
@@ -3406,13 +3412,12 @@
       ]
     },
     "presenton/presenton": {
-      "stars": 12382,
-      "pushedAt": "2026-12-17T06:06:38Z",
+      "stars": 12396,
+      "pushedAt": "2026-12-21T06:52:05Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
-        "macos",
-        "ios"
+        "macos"
       ],
       "capabilities": [
         "本地部署",
@@ -3421,8 +3426,8 @@
       ]
     },
     "PrimeIntellect-ai/prime-agent": {
-      "stars": 23238,
-      "pushedAt": "2026-12-20T18:07:39Z",
+      "stars": 23270,
+      "pushedAt": "2026-12-21T22:02:07Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -3438,8 +3443,8 @@
       ]
     },
     "Prism-Shadow/penguin-harness": {
-      "stars": 4058,
-      "pushedAt": "2026-12-21T05:13:51Z",
+      "stars": 4094,
+      "pushedAt": "2026-12-21T14:47:12Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3472,8 +3477,8 @@
       ]
     },
     "qybaihe/botark": {
-      "stars": 394,
-      "pushedAt": "2026-12-20T17:30:08Z",
+      "stars": 410,
+      "pushedAt": "2026-12-21T21:29:22Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3498,6 +3503,25 @@
         "工作流自动化"
       ]
     },
+    "ramulus-ai/ramulus": {
+      "stars": 29,
+      "pushedAt": "2026-12-22T02:56:40Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
     "refactoringhq/tolaria": {
       "stars": 20727,
       "pushedAt": "2026-12-19T19:33:20Z",
@@ -3518,7 +3542,7 @@
     },
     "reviu-dev/reviu": {
       "stars": 118,
-      "pushedAt": "2026-12-20T17:03:34Z",
+      "pushedAt": "2026-12-21T04:46:20Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -3531,8 +3555,8 @@
       ]
     },
     "rgdevment/Tisty": {
-      "stars": 31,
-      "pushedAt": "2026-12-20T20:28:24Z",
+      "stars": 32,
+      "pushedAt": "2026-12-21T23:33:28Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -3548,7 +3572,7 @@
       ]
     },
     "RhythmicWave/NovelForge": {
-      "stars": 1313,
+      "stars": 1312,
       "pushedAt": "2026-09-23T04:58:53Z",
       "language": "Python",
       "platforms": [
@@ -3572,8 +3596,8 @@
       ]
     },
     "rlaope/oh-my-hermes": {
-      "stars": 6819,
-      "pushedAt": "2026-12-20T18:25:13Z",
+      "stars": 6839,
+      "pushedAt": "2026-12-21T17:59:17Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -3584,6 +3608,19 @@
         "MCP 扩展",
         "长期记忆",
         "终端工作流"
+      ]
+    },
+    "rokartur/rscode": {
+      "stars": 14567,
+      "pushedAt": "2026-12-21T21:41:17Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "本地部署",
+        "数据/研究"
       ]
     },
     "RongleCat/grok-app": {
@@ -3603,8 +3640,8 @@
       ]
     },
     "rowboatlabs/rowboat": {
-      "stars": 18391,
-      "pushedAt": "2026-12-20T19:47:37Z",
+      "stars": 18399,
+      "pushedAt": "2026-12-21T19:44:32Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3622,7 +3659,7 @@
     },
     "RZfive/WorldBase": {
       "stars": 144,
-      "pushedAt": "2026-12-20T08:07:11Z",
+      "pushedAt": "2026-12-21T14:19:10Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -3639,7 +3676,7 @@
       ]
     },
     "S1N6H/pentest-harness": {
-      "stars": 674,
+      "stars": 675,
       "pushedAt": "2026-10-07T20:06:17Z",
       "language": "TypeScript",
       "platforms": [],
@@ -3653,7 +3690,7 @@
       ]
     },
     "ShenSeanChen/waku-agent": {
-      "stars": 2501,
+      "stars": 2507,
       "pushedAt": "2026-12-18T23:48:46Z",
       "language": "Python",
       "platforms": [],
@@ -3667,8 +3704,8 @@
       ]
     },
     "sheprd-labs/sheprd": {
-      "stars": 2474,
-      "pushedAt": "2026-12-20T20:34:06Z",
+      "stars": 2483,
+      "pushedAt": "2026-12-21T23:32:27Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -3717,8 +3754,8 @@
       ]
     },
     "simplexai-labs/linger": {
-      "stars": 7040,
-      "pushedAt": "2026-12-20T19:29:34Z",
+      "stars": 6940,
+      "pushedAt": "2026-12-21T23:26:27Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3736,8 +3773,8 @@
       ]
     },
     "SinhyeokKang/doan-design": {
-      "stars": 77,
-      "pushedAt": "2026-12-19T11:38:53Z",
+      "stars": 79,
+      "pushedAt": "2026-12-21T19:00:22Z",
       "language": "CSS",
       "platforms": [
         "windows",
@@ -3749,7 +3786,7 @@
       ]
     },
     "skalesapp/skales": {
-      "stars": 2257,
+      "stars": 2258,
       "pushedAt": "2026-11-24T20:47:06Z",
       "language": "",
       "platforms": [
@@ -3781,8 +3818,8 @@
       ]
     },
     "sligter/LandPPT": {
-      "stars": 3673,
-      "pushedAt": "2026-12-18T09:17:24Z",
+      "stars": 3674,
+      "pushedAt": "2026-12-21T11:40:41Z",
       "language": "Python",
       "platforms": [],
       "capabilities": [
@@ -3806,8 +3843,8 @@
       ]
     },
     "slopus/happy": {
-      "stars": 25146,
-      "pushedAt": "2026-12-20T20:17:44Z",
+      "stars": 25162,
+      "pushedAt": "2026-12-21T22:50:59Z",
       "language": "Swift",
       "platforms": [
         "windows",
@@ -3821,7 +3858,7 @@
       ]
     },
     "smallnest/hyla": {
-      "stars": 36,
+      "stars": 37,
       "pushedAt": "2026-12-20T15:38:29Z",
       "language": "Go",
       "platforms": [
@@ -3834,7 +3871,7 @@
       ]
     },
     "sourcebot-dev/sourcebot": {
-      "stars": 4064,
+      "stars": 4063,
       "pushedAt": "2026-12-17T04:09:41Z",
       "language": "Python",
       "platforms": [],
@@ -3845,7 +3882,7 @@
       ]
     },
     "Soverius-AI/pi-kit": {
-      "stars": 112,
+      "stars": 113,
       "pushedAt": "2026-12-20T15:22:41Z",
       "language": "TypeScript",
       "platforms": [
@@ -3860,8 +3897,8 @@
       ]
     },
     "splashxmoon/friday-code": {
-      "stars": 172,
-      "pushedAt": "2026-12-20T07:13:45Z",
+      "stars": 173,
+      "pushedAt": "2026-12-21T22:16:53Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3874,9 +3911,27 @@
         "Bot"
       ]
     },
+    "sqfcyily/deva": {
+      "stars": 2476,
+      "pushedAt": "2026-12-19T07:02:15Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "长期记忆",
+        "本地部署",
+        "数据/研究",
+        "工作流自动化",
+        "Bot"
+      ]
+    },
     "stablyai/orca": {
-      "stars": 198648,
-      "pushedAt": "2026-12-20T20:33:08Z",
+      "stars": 201943,
+      "pushedAt": "2026-12-21T23:32:45Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3893,7 +3948,7 @@
     },
     "Stack-Cairn/LiveAgent": {
       "stars": 2290,
-      "pushedAt": "2026-12-20T06:32:48Z",
+      "pushedAt": "2026-12-21T07:21:06Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -3926,7 +3981,7 @@
     },
     "strado-io/strado": {
       "stars": 23,
-      "pushedAt": "2026-11-30T07:04:34Z",
+      "pushedAt": "2026-12-21T20:21:55Z",
       "language": "TypeScript",
       "platforms": [
         "macos"
@@ -3953,7 +4008,7 @@
       ]
     },
     "sum2yang/novel-tool": {
-      "stars": 207,
+      "stars": 206,
       "pushedAt": "2026-03-25T09:26:11Z",
       "language": "TypeScript",
       "platforms": [],
@@ -3963,8 +4018,8 @@
       ]
     },
     "superplanehq/superplane": {
-      "stars": 10614,
-      "pushedAt": "2026-12-20T08:23:59Z",
+      "stars": 10621,
+      "pushedAt": "2026-12-21T22:20:26Z",
       "language": "Go",
       "platforms": [],
       "capabilities": [
@@ -3986,8 +4041,8 @@
       ]
     },
     "Swayingleaves/novanova-studio": {
-      "stars": 1302,
-      "pushedAt": "2026-12-20T13:20:06Z",
+      "stars": 1304,
+      "pushedAt": "2026-12-21T13:13:56Z",
       "language": "Java",
       "platforms": [],
       "capabilities": [
@@ -3998,8 +4053,8 @@
       ]
     },
     "syanbo/posse": {
-      "stars": 3,
-      "pushedAt": "2026-12-20T18:00:46Z",
+      "stars": 4,
+      "pushedAt": "2026-12-21T12:29:28Z",
       "language": "Go",
       "platforms": [
         "macos",
@@ -4012,8 +4067,8 @@
       ]
     },
     "syrizelink/OpenFic": {
-      "stars": 1350,
-      "pushedAt": "2026-12-19T11:47:53Z",
+      "stars": 1352,
+      "pushedAt": "2026-12-21T11:45:52Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -4040,11 +4095,12 @@
       ]
     },
     "TannerMidd/pi-pocket": {
-      "stars": 997,
-      "pushedAt": "2026-12-20T20:26:16Z",
+      "stars": 1004,
+      "pushedAt": "2026-12-21T21:45:49Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
+        "macos",
         "web"
       ],
       "capabilities": [
@@ -4070,8 +4126,8 @@
       ]
     },
     "tellahq/opensession": {
-      "stars": 428,
-      "pushedAt": "2026-12-19T19:02:59Z",
+      "stars": 429,
+      "pushedAt": "2026-12-21T21:59:24Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4085,8 +4141,8 @@
       ]
     },
     "TencentCloud/Octop": {
-      "stars": 13704,
-      "pushedAt": "2026-12-20T09:17:03Z",
+      "stars": 13750,
+      "pushedAt": "2026-12-21T15:50:03Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -4105,7 +4161,7 @@
     },
     "termio-sh/termio": {
       "stars": 734,
-      "pushedAt": "2026-12-19T12:10:26Z",
+      "pushedAt": "2026-12-21T09:26:10Z",
       "language": "Swift",
       "platforms": [
         "macos",
@@ -4134,7 +4190,7 @@
     },
     "teydra/OpenAutark": {
       "stars": 61,
-      "pushedAt": "2026-12-20T20:32:06Z",
+      "pushedAt": "2026-12-21T23:32:31Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4152,7 +4208,7 @@
       ]
     },
     "the-open-agent/openagent": {
-      "stars": 5792,
+      "stars": 5793,
       "pushedAt": "2026-12-19T18:03:18Z",
       "language": "Go",
       "platforms": [
@@ -4195,7 +4251,7 @@
       ]
     },
     "thinkany-ai/dscode": {
-      "stars": 370,
+      "stars": 369,
       "pushedAt": "2026-09-30T10:43:37Z",
       "language": "TypeScript",
       "platforms": [
@@ -4210,8 +4266,8 @@
       ]
     },
     "tianjiangqiji/nova-image-studio": {
-      "stars": 540,
-      "pushedAt": "2026-12-19T03:50:21Z",
+      "stars": 542,
+      "pushedAt": "2026-12-21T12:36:51Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4225,7 +4281,7 @@
       ]
     },
     "tinyhumansai/openhuman": {
-      "stars": 43255,
+      "stars": 43277,
       "pushedAt": "2026-12-15T11:30:52Z",
       "language": "Rust",
       "platforms": [
@@ -4242,7 +4298,7 @@
       ]
     },
     "tioners/OpenFicM": {
-      "stars": 67,
+      "stars": 68,
       "pushedAt": "2026-12-15T19:59:44Z",
       "language": "Python",
       "platforms": [
@@ -4269,8 +4325,8 @@
       ]
     },
     "trailhq/Graft": {
-      "stars": 11851,
-      "pushedAt": "2026-12-20T06:03:24Z",
+      "stars": 11858,
+      "pushedAt": "2026-12-21T06:04:59Z",
       "language": "TypeScript",
       "platforms": [],
       "capabilities": [
@@ -4281,7 +4337,7 @@
     },
     "traycerai/traycer": {
       "stars": 1915,
-      "pushedAt": "2026-12-21T06:15:48Z",
+      "pushedAt": "2026-12-21T23:24:40Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4293,8 +4349,8 @@
       ]
     },
     "truefoundry/trueforge": {
-      "stars": 7365,
-      "pushedAt": "2026-12-21T05:48:17Z",
+      "stars": 7368,
+      "pushedAt": "2026-12-21T18:40:11Z",
       "language": "TypeScript",
       "platforms": [],
       "capabilities": [
@@ -4314,8 +4370,8 @@
       ]
     },
     "Untrivial-ai/agent-orchestrator": {
-      "stars": 16041,
-      "pushedAt": "2026-12-20T20:33:44Z",
+      "stars": 16076,
+      "pushedAt": "2026-12-21T23:29:28Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4331,7 +4387,7 @@
     },
     "useLexora/Lexora": {
       "stars": 774,
-      "pushedAt": "2026-12-20T15:52:07Z",
+      "pushedAt": "2026-12-21T16:25:06Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4347,8 +4403,8 @@
       ]
     },
     "usezoes/zoes": {
-      "stars": 143,
-      "pushedAt": "2026-12-21T00:57:42Z",
+      "stars": 173,
+      "pushedAt": "2026-12-21T18:23:07Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -4362,8 +4418,8 @@
       ]
     },
     "vastsa/PI-Desktop": {
-      "stars": 8658,
-      "pushedAt": "2026-12-20T16:16:49Z",
+      "stars": 8673,
+      "pushedAt": "2026-12-21T18:08:59Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4378,8 +4434,8 @@
       ]
     },
     "vercel-labs/agent-desktop": {
-      "stars": 29339,
-      "pushedAt": "2026-12-20T20:23:52Z",
+      "stars": 29391,
+      "pushedAt": "2026-12-21T22:51:47Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -4393,8 +4449,8 @@
       ]
     },
     "vercel-labs/fx": {
-      "stars": 4395,
-      "pushedAt": "2026-12-20T20:21:46Z",
+      "stars": 4401,
+      "pushedAt": "2026-12-21T23:32:43Z",
       "language": "Zig",
       "platforms": [
         "macos"
@@ -4407,8 +4463,8 @@
       ]
     },
     "vibex-ai/vibex": {
-      "stars": 399,
-      "pushedAt": "2026-12-20T19:44:27Z",
+      "stars": 403,
+      "pushedAt": "2026-12-21T17:04:01Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -4452,8 +4508,8 @@
       ]
     },
     "volcengine/OpenViking": {
-      "stars": 43889,
-      "pushedAt": "2026-12-20T17:09:25Z",
+      "stars": 43937,
+      "pushedAt": "2026-12-21T19:00:16Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -4468,7 +4524,7 @@
       ]
     },
     "voocel/ainovel-cli": {
-      "stars": 2487,
+      "stars": 2491,
       "pushedAt": "2026-12-10T13:45:49Z",
       "language": "Go",
       "platforms": [
@@ -4482,8 +4538,8 @@
       ]
     },
     "w01fb0ss/PiBot": {
-      "stars": 1025,
-      "pushedAt": "2026-12-20T15:13:23Z",
+      "stars": 1027,
+      "pushedAt": "2026-12-21T03:10:38Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4516,8 +4572,8 @@
       ]
     },
     "wangrongding/SuperHive": {
-      "stars": 1055,
-      "pushedAt": "2026-12-20T18:58:03Z",
+      "stars": 1070,
+      "pushedAt": "2026-12-21T08:28:50Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4533,8 +4589,8 @@
       ]
     },
     "wangzan101/Mika": {
-      "stars": 11851,
-      "pushedAt": "2026-12-20T18:25:16Z",
+      "stars": 11940,
+      "pushedAt": "2026-12-21T16:38:14Z",
       "language": "Kotlin",
       "platforms": [
         "android"
@@ -4546,7 +4602,7 @@
       ]
     },
     "Water-Run/deepseek-harness-uncensored": {
-      "stars": 779,
+      "stars": 796,
       "pushedAt": "2026-12-19T16:21:33Z",
       "language": "TypeScript",
       "platforms": [
@@ -4561,7 +4617,7 @@
     },
     "wey-gu/ducter": {
       "stars": 120,
-      "pushedAt": "2026-12-20T12:12:33Z",
+      "pushedAt": "2026-12-21T19:40:27Z",
       "language": "TypeScript",
       "platforms": [
         "windows",
@@ -4578,7 +4634,7 @@
     },
     "wheregmis/threadlane": {
       "stars": 29,
-      "pushedAt": "2026-12-20T12:51:23Z",
+      "pushedAt": "2026-12-21T22:41:17Z",
       "language": "Rust",
       "platforms": [
         "macos"
@@ -4594,7 +4650,7 @@
     },
     "whiteguo233/OpenBiliClaw": {
       "stars": 3956,
-      "pushedAt": "2026-12-20T19:04:08Z",
+      "pushedAt": "2026-12-21T09:41:31Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -4628,7 +4684,7 @@
       ]
     },
     "xerrors/Yuxi": {
-      "stars": 7861,
+      "stars": 7866,
       "pushedAt": "2026-12-17T09:41:45Z",
       "language": "Python",
       "platforms": [
@@ -4644,7 +4700,7 @@
       ]
     },
     "xiamuceer-j/MuMuAINovel": {
-      "stars": 3432,
+      "stars": 3433,
       "pushedAt": "2026-12-10T02:57:00Z",
       "language": "Python",
       "platforms": [],
@@ -4654,8 +4710,8 @@
       ]
     },
     "xibe-ai/xibe": {
-      "stars": 577,
-      "pushedAt": "2026-12-21T07:09:48Z",
+      "stars": 579,
+      "pushedAt": "2026-12-21T23:09:13Z",
       "language": "C++",
       "platforms": [
         "windows",
@@ -4669,8 +4725,8 @@
       ]
     },
     "xintaofei/codeg": {
-      "stars": 5039,
-      "pushedAt": "2026-12-20T18:37:40Z",
+      "stars": 5046,
+      "pushedAt": "2026-12-21T23:20:17Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -4687,7 +4743,7 @@
       ]
     },
     "xmanrui/dsh-im": {
-      "stars": 4157,
+      "stars": 4165,
       "pushedAt": "2026-12-14T18:32:26Z",
       "language": "JavaScript",
       "platforms": [
@@ -4702,7 +4758,7 @@
       ]
     },
     "y5ez3g/facadecode": {
-      "stars": 859,
+      "stars": 892,
       "pushedAt": "2026-12-19T22:50:26Z",
       "language": "Rust",
       "platforms": [
@@ -4719,7 +4775,7 @@
       ]
     },
     "yashab-cyber/opendroid": {
-      "stars": 1369,
+      "stars": 1372,
       "pushedAt": "2026-11-25T02:47:10Z",
       "language": "Kotlin",
       "platforms": [
@@ -4732,8 +4788,8 @@
       ]
     },
     "yc-software/qm": {
-      "stars": 16686,
-      "pushedAt": "2026-12-20T20:33:09Z",
+      "stars": 16688,
+      "pushedAt": "2026-12-21T23:33:57Z",
       "language": "TypeScript",
       "platforms": [
         "macos",
@@ -4747,8 +4803,8 @@
       ]
     },
     "yicheng47/runner": {
-      "stars": 645,
-      "pushedAt": "2026-12-20T14:54:19Z",
+      "stars": 648,
+      "pushedAt": "2026-12-21T17:35:02Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -4809,8 +4865,8 @@
       ]
     },
     "zeronsh/zeron": {
-      "stars": 3992,
-      "pushedAt": "2026-12-20T19:37:45Z",
+      "stars": 3996,
+      "pushedAt": "2026-12-21T22:42:07Z",
       "language": "Rust",
       "platforms": [
         "windows",
@@ -4823,8 +4879,8 @@
       ]
     },
     "zhayujie/CowAgent": {
-      "stars": 48432,
-      "pushedAt": "2026-12-20T16:07:44Z",
+      "stars": 48445,
+      "pushedAt": "2026-12-21T18:13:40Z",
       "language": "Python",
       "platforms": [
         "windows",
@@ -4865,7 +4921,7 @@
       ]
     },
     "zhukunpenglinyutong/desktop-cc-gui": {
-      "stars": 4680,
+      "stars": 4681,
       "pushedAt": "2026-12-20T15:20:08Z",
       "language": "TypeScript",
       "platforms": [
@@ -4878,7 +4934,7 @@
     },
     "zqiren/Orbital": {
       "stars": 1329,
-      "pushedAt": "2026-12-20T15:12:56Z",
+      "pushedAt": "2026-12-21T20:56:00Z",
       "language": "Python",
       "platforms": [
         "windows",
