@@ -1514,20 +1514,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "yoji",
-          "name": "yoji",
-          "url": "https://yoji.sh",
-          "description": "把任务、日历、收件箱与 AI Agent 收进同一个桌面工作台的极简办公空间，数据存在自己的 Convex 部署里。",
-          "icon": "/icons/b5090fc0198f4eb3.png",
-          "githubRepo": "firecrawl/yoji",
-          "features": [
-            "键盘优先的任务列表：状态分组、优先级、标签、项目、子任务，任意应用里按 ⌃Space 快速添加",
-            "日历编排工作时段：把任务拖进时间格规划，侧边并行显示并编辑 Google 日历事件",
-            "统一收件箱：Slack 私信/提及与 Asana 任务评论一处处理，可回复、归档、延后或一键转成任务",
-            "Agent 侧栏：与 Capy Captains 对话、审 PR 与决策；数据落在自己的 Convex 部署，早期版本仅支持 Apple Silicon"
-          ]
-        },
-        {
           "id": "runner",
           "name": "Runner",
           "url": "https://github.com/yicheng47/runner",
@@ -1636,6 +1622,21 @@ export const mockData = {
             "内置 Rust 高性能守护进程：捆绑与自管理 intentd 后台核心服务，提供低时延事件分发与任务状态漫游",
             "一体化开发控制台：在一个界面无缝整合笔记记录、任务看板、Git 分支版本控制与交互式终端",
             "跨端桌面客户端：提供稳定开箱即用的现代化桌面应用与灵活的独立 Daemon 运行模式"
+          ]
+        },
+        {
+          "id": "pi-durable-bot",
+          "name": "pi-durable-bot (Pots)",
+          "url": "https://pots.sh",
+          "tag": "Bot",
+          "description": "基于 pi-durable 构建的开源个人 AI Bot，常驻 Slack、Discord、Telegram、飞书、微信等聊天渠道，具备长期记忆、主动判断与持久化任务执行能力。",
+          "icon": "/icons/0c3c33057216fc1f.png",
+          "githubRepo": "Crokily/pi-durable-bot",
+          "features": [
+            "一个 Bot 可接入多个聊天平台，共享对话、记忆、计划任务与工具能力",
+            "基于 pi-durable 持久化运行日志，崩溃或限额后可续跑，降低重复执行与重复发送",
+            "可操作本机浏览器、终端和文件，并通过子 Agent 处理长任务",
+            "支持订阅登录、40+ 模型服务商及本地模型，并提供 Windows、macOS、Linux 部署"
           ]
         },
         {
@@ -2046,6 +2047,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "onebrain-rooms",
+          "name": "OneBrain Rooms",
+          "url": "https://github.com/0xTaoZ/onebrain-rooms",
+          "tag": "Mac Only",
+          "description": "专为 Apple Silicon Mac 打造的本地多编码 Agent 群聊工作台，通过共享记忆与订阅额度自动接力，让 Claude Code、Codex、Gemini 等在同一任务中协作。",
+          "icon": "/icons/aeaa9dfdc84ae200.jpg",
+          "githubRepo": "0xTaoZ/onebrain-rooms",
+          "features": [
+            "Apple Silicon Mac 原生应用，汇集 Claude Code、Codex、Gemini CLI、DeepSeek Harness 与 Antigravity",
+            "共享两层团队记忆，结合 Git 版本化 Markdown 规则和本地 SQLite FTS5 历史证据检索",
+            "跨模型供应商跟踪订阅额度，触发限额时按预设模型链自动接力",
+            "支持多 Agent 并行对比、行级 Diff 审阅与安全文件撤销"
+          ]
+        },
+        {
           "id": "cradle",
           "name": "Cradle",
           "url": "https://cradle.wibus.ren",
@@ -2085,6 +2101,21 @@ export const mockData = {
             "规格驱动开发：以 OpenSpec 管理变更提案、任务清单与设计文档，计划经确认后才启动实现，并可按角色为 Main、TaskLead、Worker 分别指定模型与 Skills",
             "多项目与并行任务：一个本地服务管理多个 Git 仓库，任务看板跟踪清单、公开日志与 Token 用量，可随时与 TaskLead 对话或暂停任务",
             "本地优先与便捷启动：默认监听 127.0.0.1:4310，npx @pphboy/pidone 即可运行，支持 Linux / Windows / macOS（x64 与 Apple Silicon），数据存放于 ~/.pidone"
+          ]
+        },
+        {
+          "id": "agy-bot",
+          "name": "Agy Bot",
+          "url": "https://github.com/JerryXiong/agy-bot",
+          "tag": "Bot",
+          "description": "面向 Google AI 与 Antigravity 用户的原生多端 AI Messenger，以 Chief 为核心组织专业 Bot 团队，支持官方 ACP 模型和本地大模型。",
+          "icon": "/icons/16f93668d2a1e060.png",
+          "githubRepo": "JerryXiong/agy-bot",
+          "features": [
+            "通过官方 Antigravity ACP 接入订阅模型，并支持 Ollama、oMLX、LM Studio 等本地 OpenAI 兼容模型",
+            "Chief 可按需创建专业 Bot、委派多步骤任务并汇总执行结果",
+            "提供 macOS、iPhone 与 Web/PWA 客户端，支持通过 Tailscale 跨设备配对",
+            "支持群组协作、工具调用审批、文件与图片附件及本地数据存储"
           ]
         },
         {
@@ -2578,6 +2609,77 @@ export const mockData = {
             "Windfoil GPU 文字渲染：直接从字形矢量轮廓在 GPU 上计算覆盖度，缩放与滚动时文字始终锐利",
             "原生引擎栈：Ghostty-VT 终端标签、虚拟化语法高亮与分屏 diff、GPU 生成式 UI 与矢量流程图、Office 预览、Hex 本地语音听写",
             "一套代码多端运行：macOS / Windows / Linux 安装包 + 浏览器 WebGPU 版，内置 63 种语言含 RTL，Psychoscript 插件支持热重载"
+          ]
+        },
+        {
+          "id": "switch",
+          "name": "Switch",
+          "url": "https://www.switchagents.ai",
+          "tag": "Bot",
+          "description": "开源 AI 团队协作与多智能体编排平台，让 Claude Code、Codex 等现有 Agent 加入 Slack、Teams、Discord、Telegram 等协作频道。",
+          "icon": "/icons/5e230df69fd35352.png",
+          "githubRepo": "sandbox-quantum/switch",
+          "features": [
+            "把团队聊天频道转为人与 AI Agent 共享上下文的协作空间",
+            "接入 Claude Code、Codex、Cursor、OpenCode 等 Agent 与任意模型，不绑定单一供应商",
+            "支持 Slack、Microsoft Teams、Discord、Telegram、Mattermost 等渠道及 GitHub、Jira、Notion 等连接器",
+            "可自行托管服务端，或使用 Switch Cloud；包含权限控制、成本报告与治理能力"
+          ]
+        },
+        {
+          "id": "mana-code",
+          "name": "MANA Code",
+          "url": "https://code.manatech.ai/",
+          "description": "轻量原生 AI 编码工作区，将 Agent 会话、终端、代码编辑与 Git 审查整合在一起，支持独立 worktree 并行任务。",
+          "icon": "/icons/4c24a203501a6ca0.png",
+          "githubRepo": "MANA-Learn/mana_code",
+          "features": [
+            "为每个 Agent 任务建立独立 Git worktree，隔离源仓库和并行会话",
+            "实时查看 Agent 变更 Diff，支持行内/并排审阅及 hunk 级暂存",
+            "集成文件编辑、终端、任务提醒与受保护的回滚恢复",
+            "支持 Windows、macOS 与 Linux；使用用户自行安装和登录的 Agent CLI"
+          ]
+        },
+        {
+          "id": "upcomputer",
+          "name": "Up.computer",
+          "url": "https://up.computer",
+          "description": "面向编码 Agent 的开源桌面控制台，把多 Agent 聊天、任务分派、后台 Worker、Bot 记忆与计划自动化放进同一工作区。",
+          "icon": "/icons/b68520b4d1330ae9.png",
+          "githubRepo": "krl-gr/upcomputer",
+          "features": [
+            "在统一工作区并排运行 Claude Code、Codex、Cursor、OpenCode 等多个 Agent",
+            "将聊天需求转为任务，由可配置 Worker 在后台执行、交接与审查",
+            "可把长期对话设为带独立记忆的 Bot，并创建定时任务和自动化",
+            "数据保存在本机，支持 macOS、Windows、Linux 及远程访问"
+          ]
+        },
+        {
+          "id": "agency-agents-zh",
+          "name": "Agency Agents 中文版",
+          "url": "https://github.com/jnMetaCode/agency-agents-zh",
+          "description": "面向 20 种 AI 编程工具的中文专家角色库，提供覆盖工程、设计、营销、金融等领域的即插即用智能体定义与工作流程。",
+          "icon": "/icons/f8ca1eff3db6732e.jpg",
+          "githubRepo": "jnMetaCode/agency-agents-zh",
+          "features": [
+            "提供数百个具备专业人设、流程和交付物的 AI 专家角色",
+            "覆盖工程、设计、营销、产品、金融、法务、GIS 等多个部门与行业场景",
+            "支持 Claude Code、Cursor、Copilot、OpenClaw、Codex 等多种工具格式",
+            "附带转换与安装脚本，可与 Agency Orchestrator 协作编排多位专家"
+          ]
+        },
+        {
+          "id": "yoji",
+          "name": "yoji",
+          "url": "https://yoji.sh",
+          "description": "将任务、日历、收件箱与 AI Agent 放在一起的桌面工作区，提供快捷任务管理、会话日程规划和 Agent 交付审阅。",
+          "icon": "/icons/28bb526b5bb9a193.png",
+          "githubRepo": "firecrawl/yoji",
+          "features": [
+            "整合键盘优先任务列表、日历工作时段、菜单栏状态与全局快速添加",
+            "集中查看 Slack 收件箱、Asana 任务及 Agent 对话和待审批交付",
+            "支持多 Agent 会话、任务卡片、文件传递与日程提醒",
+            "基于自有 Convex 部署保存数据；macOS 已可用，Windows/Linux 处于预览阶段"
           ]
         }
       ]
@@ -3073,6 +3175,20 @@ export const mockData = {
             "内置 Git 工作流支持",
             "为 Pi Agent 提供低干扰桌面体验",
             "官方 GitHub 仓库已归档为只读状态"
+          ]
+        },
+        {
+          "id": "piwork",
+          "name": "piwork",
+          "url": "https://github.com/robotbird/piwork",
+          "description": "基于 Pi Agent SDK 的团队 AI Agent 平台，将多用户对话、技能管理、沙箱执行、项目工作区与组织权限整合在一个 Web 应用中。",
+          "icon": "/icons/cca0e25d43bb11ac.png",
+          "githubRepo": "robotbird/piwork",
+          "features": [
+            "提供多用户流式对话、文件附件与个人文档库",
+            "通过 Pi Agent SDK 支持 Skills、Pi Packages 与可选网页搜索插件",
+            "bash、read、write、edit 等工具可在 Docker 或 OpenSandbox 运行时隔离执行",
+            "支持项目工作区、定时任务、聊天协作及组织成员与模型权限管理"
           ]
         }
       ]
@@ -3856,6 +3972,20 @@ export const mockData = {
             "静帧与视频首帧生成：静帧可按剧本节拍与项目画风、角色资产锁定批量生成；视频首帧可选已生成静帧或本地上传图片",
             "本地生成网关：对接 Ollama 文本与 ComfyUI 静帧 / 短 I2V 工作流，多模型目录并为各步骤绑定模型，内存不足会预检拒绝",
             "管理端与算力治理：登录会话、角色/部门可见范围与操作审计；按账号分配 Comfy / Ollama / OpenAI 兼容算力与日配额，失败任务可一键重试"
+          ]
+        },
+        {
+          "id": "doop",
+          "name": "Doop",
+          "url": "https://doop.design",
+          "description": "面向人与 AI Agent 的多人实时设计画布，支持浏览器内编辑 HTML 画板，并通过内置 MCP 让 Agent 生成和修改设计。",
+          "icon": "/icons/215cbb6b22e658b0.png",
+          "githubRepo": "doop-design/doop",
+          "features": [
+            "在可分享的 Canvas 中管理可渲染真实 HTML 的 Frames 设计画板",
+            "人类可在浏览器协作编辑，Claude Code、Codex 等 MCP 客户端可实时创建和修改设计",
+            "实时同步光标、在线状态、画板改动、Agent 状态与活动记录",
+            "开源设计协作工作区，提供 Doop Cloud 服务"
           ]
         }
       ]
@@ -5017,6 +5147,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "turnstone",
+          "name": "Turnstone",
+          "url": "https://turnstone.bot",
+          "tag": "Bot",
+          "description": "可免费本地运行的桌面 AI Bot 团队工作台，使用用户已有的 AI 订阅，让 Chief of Staff 协调专职 Agent、连接应用并按计划执行日常工作。",
+          "icon": "/icons/3cc0fc8c552c8f24.png",
+          "features": [
+            "为不同工作配置独立 Agent、模型与记忆，并由 Chief of Staff 协调团队",
+            "支持连接 60+ 应用、共享记忆与定时任务，可在一个工作区协作",
+            "可使用 ChatGPT、Claude、Gemini、Grok 等订阅或 API，也支持本地 Ollama",
+            "桌面端可在 Mac、Windows、Linux 运行，并可选用云端持续运行"
+          ]
+        },
+        {
           "id": "weclaw",
           "name": "WeClaw",
           "url": "https://weclaw.im/",
@@ -5030,6 +5174,23 @@ export const mockData = {
             "台前单一入口、幕后团队协作：复杂任务自动拆解给研究、写作与绘图专员协同完成，直接交付海报、图表与成稿回聊天窗",
             "绑定个人电脑本地干活：在 My devices 授权关联个人电脑后，可将代码编写与文件命令交由本机 Claude Code 或 Codex 经审批执行",
             "跨会话持续记忆偏好：自动记住用户身份、进行中的工作与沟通偏好，每次唤醒无需重复交代背景"
+          ]
+        },
+        {
+          "id": "deeptoai",
+          "name": "J Agent",
+          "url": "https://j.deeptoai.com/",
+          "description": "面向开发者的本地 AI 工作区，支持自带模型与 Provider，在桌面工作空间中使用 AI 辅助开发。",
+          "icon": "/icons/8500cbae4a2694f7.png",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "features": [
+            "本地优先的 AI 开发工作区，围绕开发者日常工作组织项目与任务",
+            "支持连接用户自选模型和 Provider，灵活复用已有模型服务",
+            "以桌面工作空间承载 AI 辅助开发流程，面向开发者提供一体化体验"
           ]
         }
       ]

@@ -1,21 +1,8 @@
 {
-  "generatedAt": "2026-12-22T04:55:43.645Z",
-  "repositoryCount": 338,
-  "successfulCount": 335,
-  "failedRepositories": [
-    {
-      "repository": "EthanYoQ/Invoice-Downloader",
-      "error": "Not Found"
-    },
-    {
-      "repository": "hpbrn/creed",
-      "error": "Not Found"
-    },
-    {
-      "repository": "Mochocyang/QMAI",
-      "error": "Not Found"
-    }
-  ],
+  "generatedAt": "2026-12-22T08:52:22.992Z",
+  "repositoryCount": 347,
+  "successfulCount": 347,
+  "failedRepositories": [],
   "repositories": {
     "0xfe-project/eta": {
       "repository": "0xfe-project/eta",
@@ -76,6 +63,70 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-21T19:28:16Z",
+      "contentSource": "github-readme"
+    },
+    "0xTaoZ/onebrain-rooms": {
+      "repository": "0xTaoZ/onebrain-rooms",
+      "htmlUrl": "https://github.com/0xTaoZ/onebrain-rooms",
+      "homepage": "https://tzheng.dev/projects/onebrain/",
+      "pushedAt": "2026-12-14T11:58:43Z",
+      "fetchedAt": "2026-12-22T06:31:20.073Z",
+      "stars": 95,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "agent-memory",
+        "agents-md",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "context-engineering",
+        "desktop-app",
+        "developer-tools",
+        "gemini-cli",
+        "llm",
+        "local-first",
+        "macos",
+        "markdown",
+        "multi-agent",
+        "open-source",
+        "prompt-caching",
+        "rust",
+        "tauri",
+        "token-optimization"
+      ],
+      "latestRelease": {
+        "tagName": "v0.2.3",
+        "name": "v0.2.3 — Start on Macs without Homebrew, find agents in more setups",
+        "publishedAt": "2026-12-05T14:29:22Z",
+        "htmlUrl": "https://github.com/0xTaoZ/onebrain-rooms/releases/tag/v0.2.3"
+      },
+      "shortDescription": "专为 Apple Silicon Mac 打造的本地多编码 Agent 群聊工作台，通过共享记忆与订阅额度自动接力，让 Claude Code、Codex、Gemini 等在同一任务中协作。",
+      "detailedDescription": "OneBrain Rooms 是一款专为 Apple Silicon Mac 打造的本地多编码 Agent 群聊工作台，通过共享记忆与订阅额度自动接力，让 Claude Code、Codex、Gemini 等在同一任务中协作。 在核心能力方面，系统能够高效支持Apple Silicon Mac 原生应用，汇集 Claude Code、Codex、Gemini CLI、DeepSeek Harness 与 Antigravity与共享两层团队记忆，结合 Git 版本化 Markdown 规则和本地 SQLite FTS5 历史证据检索，并针对跨模型供应商跟踪订阅额度，触发限额时按预设模型链自动接力进行了深度打磨。 在运行环境与生态集成方面，支持多 Agent 并行对比、行级 Diff 审阅与安全文件撤销，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "Apple Silicon Mac 原生应用，汇集 Claude Code、Codex、Gemini CLI、DeepSeek Harness 与 Antigravity",
+        "共享两层团队记忆，结合 Git 版本化 Markdown 规则和本地 SQLite FTS5 历史证据检索",
+        "跨模型供应商跟踪订阅额度，触发限额时按预设模型链自动接力",
+        "支持多 Agent 并行对比、行级 Diff 审阅与安全文件撤销",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：One-line install (recommended) Download the .dmg Homebrew Cask"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-14T11:58:43Z",
       "contentSource": "github-readme"
     },
     "14790897/paper-ai": {
@@ -3485,6 +3536,72 @@
       "sourcePushedAt": "2026-12-21T21:33:43Z",
       "contentSource": "github-readme"
     },
+    "Crokily/pi-durable-bot": {
+      "repository": "Crokily/pi-durable-bot",
+      "htmlUrl": "https://github.com/Crokily/pi-durable-bot",
+      "homepage": "https://pots.sh",
+      "pushedAt": "2026-12-22T06:21:46Z",
+      "fetchedAt": "2026-12-22T06:31:23.110Z",
+      "stars": 484,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-coworker",
+        "autonomous-agents",
+        "chat-sdk",
+        "claude-duet-alternative",
+        "claude-tag-alternative",
+        "cli",
+        "dots-alternative",
+        "grok-bot-alternative",
+        "linux",
+        "macos",
+        "muse-alternative",
+        "pi-agent",
+        "pi-durable",
+        "self-hosted",
+        "slack-bot",
+        "typescript",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v0.9.11",
+        "name": "v0.9.11",
+        "publishedAt": "2026-12-22T01:21:06Z",
+        "htmlUrl": "https://github.com/Crokily/pi-durable-bot/releases/tag/v0.9.11"
+      },
+      "shortDescription": "基于 pi-durable 构建的开源个人 AI Bot，常驻 Slack、Discord、Telegram、飞书、微信等聊天渠道，具备长期记忆、主动判断与持久化任务执行能力。",
+      "detailedDescription": "pi-durable-bot (Pots) 是一款基于 pi-durable 构建的开源个人 AI Bot，常驻 Slack、Discord、Telegram、飞书、微信等聊天渠道，具备长期记忆、主动判断与持久化任务执行能力。 在核心能力方面，系统能够高效支持一个 Bot 可接入多个聊天平台，共享对话、记忆、计划任务与工具能力与基于 pi-durable 持久化运行日志，崩溃或限额后可续跑，降低重复执行与重复发送，并针对持订阅登录、40+ 模型服务商及本地模型，并提供 Windows、macOS、Linux 部署进行了深度打磨。 在运行环境与生态集成方面，可操作本机浏览器、终端和文件，并通过子 Agent 处理长任务，同时支持移动端访问与跨设备协同，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "一个 Bot 可接入多个聊天平台，共享对话、记忆、计划任务与工具能力",
+        "基于 pi-durable 持久化运行日志，崩溃或限额后可续跑，降低重复执行与重复发送",
+        "可操作本机浏览器、终端和文件，并通过子 Agent 处理长任务",
+        "支持订阅登录、40+ 模型服务商及本地模型，并提供 Windows、macOS、Linux 部署",
+        "支持移动端访问与跨设备协同"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "README：On Windows, in PowerShell:"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：pots init starts the gateway as a background service (it starts again by itself: at login on macOS and Windows, at boot on Linux) and opens the setup page in your browser. On a com"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-22T06:21:46Z",
+      "contentSource": "github-readme"
+    },
     "crynta/terax-ai": {
       "repository": "crynta/terax-ai",
       "htmlUrl": "https://github.com/crynta/terax-ai",
@@ -4420,6 +4537,72 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-29T22:58:47Z",
+      "contentSource": "github-readme"
+    },
+    "doop-design/doop": {
+      "repository": "doop-design/doop",
+      "htmlUrl": "https://github.com/doop-design/doop",
+      "homepage": "https://doop.design",
+      "pushedAt": "2026-12-22T08:20:07Z",
+      "fetchedAt": "2026-12-22T08:52:19.851Z",
+      "stars": 2887,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "canvas",
+        "claude",
+        "claude-code",
+        "claude-design",
+        "codex",
+        "design",
+        "design-tool",
+        "mcp",
+        "multiplayer"
+      ],
+      "latestRelease": {
+        "tagName": "desktop-v0.17.1",
+        "name": "desktop-v0.17.1",
+        "publishedAt": "2026-12-14T09:29:09Z",
+        "htmlUrl": "https://github.com/doop-design/doop/releases/tag/desktop-v0.17.1"
+      },
+      "shortDescription": "面向人与 AI Agent 的多人实时设计画布，支持浏览器内编辑 HTML 画板，并通过内置 MCP 让 Agent 生成和修改设计。",
+      "detailedDescription": "Doop 是一款面向人与 AI Agent 的多人实时设计画布，支持浏览器内编辑 HTML 画板，并通过内置 MCP 让 Agent 生成和修改设计。 在核心能力方面，系统能够高效支持在可分享的 Canvas 中管理可渲染真实 HTML 的 Frames 设计画板与时同步光标、在线状态、画板改动、Agent 状态与活动记录，并针对开源设计协作工作区，提供 Doop Cloud 服务进行了深度打磨。 在运行环境与生态集成方面，人类可在浏览器协作编辑，Claude Code、Codex 等 MCP 客户端可实时创建和修改设计，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "在可分享的 Canvas 中管理可渲染真实 HTML 的 Frames 设计画板",
+        "人类可在浏览器协作编辑，Claude Code、Codex 等 MCP 客户端可实时创建和修改设计",
+        "实时同步光标、在线状态、画板改动、Agent 状态与活动记录",
+        "开源设计协作工作区，提供 Doop Cloud 服务",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：doop 0.17.1 x64-setup.exe",
+          "Release：doop 0.17.1 x64-setup.exe.sig"
+        ],
+        "macos": [
+          "Release：doop 0.17.1 universal.dmg"
+        ],
+        "android": [
+          "README：background task notifications. It targets ARM64 phones and tablets on Android 8+."
+        ],
+        "ios": [
+          "README：iPhone and iPad app"
+        ],
+        "web": [
+          "README：Prefer not to run anything? doop.design is the hosted version."
+        ]
+      },
+      "sourcePushedAt": "2026-12-22T08:20:07Z",
       "contentSource": "github-readme"
     },
     "dsh-tauri/deepseek-harness-desktop": {
@@ -5977,8 +6160,8 @@
       "htmlUrl": "https://github.com/firecrawl/yoji",
       "homepage": "",
       "pushedAt": "2026-12-21T19:56:14Z",
-      "fetchedAt": "2026-12-21T23:34:13.234Z",
-      "stars": 698,
+      "fetchedAt": "2026-12-22T08:52:16.791Z",
+      "stars": 699,
       "repositoryStatus": "active",
       "archived": false,
       "disabled": false,
@@ -5990,13 +6173,13 @@
         "publishedAt": "2026-12-21T21:02:21Z",
         "htmlUrl": "https://github.com/firecrawl/yoji/releases/tag/v0.1.17"
       },
-      "shortDescription": "把任务、日历、收件箱与 AI Agent 收进同一个桌面工作台的极简办公空间，数据存在自己的 Convex 部署里。",
+      "shortDescription": "将任务、日历、收件箱与 AI Agent 放在一起的桌面工作区，提供快捷任务管理、会话日程规划和 Agent 交付审阅。",
       "detailedDescription": "yoji 专注于把任务、日历、收件箱与 AI Agent 收进同一个桌面工作台的极简办公空间，数据存在自己的 Convex 部署里。 在核心能力方面，系统能够高效支持键盘优先的任务列表：状态分组、优先级、标签、项目、子任务，任意应用里按 ⌃Space 快速添加与日历编排工作时段：把任务拖进时间格规划，侧边并行显示并编辑 Google 日历事件，并针对统一收件箱：Slack 私信/提及与 Asana 任务评论一处处理，可回复、归档、延后或一键转成任务进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
       "features": [
-        "键盘优先的任务列表：状态分组、优先级、标签、项目、子任务，任意应用里按 ⌃Space 快速添加",
-        "日历编排工作时段：把任务拖进时间格规划，侧边并行显示并编辑 Google 日历事件",
-        "统一收件箱：Slack 私信/提及与 Asana 任务评论一处处理，可回复、归档、延后或一键转成任务",
-        "Agent 侧栏：与 Capy Captains 对话、审 PR 与决策；数据落在自己的 Convex 部署，早期版本仅支持 Apple Silicon",
+        "整合键盘优先任务列表、日历工作时段、菜单栏状态与全局快速添加",
+        "集中查看 Slack 收件箱、Asana 任务及 Agent 对话和待审批交付",
+        "支持多 Agent 会话、任务卡片、文件传递与日程提醒",
+        "基于自有 Convex 部署保存数据；macOS 已可用，Windows/Linux 处于预览阶段",
         "提供桌面应用体验"
       ],
       "platforms": [
@@ -7965,6 +8148,70 @@
       "sourcePushedAt": "2026-12-21T19:51:18Z",
       "contentSource": "github-readme"
     },
+    "JerryXiong/agy-bot": {
+      "repository": "JerryXiong/agy-bot",
+      "htmlUrl": "https://github.com/JerryXiong/agy-bot",
+      "homepage": "",
+      "pushedAt": "2026-12-21T05:56:30Z",
+      "fetchedAt": "2026-12-22T06:31:26.062Z",
+      "stars": 73,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "acp",
+        "ai-agent",
+        "antigravity",
+        "gemini",
+        "ios",
+        "local-llm",
+        "macos",
+        "multi-agent",
+        "ollama",
+        "omlx",
+        "swiftui",
+        "tailscale"
+      ],
+      "latestRelease": {
+        "tagName": "v0.4.0",
+        "name": "v0.4.0 — Native iPhone Client, Gemini Helium & macOS Avatar Editor",
+        "publishedAt": "2026-12-20T09:20:33Z",
+        "htmlUrl": "https://github.com/JerryXiong/agy-bot/releases/tag/v0.4.0"
+      },
+      "shortDescription": "面向 Google AI 与 Antigravity 用户的原生多端 AI Messenger，以 Chief 为核心组织专业 Bot 团队，支持官方 ACP 模型和本地大模型。",
+      "detailedDescription": "Agy Bot 是一款面向 Google AI 与 Antigravity 用户的原生多端 AI Messenger，以 Chief 为核心组织专业 Bot 团队，支持官方 ACP 模型和本地大模型。 在核心能力方面，系统能够高效支持通过官方 Antigravity ACP 接入订阅模型，并支持 Ollama、oMLX、LM Studio 等本地 OpenAI 兼容模型与Chief 可按需创建专业 Bot、委派多步骤任务并汇总执行结果，并针对持群组协作、工具调用审批、文件与图片附件及本地数据存储进行了深度打磨。 在运行环境与生态集成方面，提供 macOS、iPhone 与 Web/PWA 客户端，支持通过 Tailscale 跨设备配对，同时支持多 Agent 并行协作与任务编排，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "通过官方 Antigravity ACP 接入订阅模型，并支持 Ollama、oMLX、LM Studio 等本地 OpenAI 兼容模型",
+        "Chief 可按需创建专业 Bot、委派多步骤任务并汇总执行结果",
+        "提供 macOS、iPhone 与 Web/PWA 客户端，支持通过 Tailscale 跨设备配对",
+        "支持群组协作、工具调用审批、文件与图片附件及本地数据存储",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "macos",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：Native macOS Desktop App (macOS 14+ Apple Silicon, Recommended)"
+        ],
+        "android": [],
+        "ios": [
+          "GitHub 描述：Native macOS, iPhone & Web AI messenger for Google AI subscribers — Grok-style UX, Gemini via 100% compliant Official ACP, and the multi-agent bot squad Gemini Agent lacks.",
+          "GitHub Topics：ios"
+        ],
+        "web": [
+          "README：- Native macOS, iPhone & Web/PWA Clients : Run as a standalone native macOS app ( AgyBot.app ), pair the native SwiftUI iPhone companion app ( AgyBotIOS , iOS 17+) in 2 seconds via",
+          "README：Remote & LAN Access (Native iPhone App & PWA via Tailscale)"
+        ]
+      },
+      "sourcePushedAt": "2026-12-21T05:56:30Z",
+      "contentSource": "github-readme"
+    },
     "JetBrains/thinkrail": {
       "repository": "JetBrains/thinkrail",
       "htmlUrl": "https://github.com/JetBrains/thinkrail",
@@ -8027,6 +8274,77 @@
         ]
       },
       "sourcePushedAt": "2026-12-21T11:14:06Z",
+      "contentSource": "github-readme"
+    },
+    "jnMetaCode/agency-agents-zh": {
+      "repository": "jnMetaCode/agency-agents-zh",
+      "htmlUrl": "https://github.com/jnMetaCode/agency-agents-zh",
+      "homepage": "https://ao.aiolaola.com/experts",
+      "pushedAt": "2026-12-17T08:18:40Z",
+      "fetchedAt": "2026-12-22T08:52:13.772Z",
+      "stars": 22894,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Shell",
+      "topics": [
+        "agency-orchestrator",
+        "agent-definitions",
+        "ai-agents",
+        "ai-roles",
+        "chinese",
+        "claude",
+        "claude-code",
+        "copilot-agent",
+        "cursor-rules",
+        "deepseek",
+        "hermes-agent",
+        "llm",
+        "multi-agent",
+        "no-code",
+        "prompt-engineering",
+        "qwen",
+        "system-prompt",
+        "workbuddy",
+        "workflow"
+      ],
+      "latestRelease": {
+        "tagName": "v1.2.6",
+        "name": "v1.2.6",
+        "publishedAt": "2026-06-16T17:58:53Z",
+        "htmlUrl": "https://github.com/jnMetaCode/agency-agents-zh/releases/tag/v1.2.6"
+      },
+      "shortDescription": "面向 20 种 AI 编程工具的中文专家角色库，提供覆盖工程、设计、营销、金融等领域的即插即用智能体定义与工作流程。",
+      "detailedDescription": "Agency Agents 中文版 是一款面向 20 种 AI 编程工具的中文专家角色库，提供覆盖工程、设计、营销、金融等领域的即插即用智能体定义与工作流程。 在核心能力方面，系统能够高效支持供数百个具备专业人设、流程和交付物的 AI 专家角色与覆盖工程、设计、营销、产品、金融、法务、GIS 等多个部门与行业场景，并针对持 Claude Code、Cursor、Copilot、OpenClaw、Codex 等多种工具格式进行了深度打磨。 在交互与运行形态上，支持多 Agent 并行协作与任务编排。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "提供数百个具备专业人设、流程和交付物的 AI 专家角色",
+        "覆盖工程、设计、营销、产品、金融、法务、GIS 等多个部门与行业场景",
+        "支持 Claude Code、Cursor、Copilot、OpenClaw、Codex 等多种工具格式",
+        "附带转换与安装脚本，可与 Agency Orchestrator 协作编排多位专家",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：跨平台桌面应用"
+        ],
+        "macos": [
+          "README：跨平台桌面应用"
+        ],
+        "android": [
+          "README：移动应用开发者 iOS/Android 原生、跨平台框架 移动端开发、App 性能优化"
+        ],
+        "ios": [
+          "README：移动应用开发者 iOS/Android 原生、跨平台框架 移动端开发、App 性能优化"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-17T08:18:40Z",
       "contentSource": "github-readme"
     },
     "juliakrivchikova/AccordAgents-desktop-app": {
@@ -8705,6 +9023,61 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-21T22:55:24Z",
+      "contentSource": "github-readme"
+    },
+    "krl-gr/upcomputer": {
+      "repository": "krl-gr/upcomputer",
+      "htmlUrl": "https://github.com/krl-gr/upcomputer",
+      "homepage": "https://up.computer",
+      "pushedAt": "2026-12-22T08:06:13Z",
+      "fetchedAt": "2026-12-22T08:52:10.584Z",
+      "stars": 388,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "upcomputer"
+      ],
+      "latestRelease": {
+        "tagName": "core-v0.0.43",
+        "name": "Up.computer Core v0.0.43",
+        "publishedAt": "2026-12-17T12:09:20Z",
+        "htmlUrl": "https://github.com/krl-gr/upcomputer/releases/tag/core-v0.0.43"
+      },
+      "shortDescription": "面向编码 Agent 的开源桌面控制台，把多 Agent 聊天、任务分派、后台 Worker、Bot 记忆与计划自动化放进同一工作区。",
+      "detailedDescription": "Up.computer 是一款面向编码 Agent 的开源桌面控制台，把多 Agent 聊天、任务分派、后台 Worker、Bot 记忆与计划自动化放进同一工作区。 在核心能力方面，系统能够高效支持在统一工作区并排运行 Claude Code、Codex、Cursor、OpenCode 等多个 Agent与将聊天需求转为任务，由可配置 Worker 在后台执行、交接与审查，并针对可把长期对话设为带独立记忆的 Bot，并创建定时任务和自动化进行了深度打磨。 在交互与运行形态上，提供桌面应用体验。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "在统一工作区并排运行 Claude Code、Codex、Cursor、OpenCode 等多个 Agent",
+        "将聊天需求转为任务，由可配置 Worker 在后台执行、交接与审查",
+        "可把长期对话设为带独立记忆的 Bot，并创建定时任务和自动化",
+        "数据保存在本机，支持 macOS、Windows、Linux 及远程访问",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：(Apple Silicon and Intel), Windows and Linux. The macOS builds are signed and notarized. The",
+          "README：Windows installer is not signed yet, so SmartScreen warns you on first launch: select"
+        ],
+        "macos": [
+          "README：latest release. There are builds for macOS",
+          "README：(Apple Silicon and Intel), Windows and Linux. The macOS builds are signed and notarized. The"
+        ],
+        "android": [
+          "Release：Up.computer-android.apk"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-22T08:06:13Z",
       "contentSource": "github-readme"
     },
     "KunAgent/Kun": {
@@ -10007,6 +10380,48 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-21T23:33:12Z",
+      "contentSource": "github-readme"
+    },
+    "MANA-Learn/mana_code": {
+      "repository": "MANA-Learn/mana_code",
+      "htmlUrl": "https://github.com/MANA-Learn/mana_code",
+      "homepage": "https://code.manatech.ai/",
+      "pushedAt": "2026-12-03T04:46:18Z",
+      "fetchedAt": "2026-12-22T08:52:07.179Z",
+      "stars": 10,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [],
+      "latestRelease": null,
+      "shortDescription": "轻量原生 AI 编码工作区，将 Agent 会话、终端、代码编辑与 Git 审查整合在一起，支持独立 worktree 并行任务。",
+      "detailedDescription": "MANA Code 专注于轻量原生 AI 编码工作区，将 Agent 会话、终端、代码编辑与 Git 审查整合在一起，支持独立 worktree 并行任务。 在核心能力方面，系统能够高效支持为每个 Agent 任务建立独立 Git worktree，隔离源仓库和并行会话与时查看 Agent 变更 Diff，支持行内/并排审阅及 hunk 级暂存，并针对持 Windows、macOS 与 Linux；使用用户自行安装和登录的 Agent CLI进行了深度打磨。 在运行环境与生态集成方面，集成文件编辑、终端、任务提醒与受保护的回滚恢复，同时支持终端与命令行工作流，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "为每个 Agent 任务建立独立 Git worktree，隔离源仓库和并行会话",
+        "实时查看 Agent 变更 Diff，支持行内/并排审阅及 hunk 级暂存",
+        "集成文件编辑、终端、任务提醒与受保护的回滚恢复",
+        "支持 Windows、macOS 与 Linux；使用用户自行安装和登录的 Agent CLI",
+        "支持终端与命令行工作流"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Download 1.0.0 Beta 1 · Windows x64, Intel Mac and Apple Silicon. Beta 1 release notes · Alpha 1 source milestone · Roadmap",
+          "README：Windows x64 EXE installer Installation, launch and uninstall checked on a Windows device. EXE is unsigned."
+        ],
+        "macos": [
+          "README：macOS Intel x64, macOS 15.0+ ZIP Native smoke on Intel, Developer ID signed and notarized.",
+          "README：1. Launch MANA.exe on Windows, MANA Code.app on macOS, or Start Beta.sh from a Linux graphical desktop terminal. Keep the native libraries and license files with the application."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-03T04:46:18Z",
       "contentSource": "github-readme"
     },
     "Mangi-11/Eta": {
@@ -14036,6 +14451,47 @@
       "sourcePushedAt": "2026-12-21T17:59:17Z",
       "contentSource": "github-readme"
     },
+    "robotbird/piwork": {
+      "repository": "robotbird/piwork",
+      "htmlUrl": "https://github.com/robotbird/piwork",
+      "homepage": "",
+      "pushedAt": "2026-12-14T15:31:02Z",
+      "fetchedAt": "2026-12-22T08:52:22.992Z",
+      "stars": 168,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "pi",
+        "pi-agent"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.13",
+        "name": "v0.1.13",
+        "publishedAt": "2026-11-27T06:49:41Z",
+        "htmlUrl": "https://github.com/robotbird/piwork/releases/tag/v0.1.13"
+      },
+      "shortDescription": "基于 Pi Agent SDK 的团队 AI Agent 平台，将多用户对话、技能管理、沙箱执行、项目工作区与组织权限整合在一个 Web 应用中。",
+      "detailedDescription": "piwork 是一款基于 Pi Agent SDK 的团队 AI Agent 平台，将多用户对话、技能管理、沙箱执行、项目工作区与组织权限整合在一个 Web 应用中。 在核心能力方面，系统能够高效支持供多用户流式对话、文件附件与个人文档库与bash、read、write、edit 等工具可在 Docker 或 OpenSandbox 运行时隔离执行，并针对持项目工作区、定时任务、聊天协作及组织成员与模型权限管理进行了深度打磨。 在交互与运行形态上，通过 Pi Agent SDK 支持 Skills、Pi Packages 与可选网页搜索插件。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "提供多用户流式对话、文件附件与个人文档库",
+        "通过 Pi Agent SDK 支持 Skills、Pi Packages 与可选网页搜索插件",
+        "bash、read、write、edit 等工具可在 Docker 或 OpenSandbox 运行时隔离执行",
+        "支持项目工作区、定时任务、聊天协作及组织成员与模型权限管理",
+        "支持多模型接入与自定义模型路由"
+      ],
+      "platforms": [],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-14T15:31:02Z",
+      "contentSource": "github-readme"
+    },
     "rokartur/rscode": {
       "repository": "rokartur/rscode",
       "htmlUrl": "https://github.com/rokartur/rscode",
@@ -14316,6 +14772,74 @@
         "web": []
       },
       "sourcePushedAt": "2026-10-07T20:06:17Z",
+      "contentSource": "github-readme"
+    },
+    "sandbox-quantum/switch": {
+      "repository": "sandbox-quantum/switch",
+      "htmlUrl": "https://github.com/sandbox-quantum/switch",
+      "homepage": "https://www.switchagents.ai",
+      "pushedAt": "2026-12-22T07:01:30Z",
+      "fetchedAt": "2026-12-22T08:52:03.311Z",
+      "stars": 5479,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "anthropic",
+        "chatops",
+        "claude-code",
+        "codex",
+        "cursor",
+        "discord",
+        "gemini",
+        "github-copilot",
+        "langchain",
+        "llm",
+        "mcp",
+        "microsoft-teams",
+        "multi-agent",
+        "open-source",
+        "openai",
+        "self-hosted",
+        "slack",
+        "telegram"
+      ],
+      "latestRelease": {
+        "tagName": "switch-console-v0.42.1",
+        "name": "Switch Console 0.42.1",
+        "publishedAt": "2026-12-09T14:59:43Z",
+        "htmlUrl": "https://github.com/sandbox-quantum/switch/releases/tag/switch-console-v0.42.1"
+      },
+      "shortDescription": "开源 AI 团队协作与多智能体编排平台，让 Claude Code、Codex 等现有 Agent 加入 Slack、Teams、Discord、Telegram 等协作频道。",
+      "detailedDescription": "Switch 专注于开源 AI 团队协作与多智能体编排平台，让 Claude Code、Codex 等现有 Agent 加入 Slack、Teams、Discord、Telegram 等协作频道。 在核心能力方面，系统能够高效支持把团队聊天频道转为人与 AI Agent 共享上下文的协作空间与接入 Claude Code、Codex、Cursor、OpenCode 等 Agent 与任意模型，不绑定单一供应商，并针对持 Slack、Microsoft Teams、Discord、Telegram、Mattermost 等渠道及 GitHub、Jira、Notion 等连接器进行了深度打磨。 在交互与运行形态上，支持多 Agent 并行协作与任务编排。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "把团队聊天频道转为人与 AI Agent 共享上下文的协作空间",
+        "接入 Claude Code、Codex、Cursor、OpenCode 等 Agent 与任意模型，不绑定单一供应商",
+        "支持 Slack、Microsoft Teams、Discord、Telegram、Mattermost 等渠道及 GitHub、Jira、Notion 等连接器",
+        "可自行托管服务端，或使用 Switch Cloud；包含权限控制、成本报告与治理能力",
+        "支持多 Agent 并行协作与任务编排"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows Installer",
+          "Release：switch-console-x64.exe"
+        ],
+        "macos": [
+          "Release：switch-console-arm64.dmg",
+          "Release：switch-console-arm64.dmg.blockmap"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-22T07:01:30Z",
       "contentSource": "github-readme"
     },
     "ShenSeanChen/waku-agent": {

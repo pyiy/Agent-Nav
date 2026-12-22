@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T04:55:43.645Z",
-  "repositoryCount": 338,
+  "generatedAt": "2026-12-22T08:52:22.992Z",
+  "repositoryCount": 347,
   "repositories": {
     "0xfe-project/eta": {
       "stars": 599,
@@ -19,6 +19,21 @@
         "写作/笔记",
         "工作流自动化",
         "Bot"
+      ]
+    },
+    "0xTaoZ/onebrain-rooms": {
+      "stars": 95,
+      "pushedAt": "2026-12-14T11:58:43Z",
+      "language": "Rust",
+      "platforms": [
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "长期记忆",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化"
       ]
     },
     "14790897/paper-ai": {
@@ -907,6 +922,22 @@
         "多 Agent"
       ]
     },
+    "Crokily/pi-durable-bot": {
+      "stars": 484,
+      "pushedAt": "2026-12-22T06:21:46Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "长期记忆",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化",
+        "Bot"
+      ]
+    },
     "crynta/terax-ai": {
       "stars": 9530,
       "pushedAt": "2026-12-21T07:08:59Z",
@@ -1154,6 +1185,22 @@
       "capabilities": [
         "MCP 扩展",
         "终端工作流",
+        "工作流自动化"
+      ]
+    },
+    "doop-design/doop": {
+      "stars": 2887,
+      "pushedAt": "2026-12-22T08:20:07Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "capabilities": [
+        "MCP 扩展",
         "工作流自动化"
       ]
     },
@@ -1544,7 +1591,7 @@
       ]
     },
     "firecrawl/yoji": {
-      "stars": 698,
+      "stars": 699,
       "pushedAt": "2026-12-21T19:56:14Z",
       "language": "TypeScript",
       "platforms": [
@@ -2068,6 +2115,22 @@
         "数据/研究"
       ]
     },
+    "JerryXiong/agy-bot": {
+      "stars": 73,
+      "pushedAt": "2026-12-21T05:56:30Z",
+      "language": "JavaScript",
+      "platforms": [
+        "macos",
+        "ios",
+        "web"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "数据/研究",
+        "工作流自动化",
+        "Bot"
+      ]
+    },
     "JetBrains/thinkrail": {
       "stars": 8634,
       "pushedAt": "2026-12-21T11:14:06Z",
@@ -2080,6 +2143,21 @@
       "capabilities": [
         "MCP 扩展",
         "终端工作流",
+        "工作流自动化"
+      ]
+    },
+    "jnMetaCode/agency-agents-zh": {
+      "stars": 22894,
+      "pushedAt": "2026-12-17T08:18:40Z",
+      "language": "Shell",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "capabilities": [
+        "多 Agent",
         "工作流自动化"
       ]
     },
@@ -2248,6 +2326,23 @@
         "本地部署",
         "数据/研究",
         "工作流自动化"
+      ]
+    },
+    "krl-gr/upcomputer": {
+      "stars": 388,
+      "pushedAt": "2026-12-22T08:06:13Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "长期记忆",
+        "数据/研究",
+        "工作流自动化",
+        "Bot"
       ]
     },
     "KunAgent/Kun": {
@@ -2581,6 +2676,20 @@
       "capabilities": [
         "本地部署",
         "数据/研究",
+        "工作流自动化"
+      ]
+    },
+    "MANA-Learn/mana_code": {
+      "stars": 10,
+      "pushedAt": "2026-12-03T04:46:18Z",
+      "language": "Go",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "终端工作流",
         "工作流自动化"
       ]
     },
@@ -3646,6 +3755,17 @@
         "终端工作流"
       ]
     },
+    "robotbird/piwork": {
+      "stars": 168,
+      "pushedAt": "2026-12-14T15:31:02Z",
+      "language": "TypeScript",
+      "platforms": [],
+      "capabilities": [
+        "MCP 扩展",
+        "本地部署",
+        "工作流自动化"
+      ]
+    },
     "rokartur/rscode": {
       "stars": 14567,
       "pushedAt": "2026-12-21T21:41:17Z",
@@ -3722,6 +3842,21 @@
         "本地部署",
         "终端工作流",
         "数据/研究",
+        "工作流自动化"
+      ]
+    },
+    "sandbox-quantum/switch": {
+      "stars": 5479,
+      "pushedAt": "2026-12-22T07:01:30Z",
+      "language": "Python",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "本地部署",
         "工作流自动化"
       ]
     },
