@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T03:42:51.372Z",
-  "repositoryCount": 336,
-  "successfulCount": 333,
+  "generatedAt": "2026-12-22T04:55:43.645Z",
+  "repositoryCount": 338,
+  "successfulCount": 335,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -3163,6 +3163,69 @@
       "sourcePushedAt": "2026-12-21T23:10:55Z",
       "contentSource": "github-readme"
     },
+    "code-yeongyu/oh-my-openagent": {
+      "repository": "code-yeongyu/oh-my-openagent",
+      "htmlUrl": "https://github.com/code-yeongyu/oh-my-openagent",
+      "homepage": "https://omo.dev",
+      "pushedAt": "2026-12-22T04:50:43Z",
+      "fetchedAt": "2026-12-22T04:51:59.014Z",
+      "stars": 71619,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-skills",
+        "codex",
+        "cursor",
+        "gemini",
+        "ide",
+        "openai",
+        "opencode",
+        "orchestration",
+        "tui",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v5.1.164",
+        "name": "v5.1.164",
+        "publishedAt": "2026-12-19T21:15:51Z",
+        "htmlUrl": "https://github.com/code-yeongyu/oh-my-openagent/releases/tag/v5.1.164"
+      },
+      "shortDescription": "基于 Pi 分支 Senpi 打造的终端 AI Agent，通过多模型协作与任务编排，将复杂目标拆解为可并行执行并验证的工作流。",
+      "detailedDescription": "OmO (oh-my-openagent) 是一款基于 Pi 分支 Senpi 打造的终端 AI Agent，通过多模型协作与任务编排，将复杂目标拆解为可并行执行并验证的工作流。 在核心能力方面，系统能够高效支持持多模型协作、图式任务编排与并行 Agent，面向研究、演示文稿和软件开发等任务与内置长期记忆、模型路由、Skills 与浏览器使用能力，并针对供 macOS、Linux、Windows 原生安装包，也可通过 npm 或 Bun 安装进行了深度打磨。 在运行环境与生态集成方面，基于 Pi 的 Senpi 引擎运行，以 omo 命令启动终端 Agent，同时提供桌面应用体验，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "基于 Pi 的 Senpi 引擎运行，以 omo 命令启动终端 Agent",
+        "支持多模型协作、图式任务编排与并行 Agent，面向研究、演示文稿和软件开发等任务",
+        "内置长期记忆、模型路由、Skills 与浏览器使用能力",
+        "提供 macOS、Linux、Windows 原生安装包，也可通过 npm 或 Bun 安装",
+        "提供桌面应用体验"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：On Windows, in PowerShell: irm iex . The script installs the native omo binary for your OS and CPU into /.local/bin , checks it against the release checksums, and falls back to Git",
+          "Release：omo-windows-arm64.exe"
+        ],
+        "macos": [
+          "Release：omo-darwin-arm64",
+          "Release：omo-darwin-x64"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-22T04:50:43Z",
+      "contentSource": "github-readme"
+    },
     "codeany-ai/codeany": {
       "repository": "codeany-ai/codeany",
       "htmlUrl": "https://github.com/codeany-ai/codeany",
@@ -5530,6 +5593,72 @@
         ]
       },
       "sourcePushedAt": "2026-12-21T20:53:03Z",
+      "contentSource": "github-readme"
+    },
+    "Fanzy27/AnywhereAI": {
+      "repository": "Fanzy27/AnywhereAI",
+      "htmlUrl": "https://github.com/Fanzy27/AnywhereAI",
+      "homepage": "",
+      "pushedAt": "2026-12-20T08:03:12Z",
+      "fetchedAt": "2026-12-22T04:55:43.645Z",
+      "stars": 264,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "claude-code",
+        "codex",
+        "electron",
+        "local-first",
+        "markdown",
+        "mcp",
+        "personal-ai",
+        "self-hosted",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v0.1.9",
+        "name": "AnywhereAI v0.1.9",
+        "publishedAt": "2026-12-20T08:44:06Z",
+        "htmlUrl": "https://github.com/Fanzy27/AnywhereAI/releases/tag/v0.1.9"
+      },
+      "shortDescription": "开源自托管的个人 AI 工作平台，统一管理 Claude Code、Codex 等编码 Agent、项目任务与多端协作。",
+      "detailedDescription": "AnywhereAI 专注于开源自托管的个人 AI 工作平台，统一管理 Claude Code、Codex 等编码 Agent、项目任务与多端协作。 在核心功能上，系统支持通过统一 Inbox 审阅 Agent 交付物，支持预览报告、截图和文件并在确认后回写任务。 在运行环境与生态集成方面，自托管 Chief 与项目 Bot，自动将日常请求和项目工作路由给合适的 Agent 会话，同时整合 Claude Code、Codex、Cursor、Antigravity、DSH、CodeBuddy 等编码 Agent，并支持跨设备接续，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "自托管 Chief 与项目 Bot，自动将日常请求和项目工作路由给合适的 Agent 会话",
+        "整合 Claude Code、Codex、Cursor、Antigravity、DSH、CodeBuddy 等编码 Agent，并支持跨设备接续",
+        "通过统一 Inbox 审阅 Agent 交付物，支持预览报告、截图和文件并在确认后回写任务",
+        "同步 Markdown 知识库与日历，支持桌面、Web、Android、iOS 及 24/7 Linux 服务端",
+        "采用本地优先设计并保留用户数据控制权"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- Span multiple machines. Install the desktop client on your Mac, Windows PC, or Linux workstation — and reach remote boxes or GPU servers over SSH relays. Blocking approvals reach",
+          "README：- Thoughtful desktop app : Native macOS, Windows, and Linux apps with a menu bar quick popover, global Quick Capture ( ⌘⇧Space ), voice input, and an optional edge-peeking desktop "
+        ],
+        "macos": [
+          "README：- Thoughtful desktop app : Native macOS, Windows, and Linux apps with a menu bar quick popover, global Quick Capture ( ⌘⇧Space ), voice input, and an optional edge-peeking desktop ",
+          "README：Desktop Client (macOS / Windows / Linux) Install on every computer where you work or run agents (all connect to the same Server) Acts as both your desktop frontend UI and the local"
+        ],
+        "android": [
+          "README：- Mobile apps built for decisions on the go : Official iOS and Android apps with QR pairing, home-screen widgets (Inbox, Schedule, To-dos), push notifications, inline HTML/image de",
+          "README：Mobile Client (iOS / Android) Install on your phone and pair via QR code to the same Server Morning briefings, reviewing Inbox deliverables, approving remote actions, home-screen w"
+        ],
+        "ios": [
+          "README：- Mobile apps built for decisions on the go : Official iOS and Android apps with QR pairing, home-screen widgets (Inbox, Schedule, To-dos), push notifications, inline HTML/image de",
+          "README：Mobile Client (iOS / Android) Install on your phone and pair via QR code to the same Server Morning briefings, reviewing Inbox deliverables, approving remote actions, home-screen w"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-20T08:03:12Z",
       "contentSource": "github-readme"
     },
     "fastclaw-ai/fastclaw": {

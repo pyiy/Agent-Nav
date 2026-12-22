@@ -1781,6 +1781,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "anywhereai",
+          "name": "AnywhereAI",
+          "url": "https://github.com/Fanzy27/AnywhereAI",
+          "description": "开源自托管的个人 AI 工作平台，统一管理 Claude Code、Codex 等编码 Agent、项目任务与多端协作。",
+          "icon": "/icons/f4933199c0b1467c.jpg",
+          "githubRepo": "Fanzy27/AnywhereAI",
+          "features": [
+            "自托管 Chief 与项目 Bot，自动将日常请求和项目工作路由给合适的 Agent 会话",
+            "整合 Claude Code、Codex、Cursor、Antigravity、DSH、CodeBuddy 等编码 Agent，并支持跨设备接续",
+            "通过统一 Inbox 审阅 Agent 交付物，支持预览报告、截图和文件并在确认后回写任务",
+            "同步 Markdown 知识库与日历，支持桌面、Web、Android、iOS 及 24/7 Linux 服务端"
+          ]
+        },
+        {
           "id": "leagent",
           "name": "LeAgent",
           "url": "https://vixues.com.cn",
@@ -2574,6 +2588,20 @@ export const mockData = {
       "name": "Pi类Agent",
       "order": 2,
       "sites": [
+        {
+          "id": "oh-my-openagent",
+          "name": "OmO (oh-my-openagent)",
+          "url": "https://omo.dev",
+          "description": "基于 Pi 分支 Senpi 打造的终端 AI Agent，通过多模型协作与任务编排，将复杂目标拆解为可并行执行并验证的工作流。",
+          "icon": "/icons/9ea52a88b8b4b4ca.jpg",
+          "githubRepo": "code-yeongyu/oh-my-openagent",
+          "features": [
+            "基于 Pi 的 Senpi 引擎运行，以 omo 命令启动终端 Agent",
+            "支持多模型协作、图式任务编排与并行 Agent，面向研究、演示文稿和软件开发等任务",
+            "内置长期记忆、模型路由、Skills 与浏览器使用能力",
+            "提供 macOS、Linux、Windows 原生安装包，也可通过 npm 或 Bun 安装"
+          ]
+        },
         {
           "id": "oh-my-pi",
           "name": "oh-my-pi (omp)",

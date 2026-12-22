@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T03:42:51.372Z",
-  "repositoryCount": 336,
+  "generatedAt": "2026-12-22T04:55:43.645Z",
+  "repositoryCount": 338,
   "repositories": {
     "0xfe-project/eta": {
       "stars": 599,
@@ -815,6 +815,23 @@
         "Bot"
       ]
     },
+    "code-yeongyu/oh-my-openagent": {
+      "stars": 71619,
+      "pushedAt": "2026-12-22T04:50:43Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "长期记忆",
+        "终端工作流",
+        "数据/研究",
+        "工作流自动化"
+      ]
+    },
     "codeany-ai/codeany": {
       "stars": 108,
       "pushedAt": "2026-12-14T13:33:25Z",
@@ -1419,6 +1436,25 @@
         "MCP 扩展",
         "长期记忆",
         "工作流自动化"
+      ]
+    },
+    "Fanzy27/AnywhereAI": {
+      "stars": 264,
+      "pushedAt": "2026-12-20T08:03:12Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "长期记忆",
+        "本地部署",
+        "数据/研究",
+        "工作流自动化",
+        "Bot"
       ]
     },
     "fastclaw-ai/fastclaw": {
