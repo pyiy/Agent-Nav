@@ -2035,6 +2035,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "vespin",
+          "name": "Vespin",
+          "url": "https://vespin.dev",
+          "description": "面向工程师与编码 Agent 的开源 Slack：向 Chief of Staff 提需求，众多 Agent 在云端沙箱或自有机器并行开工，收件箱只留需要你决策的事。",
+          "icon": "/icons/a8daf913126ed1d5.png",
+          "githubRepo": "ReviewStage/vespin",
+          "features": [
+            "每位成员都有 Chief of Staff 对话，把请求转成任务、启动 Agent 并跟进进度",
+            "Managers 是长期存在的 Agent，各负责一块代码库并在任务之间保持记忆",
+            "每个任务拥有独立 Agent、分支与 Pull Request，Agent 会持续更新任务描述与子任务",
+            "Agent 需要决策、待办或评审时在 Inbox 发线程，原地回答即可继续执行",
+            "支持 Claude Code、Codex、Gemini、Cursor；提供 Mac 桌面端、Web 应用、CLI 与自有机器运行方式"
+          ]
+        },
+        {
           "id": "aivory",
           "name": "Aivory",
           "url": "https://docs.aivorygo.com",
@@ -2147,6 +2162,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "zack",
+          "name": "Zack",
+          "url": "https://duozokker.github.io/zack/",
+          "description": "面向人与 AI Agent 的共享任务板，把任务、决策和下一步集中在一处，让 Claude、Codex 等不同助手跨会话接力。",
+          "icon": "/icons/7c39df4d08929e6c.gif",
+          "githubRepo": "duozokker/zack",
+          "features": [
+            "任务可分配给人或 Agent，Agent 给队友的提议先作为草稿等待对方接受",
+            "决策沉淀在 Wiki，未见过原始聊天的助手也能查到团队已达成的共识",
+            "阻塞问题集中到一个收件箱，直接批准请求或发回答复，无需找到提问的终端",
+            "服务端强制规则：Agent 修改人写的文本变为建议、关闭任务需附证据、每次写入留历史可回滚",
+            "通过 MCP、CLI 或 HTTP 接入自有助手；基于 Postgres 自托管，Web 支持英德双语，桌面端覆盖 macOS / Windows / Linux"
+          ]
+        },
+        {
           "id": "pidone",
           "name": "PiDone",
           "url": "https://pphboy.github.io/pidone/",
@@ -2173,6 +2203,22 @@ export const mockData = {
             "Chief 可按需创建专业 Bot、委派多步骤任务并汇总执行结果",
             "提供 macOS、iPhone 与 Web/PWA 客户端，支持通过 Tailscale 跨设备配对",
             "支持群组协作、工具调用审批、文件与图片附件及本地数据存储"
+          ]
+        },
+        {
+          "id": "brigade",
+          "name": "Brigade",
+          "url": "https://www.brigade.lol",
+          "tag": "Bot",
+          "description": "开源自托管的 AI 队友团队（Grok Bot 的开源替代），用你已有的 Claude 或 ChatGPT 套餐驱动真正的 Claude Code / Codex，替你写代码、回客户、做营销。",
+          "icon": "/icons/1a03058abca48d0b.jpg",
+          "githubRepo": "gmpetrov/brigade",
+          "features": [
+            "每位 teammate 都是登录你自己账号的官方 Claude Code 或 Codex，有岗位、自己的电脑、Apps 与团队记忆，用线程像带新人一样沟通",
+            "Needs you 审批：可为每个 teammate 指定哪些动作要等你同意，请求连同原因汇到一个列表，手机上即可答复",
+            "多账号堆叠自动切换、独立浏览器与 computer use、Gmail/GitHub/Stripe/Notion/Linear 等 Apps 及任意 MCP server",
+            "触发器与定时任务自动开工，可演示一次让 teammate 学会一项任务并写成 skill；共享记忆与资料库",
+            "MIT 开源可自托管（Docker Compose 或 Cloudflare Workers），或选 Brigade Cloud 云端电脑 7x24 运行"
           ]
         },
         {
@@ -2262,6 +2308,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "zelo",
+          "name": "Tandem (Zelo)",
+          "url": "https://github.com/jenssenc/Zelo",
+          "description": "开源、Agent 优先的多租户 Business OS 内核，把垂直业务领域挂载为自治的 Business Cores，同时为 Agent 提供受治理的类型化能力、为人类提供完整操作 GUI。",
+          "icon": "/icons/f42244ca742c3560.jpg",
+          "githubRepo": "jenssenc/Zelo",
+          "features": [
+            "零领域表内核：多租户身份、组织 RBAC、跨 Core 对象引用、事务事件、Model Gateway 与共享 UI shell，Base 可零 Core 独立构建运行",
+            "每个 Core 同时是 Agent 的结构化能力包（read / simulate / draft / commit、强制领域检查点、版本化提案目标）与人类的完整操作 GUI",
+            "两级规划与刚性检查点：Runtime 在租户收紧的能力策略内规划有界 DAG，支持部分重规划并冻结已结算步骤回执",
+            "热冷执行分离：快照读与请求级 ACL 投影用于交互式流式，commit 强制 fencing lease、CAS、payload-hash 审批绑定与原始回执对账",
+            "TypeScript 5.9 / NestJS 10 / React 19 / Prisma 5.22 / PostgreSQL 17，AI Native 与 OAuth MCP 可选启用"
+          ]
+        },
+        {
           "id": "accordagents",
           "name": "AccordAgents",
           "url": "https://accordagents.com",
@@ -2301,6 +2362,22 @@ export const mockData = {
             "多模型协议与子代理调度：兼容 OpenAI、Anthropic、DeepSeek 与阿里等渠道，内置检索与代码审查子代理及 80% 窗口自动压缩",
             "完整商业级后台与积分体系：内置普通用户/管理员/站长三级权限、兑换码分发、按 token 预冻结多退少补结算与用量日志",
             "个人知识库与 Docker 开箱即用：支持跨项目 Markdown 个人知识库审批写入与联网搜索，提供完整 Docker Compose 一键部署方案"
+          ]
+        },
+        {
+          "id": "asterism",
+          "name": "Asterism",
+          "url": "https://asterism.dearain.dev",
+          "description": "人与 Agent 共用的桌面环境：在画布上直接创建 Agent，再有向连接它所需的文件夹、笔记、终端与服务，可见即可用。",
+          "icon": "/icons/def722e29bef80c8.jpg",
+          "githubRepo": "d3ara1n/asterism",
+          "features": [
+            "一个 Session 把 Agent、文件、笔记、终端与外部服务作为卡片并排放在同一画布上",
+            "有向链接决定每个 Agent 能看到哪些资源、能与哪些 Agent 通信，请求开始时捕获链接与配置",
+            "用 Agent 角色设定习惯、用 Skill 复用方法，可选用内置角色、导入或自写",
+            "会话历史由 SQLite 独立记录，可浏览过去轮次或从更早节点创建分支而不丢失原路径",
+            "内置插件提供目录、共享笔记、PTY 终端、Todo/计时器/闹钟、Web 搜索、MCP Host 与 Telegram/Discord/Slack/QQ 桥接",
+            "数据全部留在本机无需账号，资源与 Agent 范式均通过公开 SDK 以插件加载，支持 macOS / Windows / Linux"
           ]
         },
         {
@@ -3138,6 +3215,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "beichen-pi-desktop",
+          "name": "北辰 Pi 桌面端",
+          "url": "https://github.com/opopile/beichen-pi-desktop",
+          "description": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。",
+          "icon": "/icons/5e06b80fe269835c.png",
+          "githubRepo": "opopile/beichen-pi-desktop",
+          "features": [
+            "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
+            "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
+            "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版"
+          ]
+        },
+        {
           "id": "orb",
           "name": "Orb",
           "url": "https://github.com/OrdalieTech/orb",
@@ -3152,16 +3242,18 @@ export const mockData = {
           ]
         },
         {
-          "id": "beichen-pi-desktop",
-          "name": "北辰 Pi 桌面端",
-          "url": "https://github.com/opopile/beichen-pi-desktop",
-          "description": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。",
-          "icon": "/icons/5e06b80fe269835c.png",
-          "githubRepo": "opopile/beichen-pi-desktop",
+          "id": "pi-n",
+          "name": "Piⁿ (Pi-n)",
+          "url": "https://github.com/zhexusun10/Pi-n",
+          "description": "基于 Pi 的本地优先 AI 编码工作台，削减 harness tax：一句 Hi 后上下文仅约 1.17k tokens（Codex 约 18k），可用一个 Pi 编码，也可把任务编译成多个并行执行。",
+          "icon": "/icons/6be581fe577e1311.png",
+          "githubRepo": "zhexusun10/Pi-n",
           "features": [
-            "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
-            "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
-            "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版"
+            "默认启用五个插件：pi-trim 精简系统提示、pi-simple-timeout 给 bash 设 120s 超时、pi-continuity 恢复中断回合、pi-better-web-search 补上网搜、pi-goal-rail 用 /goal 复核完成声明",
+            "原生工作台：详细工具/推理/Diff 检查与极简一行摘要一键切换，含内联高亮 diff、停靠 PTY 终端、会话分支、图片卡片组与 prompt 缓存指标",
+            "Compile 模式把目标编译成确定性 Rust 执行图（DAG），执行循环内无 Supervisor LLM，支持 2–40 个有界 worker、隔离工作区与节点级恢复",
+            "Ambient Hook（实验）：后台监听脚本接收事件，由 Pi 判断该做什么以及是否值得打断你，监听与过滤无需模型调用",
+            "100% 兼容 Pi 生态（MCP、Skills、models.json），提供 macOS / Windows 安装包与 Linux 浏览器构建，可经 T3 Code ACP 远程使用"
           ]
         },
         {
@@ -3708,6 +3800,21 @@ export const mockData = {
             "动手前先确认：付款、发送、删除或运行操作前会弹出卡片写明具体内容；活动、历史与设置留在本机，模型可用 ChatGPT 登录、自有 API Key 或任意 OpenAI 兼容端点",
             "越用越顺手：它摸索出的站点用法会保存为该站点的技能供下次复用，可在 Skills 中查看编辑；支持子 Agent 并行拆解任务与定时任务",
             "既是浏览器也是 Agent 工作台：智能标签整理与休眠、⌘K 命令面板、侧栏翻译、广告拦截与 Chrome 扩展；并经 MCP 把已登录标签页开放给 Claude Code、Codex、Cursor、Gemini CLI、DeepSeek Harness"
+          ]
+        },
+        {
+          "id": "tuff",
+          "name": "Tuff",
+          "url": "https://usetuff.com",
+          "description": "Linear / ClickUp / Asana / Basecamp 的开源自托管替代，把任务、文档与聊天放在一处给团队和它的 AI Agent 共用，Agent 通过 MCP 接入并像其他人一样领任务。",
+          "icon": "/icons/e484b41150c609e5.png",
+          "githubRepo": "usetuff/tuff",
+          "features": [
+            "每个项目含 Tasks（列表与看板、标签、截止日期、子任务与阻塞）、Chat、Files（文档与版本历史）与 Announcements，并配 Activity 动态流",
+            "AI Agent 通过 MCP 连接 Claude Code、Codex、Cursor 或任意 MCP 客户端，按授予权限工作，操作显示在 Activity，需要决策时给出选项并汇入 Needs you",
+            "GitHub 双向同步：命名任务的 PR 显示评审与检查并推动任务流转，仓库 issue 与任务保持同步",
+            "Timeline 时间线、⌘K 全站搜索、应用内/邮件/推送通知、16 种语言，可从 Asana、Jira、Linear、Plane、ClickUp、Trello、Slack 与 GitHub Issues 导入",
+            "AGPL-3.0 开源，Docker Compose 自托管无人数与项目限制，Postgres 行级安全隔离工作区；另提供 usetuff.com 托管版"
           ]
         },
         {
@@ -5215,58 +5322,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aways-api",
-          "name": "away's API",
-          "url": "https://api.hiing.net/",
-          "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
-          "icon": "/icons/83b89cbb0222b2a9.svg",
-          "features": [
-            "主流模型协议统一适配：兼容 OpenAI、Claude、Gemini 等标准接口格式，无缝对接各类开源与桌面客户端",
-            "多渠道负载均衡与故障转移：支持按权重分配上游通道与多 Key 轮询调度，提升高并发调用稳定性",
-            "精细化鉴权与请求安全过滤：内置 API 令牌分发、模型权限隔离与异常请求拦截，保障个人与团队网关安全",
-            "低延迟边缘代理与调用审计：优化跨区域 API 请求链路延迟，支持接口调用用量与消耗统计追踪"
-          ]
-        },
-        {
-          "id": "sublink-worker",
-          "name": "Sublink Worker",
-          "url": "https://sublink1.away.nyc.mn/",
-          "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
-          "icon": "/icons/1139a1aaf85e0935.ico",
-          "features": [
-            "Cloudflare Workers 边缘无服务器架构：依托全球边缘节点按需实时处理订阅请求，免维护独立后台服务器",
-            "主流客户端格式全面兼容：支持 Clash、Sing-box、Surge 等多种常见客户端配置文件解析与目标格式转换",
-            "灵活的节点过滤与分组策略：支持按地区关键词、正则匹配重命名、协议筛选及自定义策略组编排",
-            "可视化链接优化与即时导出：支持在线快速预览转换结果并生成可订阅链接，简化多设备配置维护流程"
-          ]
-        },
-        {
-          "id": "umami",
-          "name": "umami站点统计",
-          "url": "https://umami.hiing.net/",
-          "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
-          "icon": "/icons/2b7c14a90caee9eb.ico",
-          "features": [
-            "隐私友好且无 Cookie 追踪：不依赖跨站 Cookie 与指纹识别，默认符合 GDPR 等现代数据隐私合规要求",
-            "实时访客与核心指标看板：直观展示站点 PV、UV、跳出率、平均停留时长与热门受访页面排行",
-            "来源引荐与受众画像分析：清晰统计搜索引擎、社交媒体与外部链接引荐流量及访客设备、系统与地域分布",
-            "极简轻量化自托管部署：超低客户端脚本体积与服务端资源占用，不影响业务站点自身加载速度"
-          ]
-        },
-        {
-          "id": "online-paint",
-          "name": "在线画图",
-          "url": "https://draw.away.nyc.mn/",
-          "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
-          "icon": "/icons/8084948c1c2a1291.svg",
-          "features": [
-            "多模型 AI 图像生成：内置 Z-Image Turbo 与 Qwen 等图像生成模型，快速响应多样化风格出图需求",
-            "智能提示词优化辅助：内置提示词润色与扩展能力，帮助用户将简短灵感转化为高细节描述词",
-            "4 倍高清超分放大 (4x Upscaling)：支持对生成图像进行无损感官级清晰度增强，输出更锐利的高分辨率成品",
-            "深色创作界面与历史画廊：采用专注视觉呈现的暗色工作区，自动留存历史创作记录便于随时回溯与导出"
-          ]
-        },
-        {
           "id": "server-probe",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
@@ -5303,6 +5358,58 @@ export const mockData = {
             "多阶段自主发散与迭代检索：自动将复杂问题拆解为多条检索子路径，并根据中间结果动态追问补全盲区",
             "全流程思考链与证据可追溯：可视化展示检索关键词、已阅读信源列表与推理过程，降低黑箱幻觉风险",
             "结构化长篇综述研报输出：将多源信息去重、对比与交叉验证后，直接整理为逻辑清晰、带来源引用的研究报告"
+          ]
+        },
+        {
+          "id": "online-paint",
+          "name": "在线画图",
+          "url": "https://draw.away.nyc.mn/",
+          "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
+          "icon": "/icons/8084948c1c2a1291.svg",
+          "features": [
+            "多模型 AI 图像生成：内置 Z-Image Turbo 与 Qwen 等图像生成模型，快速响应多样化风格出图需求",
+            "智能提示词优化辅助：内置提示词润色与扩展能力，帮助用户将简短灵感转化为高细节描述词",
+            "4 倍高清超分放大 (4x Upscaling)：支持对生成图像进行无损感官级清晰度增强，输出更锐利的高分辨率成品",
+            "深色创作界面与历史画廊：采用专注视觉呈现的暗色工作区，自动留存历史创作记录便于随时回溯与导出"
+          ]
+        },
+        {
+          "id": "aways-api",
+          "name": "away's API",
+          "url": "https://api.hiing.net/",
+          "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
+          "icon": "/icons/83b89cbb0222b2a9.svg",
+          "features": [
+            "主流模型协议统一适配：兼容 OpenAI、Claude、Gemini 等标准接口格式，无缝对接各类开源与桌面客户端",
+            "多渠道负载均衡与故障转移：支持按权重分配上游通道与多 Key 轮询调度，提升高并发调用稳定性",
+            "精细化鉴权与请求安全过滤：内置 API 令牌分发、模型权限隔离与异常请求拦截，保障个人与团队网关安全",
+            "低延迟边缘代理与调用审计：优化跨区域 API 请求链路延迟，支持接口调用用量与消耗统计追踪"
+          ]
+        },
+        {
+          "id": "sublink-worker",
+          "name": "Sublink Worker",
+          "url": "https://sublink1.away.nyc.mn/",
+          "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
+          "icon": "/icons/1139a1aaf85e0935.ico",
+          "features": [
+            "Cloudflare Workers 边缘无服务器架构：依托全球边缘节点按需实时处理订阅请求，免维护独立后台服务器",
+            "主流客户端格式全面兼容：支持 Clash、Sing-box、Surge 等多种常见客户端配置文件解析与目标格式转换",
+            "灵活的节点过滤与分组策略：支持按地区关键词、正则匹配重命名、协议筛选及自定义策略组编排",
+            "可视化链接优化与即时导出：支持在线快速预览转换结果并生成可订阅链接，简化多设备配置维护流程"
+          ]
+        },
+        {
+          "id": "umami",
+          "name": "umami站点统计",
+          "url": "https://umami.hiing.net/",
+          "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
+          "icon": "/icons/2b7c14a90caee9eb.ico",
+          "features": [
+            "隐私友好且无 Cookie 追踪：不依赖跨站 Cookie 与指纹识别，默认符合 GDPR 等现代数据隐私合规要求",
+            "实时访客与核心指标看板：直观展示站点 PV、UV、跳出率、平均停留时长与热门受访页面排行",
+            "来源引荐与受众画像分析：清晰统计搜索引擎、社交媒体与外部链接引荐流量及访客设备、系统与地域分布",
+            "极简轻量化自托管部署：超低客户端脚本体积与服务端资源占用，不影响业务站点自身加载速度"
           ]
         }
       ]

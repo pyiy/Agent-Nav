@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-22T21:56:58.791Z",
-  "repositoryCount": 347,
-  "successfulCount": 344,
+  "repositoryCount": 354,
+  "successfulCount": 351,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -19816,6 +19816,423 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-17T01:44:57Z",
+      "contentSource": "github-readme"
+    },
+    "duozokker/zack": {
+      "repository": "duozokker/zack",
+      "htmlUrl": "https://github.com/duozokker/zack",
+      "homepage": "https://duozokker.github.io/zack/",
+      "pushedAt": "2026-12-23T04:03:26Z",
+      "fetchedAt": "2026-12-23T06:59:15.854Z",
+      "stars": 88,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "desktop-app",
+        "mcp",
+        "self-hosted",
+        "task-management",
+        "time-tracking",
+        "wiki"
+      ],
+      "latestRelease": {
+        "tagName": "desktop-v0.6.1",
+        "name": "Zack 0.6.1",
+        "publishedAt": "2026-12-12T19:12:21Z",
+        "htmlUrl": "https://github.com/duozokker/zack/releases/tag/desktop-v0.6.1"
+      },
+      "shortDescription": "面向人与 AI Agent 的共享任务板，把任务、决策和下一步集中在一处，让 Claude、Codex 等不同助手跨会话接力。",
+      "detailedDescription": "Zack 是一款面向人与 AI Agent 的共享任务板，把任务、决策和下一步集中在一处，让 Claude、Codex 等不同助手跨会话接力。 在核心能力方面，系统能够高效支持任务可分配给人或 Agent，Agent 给队友的提议先作为草稿等待对方接受与决策沉淀在 Wiki，未见过原始聊天的助手也能查到团队已达成的共识，并针对服务端强制规则：Agent 修改人写的文本变为建议、关闭任务需附证据、每次写入留历史可回滚进行了深度打磨。 在运行环境与生态集成方面，阻塞问题集中到一个收件箱，直接批准请求或发回答复，无需找到提问的终端，同时通过 MCP、CLI 或 HTTP 接入自有助手；基于 Postgres 自托管，Web 支持英德双语，桌面端覆盖 macOS / Windows / Linux，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "任务可分配给人或 Agent，Agent 给队友的提议先作为草稿等待对方接受",
+        "决策沉淀在 Wiki，未见过原始聊天的助手也能查到团队已达成的共识",
+        "阻塞问题集中到一个收件箱，直接批准请求或发回答复，无需找到提问的终端",
+        "服务端强制规则：Agent 修改人写的文本变为建议、关闭任务需附证据、每次写入留历史可回滚",
+        "通过 MCP、CLI 或 HTTP 接入自有助手；基于 Postgres 自托管，Web 支持英德双语，桌面端覆盖 macOS / Windows / Linux"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Release builds from this repository are not notarised for macOS or signed for Windows, so both systems ask for confirmation on first start.",
+          "Release：Zack-0.6.1-49010681583-1-windows-x64.zip"
+        ],
+        "macos": [
+          "README：Release builds from this repository are not notarised for macOS or signed for Windows, so both systems ask for confirmation on first start.",
+          "Release：Zack-0.6.1-49010681583-1-macos-universal.zip"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：The board and wiki work without an AI provider. Connect your own assistants over MCP. Zack runs on Postgres and serves a web app in English and German. Desktop clients are availabl"
+        ]
+      },
+      "sourcePushedAt": "2026-12-23T04:03:26Z",
+      "contentSource": "github-readme"
+    },
+    "ReviewStage/vespin": {
+      "repository": "ReviewStage/vespin",
+      "htmlUrl": "https://github.com/ReviewStage/vespin",
+      "homepage": "https://vespin.dev",
+      "pushedAt": "2026-12-23T06:27:40Z",
+      "fetchedAt": "2026-12-23T06:59:18.706Z",
+      "stars": 128,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.68.1",
+        "name": "Vespin 0.68.1",
+        "publishedAt": "2026-12-22T19:25:02Z",
+        "htmlUrl": "https://github.com/ReviewStage/vespin/releases/tag/v0.68.1"
+      },
+      "shortDescription": "面向工程师与编码 Agent 的开源 Slack：向 Chief of Staff 提需求，众多 Agent 在云端沙箱或自有机器并行开工，收件箱只留需要你决策的事。",
+      "detailedDescription": "Vespin 是一款面向工程师与编码 Agent 的开源 Slack：向 Chief of Staff 提需求，众多 Agent 在云端沙箱或自有机器并行开工，收件箱只留需要你决策的事。 在核心能力方面，系统能够高效支持每位成员都有 Chief of Staff 对话，把请求转成任务、启动 Agent 并跟进进度与Managers 是长期存在的 Agent，各负责一块代码库并在任务之间保持记忆，并针对每个任务拥有独立 Agent、分支与 Pull Request，Agent 会持续更新任务描述与子任务进行了深度打磨。 在交互与运行形态上，支持 Claude Code、Codex、Gemini、Cursor；提供 Mac 桌面端、Web 应用、CLI 与自有机器运行方式。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "每位成员都有 Chief of Staff 对话，把请求转成任务、启动 Agent 并跟进进度",
+        "Managers 是长期存在的 Agent，各负责一块代码库并在任务之间保持记忆",
+        "每个任务拥有独立 Agent、分支与 Pull Request，Agent 会持续更新任务描述与子任务",
+        "Agent 需要决策、待办或评审时在 Inbox 发线程，原地回答即可继续执行",
+        "支持 Claude Code、Codex、Gemini、Cursor；提供 Mac 桌面端、Web 应用、CLI 与自有机器运行方式"
+      ],
+      "platforms": [
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [
+          "README：Download for Mac ·",
+          "README：Mac: download Vespin.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-23T06:27:40Z",
+      "contentSource": "github-readme"
+    },
+    "d3ara1n/asterism": {
+      "repository": "d3ara1n/asterism",
+      "htmlUrl": "https://github.com/d3ara1n/asterism",
+      "homepage": "https://asterism.dearain.dev",
+      "pushedAt": "2026-12-23T01:32:38Z",
+      "fetchedAt": "2026-12-23T06:59:21.663Z",
+      "stars": 37,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-workbench",
+        "ai-agent",
+        "desktop-app",
+        "electron",
+        "llm",
+        "react",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v2.2.0",
+        "name": "Asterism v2.2.0",
+        "publishedAt": "2026-12-20T18:18:20Z",
+        "htmlUrl": "https://github.com/d3ara1n/asterism/releases/tag/v2.2.0"
+      },
+      "shortDescription": "人与 Agent 共用的桌面环境：在画布上直接创建 Agent，再有向连接它所需的文件夹、笔记、终端与服务，可见即可用。",
+      "detailedDescription": "Asterism 专注于人与 Agent 共用的桌面环境：在画布上直接创建 Agent，再有向连接它所需的文件夹、笔记、终端与服务，可见即可用。 在核心能力方面，系统能够高效支持有向链接决定每个 Agent 能看到哪些资源、能与哪些 Agent 通信，请求开始时捕获链接与配置与用 Agent 角色设定习惯、用 Skill 复用方法，可选用内置角色、导入或自写，并针对会话历史由 SQLite 独立记录，可浏览过去轮次或从更早节点创建分支而不丢失原路径进行了深度打磨。 在运行环境与生态集成方面，一个 Session 把 Agent、文件、笔记、终端与外部服务作为卡片并排放在同一画布上，同时内置插件提供目录、共享笔记、PTY 终端、Todo/计时器/闹钟、Web 搜索、MCP Host 与 Telegram/Discord/Slack/QQ 桥接，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "一个 Session 把 Agent、文件、笔记、终端与外部服务作为卡片并排放在同一画布上",
+        "有向链接决定每个 Agent 能看到哪些资源、能与哪些 Agent 通信，请求开始时捕获链接与配置",
+        "用 Agent 角色设定习惯、用 Skill 复用方法，可选用内置角色、导入或自写",
+        "会话历史由 SQLite 独立记录，可浏览过去轮次或从更早节点创建分支而不丢失原路径",
+        "内置插件提供目录、共享笔记、PTY 终端、Todo/计时器/闹钟、Web 搜索、MCP Host 与 Telegram/Discord/Slack/QQ 桥接"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- Windows (x64) : Asterism-win-x64.exe",
+          "Release：Asterism-win-x64.exe"
+        ],
+        "macos": [
+          "README：- macOS (Apple Silicon) : Asterism-mac-arm64.dmg",
+          "README：On macOS, drag Asterism.app into /Applications . Release builds use a fixed self-signed certificate rather than Apple notarization. If Gatekeeper quarantine blocks opening a downlo"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-23T01:32:38Z",
+      "contentSource": "github-readme"
+    },
+    "gmpetrov/brigade": {
+      "repository": "gmpetrov/brigade",
+      "htmlUrl": "https://github.com/gmpetrov/brigade",
+      "homepage": "https://www.brigade.lol",
+      "pushedAt": "2026-12-22T14:35:02Z",
+      "fetchedAt": "2026-12-23T06:59:24.852Z",
+      "stars": 69,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "ai-agents",
+        "ai-assistant",
+        "ai-employees",
+        "ai-teammates",
+        "autonomous-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "grok-bot",
+        "grok-bot-alternative",
+        "lindy-alternative",
+        "mcp",
+        "multi-agent",
+        "muse-alternative",
+        "opensource-grokbot",
+        "self-hosted"
+      ],
+      "latestRelease": {
+        "tagName": "desktop-v0.4.15",
+        "name": "Brigade.app 0.4.15",
+        "publishedAt": "2026-12-08T20:17:57Z",
+        "htmlUrl": "https://github.com/gmpetrov/brigade/releases/tag/desktop-v0.4.15"
+      },
+      "shortDescription": "开源自托管的 AI 队友团队（Grok Bot 的开源替代），用你已有的 Claude 或 ChatGPT 套餐驱动真正的 Claude Code / Codex，替你写代码、回客户、做营销。",
+      "detailedDescription": "Brigade 专注于开源自托管的 AI 队友团队（Grok Bot 的开源替代），用你已有的 Claude 或 ChatGPT 套餐驱动真正的 Claude Code / Codex，替你写代码、回客户、做营销。 在核心能力方面，系统能够高效支持每位 teammate 都是登录你自己账号的官方 Claude Code 或 Codex，有岗位、自己的电脑、Apps 与团队记忆，用线程像带新人一样沟通与Needs you 审批：可为每个 teammate 指定哪些动作要等你同意，请求连同原因汇到一个列表，手机上即可答复，并针对触发器与定时任务自动开工，可演示一次让 teammate 学会一项任务并写成 skill；共享记忆与资料库进行了深度打磨。 在运行环境与生态集成方面，多账号堆叠自动切换、独立浏览器与 computer use、Gmail/GitHub/Stripe/Notion/Linear 等 Apps 及任意 MCP server，同时MIT 开源可自托管（Docker Compose 或 Cloudflare Workers），或选 Brigade Cloud 云端电脑 7x24 运行，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "每位 teammate 都是登录你自己账号的官方 Claude Code 或 Codex，有岗位、自己的电脑、Apps 与团队记忆，用线程像带新人一样沟通",
+        "Needs you 审批：可为每个 teammate 指定哪些动作要等你同意，请求连同原因汇到一个列表，手机上即可答复",
+        "多账号堆叠自动切换、独立浏览器与 computer use、Gmail/GitHub/Stripe/Notion/Linear 等 Apps 及任意 MCP server",
+        "触发器与定时任务自动开工，可演示一次让 teammate 学会一项任务并写成 skill；共享记忆与资料库",
+        "MIT 开源可自托管（Docker Compose 或 Cloudflare Workers），或选 Brigade Cloud 云端电脑 7x24 运行"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Brigade-Setup.exe",
+          "Release：Brigade-Setup.exe.blockmap"
+        ],
+        "macos": [
+          "README：Computers : on a Mac, Brigade.app does it in one click; on Linux or macOS, copy the one-line install command",
+          "Release：Brigade.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-22T14:35:02Z",
+      "contentSource": "github-readme"
+    },
+    "jenssenc/Zelo": {
+      "repository": "jenssenc/Zelo",
+      "htmlUrl": "https://github.com/jenssenc/Zelo",
+      "homepage": "https://jinpen-g.github.io/Zelo-website/",
+      "pushedAt": "2026-12-23T06:37:36Z",
+      "fetchedAt": "2026-12-23T06:59:27.792Z",
+      "stars": 45,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "admin-dashboard",
+        "ai-agents",
+        "ai-native",
+        "b2b-saas",
+        "boilerplate",
+        "business-os",
+        "enterprise-saas",
+        "mcp",
+        "mcp-server",
+        "modular-monolith",
+        "multi-tenant",
+        "nestjs",
+        "nodejs",
+        "plugin-system",
+        "prisma",
+        "rbac",
+        "react",
+        "saas",
+        "saas-boilerplate",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v0.2.2",
+        "name": "Zelo 0.2.2：正式标准包原来源重建",
+        "publishedAt": "2026-11-27T16:22:22Z",
+        "htmlUrl": "https://github.com/jenssenc/Zelo/releases/tag/v0.2.2"
+      },
+      "shortDescription": "开源、Agent 优先的多租户 Business OS 内核，把垂直业务领域挂载为自治的 Business Cores，同时为 Agent 提供受治理的类型化能力、为人类提供完整操作 GUI。",
+      "detailedDescription": "Tandem (Zelo) 专注于开源、Agent 优先的多租户 Business OS 内核，把垂直业务领域挂载为自治的 Business Cores，同时为 Agent 提供受治理的类型化能力、为人类提供完整操作 GUI。 在核心能力方面，系统能够高效支持零领域表内核：多租户身份、组织 RBAC、跨 Core 对象引用、事务事件、Model Gateway 与共享 UI shell，Base 可零 Core 独立构建运行与每个 Core 同时是 Agent 的结构化能力包（read / simulate / draft / commit、强制领域检查点、版本化提案目标）与人类的完整操作 GUI，并针对两级规划与刚性检查点：Runtime 在租户收紧的能力策略内规划有界 DAG，支持部分重规划并冻结已结算步骤回执进行了深度打磨。 在交互与运行形态上，TypeScript 5.9 / NestJS 10 / React 19 / Prisma 5.22 / PostgreSQL 17，AI Native 与 OAuth MCP 可选启用。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "零领域表内核：多租户身份、组织 RBAC、跨 Core 对象引用、事务事件、Model Gateway 与共享 UI shell，Base 可零 Core 独立构建运行",
+        "每个 Core 同时是 Agent 的结构化能力包（read / simulate / draft / commit、强制领域检查点、版本化提案目标）与人类的完整操作 GUI",
+        "两级规划与刚性检查点：Runtime 在租户收紧的能力策略内规划有界 DAG，支持部分重规划并冻结已结算步骤回执",
+        "热冷执行分离：快照读与请求级 ACL 投影用于交互式流式，commit 强制 fencing lease、CAS、payload-hash 审批绑定与原始回执对账",
+        "TypeScript 5.9 / NestJS 10 / React 19 / Prisma 5.22 / PostgreSQL 17，AI Native 与 OAuth MCP 可选启用"
+      ],
+      "platforms": [],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-23T06:37:36Z",
+      "contentSource": "github-readme"
+    },
+    "zhexusun10/Pi-n": {
+      "repository": "zhexusun10/pi-n",
+      "htmlUrl": "https://github.com/zhexusun10/pi-n",
+      "homepage": "",
+      "pushedAt": "2026-12-23T02:13:12Z",
+      "fetchedAt": "2026-12-23T06:59:31.485Z",
+      "stars": 14,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "acp",
+        "agent-client-protocol",
+        "agent-harness",
+        "agent-orchestration",
+        "ai-coding",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "local-first",
+        "mcp",
+        "multi-agent",
+        "multi-agent-orchestration",
+        "parallel-agents",
+        "pi",
+        "pi-agent",
+        "pi-coding-agent",
+        "rust",
+        "t3-code",
+        "tauri",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v2.8.8",
+        "name": "Pi^n v2.8.8",
+        "publishedAt": "2026-12-22T16:25:20Z",
+        "htmlUrl": "https://github.com/zhexusun10/pi-n/releases/tag/v2.8.8"
+      },
+      "shortDescription": "基于 Pi 的本地优先 AI 编码工作台，削减 harness tax：一句 Hi 后上下文仅约 1.17k tokens（Codex 约 18k），可用一个 Pi 编码，也可把任务编译成多个并行执行。",
+      "detailedDescription": "Piⁿ (Pi-n) 是一款基于 Pi 的本地优先 AI 编码工作台，削减 harness tax：一句 Hi 后上下文仅约 1.17k tokens（Codex 约 18k），可用一个 Pi 编码，也可把任务编译成多个并行执行。 在具体应用场景中，不仅支持Compile 模式把目标编译成确定性 Rust 执行图（DAG），执行循环内无 Supervisor LLM，支持 2–40 个有界 worker、隔离工作区与节点级恢复，还可协同完成Ambient Hook（实验）：后台监听脚本接收事件，由 Pi 判断该做什么以及是否值得打断你，监听与过滤无需模型调用。 在运行环境与生态集成方面，默认启用五个插件：pi-trim 精简系统提示、pi-simple-timeout 给 bash 设 120s 超时、pi-continuity 恢复中断回合、pi-better-web-search 补上网搜、pi-goal-rail 用 /goal 复核完成声明，同时原生工作台：详细工具/推理/Diff 检查与极简一行摘要一键切换，含内联高亮 diff、停靠 PTY 终端、会话分支、图片卡片组与 prompt 缓存指标，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "默认启用五个插件：pi-trim 精简系统提示、pi-simple-timeout 给 bash 设 120s 超时、pi-continuity 恢复中断回合、pi-better-web-search 补上网搜、pi-goal-rail 用 /goal 复核完成声明",
+        "原生工作台：详细工具/推理/Diff 检查与极简一行摘要一键切换，含内联高亮 diff、停靠 PTY 终端、会话分支、图片卡片组与 prompt 缓存指标",
+        "Compile 模式把目标编译成确定性 Rust 执行图（DAG），执行循环内无 Supervisor LLM，支持 2–40 个有界 worker、隔离工作区与节点级恢复",
+        "Ambient Hook（实验）：后台监听脚本接收事件，由 Pi 判断该做什么以及是否值得打断你，监听与过滤无需模型调用",
+        "100% 兼容 Pi 生态（MCP、Skills、models.json），提供 macOS / Windows 安装包与 Linux 浏览器构建，可经 T3 Code ACP 远程使用"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "README：Native desktop workbench for macOS &amp; Windows (plus browser build for Linux). Start in Direct mode with one upgraded Pi agent, or switch to Compile to orchestrate parallel execu"
+        ],
+        "macos": [
+          "README：Native desktop workbench for macOS &amp; Windows (plus browser build for Linux). Start in Direct mode with one upgraded Pi agent, or switch to Compile to orchestrate parallel execu",
+          "README：- Native workbench out of the box — macOS and Windows installers include the Rust backend, Pi, private Node.js 22.19.0 , and on-demand portable Git. Builds from the current source "
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-23T02:13:12Z",
+      "contentSource": "github-readme"
+    },
+    "usetuff/tuff": {
+      "repository": "usetuff/tuff",
+      "htmlUrl": "https://github.com/usetuff/tuff",
+      "homepage": "https://usetuff.com",
+      "pushedAt": "2026-12-21T21:39:55Z",
+      "fetchedAt": "2026-12-23T06:59:34.868Z",
+      "stars": 390,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agents",
+        "asana-alternative",
+        "basecamp-alternative",
+        "clickup-alternative",
+        "docker",
+        "documents",
+        "jira-alternative",
+        "kanban",
+        "linear-alternative",
+        "mcp",
+        "open-source",
+        "postgresql",
+        "project-management",
+        "react",
+        "self-hosted",
+        "slack-alternative",
+        "task-management",
+        "team-chat",
+        "trello-alternative",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v1.11.0",
+        "name": "Tuff 1.11.0",
+        "publishedAt": "2026-12-21T21:42:07Z",
+        "htmlUrl": "https://github.com/usetuff/tuff/releases/tag/v1.11.0"
+      },
+      "shortDescription": "Linear / ClickUp / Asana / Basecamp 的开源自托管替代，把任务、文档与聊天放在一处给团队和它的 AI Agent 共用，Agent 通过 MCP 接入并像其他人一样领任务。",
+      "detailedDescription": "Tuff 专注于Linear / ClickUp / Asana / Basecamp 的开源自托管替代，把任务、文档与聊天放在一处给团队和它的 AI Agent 共用，Agent 通过 MCP 接入并像其他人一样领任务。 在核心能力方面，系统能够高效支持每个项目含 Tasks（列表与看板、标签、截止日期、子任务与阻塞）、Chat、Files（文档与版本历史）与 Announcements，并配 Activity 动态流与GitHub 双向同步：命名任务的 PR 显示评审与检查并推动任务流转，仓库 issue 与任务保持同步，并针对Timeline 时间线、⌘K 全站搜索、应用内/邮件/推送通知、16 种语言，可从 Asana、Jira、Linear、Plane、ClickUp、Trello、Slack 与 GitHub Issues 导入进行了深度打磨。 在运行环境与生态集成方面，AI Agent 通过 MCP 连接 Claude Code、Codex、Cursor 或任意 MCP 客户端，按授予权限工作，操作显示在 Activity，需要决策时给出选项并汇入 Needs you，同时AGPL-3.0 开源，Docker Compose 自托管无人数与项目限制，Postgres 行级安全隔离工作区；另提供 usetuff.com 托管版，便于融入多样化的工作流。 无论是应对日常复杂的研发探索，还是嵌入团队现有的自动化生产链路，都能发挥出色的增效价值。",
+      "features": [
+        "每个项目含 Tasks（列表与看板、标签、截止日期、子任务与阻塞）、Chat、Files（文档与版本历史）与 Announcements，并配 Activity 动态流",
+        "AI Agent 通过 MCP 连接 Claude Code、Codex、Cursor 或任意 MCP 客户端，按授予权限工作，操作显示在 Activity，需要决策时给出选项并汇入 Needs you",
+        "GitHub 双向同步：命名任务的 PR 显示评审与检查并推动任务流转，仓库 issue 与任务保持同步",
+        "Timeline 时间线、⌘K 全站搜索、应用内/邮件/推送通知、16 种语言，可从 Asana、Jira、Linear、Plane、ClickUp、Trello、Slack 与 GitHub Issues 导入",
+        "AGPL-3.0 开源，Docker Compose 自托管无人数与项目限制，Postgres 行级安全隔离工作区；另提供 usetuff.com 托管版"
+      ],
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [
+          "README：The iPhone and Android apps only connect to usetuff.com. On your own"
+        ],
+        "ios": [
+          "README：The iPhone and Android apps only connect to usetuff.com. On your own"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-21T21:39:55Z",
       "contentSource": "github-readme"
     }
   }

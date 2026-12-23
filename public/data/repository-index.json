@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-22T08:52:22.992Z",
-  "repositoryCount": 347,
+  "repositoryCount": 354,
   "repositories": {
     "0xfe-project/eta": {
       "stars": 599,
@@ -5132,6 +5132,108 @@
         "终端工作流",
         "工作流自动化",
         "Bot"
+      ]
+    },
+    "duozokker/zack": {
+      "stars": 88,
+      "pushedAt": "2026-12-23T04:03:26Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
+    "ReviewStage/vespin": {
+      "stars": 128,
+      "pushedAt": "2026-12-23T06:27:40Z",
+      "language": "TypeScript",
+      "platforms": [
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "长期记忆",
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
+    "d3ara1n/asterism": {
+      "stars": 37,
+      "pushedAt": "2026-12-23T01:32:38Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "终端工作流",
+        "写作/笔记",
+        "工作流自动化"
+      ]
+    },
+    "gmpetrov/brigade": {
+      "stars": 69,
+      "pushedAt": "2026-12-22T14:35:02Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "长期记忆",
+        "本地部署",
+        "工作流自动化",
+        "Bot"
+      ]
+    },
+    "jenssenc/Zelo": {
+      "stars": 45,
+      "pushedAt": "2026-12-23T06:37:36Z",
+      "language": "TypeScript",
+      "platforms": [],
+      "capabilities": [
+        "MCP 扩展",
+        "工作流自动化"
+      ]
+    },
+    "zhexusun10/Pi-n": {
+      "stars": 14,
+      "pushedAt": "2026-12-23T02:13:12Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
+    "usetuff/tuff": {
+      "stars": 390,
+      "pushedAt": "2026-12-21T21:39:55Z",
+      "language": "TypeScript",
+      "platforms": [
+        "android",
+        "ios"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "本地部署",
+        "工作流自动化"
       ]
     }
   }
