@@ -74,6 +74,7 @@ const listings = [
   { category: 'vertical-agents', id: 'sive', repo: 'antvis/Sive' },
   { category: 'closed-source-agents', id: 'aside', url: 'https://aside.com/' },
   { category: 'closed-source-agents', id: 'today', url: 'https://today.ai/?international=1' },
+  { category: 'closed-source-agents', id: 'clawsgo', url: 'https://clawsgo.cn/' },
 ]
 
 for (const { category, id, repo, url, tag } of listings) {
