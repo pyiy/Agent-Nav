@@ -1074,6 +1074,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "kettu",
+          "name": "Kettu",
+          "url": "https://www.kettu.sh",
+          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
+          "icon": "/icons/4070f33006df0df8.png",
+          "githubRepo": "KettuAI/Kettu",
+          "features": [
+            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
+            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
+            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
+            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
+          ]
+        },
+        {
           "id": "waku-agent",
           "name": "Waku Agent",
           "url": "https://github.com/ShenSeanChen/waku-agent",
@@ -1125,20 +1139,6 @@ export const mockData = {
             "同时提供桌面客户端与 WebUI 访问",
             "兼容多种编码及通用 Agent",
             "支持 MCP、技能与界面扩展"
-          ]
-        },
-        {
-          "id": "kettu",
-          "name": "Kettu",
-          "url": "https://www.kettu.sh",
-          "description": "高颜值多编码 Agent 原生桌面工作台，将 Claude Code、Codex、OpenCode、Pi 等 48 款智能体收进同一窗口并支持手机与网页接力。",
-          "icon": "/icons/4070f33006df0df8.png",
-          "githubRepo": "KettuAI/Kettu",
-          "features": [
-            "48 款编码 Agent 统一接入：支持 Claude Code、Codex、OpenCode、Pi、Gemini CLI 与 ACP 协议智能体在单窗口并排运行",
-            "无账号零门槛本地启动：局域网与本机全部能力免登录开箱即用，搭配自建 Relay 实现端到端加密的异地远程控制",
-            "精细化交互与 Diff 审批：提供语法高亮文件差异一键审批、结构化多步确认卡片与原生工作区视图",
-            "全六端设备覆盖：覆盖 macOS（苹果签名公证）、Windows、Linux、原生 SwiftUI iOS/iPadOS、Android 与 Web 客户端"
           ]
         },
         {
@@ -1295,20 +1295,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "fastclaw",
-          "name": "FastClaw",
-          "url": "https://fastclaw.ai",
-          "tag": "Claw",
-          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
-          "icon": "/icons/b80b9e8024c16e6d.png",
-          "githubRepo": "fastclaw-ai/fastclaw",
-          "features": [
-            "提供多 Agent 运行时与协同机制",
-            "支持快速构建自定义 Agent",
-            "以 Go 实现可部署的服务核心"
-          ]
-        },
-        {
           "id": "antumi",
           "name": "Antumi",
           "url": "https://github.com/flyhero/antumi",
@@ -1320,6 +1306,20 @@ export const mockData = {
             "额度用完不断档：支持同平台多账号自动无缝切换继续原会话，或预约额度恢复后自动续跑与跨 Agent 无缝移交",
             "委派、团队与群聊三大协同模式：输入 @ 即可在独立 Worktree 委派代码审查或测试任务，结果自动回传主会话",
             "全平台桌面与移动端支持：内置 macOS、Windows、Linux 原生客户端及 Android 配套伴侣，直接复用本地 12 种已登录 Agent CLI"
+          ]
+        },
+        {
+          "id": "fastclaw",
+          "name": "FastClaw",
+          "url": "https://fastclaw.ai",
+          "tag": "Claw",
+          "description": "用于创建、运行和协同多个智能体的开放多 Agent 框架。",
+          "icon": "/icons/b80b9e8024c16e6d.png",
+          "githubRepo": "fastclaw-ai/fastclaw",
+          "features": [
+            "提供多 Agent 运行时与协同机制",
+            "支持快速构建自定义 Agent",
+            "以 Go 实现可部署的服务核心"
           ]
         },
         {
@@ -1571,20 +1571,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "diri",
-          "name": "Diri",
-          "url": "https://diri.sh",
-          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
-          "icon": "/icons/ded91d602ed755ab.jpg",
-          "githubRepo": "cristicretu/diri",
-          "features": [
-            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
-            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
-            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
-            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
-          ]
-        },
-        {
           "id": "eta-0xfe",
           "name": "Eta (0xfe)",
           "url": "https://eta.0xfe.tech",
@@ -1596,6 +1582,20 @@ export const mockData = {
             "git worktree 任务板与依赖计划，Captain 自主调度、验收与转派",
             "远程 worker 机器：eta-host 单二进制常驻，笔记本合盖后舰队继续交付",
             "桌面 / Android / iOS / 鸿蒙 / Web / TUI 多形态，宿主自带 Web UI，一个提示词就能让 Agent 自己装好"
+          ]
+        },
+        {
+          "id": "diri",
+          "name": "Diri",
+          "url": "https://diri.sh",
+          "description": "基于 Rust 与 GPUI 构建的高性能多 Coding Agent 并行协作桌面平台，支持数十个智能体并发运行、相互派生与一站式统一审查。",
+          "icon": "/icons/ded91d602ed755ab.jpg",
+          "githubRepo": "cristicretu/diri",
+          "features": [
+            "数十个 Coding Agent 高度并行：在隔离环境中并发运行多达 50 个编程智能体，大幅加速研发迭代",
+            "智能体自主派生（Spawn）：支持 Agent 相互派生子任务智能体，自主分工突破复杂工程目标",
+            "基于 GPUI 毫秒级原生体验：采用 Rust 与 Zed 同款 GPUI 渲染引擎打造，极低内存开销与丝滑交互",
+            "统一审查与差异合并控制台：集中审阅所有 Agent 的代码变动、分支 Diff 与执行上下文"
           ]
         },
         {
@@ -1768,6 +1768,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "rokbot",
+          "name": "RokBot",
+          "url": "https://rokbot.cosfoc.com",
+          "description": "基于 ProkBot 衍生的私有 AI 助手自托管方案，内置 6 场景模型路由、本地画布、原生六端客户端与 Docker 预构建镜像一键部署。",
+          "icon": "/icons/1b80f91025c930e4.png",
+          "githubRepo": "hongfaqiu/rokbot",
+          "tag": "Bot",
+          "features": [
+            "场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型",
+            "全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新",
+            "本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出",
+            "远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚"
+          ]
+        },
+        {
           "id": "fcode",
           "name": "fcode",
           "url": "https://ftooling.dev/fcode/",
@@ -1794,21 +1809,6 @@ export const mockData = {
             "真实代码知识图谱：项目索引为调用图并支持语义搜索，先按图谱规划读文件顺序再查符号与调用方，显著减少 Token 消耗",
             "成本与上下文管理：实时燃烧率监控、分阶段 Token 预算与会话硬上限（--max-cost 适配 CI），压缩前快照并校验摘要，避免上下文静默丢失",
             "终端原生体验：流式输出与语法高亮、14 套主题、Vim 键位、Plan 模式、MCP 与子 Agent 委托，改完自动跑类型检查与 Linter 并让模型即刻修复"
-          ]
-        },
-        {
-          "id": "rokbot",
-          "name": "RokBot",
-          "url": "https://rokbot.cosfoc.com",
-          "description": "基于 ProkBot 衍生的私有 AI 助手自托管方案，内置 6 场景模型路由、本地画布、原生六端客户端与 Docker 预构建镜像一键部署。",
-          "icon": "/icons/1b80f91025c930e4.png",
-          "githubRepo": "hongfaqiu/rokbot",
-          "tag": "Bot",
-          "features": [
-            "场景模型路由与高可用容灾：支持输入建议、记忆提取、子 Agent 等 6 类场景独立路由模型，每路支持最多 8 个自动备用模型",
-            "全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新",
-            "本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出",
-            "远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚"
           ]
         },
         {
@@ -2119,6 +2119,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "pidone",
+          "name": "PiDone",
+          "url": "https://pphboy.github.io/pidone/",
+          "description": "本地优先的 Agentic 开发环境（ADE）：由 Main 规划变更、TaskLead 把实现委派给 Git worktree 中的多个 Worker 并独立验收，支持多任务并行推进。",
+          "icon": "/icons/9c73b61c3fdc2ee5.png",
+          "githubRepo": "pphboy/pidone",
+          "features": [
+            "角色化协作流程：Main 负责澄清需求与 OpenSpec 提案，TaskLead 拆解任务并调度一个或多个 Worker 在独立 Git worktree 中实现，随后独立验证交付结果",
+            "规格驱动开发：以 OpenSpec 管理变更提案、任务清单与设计文档，计划经确认后才启动实现，并可按角色为 Main、TaskLead、Worker 分别指定模型与 Skills",
+            "多项目与并行任务：一个本地服务管理多个 Git 仓库，任务看板跟踪清单、公开日志与 Token 用量，可随时与 TaskLead 对话或暂停任务",
+            "本地优先与便捷启动：默认监听 127.0.0.1:4310，npx @pphboy/pidone 即可运行，支持 Linux / Windows / macOS（x64 与 Apple Silicon），数据存放于 ~/.pidone"
+          ]
+        },
+        {
           "id": "onebrain-rooms",
           "name": "OneBrain Rooms",
           "url": "https://github.com/0xTaoZ/onebrain-rooms",
@@ -2131,20 +2145,6 @@ export const mockData = {
             "共享两层团队记忆，结合 Git 版本化 Markdown 规则和本地 SQLite FTS5 历史证据检索",
             "跨模型供应商跟踪订阅额度，触发限额时按预设模型链自动接力",
             "支持多 Agent 并行对比、行级 Diff 审阅与安全文件撤销"
-          ]
-        },
-        {
-          "id": "pidone",
-          "name": "PiDone",
-          "url": "https://pphboy.github.io/pidone/",
-          "description": "本地优先的 Agentic 开发环境（ADE）：由 Main 规划变更、TaskLead 把实现委派给 Git worktree 中的多个 Worker 并独立验收，支持多任务并行推进。",
-          "icon": "/icons/9c73b61c3fdc2ee5.png",
-          "githubRepo": "pphboy/pidone",
-          "features": [
-            "角色化协作流程：Main 负责澄清需求与 OpenSpec 提案，TaskLead 拆解任务并调度一个或多个 Worker 在独立 Git worktree 中实现，随后独立验证交付结果",
-            "规格驱动开发：以 OpenSpec 管理变更提案、任务清单与设计文档，计划经确认后才启动实现，并可按角色为 Main、TaskLead、Worker 分别指定模型与 Skills",
-            "多项目与并行任务：一个本地服务管理多个 Git 仓库，任务看板跟踪清单、公开日志与 Token 用量，可随时与 TaskLead 对话或暂停任务",
-            "本地优先与便捷启动：默认监听 127.0.0.1:4310，npx @pphboy/pidone 即可运行，支持 Linux / Windows / macOS（x64 与 Apple Silicon），数据存放于 ~/.pidone"
           ]
         },
         {
@@ -2324,6 +2324,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "accordagents",
+          "name": "AccordAgents",
+          "url": "https://accordagents.com",
+          "description": "让 Claude Code、Codex、Antigravity 与 Grok Build 在同一项目群聊中分工协作的开源桌面工作台。",
+          "icon": "/icons/15b35626246a59ca.png",
+          "githubRepo": "juliakrivchikova/AccordAgents-desktop-app",
+          "features": [
+            "共享上下文的多 Agent 群聊：通过 @ 提及成员、复用角色与提示词，支持成员互相求助、讨论串和跨会话历史",
+            "细粒度权限与审批：按成员控制文件、终端和网络权限，提供单次或整段会话审批及自动运行模式",
+            "成果与研发工具沉淀：支持带版本、Diff 和签名的 Artifacts，并在对话旁提供文件预览、编辑器与终端",
+            "云端成员与手机接力：可在自有 AWS EC2 上运行成员，通过手机 Web 配套入口查看进度和处理审批"
+          ]
+        },
+        {
           "id": "zelo",
           "name": "Tandem (Zelo)",
           "url": "https://github.com/jenssenc/Zelo",
@@ -2336,20 +2350,6 @@ export const mockData = {
             "两级规划与刚性检查点：Runtime 在租户收紧的能力策略内规划有界 DAG，支持部分重规划并冻结已结算步骤回执",
             "热冷执行分离：快照读与请求级 ACL 投影用于交互式流式，commit 强制 fencing lease、CAS、payload-hash 审批绑定与原始回执对账",
             "TypeScript 5.9 / NestJS 10 / React 19 / Prisma 5.22 / PostgreSQL 17，AI Native 与 OAuth MCP 可选启用"
-          ]
-        },
-        {
-          "id": "accordagents",
-          "name": "AccordAgents",
-          "url": "https://accordagents.com",
-          "description": "让 Claude Code、Codex、Antigravity 与 Grok Build 在同一项目群聊中分工协作的开源桌面工作台。",
-          "icon": "/icons/15b35626246a59ca.png",
-          "githubRepo": "juliakrivchikova/AccordAgents-desktop-app",
-          "features": [
-            "共享上下文的多 Agent 群聊：通过 @ 提及成员、复用角色与提示词，支持成员互相求助、讨论串和跨会话历史",
-            "细粒度权限与审批：按成员控制文件、终端和网络权限，提供单次或整段会话审批及自动运行模式",
-            "成果与研发工具沉淀：支持带版本、Diff 和签名的 Artifacts，并在对话旁提供文件预览、编辑器与终端",
-            "云端成员与手机接力：可在自有 AWS EC2 上运行成员，通过手机 Web 配套入口查看进度和处理审批"
           ]
         },
         {
@@ -2564,20 +2564,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "mana-code",
-          "name": "MANA Code",
-          "url": "https://code.manatech.ai/",
-          "description": "轻量原生 AI 编码工作区，将 Agent 会话、终端、代码编辑与 Git 审查整合在一起，支持独立 worktree 并行任务。",
-          "icon": "/icons/4c24a203501a6ca0.png",
-          "githubRepo": "MANA-Learn/mana_code",
-          "features": [
-            "为每个 Agent 任务建立独立 Git worktree，隔离源仓库和并行会话",
-            "实时查看 Agent 变更 Diff，支持行内/并排审阅及 hunk 级暂存",
-            "集成文件编辑、终端、任务提醒与受保护的回滚恢复",
-            "支持 Windows、macOS 与 Linux；使用用户自行安装和登录的 Agent CLI"
-          ]
-        },
-        {
           "id": "hostlet",
           "name": "Hostlet",
           "url": "https://hostlet.dev",
@@ -2590,6 +2576,20 @@ export const mockData = {
             "薄微内核与显式边界：只保留一个声明式操作接口 entry.op，Agent 与成员操作受 loopback 隔离、Origin 校验与人工批准 / 多成员签名卡约束",
             "本地优先、文件为底：主题、摘要、产物与密钥以纯文件存于 ~/.hostlet/，SQLite（hostlet.db）承载索引、轮次与投递状态，无云账号与厂商锁定",
             "热重载插件工作台：可插拔 workbench 与 PDL 插件以可信本地 Node.js 代码扩展流程，覆盖软件研发、研究、旅行与个人事务等场景"
+          ]
+        },
+        {
+          "id": "mana-code",
+          "name": "MANA Code",
+          "url": "https://code.manatech.ai/",
+          "description": "轻量原生 AI 编码工作区，将 Agent 会话、终端、代码编辑与 Git 审查整合在一起，支持独立 worktree 并行任务。",
+          "icon": "/icons/4c24a203501a6ca0.png",
+          "githubRepo": "MANA-Learn/mana_code",
+          "features": [
+            "为每个 Agent 任务建立独立 Git worktree，隔离源仓库和并行会话",
+            "实时查看 Agent 变更 Diff，支持行内/并排审阅及 hunk 级暂存",
+            "集成文件编辑、终端、任务提醒与受保护的回滚恢复",
+            "支持 Windows、macOS 与 Linux；使用用户自行安装和登录的 Agent CLI"
           ]
         },
         {
@@ -3639,19 +3639,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "vozeb-pro",
-          "name": "VOZEB PRO",
-          "url": "https://github.com/csyqlz/VOZEB-PRO",
-          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
-          "icon": "/icons/4166d8ae7fefa1d3.jpg",
-          "githubRepo": "csyqlz/VOZEB-PRO",
-          "features": [
-            "从创作简报建立结构化生产任务",
-            "维持批量内容中的角色与视觉一致性",
-            "集中复盘生成结果并持续迭代"
-          ]
-        },
-        {
           "id": "facadecode",
           "name": "Facade Code",
           "url": "https://facadecode.com",
@@ -3663,6 +3650,19 @@ export const mockData = {
             "Agent Use：Agent 可以像人一样操作其他 Agent——启动、发消息、读屏幕、输入终端；Claude Code、Codex 等 CLI 在各自 PTY 中运行并通过 MCP 暴露控制能力",
             "Agent Mesh 分布式集群：每台机器运行自己的 Facade Framework，经 SSH 多跳路由互联，任意节点都能管理集群内其他机器上的 Agent，无需中心控制器",
             "IDE 与现有应用集成：提供 VS Code / Open VSX 扩展的 Agent 面板，框架约 10 MB，可接入任何支持 MCP 的应用（桌面端规划、服务器、手机或云端电脑）"
+          ]
+        },
+        {
+          "id": "vozeb-pro",
+          "name": "VOZEB PRO",
+          "url": "https://github.com/csyqlz/VOZEB-PRO",
+          "description": "覆盖创作简报、一致性生成与视觉复盘的 AI 内容工作台。",
+          "icon": "/icons/4166d8ae7fefa1d3.jpg",
+          "githubRepo": "csyqlz/VOZEB-PRO",
+          "features": [
+            "从创作简报建立结构化生产任务",
+            "维持批量内容中的角色与视觉一致性",
+            "集中复盘生成结果并持续迭代"
           ]
         },
         {
@@ -3722,19 +3722,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "invoice-downloader",
-          "name": "Invoice-Downloader",
-          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
-          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
-          "icon": "/icons/29de1c530e6ee4df.jpg",
-          "githubRepo": "EthanYoQ/Invoice-Downloader",
-          "features": [
-            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
-            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
-            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
-          ]
-        },
-        {
           "id": "kohakuterrarium",
           "name": "KohakuTerrarium",
           "url": "https://terrarium.kohaku-lab.org/",
@@ -3746,6 +3733,19 @@ export const mockData = {
             "丰富内置工具与子智能体系统：内置文件、网络、代码执行等多维度工具，并支持无限级递归派生 Sub-agents 协同",
             "持久化多会话管理与上下文隔离：支持状态快照、历史回溯、跨会话长期记忆与数据安全隔离",
             "双界面开箱即用：原生提供沉浸式终端 TUI 与现代响应式 Web UI，开发调试与日常使用两相宜"
+          ]
+        },
+        {
+          "id": "invoice-downloader",
+          "name": "Invoice-Downloader",
+          "url": "https://github.com/EthanYoQ/Invoice-Downloader",
+          "description": "电子发票整理与报销准备工具，支持邮箱批量收集、AI OCR 识别、分类归档与 Excel 汇总。",
+          "icon": "/icons/29de1c530e6ee4df.jpg",
+          "githubRepo": "EthanYoQ/Invoice-Downloader",
+          "features": [
+            "支持从 QQ、163 等邮箱批量自动下载 PDF/OFD/XML 电子发票与百望云链接",
+            "集成 AI OCR 视觉识别与文字解析，自动查重、提取金额信息并结构化分类归档",
+            "自动生成标准 Excel 报销汇总表，提供 Windows/macOS 客户端与 DSH 插件"
           ]
         },
         {
@@ -3914,20 +3914,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "reviu",
-          "name": "Reviu",
-          "url": "https://reviu.dev",
-          "description": "专为智能体编程打造的原生 AI 代码审查（Code Review）桌面应用，深度闭环审查 Agent 生成的每一行代码与 Git 变更。",
-          "icon": "/icons/ef8667cc26fe5be0.jpg",
-          "githubRepo": "reviu-dev/reviu",
-          "features": [
-            "【核心：AI 代码审查 (Code Review)】针对 Claude Code、Codex、Gemini CLI 等智能体生成的代码进行逐行审查、差异对比与行级反馈",
-            "无缝融入真实 Git 工作流：直接在桌面端完成分支切换、Diff 审阅、Stage 暂存、Rebase 与 Commit 提交",
-            "ACP 协议与多 Agent 联动：兼容 Agent Control Protocol，统一在一个原生应用中监控会话与分发审查建议",
-            "Rust + GPUI 极速原生桌面体验：轻量、秒级响应，为专业开发者打造低延迟的 Agent 代码审查工作台"
-          ]
-        },
-        {
           "id": "agent-duel",
           "name": "Agent Duel",
           "url": "https://agentduel.com",
@@ -3939,6 +3925,20 @@ export const mockData = {
             "隔离执行与结果比较：双方使用独立仓库副本，可查看差异摘要、修改文件并分别预览实际运行效果",
             "先投票再揭晓：在模型身份公开前选择胜者或平局，将胜方成果应用到项目并继续后续开发",
             "公开排行榜与本地运行：投票汇总为模型排行榜，执行环境留在本机，官方桌面版的模型调用经过 Agent Duel 云服务"
+          ]
+        },
+        {
+          "id": "reviu",
+          "name": "Reviu",
+          "url": "https://reviu.dev",
+          "description": "专为智能体编程打造的原生 AI 代码审查（Code Review）桌面应用，深度闭环审查 Agent 生成的每一行代码与 Git 变更。",
+          "icon": "/icons/ef8667cc26fe5be0.jpg",
+          "githubRepo": "reviu-dev/reviu",
+          "features": [
+            "【核心：AI 代码审查 (Code Review)】针对 Claude Code、Codex、Gemini CLI 等智能体生成的代码进行逐行审查、差异对比与行级反馈",
+            "无缝融入真实 Git 工作流：直接在桌面端完成分支切换、Diff 审阅、Stage 暂存、Rebase 与 Commit 提交",
+            "ACP 协议与多 Agent 联动：兼容 Agent Control Protocol，统一在一个原生应用中监控会话与分发审查建议",
+            "Rust + GPUI 极速原生桌面体验：轻量、秒级响应，为专业开发者打造低延迟的 Agent 代码审查工作台"
           ]
         },
         {
@@ -3955,20 +3955,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "doan",
-          "name": "Doan",
-          "url": "https://doan.design",
-          "description": "为 vibe coding 打造的 AI 设计画布：让 Claude Code、Codex 等 Agent 把设计稿写成仓库里的 HTML，你指着说。",
-          "icon": "/icons/cabecce93549c20a.png",
-          "githubRepo": "SinhyeokKang/doan-design",
-          "features": [
-            "设计先行再交给 Agent 实现：先在画布上敲定界面，返工与 token 消耗明显减少",
-            "设计稿存在仓库里：每块画布是代码旁的 HTML 文件，随代码版本化，不依赖第三方服务",
-            "五个 Agent 共读同一文件（Claude Code / Codex / Grok Build / Antigravity / GitHub Copilot），走同一个 doan skill",
-            "贴合真实代码：复用仓库设计令牌 CSS，doan check 校验规范，可渲染、点选走查与单文件导出"
-          ]
-        },
-        {
           "id": "sive",
           "name": "Sive",
           "url": "https://sive.antv.vision",
@@ -3980,6 +3966,20 @@ export const mockData = {
             "可追溯的分析过程：每个结论都能回看背后的查询语句与执行结果，数据分析有据可查而非黑箱输出，并附公开基准测试衡量准确度",
             "智能可视化出图：根据分析问题与数据结构自动生成适配的图表，把数据洞察直观呈现",
             "本地安全执行与 Agent 协作：分析引擎与模型服务均可自选，数据在本地执行不泄漏；编码智能体负责推理、AVA 负责执行数据分析工作流"
+          ]
+        },
+        {
+          "id": "doan",
+          "name": "Doan",
+          "url": "https://doan.design",
+          "description": "为 vibe coding 打造的 AI 设计画布：让 Claude Code、Codex 等 Agent 把设计稿写成仓库里的 HTML，你指着说。",
+          "icon": "/icons/cabecce93549c20a.png",
+          "githubRepo": "SinhyeokKang/doan-design",
+          "features": [
+            "设计先行再交给 Agent 实现：先在画布上敲定界面，返工与 token 消耗明显减少",
+            "设计稿存在仓库里：每块画布是代码旁的 HTML 文件，随代码版本化，不依赖第三方服务",
+            "五个 Agent 共读同一文件（Claude Code / Codex / Grok Build / Antigravity / GitHub Copilot），走同一个 doan skill",
+            "贴合真实代码：复用仓库设计令牌 CSS，doan check 校验规范，可渲染、点选走查与单文件导出"
           ]
         },
         {
