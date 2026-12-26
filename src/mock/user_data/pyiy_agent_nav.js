@@ -852,19 +852,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "codeg",
-          "name": "CodeG",
-          "url": "https://docs.codeg.app",
-          "description": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
-          "icon": "/icons/a0eef065224b27c0.jpg",
-          "githubRepo": "xintaofei/codeg",
-          "features": [
-            "聚合 Claude Code、Codex、Pi 等会话",
-            "支持多 Agent 协作与 Git worktree",
-            "提供桌面端、自托管服务与 Docker 部署"
-          ]
-        },
-        {
           "id": "openbitfun",
           "name": "OpenBitFun (原 BitFun)",
           "url": "https://openbitfun.com",
@@ -876,6 +863,19 @@ export const mockData = {
             "基于 Rust 构建高性能 Agent 运行时，兼具专业代码智能体深度与通用知识工作能力",
             "支持跨设备远程控制与协同，任务在桌面、手机与浏览器之间顺畅接续",
             "从 Mini App 插件市场到核心源码全方位可定制"
+          ]
+        },
+        {
+          "id": "codeg",
+          "name": "CodeG",
+          "url": "https://docs.codeg.app",
+          "description": "聚合多种编码 Agent 会话的协作式多智能体工作区。",
+          "icon": "/icons/a0eef065224b27c0.jpg",
+          "githubRepo": "xintaofei/codeg",
+          "features": [
+            "聚合 Claude Code、Codex、Pi 等会话",
+            "支持多 Agent 协作与 Git worktree",
+            "提供桌面端、自托管服务与 Docker 部署"
           ]
         },
         {
@@ -949,19 +949,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aipyapp",
-          "name": "AiPy",
-          "url": "https://aipy.app",
-          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
-          "icon": "/icons/df8cabe36b769878.jpg",
-          "githubRepo": "knownsec/aipyapp",
-          "features": [
-            "将任务拆解为计划、代码、执行与反馈闭环",
-            "直接调用 Python API 与生态包完成复杂操作",
-            "提供任务模式和 Python 模式两种使用方式"
-          ]
-        },
-        {
           "id": "zeron",
           "name": "Zeron",
           "url": "https://zeron.sh",
@@ -973,6 +960,19 @@ export const mockData = {
             "本地优先与零云端依赖：默认纯本地运行与存储，守护代码资产隐私",
             "基于 Rust + GPUI 的极致性能：秒级启动与流畅响应，内置实时分支 Diff 差异审查侧边栏",
             "可选多设备加密协同：支持本地笔记本与云端常开 VPS 间的工作区漫游与接力控制"
+          ]
+        },
+        {
+          "id": "aipyapp",
+          "name": "AiPy",
+          "url": "https://aipy.app",
+          "description": "让模型直接编写并执行 Python，以任务结果为导向完成真实环境操作的 Agent。",
+          "icon": "/icons/df8cabe36b769878.jpg",
+          "githubRepo": "knownsec/aipyapp",
+          "features": [
+            "将任务拆解为计划、代码、执行与反馈闭环",
+            "直接调用 Python API 与生态包完成复杂操作",
+            "提供任务模式和 Python 模式两种使用方式"
           ]
         },
         {
@@ -1060,20 +1060,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "codenomad",
-          "name": "CodeNomad",
-          "url": "https://codenomad.neuralnomadsai.org/",
-          "description": "用 Rust 原生打造的 OpenCode 桌面、Web 与移动工作台，基于 Rune UI 框架，一套代码覆盖 Windows、macOS、Linux、WebAssembly 浏览器、Android 与 iOS。",
-          "icon": "/icons/bec52dd09145a5b6.png",
-          "githubRepo": "NeuralNomadsAI/CodeNomad",
-          "features": [
-            "原生 Rust + Rune 架构：GPU 加速界面与独立 codenomad-rs 后端，无 Electron / Node.js 运行时开销，启动快、内存占用低，也可单独部署服务端供多端连接",
-            "多后端统一工作区：同一窗口的标签页中并排打开本地项目与任意配对远程服务器上的仓库，支持直连 HTTPS 或 OpenTunnel 中继远程控制，无需开放入站端口",
-            "Recursive Missions 任务树：把长周期工作委派给无头、带依赖关系的任务树，由协调器与子任务驱动原生 OpenCode 会话，支持多种 playbook、定时与事件触发",
-            "会话与扩展生态：会话族浏览、分叉与全历史搜索、Git worktree 管理、内嵌浏览器预览与代理自动化、语音输入与实时对话，以及沙箱化面板扩展与 SideCars"
-          ]
-        },
-        {
           "id": "kettu",
           "name": "Kettu",
           "url": "https://www.kettu.sh",
@@ -1088,16 +1074,17 @@ export const mockData = {
           ]
         },
         {
-          "id": "waku-agent",
-          "name": "Waku Agent",
-          "url": "https://github.com/ShenSeanChen/waku-agent",
-          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
-          "icon": "/icons/a7fe57dabc60eb03.png",
-          "githubRepo": "ShenSeanChen/waku-agent",
+          "id": "codenomad",
+          "name": "CodeNomad",
+          "url": "https://codenomad.neuralnomadsai.org/",
+          "description": "用 Rust 原生打造的 OpenCode 桌面、Web 与移动工作台，基于 Rune UI 框架，一套代码覆盖 Windows、macOS、Linux、WebAssembly 浏览器、Android 与 iOS。",
+          "icon": "/icons/bec52dd09145a5b6.png",
+          "githubRepo": "NeuralNomadsAI/CodeNomad",
           "features": [
-            "内置可读、可扩展的 Agent Loop",
-            "结合 SQLite 管理本地记忆与运行状态",
-            "提供评估机制，便于持续验证 Agent 行为"
+            "原生 Rust + Rune 架构：GPU 加速界面与独立 codenomad-rs 后端，无 Electron / Node.js 运行时开销，启动快、内存占用低，也可单独部署服务端供多端连接",
+            "多后端统一工作区：同一窗口的标签页中并排打开本地项目与任意配对远程服务器上的仓库，支持直连 HTTPS 或 OpenTunnel 中继远程控制，无需开放入站端口",
+            "Recursive Missions 任务树：把长周期工作委派给无头、带依赖关系的任务树，由协调器与子任务驱动原生 OpenCode 会话，支持多种 playbook、定时与事件触发",
+            "会话与扩展生态：会话族浏览、分叉与全历史搜索、Git worktree 管理、内嵌浏览器预览与代理自动化、语音输入与实时对话，以及沙箱化面板扩展与 SideCars"
           ]
         },
         {
@@ -1112,6 +1099,19 @@ export const mockData = {
             "按需组建协作成员并行处理任务，成员独立工作后由主 Agent 汇总交付",
             "支持模型配置、定时任务、子智能体、项目记忆与 Git 工作流",
             "提供 Windows、macOS、Linux 桌面版本，数据保存在本机"
+          ]
+        },
+        {
+          "id": "waku-agent",
+          "name": "Waku Agent",
+          "url": "https://github.com/ShenSeanChen/waku-agent",
+          "description": "本地优先、代码清晰可控，集 Agent 循环、记忆与评估于一体的个人 AI 框架。",
+          "icon": "/icons/a7fe57dabc60eb03.png",
+          "githubRepo": "ShenSeanChen/waku-agent",
+          "features": [
+            "内置可读、可扩展的 Agent Loop",
+            "结合 SQLite 管理本地记忆与运行状态",
+            "提供评估机制，便于持续验证 Agent 行为"
           ]
         },
         {
@@ -1406,19 +1406,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "ensoai",
-          "name": "EnsoAI",
-          "url": "https://enso.j3.do",
-          "description": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
-          "icon": "/icons/23460ff4d885082e.jpg",
-          "githubRepo": "J3n5en/EnsoAI",
-          "features": [
-            "并行运行多个智能体任务",
-            "用可视化流程组织工作步骤",
-            "集中查看任务进度与结果"
-          ]
-        },
-        {
           "id": "wesight",
           "name": "WeSight",
           "url": "https://wesight.ai",
@@ -1429,6 +1416,19 @@ export const mockData = {
             "一键配置 Claude Code、Codex、OpenClaw 等 Agent",
             "为不同任务自定义 LLM 模型路由",
             "提供本地优先的桌面 Agent 工作区"
+          ]
+        },
+        {
+          "id": "ensoai",
+          "name": "EnsoAI",
+          "url": "https://enso.j3.do",
+          "description": "以并行流程同时调度多个 AI Agent 的桌面工作台。",
+          "icon": "/icons/23460ff4d885082e.jpg",
+          "githubRepo": "J3n5en/EnsoAI",
+          "features": [
+            "并行运行多个智能体任务",
+            "用可视化流程组织工作步骤",
+            "集中查看任务进度与结果"
           ]
         },
         {
@@ -1754,20 +1754,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "skydot",
-          "name": "SkyDot",
-          "url": "https://github.com/2SinceJuly/SkyDot",
-          "description": "面向个人与小团队的自托管 Personal Agent（Pi Durable 底座），以命名助手 Dot 长期承接委托并具备计算机操作围栏与跨端审批。",
-          "icon": "/icons/18bf3c349db0df1f.svg",
-          "githubRepo": "2SinceJuly/SkyDot",
-          "features": [
-            "Pi Durable 双域账本与独占锁：主服务与会话级 SQLite 检查点协同，服务重启自动核验归属并断点续跑",
-            "防注入与快照围栏安全模型：Computer Use 绑定窗口快照令牌操作，网页文本严格隔离无工具授权，MCP 写操作幂等可核查",
-            "群聊交接与版本化记忆：支持多个 Dot 按职责拉群协作与收件箱任务交接，工作区记忆带版本核对防旧决策覆盖",
-            "出站设备节点与跨端审批：支持 VPS 主服务搭配手机端审批与 Electron 桌面端，提供 GitHub 事件订阅与 WAL 一致性备份"
-          ]
-        },
-        {
           "id": "rokbot",
           "name": "RokBot",
           "url": "https://rokbot.cosfoc.com",
@@ -1780,6 +1766,20 @@ export const mockData = {
             "全端覆盖与原生交互：覆盖 Web、macOS、Windows、Linux、Android 与 iOS，支持实时输入建议、行内补全、语音对话与增量更新",
             "本地画布与用量报表：Bot 生成的交互网页与图表由自建 Host 私有托管并按需分享，各端均内置模型调用用量统计与 CSV 导出",
             "远程云电脑与自动化 CLI：支持内置 VNC Linux 容器、远程节点及本机控制，搭配 npx rokbot 一键部署、检查与版本回滚"
+          ]
+        },
+        {
+          "id": "skydot",
+          "name": "SkyDot",
+          "url": "https://github.com/2SinceJuly/SkyDot",
+          "description": "面向个人与小团队的自托管 Personal Agent（Pi Durable 底座），以命名助手 Dot 长期承接委托并具备计算机操作围栏与跨端审批。",
+          "icon": "/icons/18bf3c349db0df1f.svg",
+          "githubRepo": "2SinceJuly/SkyDot",
+          "features": [
+            "Pi Durable 双域账本与独占锁：主服务与会话级 SQLite 检查点协同，服务重启自动核验归属并断点续跑",
+            "防注入与快照围栏安全模型：Computer Use 绑定窗口快照令牌操作，网页文本严格隔离无工具授权，MCP 写操作幂等可核查",
+            "群聊交接与版本化记忆：支持多个 Dot 按职责拉群协作与收件箱任务交接，工作区记忆带版本核对防旧决策覆盖",
+            "出站设备节点与跨端审批：支持 VPS 主服务搭配手机端审批与 Electron 桌面端，提供 GitHub 事件订阅与 WAL 一致性备份"
           ]
         },
         {
@@ -1895,20 +1895,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "hermes-conduit-desktop",
-          "name": "Conduit (Hermes Desktop)",
-          "url": "https://hermesconduit.app/desktop/",
-          "description": "面向 Hermes Agent 的全平台桌面客户端，与 iPhone 版 Conduit 共用后台会话、即时审批通知与多主机并行工作台。",
-          "icon": "/icons/e03beb3d8a43ebee.jpg",
-          "githubRepo": "kaishi00/hermes-conduit-desktop",
-          "features": [
-            "多主机协同与移动一致体验：并排连接多台 Hermes 主机，与移动端 Conduit 共享同一套对话、机器人与待审批（Needs you）视图",
-            "快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标",
-            "受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音",
-            "三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行"
-          ]
-        },
-        {
           "id": "zoes",
           "name": "Zoes",
           "url": "https://zoes.dev",
@@ -1920,6 +1906,20 @@ export const mockData = {
             "按项目与 worktree 分组：会话按项目和 git worktree 归集，可从分支或 Pull Request 直接创建 worktree 并在其中启动 Agent",
             "待办收件箱与变更审阅：通过 Needs you 收件箱与通知了解哪些会话正等待你处理，并在对应会话旁直接审阅改动 diff",
             "多机协同与移动接续：可连接其他 macOS / Linux / Windows 机器并在同一侧栏查看其项目与会话，还能通过 zoes CLI 或 iPhone 应用（TestFlight 公测）远程接续"
+          ]
+        },
+        {
+          "id": "hermes-conduit-desktop",
+          "name": "Conduit (Hermes Desktop)",
+          "url": "https://hermesconduit.app/desktop/",
+          "description": "面向 Hermes Agent 的全平台桌面客户端，与 iPhone 版 Conduit 共用后台会话、即时审批通知与多主机并行工作台。",
+          "icon": "/icons/e03beb3d8a43ebee.jpg",
+          "githubRepo": "kaishi00/hermes-conduit-desktop",
+          "features": [
+            "多主机协同与移动一致体验：并排连接多台 Hermes 主机，与移动端 Conduit 共享同一套对话、机器人与待审批（Needs you）视图",
+            "快捷唤起与桌面后台常驻：支持 Quick Ask 全局弹窗、独立拆窗、文件图片拖拽预览、系统托盘通知与任务栏未读角标",
+            "受控桌面操控与语音交互：开启授权后可通过插件支持 Hermes 操控本机屏幕键鼠，随时顶部快捷键急停并支持 13 语种语音",
+            "三端原生安装包交付：提供 macOS（.dmg）、Windows（Setup.exe）与 Linux（AppImage）客户端开箱运行"
           ]
         },
         {
@@ -2050,20 +2050,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aivory",
-          "name": "Aivory",
-          "url": "https://docs.aivorygo.com",
-          "description": "自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。",
-          "icon": "/icons/5a1ca841881d35d9.jpg",
-          "githubRepo": "hjxwz123/Aivory",
-          "features": [
-            "多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件",
-            "深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表",
-            "团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离",
-            "多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理"
-          ]
-        },
-        {
           "id": "ducter",
           "name": "Ducter (Mac Only)",
           "url": "https://ducter.ai",
@@ -2075,6 +2061,20 @@ export const mockData = {
             "智能编排主流 Coding Agent：底层直接调用并调度 Claude Code、Codex、Pi 或 DeepSeek Harness",
             "异步任务执行与证据交付：智能体在后台静默执行，仅在任务完成或需要人工介入时主动汇报",
             "复用已有模型订阅与 MCP 扩展：无缝接入已有订阅账号，支持 Model Context Protocol 协议扩展"
+          ]
+        },
+        {
+          "id": "aivory",
+          "name": "Aivory",
+          "url": "https://docs.aivorygo.com",
+          "description": "自部署个人与团队 AI 工作空间，集成多步工具调用、持久化 Python 沙箱、RAG 知识库与深度研究能力，数据自主掌控。",
+          "icon": "/icons/5a1ca841881d35d9.jpg",
+          "githubRepo": "hjxwz123/Aivory",
+          "features": [
+            "多模型工作台：兼容 Claude、GPT、Gemini 及 OpenAI 兼容端点，按项目组织持续推进的对话与文件",
+            "深度研究与内容生成：支持网页检索、文档解析、Python 持久化沙箱运算并产出报告、代码与图表",
+            "团队知识库与协同：支持将文档整理为可引用溯源的 RAG 知识库，个人空间与团队共享工作区隔离",
+            "多端运行与后台治理：提供 Windows/macOS/Linux 桌面端与 Docker 完整/个人版部署，支持成员权限、额度与备份管理"
           ]
         },
         {
@@ -2148,20 +2148,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "cradle",
-          "name": "Cradle",
-          "url": "https://cradle.wibus.ren",
-          "description": "统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。",
-          "icon": "/icons/85e67d0a2bfcb454.jpg",
-          "githubRepo": "wibus-wee/cradle-app",
-          "features": [
-            "统一运行和管理多模型 Agent、会话、技能与工具",
-            "整合工作区、终端、编辑器、Git worktree 与差异审查",
-            "提供看板、Agent 委派、定时自动化及插件市场",
-            "数据保留在本机，不依赖云端遥测"
-          ]
-        },
-        {
           "id": "zack",
           "name": "Zack",
           "url": "https://duozokker.github.io/zack/",
@@ -2174,6 +2160,20 @@ export const mockData = {
             "阻塞问题集中到一个收件箱，直接批准请求或发回答复，无需找到提问的终端",
             "服务端强制规则：Agent 修改人写的文本变为建议、关闭任务需附证据、每次写入留历史可回滚",
             "通过 MCP、CLI 或 HTTP 接入自有助手；基于 Postgres 自托管，Web 支持英德双语，桌面端覆盖 macOS / Windows / Linux"
+          ]
+        },
+        {
+          "id": "cradle",
+          "name": "Cradle",
+          "url": "https://cradle.wibus.ren",
+          "description": "统一管理 AI Agent、开发会话与协作流程的本地优先桌面工作台。",
+          "icon": "/icons/85e67d0a2bfcb454.jpg",
+          "githubRepo": "wibus-wee/cradle-app",
+          "features": [
+            "统一运行和管理多模型 Agent、会话、技能与工具",
+            "整合工作区、终端、编辑器、Git worktree 与差异审查",
+            "提供看板、Agent 委派、定时自动化及插件市场",
+            "数据保留在本机，不依赖云端遥测"
           ]
         },
         {
@@ -2238,20 +2238,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "openautark",
-          "name": "OpenAutark",
-          "url": "https://openautark.com",
-          "description": "在自己电脑上运行的 AI 团队：经理 Agent 把目标拆给专员并行处理，完成后在聊天里回报，模型自带。",
-          "icon": "/icons/359d840af912bbf6.png",
-          "githubRepo": "teydra/OpenAutark",
-          "features": [
-            "经理-专员编排：给一个目标，经理把研究、起草、评审分给不同 Agent 并行推进再汇总",
-            "真实动手：在授权下浏览网页、打开应用、读写本地文件，任务进度与归属全程可见",
-            "可设定时例程，电脑开机时团队自动接手；支持聊天纠正与实时语音对话",
-            "Apache-2.0 开源，可用 ChatGPT / Claude 订阅、自有 API Key 或本地模型；桌面 + Android + iPhone Web"
-          ]
-        },
-        {
           "id": "orchbee",
           "name": "Orchbee",
           "url": "https://orchbee.com",
@@ -2264,6 +2250,20 @@ export const mockData = {
             "一个 Session 三种入口：同一会话可同时从桌面应用、终端界面与 orchbee 命令行接入，关掉窗口 Agent 仍在后台继续跑，SSH 远程机器也可作为 workspace 接入",
             "终端内核来自 Ghostty：基于 Ghostty 核心与 Rust、Zig 实现，Agent 无需改造即可原样运行，另配文件栏、逐条 diff 审阅与全局搜索",
             "识别 30 多款 Agent CLI：Claude Code、Codex、Antigravity CLI、OpenCode、Pi 等开箱可用，沿用各自账号与配置，无遥测、无数据上传"
+          ]
+        },
+        {
+          "id": "openautark",
+          "name": "OpenAutark",
+          "url": "https://openautark.com",
+          "description": "在自己电脑上运行的 AI 团队：经理 Agent 把目标拆给专员并行处理，完成后在聊天里回报，模型自带。",
+          "icon": "/icons/359d840af912bbf6.png",
+          "githubRepo": "teydra/OpenAutark",
+          "features": [
+            "经理-专员编排：给一个目标，经理把研究、起草、评审分给不同 Agent 并行推进再汇总",
+            "真实动手：在授权下浏览网页、打开应用、读写本地文件，任务进度与归属全程可见",
+            "可设定时例程，电脑开机时团队自动接手；支持聊天纠正与实时语音对话",
+            "Apache-2.0 开源，可用 ChatGPT / Claude 订阅、自有 API Key 或本地模型；桌面 + Android + iPhone Web"
           ]
         },
         {
@@ -3215,20 +3215,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "orb",
-          "name": "Orb",
-          "url": "https://github.com/OrdalieTech/orb",
-          "description": "由 Ordalie 开源的轻量纯 Go 语言 Pi 编码智能体实现，以 SDK 优先设计并提供静态单二进制 CLI，与 Mario Zechner 的官方 Pi 协议严格互通。",
-          "icon": "/icons/df648189623902f6.png",
-          "githubRepo": "OrdalieTech/orb",
-          "features": [
-            "纯 Go 语言精简重写：摆脱庞大运行时依赖，编译为超轻量无外部依赖的静态单二进制文件",
-            "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
-            "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
-            "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
-          ]
-        },
-        {
           "id": "pi-n",
           "name": "Piⁿ (Pi-n)",
           "url": "https://github.com/zhexusun10/Pi-n",
@@ -3241,6 +3227,20 @@ export const mockData = {
             "Compile 模式把目标编译成确定性 Rust 执行图（DAG），执行循环内无 Supervisor LLM，支持 2–40 个有界 worker、隔离工作区与节点级恢复",
             "Ambient Hook（实验）：后台监听脚本接收事件，由 Pi 判断该做什么以及是否值得打断你，监听与过滤无需模型调用",
             "100% 兼容 Pi 生态（MCP、Skills、models.json），提供 macOS / Windows 安装包与 Linux 浏览器构建，可经 T3 Code ACP 远程使用"
+          ]
+        },
+        {
+          "id": "orb",
+          "name": "Orb",
+          "url": "https://github.com/OrdalieTech/orb",
+          "description": "由 Ordalie 开源的轻量纯 Go 语言 Pi 编码智能体实现，以 SDK 优先设计并提供静态单二进制 CLI，与 Mario Zechner 的官方 Pi 协议严格互通。",
+          "icon": "/icons/df648189623902f6.png",
+          "githubRepo": "OrdalieTech/orb",
+          "features": [
+            "纯 Go 语言精简重写：摆脱庞大运行时依赖，编译为超轻量无外部依赖的静态单二进制文件",
+            "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
+            "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
+            "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
           ]
         },
         {
@@ -3361,6 +3361,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "rscode",
+          "name": "RSCode",
+          "url": "https://rscode.app",
+          "description": "用 Rust 与 GPUI 重建的轻量 VS Code 工作台，兼顾原生桌面性能与 VS Code 扩展生态。",
+          "icon": "/icons/d814991162e9f753.jpg",
+          "githubRepo": "rokartur/rscode",
+          "features": [
+            "基于 Rust 与 GPUI 构建，提供原生桌面代码编辑工作台",
+            "运行 Bun 扩展宿主，兼容 VS Code 扩展生态并默认使用 Open VSX",
+            "支持 macOS、Linux 与 Windows",
+            "专注编辑器核心体验，不包含 AI 功能、遥测及 Microsoft 在线服务"
+          ]
+        },
+        {
           "id": "banana-slides",
           "name": "Banana Slides",
           "url": "https://github.com/Anionex/banana-slides",
@@ -3386,20 +3400,6 @@ export const mockData = {
             "基于 Git Worktree 的隔离并行编码与自主任务分发",
             "全自动 CI 修复、代码冲突解决与 Pull Request 审查交付",
             "实时 Kanban 看板：全局追踪每个智能体的工作进度与分支状态"
-          ]
-        },
-        {
-          "id": "rscode",
-          "name": "RSCode",
-          "url": "https://rscode.app",
-          "description": "用 Rust 与 GPUI 重建的轻量 VS Code 工作台，兼顾原生桌面性能与 VS Code 扩展生态。",
-          "icon": "/icons/d814991162e9f753.jpg",
-          "githubRepo": "rokartur/rscode",
-          "features": [
-            "基于 Rust 与 GPUI 构建，提供原生桌面代码编辑工作台",
-            "运行 Bun 扩展宿主，兼容 VS Code 扩展生态并默认使用 Open VSX",
-            "支持 macOS、Linux 与 Windows",
-            "专注编辑器核心体验，不包含 AI 功能、遥测及 Microsoft 在线服务"
           ]
         },
         {
@@ -3473,19 +3473,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "fx",
-          "name": "fx",
-          "url": "https://fx.sh",
-          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
-          "icon": "/icons/8487cf1030bc729e.png",
-          "githubRepo": "vercel-labs/fx",
-          "features": [
-            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
-            "以终端和命令行为核心完成编码任务",
-            "面向研究、性能和嵌入式集成优化"
-          ]
-        },
-        {
           "id": "mrnote",
           "name": "MRNote",
           "url": "https://mr-note.com",
@@ -3497,6 +3484,19 @@ export const mockData = {
             "无限画布：笔记、白板、便签与可编辑的 Office 窗口并排摆放，支持多人实时协作",
             "数据库与日历：带类型字段的表格，提供表格/看板/日历/时间线/画廊视图，含表单、关联与自动化",
             "AI 就地改稿：圈选后直接改段落、单元格、公式、形状与幻灯片，改动先预览可撤销，并以记忆图谱积累上下文"
+          ]
+        },
+        {
+          "id": "fx",
+          "name": "fx",
+          "url": "https://fx.sh",
+          "description": "以 Unix 风格运行、面向研究与嵌入场景的轻量原生编码 Agent。",
+          "icon": "/icons/8487cf1030bc729e.png",
+          "githubRepo": "vercel-labs/fx",
+          "features": [
+            "使用 Zig 编写并提供约 7.8 MiB 的轻量二进制",
+            "以终端和命令行为核心完成编码任务",
+            "面向研究、性能和嵌入式集成优化"
           ]
         },
         {
