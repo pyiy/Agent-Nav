@@ -5001,7 +5001,7 @@ export const mockData = {
     {
       "id": "closed-source-agents",
       "icon": "🔒",
-      "name": "不开源Agent",
+      "name": "闭源Agent",
       "order": 7,
       "sites": [
         {

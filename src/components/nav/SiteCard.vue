@@ -1,6 +1,7 @@
 <template>
   <article
     class="site-card nav-card-shell"
+    :data-card-spotlight="viewMode === 'list' ? null : ''"
     :class="{
       'is-list-view': viewMode === 'list',
       'is-pinned': isPinned,
@@ -313,7 +314,12 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 }
 
 .site-card-body:focus-visible {
-  box-shadow: inset 0 0 0 2px var(--color-accent);
+  outline: 2px solid var(--color-accent);
+  outline-offset: -2px;
+}
+
+.site-card[data-card-spotlight]:focus-within {
+  border-color: var(--color-accent);
 }
 
 .site-icon-wrapper {

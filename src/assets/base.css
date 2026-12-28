@@ -310,6 +310,29 @@ body {
   box-shadow: var(--shadow-card);
 }
 
+/* Homepage grid only: instantiate the masked edge on the active mouse card. */
+@media (any-hover: hover) and (prefers-reduced-motion: no-preference) and (forced-colors: none) {
+  [data-card-spotlight].is-pointer-active:hover:not(.is-list-view)::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 2px;
+    pointer-events: none;
+    background: radial-gradient(circle 110px at var(--spot-x) var(--spot-y), var(--color-accent), transparent);
+    mask: linear-gradient(var(--color-background) 0 0) content-box, linear-gradient(var(--color-background) 0 0);
+    mask-composite: exclude;
+    opacity: 0.55;
+  }
+}
+
+@media (any-hover: hover) and (prefers-reduced-motion: reduce) {
+  [data-card-spotlight]:hover:not(:focus-within) {
+    outline: 1px solid var(--color-accent);
+    outline-offset: -1px;
+  }
+}
+
 /* 终端 CLI 命令行胶囊 */
 .cli-command-capsule {
   display: flex;

@@ -4,7 +4,7 @@
     <section class="directory-hero" aria-labelledby="directory-title">
       <!-- 卷首版次行：年鉴的刊头，只承载版次、收录数与数据更新日 -->
       <div class="masthead-line">
-        <span class="masthead-vol">Vol.{{ editionMajor }} · {{ editionLabel }}</span>
+        <span class="masthead-vol">Vol.{{ editionMajor }} · {{ editionDateLabel }}</span>
         <span class="masthead-catalog">
           收录 <strong>{{ totalSiteCount }}</strong> 款
           <template v-if="lastUpdatedLabel">
@@ -156,77 +156,31 @@ import { mdiClose, mdiViewGrid, mdiViewList } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 import pkg from '../../../package.json'
 
-defineProps({
-  filteredSiteCount: {
-    type: Number,
-    default: 0,
-  },
-  visibleCategoryCount: {
-    type: Number,
-    default: 0,
-  },
-  totalSiteCount: {
-    type: Number,
-    default: 0,
-  },
-  lastUpdatedLabel: {
-    type: String,
-    default: '',
-  },
-  categories: {
-    type: Array,
-    default: () => [],
-  },
-  activeCategoryId: {
-    type: String,
-    default: 'all',
-  },
-  activeQuickFilter: {
-    type: String,
-    default: 'all',
-  },
-  activeCapability: {
-    type: String,
-    default: 'all',
-  },
-  sortMode: {
-    type: String,
-    default: 'default',
-  },
-  viewMode: {
-    type: String,
-    default: 'grid',
-  },
-  hasActiveFilters: {
-    type: Boolean,
-    default: false,
-  },
-  quickFilters: {
-    type: Array,
-    default: () => [],
-  },
-  capabilityFilters: {
-    type: Array,
-    default: () => [],
-  },
-})
-
-defineEmits([
-  'update:activeCategoryId',
-  'update:activeQuickFilter',
-  'update:activeCapability',
-  'update:sortMode',
-  'update:viewMode',
-  'clear-filters',
-])
-
 // 刊头版次：主版本号作为卷号，当前年月作为刊期
 const editionMajor = computed(() => {
   const major = Number(String(pkg.version).split('.')[0])
   return Number.isFinite(major) && major > 0 ? major : 1
 })
 
-const editionLabel = computed(() => {
+const props = defineProps({
+  filteredSiteCount: { type: Number, default: 0 },
+  visibleCategoryCount: { type: Number, default: 0 },
+  totalSiteCount: { type: Number, default: 0 },
+  lastUpdatedLabel: { type: String, default: '' },
+  categories: { type: Array, default: () => [] },
+  activeCategoryId: { type: String, default: 'all' },
+  activeQuickFilter: { type: String, default: 'all' },
+  activeCapability: { type: String, default: 'all' },
+  sortMode: { type: String, default: 'default' },
+  viewMode: { type: String, default: 'grid' },
+  hasActiveFilters: { type: Boolean, default: false },
+  quickFilters: { type: Array, default: () => [] },
+  capabilityFilters: { type: Array, default: () => [] },
+  editionDate: { type: String, default: '' },
+})
+
+const editionDateLabel = computed(() => {
+  if (props.editionDate) return props.editionDate.slice(0, 7).replace('-', '.')
   const now = new Date()
   return `${now.getFullYear()}.${String(now.getMonth() + 1).padStart(2, '0')}`
 })

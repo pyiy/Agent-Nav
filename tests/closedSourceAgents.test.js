@@ -2,6 +2,12 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { mockData } from '../src/mock/user_data/pyiy_agent_nav.js'
 
+test('closed-source agents uses the 闭源Agent display label', () => {
+  const category = mockData.categories.find(({ id }) => id === 'closed-source-agents')
+  assert.ok(category, 'closed-source agents category should exist')
+  assert.equal(category.name, '闭源Agent')
+})
+
 test('closed-source agents includes Metaphor cloud coding agent', () => {
   const category = mockData.categories.find(({ id }) => id === 'closed-source-agents')
   assert.ok(category, 'closed-source agents category should exist')

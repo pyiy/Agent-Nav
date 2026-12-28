@@ -35,6 +35,9 @@
         ref="contentAreaRef"
         class="content-scroll-area"
         :class="{ 'has-compare-drawer': compareEntries.length > 0 || Boolean(compareNotice) }"
+        @pointermove="handleSpotlightMove"
+        @pointerleave="resetSpotlight"
+        @scroll.passive="resetSpotlight"
       >
         <!-- 加载中 -->
         <div v-if="loading" class="state-container">
@@ -56,6 +59,7 @@
             :visible-category-count="visibleCategoryCount"
             :total-site-count="totalSitesCount"
             :last-updated-label="catalogLastFetchedLabel"
+            :edition-date="catalogLastFetchedLabel"
             :categories="categories"
             v-model:active-category-id="activeCategoryId"
             v-model:active-quick-filter="activeQuickFilter"
@@ -113,13 +117,9 @@
               <span class="cat-counter">{{ category.sites.length }} 个 Agent</span>
             </div>
 
-            <!-- 卡片网格/列表 (带平滑 FLIP 布局重排过渡) -->
-            <!-- 章节懒渲染：进入视口附近才挂载卡片，未挂载时用估算高度占位，
-                 避免 343 张卡一次性产生 1.4 万 DOM 节点；搜索/筛选时全部立即挂载 -->
-            <TransitionGroup
+            <!-- 卡片网格/列表；章节懒渲染避免首屏挂载整个目录。 -->
+            <div
               v-if="isCategoryMounted(category.id)"
-              tag="div"
-              name="agent-card-grid"
               class="sites-container"
               :class="{ 'is-list-layout': viewMode === 'list' }"
             >
@@ -140,7 +140,7 @@
                 @toggle-pin="togglePin"
                 @toggle-compare="toggleCompare"
               />
-            </TransitionGroup>
+            </div>
             <div
               v-else
               class="sites-placeholder"
@@ -202,6 +202,8 @@ import {
 } from '@/utils/catalogHelpers.js'
 import { formatIsoDate } from '@/utils/formatDate.js'
 import { categoryIconPath } from '@/utils/categoryIcons.js'
+import { getSectionsWithinPreloadRange, shouldBuildDirectorySearch } from '@/utils/homepageHelpers.js'
+import { createCardSpotlightController } from '@/utils/cardSpotlight.js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 
 // 导入重构拆分后的独立子组件
@@ -241,24 +243,29 @@ const viewMode = ref(localStorage.getItem('nav_view_mode_v2') || 'grid')
 const activeQuickFilter = ref(typeof route.query.plat === 'string' && validQuickFilterIds.has(route.query.plat) ? route.query.plat : 'all')
 const activeCapability = ref(typeof route.query.cap === 'string' && capabilityFilters.includes(route.query.cap) ? route.query.cap : 'all')
 const contentAreaRef = ref(null)
+const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)')
+const { handlePointerMove: handleSpotlightMove, reset: resetSpotlight } = createCardSpotlightController({
+  requestFrame: (callback) => requestAnimationFrame(callback),
+  cancelFrame: (frame) => cancelAnimationFrame(frame),
+  prefersReducedMotion: () => reducedMotion?.matches ?? false,
+})
 const compareSelection = ref(readCompareKeys())
 const compareNotice = ref('')
 let compareNoticeTimer = null
 
 // 章节懒渲染：只挂载视口附近的章节卡片，其余用估算高度占位。
-// 搜索 / 筛选 / 对比激活时全部立即挂载，保证结果与 FLIP 重排完整。
+// 搜索 / 筛选时全部立即挂载以保证结果完整；对比不再强制挂载所有卡片。
 const mountedCategoryIds = ref(new Set())
 // 已挂载章节的真实高度缓存（按视图模式区分）：再挂载时用真实值占位，避免估算误差引起滚动跳动
 const measuredSectionHeights = new Map()
 const heightKey = (categoryId) => `${viewMode.value}:${categoryId}`
 let sectionObserver = null
+const sectionPreloadMargin = 600
 
 const forceMountAll = computed(() =>
-  Boolean(directoryQuery.value.trim()) ||
+  shouldBuildDirectorySearch({ query: directoryQuery.value, capability: activeCapability.value }) ||
   activeQuickFilter.value !== 'all' ||
-  activeCapability.value !== 'all' ||
-  activeCategoryId.value !== 'all' ||
-  compareSelection.value.length > 0
+  activeCategoryId.value !== 'all'
 )
 
 const isCategoryMounted = (categoryId) =>
@@ -275,13 +282,33 @@ const placeholderHeight = (category) => {
 }
 
 const observeSections = () => {
-  if (typeof IntersectionObserver === 'undefined' || !contentAreaRef.value) {
+  sectionObserver?.disconnect()
+  const contentArea = contentAreaRef.value
+  if (!contentArea || forceMountAll.value) return
+  if (typeof IntersectionObserver === 'undefined') {
     // 不支持时退化为全量挂载
     mountedCategoryIds.value = new Set(categories.value.map((c) => String(c.id)))
     return
   }
-  sectionObserver?.disconnect()
-  sectionObserver = new IntersectionObserver((entries) => {
+
+  // 移动端使用页面滚动，而不是内容区内部滚动。
+  const root = getComputedStyle(contentArea).overflowY === 'visible' ? null : contentArea
+  const rootBounds = root?.getBoundingClientRect() ?? { top: 0, bottom: document.documentElement.clientHeight }
+  const sections = Array.from(contentArea.querySelectorAll('.category-section'), (section) => ({
+    section,
+    id: section.id.replace('category-', ''),
+  })).filter(({ id }) => !mountedCategoryIds.value.has(id))
+
+  // 不等待观察器的首次回调，直接挂载当前预加载范围内的章节。
+  const preloadSections = getSectionsWithinPreloadRange(sections.map(({ id, section }) => {
+    const { top, bottom } = section.getBoundingClientRect()
+    return { id, top, bottom }
+  }), rootBounds, sectionPreloadMargin)
+  if (preloadSections.length) {
+    mountedCategoryIds.value = new Set([...mountedCategoryIds.value, ...preloadSections.map(({ id }) => id)])
+  }
+
+  sectionObserver = new IntersectionObserver((entries, observer) => {
     let changed = false
     for (const entry of entries) {
       if (!entry.isIntersecting) continue
@@ -290,12 +317,11 @@ const observeSections = () => {
         mountedCategoryIds.value.add(id)
         changed = true
       }
-      sectionObserver.unobserve(entry.target)
+      observer.unobserve(entry.target)
     }
     if (changed) mountedCategoryIds.value = new Set(mountedCategoryIds.value)
-  }, { root: contentAreaRef.value, rootMargin: '600px 0px' })
-  for (const section of contentAreaRef.value.querySelectorAll('.category-section')) {
-    const id = section.id.replace('category-', '')
+  }, { root, rootMargin: `${sectionPreloadMargin}px 0px` })
+  for (const { id, section } of sections) {
     if (!mountedCategoryIds.value.has(id)) sectionObserver.observe(section)
   }
 }
@@ -359,9 +385,15 @@ const matchesQuickFilter = (site) => {
   return platforms.includes(target)
 }
 
-// 站内检索索引
-const searchableSites = computed(() =>
-  categories.value.flatMap((category) =>
+// 站内检索索引：无查询/能力筛选时不创建 Fuse，保持目录首屏轻量。
+const needsDirectorySearch = computed(() =>
+  shouldBuildDirectorySearch({ query: directoryQuery.value, capability: activeCapability.value })
+)
+
+const searchableSites = computed(() => {
+  if (!needsDirectorySearch.value) return []
+
+  return categories.value.flatMap((category) =>
     (category.sites || []).map((site) => {
       const catalogInfo = getSiteCatalogInfo(site)
       const platforms = getSitePlatforms(site, catalogInfo)
@@ -394,11 +426,15 @@ const searchableSites = computed(() =>
       }
     })
   )
+})
+
+const directorySearchIndex = computed(() =>
+  needsDirectorySearch.value ? createDirectorySearch(searchableSites.value) : null
 )
 
-const directorySearchIndex = computed(() => createDirectorySearch(searchableSites.value))
-
 const directorySearchRank = computed(() => {
+  if (!needsDirectorySearch.value) return new Map()
+
   const results = directorySearchIndex.value.search(directoryQuery.value, {
     category:
       activeCategoryId.value === 'all'
@@ -709,6 +745,7 @@ watch(
 )
 
 watch(viewMode, (newMode) => {
+  resetSpotlight()
   localStorage.setItem('nav_view_mode_v2', newMode)
 })
 
@@ -719,9 +756,11 @@ watch(activeCategoryId, (categoryId) => {
 })
 
 watch(displayedCategories, () => {
+  resetSpotlight()
   nextTick(computeScrollSpy)
-  nextTick(observeSections)
 })
+
+watch([displayedCategories, loading, contentAreaRef], observeSections, { flush: 'post' })
 
 onMounted(async () => {
   compareSelection.value = readCompareKeys()
@@ -743,6 +782,7 @@ onMounted(async () => {
 })
 
 onUnmounted(() => {
+  resetSpotlight()
   if (compareNoticeTimer) clearTimeout(compareNoticeTimer)
   if (spyRafId) cancelAnimationFrame(spyRafId)
   sectionObserver?.disconnect()
