@@ -16,6 +16,11 @@
 # 条目改换分类时，详情页 URL 会跟着变，旧地址必须 301 到新地址。
 # FastClaw 原先挂在 Pi 类，已归入 Agent 类。
 /product/pi-agents/fastclaw  /product/agents/fastclaw  301
+/product/dsh-agents/agents-anywhere  /product/agents/agents-anywhere  301
+/product/dsh-agents/harness-relay  /product/agents/harness-relay  301
+/product/dsh-agents/qm  /product/pi-agents/qm  301
+/product/dsh-agents/dscode  /product/pi-agents/dscode  301
+/product/dsh-agents/linger  /product/pi-agents/linger  301
 
 # 「自建工具」分类及其 8 个站点原先使用时间戳 ID，已改为语义 slug。
 # 旧地址整体 301 到新地址。

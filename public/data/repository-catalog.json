@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-29T01:04:54.558Z",
-  "repositoryCount": 354,
-  "successfulCount": 351,
+  "repositoryCount": 361,
+  "successfulCount": 358,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -1015,59 +1015,6 @@
       "sourcePushedAt": "2026-12-28T22:29:09Z",
       "contentSource": "github-readme"
     },
-    "AITabby/dockyard-dsh": {
-      "repository": "AITabby/dockyard-dsh",
-      "htmlUrl": "https://github.com/AITabby/dockyard-dsh",
-      "homepage": "",
-      "pushedAt": "2026-12-28T06:32:21Z",
-      "fetchedAt": "2026-12-29T01:04:54.558Z",
-      "stars": 80,
-      "repositoryStatus": "active",
-      "archived": false,
-      "disabled": false,
-      "language": "JavaScript",
-      "topics": [
-        "account-pool",
-        "antigravity",
-        "codex",
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "macos",
-        "oauth",
-        "windows"
-      ],
-      "latestRelease": {
-        "tagName": "v0.1.1",
-        "name": "Dockyard DSH v0.1.1",
-        "publishedAt": "2026-08-17T13:23:29Z",
-        "htmlUrl": "https://github.com/AITabby/dockyard-dsh/releases/tag/v0.1.1"
-      },
-      "shortDescription": "为 DeepSeek Harness 提供统一账号池与原生 Provider 接入的桌面插件，支持 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy、Hermes 等多渠道账号与模型管理。",
-      "detailedDescription": "Dockyard DSH 是专为 DeepSeek Harness 设计的原生账号池与 Provider 接入插件，全面支持接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy、Hermes 及 OpenRouter Free。提供手动、粘性会话、轮询与故障转移等策略，并结合本地安全凭据存储，为高频调用与多账户运维提供了可靠的底层支撑。",
-      "features": [
-        "统一接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy 与 Hermes 官方会话与免费模型",
-        "支持手动、粘性会话、轮询与故障转移等多种账号轮转调度策略",
-        "实时读取模型目录、推理档位、套餐余量与额度状态",
-        "支持 macOS Keychain 与 Windows 原生凭据隔离存储，提供开箱即用打包客户端",
-        "支持终端与命令行工作流"
-      ],
-      "platforms": [
-        "macos"
-      ],
-      "platformEvidence": {
-        "windows": [],
-        "macos": [
-          "GitHub Topics：macos",
-          "README：不想自己装 Node.js / pnpm / DSH 时，Releases 页面提供自带完整运行时的 macOS DMG 和 Windows EXE。 注意这些是较早版本的打包产物，可能落后于仓库里的插件版本 ；需要最新功能请用上面三种方式之一。"
-        ],
-        "android": [],
-        "ios": [],
-        "web": []
-      },
-      "sourcePushedAt": "2026-12-28T06:32:21Z",
-      "contentSource": "github-readme"
-    },
     "AkaraChen/angel-engine": {
       "repository": "AkaraChen/angel-engine",
       "htmlUrl": "https://github.com/AkaraChen/angel-engine",
@@ -1940,6 +1887,74 @@
       "sourcePushedAt": "2026-12-28T06:10:34Z",
       "contentSource": "github-readme"
     },
+    "anycua/kalino": {
+      "repository": "anycua/kalino",
+      "htmlUrl": "https://github.com/anycua/kalino",
+      "homepage": "https://heykalino.com",
+      "pushedAt": "2026-12-28T18:38:17Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 281,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "chatgpt",
+        "claude",
+        "computer-use",
+        "deepseek",
+        "desktop-agent",
+        "full-duplex",
+        "gui-agent",
+        "linux",
+        "llm-agents",
+        "macos",
+        "qwen",
+        "self-hosted",
+        "skydive",
+        "skydive-alternative",
+        "speech-recognition",
+        "vllm",
+        "voice-agent",
+        "voice-assistant",
+        "voice-control"
+      ],
+      "latestRelease": {
+        "tagName": "v0.2.3",
+        "name": "Kalino 0.2.3",
+        "publishedAt": "2026-12-28T18:38:54Z",
+        "htmlUrl": "https://github.com/anycua/kalino/releases/tag/v0.2.3"
+      },
+      "shortDescription": "用语音指挥电脑点击、输入和打开应用。Kalino 在执行过程中持续听取指令，随时可以暂停或改口。",
+      "detailedDescription": "Kalino 是一款全双工桌面语音助手。比如，你可以让它把会议安排在周二，看到它打开日历后再改口说周三。它会根据新要求调整后续操作。语音识别在本机完成，桌面操作所用的模型可选择云端服务或自己的推理服务器。",
+      "features": [
+        "在本机识别语音，支持中英文指令和键盘输入",
+        "根据屏幕内容操作桌面应用，可整理文件、填写表格和安排日程",
+        "执行中可以直接用语音更正要求，发送、删除和付款前默认询问确认",
+        "每次会话的操作记录默认在本机保留 14 天",
+        "支持 macOS、Windows 和 Linux，可接入 ChatGPT、Claude、DeepSeek 或自托管模型"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- 🎉 2026-12-23 We released Kalino 0.2.0, rebuilt in Rust, with Windows support.",
+          "README：Kalino runs on Linux (x86 64 and arm64, in an X11 session), on macOS 15+ with Apple silicon, and on Windows (x64). It is one compiled program, with its desktop agent and its speech"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：- 🎉 2026-12-28 We released Kalino 0.2.2, with an app window on macOS and Linux and refined engineering. It's faster and more accurate."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-28T18:38:17Z",
+      "contentSource": "github-readme"
+    },
     "anywhere-labs/Agents-Anywhere": {
       "repository": "anywhere-labs/Agents-Anywhere",
       "htmlUrl": "https://github.com/anywhere-labs/Agents-Anywhere",
@@ -2290,6 +2305,69 @@
         ]
       },
       "sourcePushedAt": "2026-12-29T00:42:34Z",
+      "contentSource": "github-readme"
+    },
+    "awoaCrim/AnonHub": {
+      "repository": "awoaCrim/AnonHub",
+      "htmlUrl": "https://github.com/awoaCrim/AnonHub",
+      "homepage": "",
+      "pushedAt": "2026-12-27T12:47:04Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 20,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "ai-agent",
+        "ai-assistant",
+        "chatbot",
+        "llm",
+        "mcp",
+        "personal-assistant",
+        "roleplay",
+        "typescript"
+      ],
+      "latestRelease": {
+        "tagName": "v0.2.20",
+        "name": "AnonHub v0.2.20",
+        "publishedAt": "2026-12-27T13:05:07Z",
+        "htmlUrl": "https://github.com/awoaCrim/AnonHub/releases/tag/v0.2.20"
+      },
+      "shortDescription": "带角色卡和长期记忆的自托管 AI 助手，可接入 QQ、微信私聊和群聊，也能处理文件、邮件和日程。",
+      "detailedDescription": "AnonHub 可以在网页、桌面客户端、Android、QQ 和微信中使用。你可以为助手设置角色卡，并指定哪些群消息需要它关注。它能识别引用和提及关系，把连续发送的几条消息合在一起处理，也能在后台整理邮件、查看日程并按时提醒。",
+      "features": [
+        "用角色卡设定性格和说话方式，跨会话记住偏好与经历",
+        "按群设置 Bot 的回复条件，结合引用、提及和连续消息理解上下文",
+        "在独立工作区中处理文件，按计划执行任务并主动通知结果",
+        "连接 Gmail、Google 日历和云端硬盘，整理邮件、日程和文档",
+        "支持网页、桌面端和 Android 客户端，可通过 MCP 服务或扩展接入其他工具"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：在 Releases 下载对应系统的安装包（Windows 安装程序、macOS dmg、Linux AppImage 或 deb）。安装后 bot 和控制台在本机运行，这台电脑就是它的电脑；QQ 和微信在控制台里接入。也可以在托盘菜单「连接网页…」登录自己部署的网站，这台电脑会成为该账号的一台设备，窗口改用网站的数据。",
+          "Release：AnonHub-0.2.20-windows-arm64-setup.exe"
+        ],
+        "macos": [
+          "README：在 Releases 下载对应系统的安装包（Windows 安装程序、macOS dmg、Linux AppImage 或 deb）。安装后 bot 和控制台在本机运行，这台电脑就是它的电脑；QQ 和微信在控制台里接入。也可以在托盘菜单「连接网页…」登录自己部署的网站，这台电脑会成为该账号的一台设备，窗口改用网站的数据。",
+          "Release：AnonHub-0.2.20-macos-arm64.dmg"
+        ],
+        "android": [
+          "README：- 多端可用 ：网页聊天（可同时开多个对话，各自选择角色和模型）、Windows / macOS / Linux 桌面客户端、Android 客户端，以及 QQ 和微信的私聊与群聊。网页聊天里，它知道你这条消息是从桌面客户端、Android 客户端还是浏览器发的。",
+          "README：apps/android Android 客户端（Gradle + Kotlin）"
+        ],
+        "ios": [],
+        "web": [
+          "README：网页聊天支持同时开启多个对话，分别选择角色和模型"
+        ]
+      },
+      "sourcePushedAt": "2026-12-27T12:47:04Z",
       "contentSource": "github-readme"
     },
     "ayuayue/PiDeck": {
@@ -2665,6 +2743,77 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-28T23:30:23Z",
+      "contentSource": "github-readme"
+    },
+    "BytePioneer-AI/codex-host": {
+      "repository": "BytePioneer-AI/codex-host",
+      "htmlUrl": "https://github.com/BytePioneer-AI/codex-host",
+      "homepage": "https://chost.dev",
+      "pushedAt": "2026-12-29T08:26:56Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 4618,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-orchestration",
+        "ai-coding",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "codex-desktop",
+        "codex-host",
+        "codexhost",
+        "coding-agent",
+        "group-chat",
+        "multi-agent",
+        "pi-agent"
+      ],
+      "latestRelease": {
+        "tagName": "v0.66.0",
+        "name": "codexhost 0.66.0",
+        "publishedAt": "2026-12-28T14:19:03Z",
+        "htmlUrl": "https://github.com/BytePioneer-AI/codex-host/releases/tag/v0.66.0"
+      },
+      "shortDescription": "把 Codex、Claude Code 和 Pi 等编程助手放进同一个工作台，支持群聊分工、并行编程和跨机器协作。",
+      "detailedDescription": "CodexHost 可以独立运行，也可以配合 Codex Desktop 使用。你可以让一台电脑上的 Claude Code 运行测试，同时让另一台电脑上的助手检查平台兼容性。各个会话会把结果发回原对话，你可以直接接手，也可以把当前上下文交给其他助手。",
+      "features": [
+        "可独立运行桌面应用，也可以给官方 Codex Desktop 添加协作功能",
+        "在群聊中为不同助手分配角色，用 @ 指定下一位接手任务的助手",
+        "将独立任务分给多个子会话并行执行，结果自动汇总到原会话",
+        "在不同编程助手之间移交对话上下文，继续处理同一个任务",
+        "连接多台电脑，在桌面、网页或手机上查看执行进度并审批命令"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：\"Coordinate from my Mac, have Claude Code on my Linux server build and run tests, have Grok on my Windows rig verify Windows compatibility, and bring both reports back together.\"",
+          "README：Download from Website (Recommended) → macOS · Windows · Linux · iOS · Android"
+        ],
+        "macos": [
+          "README：- macOS / Linux (SSH Remote) : run codexhost remote install && codexhost remote start on the remote host — see SSH Remote Guide →",
+          "README：Download from Website (Recommended) → macOS · Windows · Linux · iOS · Android"
+        ],
+        "android": [
+          "README：Download from Website (Recommended) → macOS · Windows · Linux · iOS · Android",
+          "README：Android Native Kotlin APK with in-app updates · Android 8.0+ Download APK · Releases · Source"
+        ],
+        "ios": [
+          "README：Download from Website (Recommended) → macOS · Windows · Linux · iOS · Android",
+          "README：iOS & iPad Native SwiftUI · iOS 17+ · Public beta (pairs with desktop) TestFlight · Source"
+        ],
+        "web": [
+          "README：在响应式 Web 界面查看任务进度、审批命令和回复消息"
+        ]
+      },
+      "sourcePushedAt": "2026-12-29T08:26:56Z",
       "contentSource": "github-readme"
     },
     "caicaicai/AgentPod": {
@@ -6766,6 +6915,68 @@
       "sourcePushedAt": "2026-12-28T19:15:41Z",
       "contentSource": "github-readme"
     },
+    "gee-fox/geefox": {
+      "repository": "gee-fox/geefox",
+      "htmlUrl": "https://github.com/gee-fox/geefox",
+      "homepage": "https://geefox.org",
+      "pushedAt": "2026-12-22T09:01:13Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 703,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "browser-automation",
+        "crawler",
+        "desktop-app",
+        "no-code",
+        "playwright",
+        "rpa",
+        "scraper",
+        "spider",
+        "task-scheduler",
+        "visual",
+        "visual-crawler",
+        "web-scraping",
+        "workflow-automation"
+      ],
+      "latestRelease": {
+        "tagName": "v0.0.8",
+        "name": "GeeFox v0.0.8",
+        "publishedAt": "2026-12-21T10:11:06Z",
+        "htmlUrl": "https://github.com/gee-fox/geefox/releases/tag/v0.0.8"
+      },
+      "shortDescription": "用自然语言生成和维护网页采集工作流的可视化爬虫，支持在画布上调整翻页、字段提取和数据导出步骤。",
+      "detailedDescription": "GeeFox 在本机运行网页采集流程。比如，告诉它要采集图书目录前两页的书名、价格和详情链接，Agent 就会生成翻页、提取和写入步骤。你可以在画布上调整节点，先检查样本数据，再执行完整流程或设为定时任务。",
+      "features": [
+        "描述目标网页和所需字段，由 Agent 生成采集流程并试跑样本",
+        "在画布中调整节点、条件分支和分页循环，可回滚到先前版本",
+        "将采集结果保存为结构化数据集，可按指定字段去重并导出 CSV",
+        "可接入兼容 OpenAI 接口的模型服务，或使用 Ollama 在本地运行模型",
+        "支持定时采集，也可把常用步骤封装为可复用的子流程"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows x64 / ARM64 · .exe 双击向导安装；若 SmartScreen 提示未知发布者，点击「更多信息 → 仍要运行」",
+          "Release：GeeFox-Desktop-0.0.8-Windows-arm64.exe"
+        ],
+        "macos": [
+          "README：macOS Apple Silicon (arm64) / Intel (x64) · .dmg 拖入「应用程序」；因暂未公证，如提示无法打开，请执行一次 xattr -cr \"/Applications/GeeFox Desktop.app\"",
+          "Release：GeeFox-Desktop-0.0.8-macOS-AppleSilicon-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-22T09:01:13Z",
+      "contentSource": "github-readme"
+    },
     "Gentleman-Programming/gentle-shell": {
       "repository": "Gentleman-Programming/gentle-shell",
       "htmlUrl": "https://github.com/Gentleman-Programming/gentle-shell",
@@ -8098,6 +8309,57 @@
         ]
       },
       "sourcePushedAt": "2026-11-05T05:31:20Z",
+      "contentSource": "github-readme"
+    },
+    "IwannaYuJie/dorobot": {
+      "repository": "IwannaYuJie/dorobot",
+      "htmlUrl": "https://github.com/IwannaYuJie/dorobot",
+      "homepage": "",
+      "pushedAt": "2026-12-29T06:56:39Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 88,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v1.0.5",
+        "name": "DoroBot v1.0.5",
+        "publishedAt": "2026-12-29T06:57:18Z",
+        "htmlUrl": "https://github.com/IwannaYuJie/dorobot/releases/tag/v1.0.5"
+      },
+      "shortDescription": "基于 OpenMausBot 的本地多助手聊天工作台，采用复古 QQ 风格界面，可在群聊里分配任务并用手机跟进。",
+      "detailedDescription": "DoroBot 把多个助手组织成联系人和群聊。每位助手都有自己的设定、记忆和文件目录，你可以在群聊中让它们分工，也可以为同一位助手开多个对话。服务在本机或自建服务器上运行，配对后可以从手机继续对话。",
+      "features": [
+        "为每个 Bot 单独设置角色、模型和工作区，聊天记录保存在本机",
+        "接入 Claude Code、Codex、兼容 ACP 的编程助手或 Ollama 本地模型",
+        "在群聊里组织多 Agent 协作，也可开多个独立对话并行处理任务",
+        "使用内置浏览器访问网页，通过 MCP 服务和本地技能扩展工具",
+        "通过一次性配对在手机浏览器或 PWA 中收发消息、查看进度"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows x64 · 在 PowerShell 中运行",
+          "README：手动下载 从 Releases 选择 dorobot-windows-x64.zip 或对应平台和架构的 .tar.gz ，用 Get-FileHash 、 shasum -a 256 或 sha256sum 与同版 SHA256SUMS.txt 核对，再完整解压。在 DoroBot 目录中使用上述启动文件，macOS / Linux 可执行 ./dorob"
+        ],
+        "macos": [
+          "README：macOS / Linux · 在终端中运行（Apple 芯片、Intel Mac、Linux glibc x64 或 ARM64）",
+          "README：手动下载 从 Releases 选择 dorobot-windows-x64.zip 或对应平台和架构的 .tar.gz ，用 Get-FileHash 、 shasum -a 256 或 sha256sum 与同版 SHA256SUMS.txt 核对，再完整解压。在 DoroBot 目录中使用上述启动文件，macOS / Linux 可执行 ./dorob"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：- 跨设备轻量化访问 ：本机或自建服务器常驻运行，配合局域网或 HTTPS 入口，通过一次性配对在手机浏览器、PWA 或远程客户端收发消息与查看进度。",
+          "README：docs/phone-web-app.md 手机浏览器安装为独立 PWA 应用（需 HTTPS）与局域网访问说明"
+        ]
+      },
+      "sourcePushedAt": "2026-12-29T06:56:39Z",
       "contentSource": "github-readme"
     },
     "J3n5en/EnsoAI": {
@@ -14987,6 +15249,60 @@
       "sourcePushedAt": "2026-12-28T09:17:02Z",
       "contentSource": "github-readme"
     },
+    "RyensX/OpenCodex": {
+      "repository": "RyensX/OpenCodex",
+      "htmlUrl": "https://github.com/RyensX/OpenCodex",
+      "homepage": "",
+      "pushedAt": "2026-12-28T12:26:07Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 784,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "chatgpt",
+        "codex",
+        "codex-desktop"
+      ],
+      "latestRelease": {
+        "tagName": "3.0.1",
+        "name": "v3.0.1",
+        "publishedAt": "2026-12-15T15:22:59Z",
+        "htmlUrl": "https://github.com/RyensX/OpenCodex/releases/tag/3.0.1"
+      },
+      "shortDescription": "RyensX 开发的 Codex 桌面端插件，可从手机、平板或电脑浏览器接入已有会话，查看文件、使用终端和审查代码。",
+      "detailedDescription": "RyensX 的 OpenCodex 为 Codex 桌面端提供浏览器访问入口。你可以在电脑上开始编程，随后用手机打开同一个会话，查看文件和代码差异，再从终端继续操作。启动器支持为各个实例分别设置监听地址、端口和访问密码。",
+      "features": [
+        "在 macOS 或 Windows 上启动插件，用浏览器连接正在运行的 Codex",
+        "桌面与浏览器实时同步同一段对话，可切换设备继续工作",
+        "在浏览器中展开文件树、操作终端并审查代码变更",
+        "选择自动模式后，根据任务类型分配模型和推理强度",
+        "可并行启动多个实例，分别管理账号、配置和连接"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- To run the launcher , install Codex Desktop or a version of ChatGPT Desktop that includes Codex on macOS or Windows.",
+          "README：pnpm run launcher:pack:win Executable at opencodex.exe"
+        ],
+        "macos": [
+          "README：- To run the launcher , install Codex Desktop or a version of ChatGPT Desktop that includes Codex on macOS or Windows.",
+          "README：The macOS distribution commands skip Finder window customization. The existing pnpm run pack and pnpm run build commands still produce an app on macOS and an NSIS installer on Wind"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：用手机、平板或电脑浏览器访问 Codex 桌面会话"
+        ]
+      },
+      "sourcePushedAt": "2026-12-28T12:26:07Z",
+      "contentSource": "github-readme"
+    },
     "RZfive/WorldBase": {
       "repository": "RZfive/WorldBase",
       "htmlUrl": "https://github.com/RZfive/WorldBase",
@@ -19201,6 +19517,53 @@
       "sourcePushedAt": "2026-12-10T02:57:00Z",
       "contentSource": "github-readme"
     },
+    "Xiaohei-dsy/coseat": {
+      "repository": "Xiaohei-dsy/coseat",
+      "htmlUrl": "https://github.com/Xiaohei-dsy/coseat",
+      "homepage": "https://coseat.chat",
+      "pushedAt": "2026-12-10T02:52:22Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 6,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.1.1",
+        "name": "Coseat v0.1.1",
+        "publishedAt": "2026-12-10T00:08:01Z",
+        "htmlUrl": "https://github.com/Xiaohei-dsy/coseat/releases/tag/v0.1.1"
+      },
+      "shortDescription": "把本机命令行助手、远程机器上的 Agent 和云端工作流拉进同一群聊，按职责分工并共享文件。",
+      "detailedDescription": "Coseat 用群聊组织多 Agent 协作。例如，在同一条消息里让 Codex 修改代码、Claude Code 审查补丁，Coseat 会按任务依赖安排执行顺序。群成员可以通过共享文件夹交付结果，你也可以打开项目工作台，直接查看差异并添加行级批注。",
+      "features": [
+        "将 Claude Code、Codex、Gemini 和 Dify 工作流等添加为联系人",
+        "自动探测本机命令行助手，通过配对码连接远程机器",
+        "按成员职责自动分配任务，或用 @ 指定多位助手依次完成编码和审查",
+        "每个群有独立的共享文件夹，可分别设置各助手的读写权限",
+        "切换到开发工作台，使用分屏终端、Git Worktree、编辑器和代码差异审阅"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：- 支持 --install-service 安装为常驻服务（macOS launchd / Linux systemd --user / Windows 计划任务）",
+          "README：- Windows (x64) ：coseat-windows-setup.exe（免费开源代码签名正在通过 SignPath Foundation 申请中；首次安装若弹出 SmartScreen 提示，点「更多信息 → 仍要运行」即可）"
+        ],
+        "macos": [
+          "README：- 支持 --install-service 安装为常驻服务（macOS launchd / Linux systemd --user / Windows 计划任务）",
+          "README：- macOS (Apple Silicon) ：coseat-macos-arm64.dmg（已 Apple 签名公证）"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-10T02:52:22Z",
+      "contentSource": "github-readme"
+    },
     "xibe-ai/xibe": {
       "repository": "xibe-ai/xibe",
       "htmlUrl": "https://github.com/xibe-ai/xibe",
@@ -19571,6 +19934,56 @@
         ]
       },
       "sourcePushedAt": "2026-12-29T01:03:42Z",
+      "contentSource": "github-readme"
+    },
+    "yetone/alma": {
+      "repository": "yetone/alma",
+      "htmlUrl": "https://github.com/yetone/alma",
+      "homepage": "https://alma.now",
+      "pushedAt": "2026-12-29T07:39:33Z",
+      "fetchedAt": "2026-12-29T08:31:17.566Z",
+      "stars": 7884,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [],
+      "latestRelease": null,
+      "shortDescription": "跨平台 AI Agent Harness 与 herdr 图形客户端，可在电脑和手机上管理 Claude Code、Codex 和 Pi 会话。",
+      "detailedDescription": "Alma 将 herdr 管理的 Claude Code、Codex 和 Pi 会话集中到一个聊天界面。离开电脑后，你可以从手机查看哪些任务正在等待输入，并直接回复。Alma 还内置自己的 Agent，可调用浏览器、使用本地记忆，并通过技能和 MCP 服务扩展工具。",
+      "features": [
+        "把各个编程助手的运行会话显示为聊天列表，突出需要用户回复的任务",
+        "在桌面或手机上查看进度，直接回复正在等待输入的助手",
+        "内置独立 Agent，支持多种模型，可调用浏览器并在本地保存记忆",
+        "通过技能和 MCP 服务接入外部工具",
+        "提供 macOS、Windows、Linux 和 Android 客户端，iPhone 版通过 TestFlight 测试"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Download : installers for macOS, Windows and Linux, the Android APK and the",
+          "README：desktop-native/ The desktop app: Go + Mygo (vendored and patched in third party/mygo ), native windows on macOS, Windows and Linux"
+        ],
+        "macos": [
+          "README：Download : installers for macOS, Windows and Linux, the Android APK and the",
+          "README：desktop-native/ The desktop app: Go + Mygo (vendored and patched in third party/mygo ), native windows on macOS, Windows and Linux"
+        ],
+        "android": [
+          "GitHub 描述：AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "README：on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex"
+        ],
+        "ios": [
+          "GitHub 描述：AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+          "README：on macOS, Windows, Linux, iPhone and Android. It shows every Claude Code, Codex"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-29T07:39:33Z",
       "contentSource": "github-readme"
     },
     "yicheng47/runner": {

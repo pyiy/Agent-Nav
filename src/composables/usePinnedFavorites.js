@@ -1,4 +1,5 @@
 import { ref, watch } from 'vue'
+import { resolveSavedProductKeys } from '@/utils/catalogHelpers.js'
 
 const PINNED_STORAGE_KEY = 'agent_nav_pinned_favorites_v1'
 const LEGACY_STORAGE_KEY = 'mao_nav_pinned_favorites_v1'
@@ -10,7 +11,7 @@ const pinnedKeys = ref([])
 try {
   const saved = localStorage.getItem(PINNED_STORAGE_KEY) || localStorage.getItem(LEGACY_STORAGE_KEY)
   if (saved) {
-    pinnedKeys.value = JSON.parse(saved)
+    pinnedKeys.value = resolveSavedProductKeys(JSON.parse(saved))
   }
 } catch (e) {
   console.warn('Failed to parse pinned favorites from localStorage', e)

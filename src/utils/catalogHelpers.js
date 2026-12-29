@@ -1,4 +1,5 @@
 import { normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
+import { mockData } from '@/mock/navigation_data.js'
 import { matchCapabilities } from '@/utils/capabilityPatterns.js'
 
 export const CAPABILITY_FILTERS = [
@@ -91,12 +92,28 @@ export function formatStars(stars) {
   return `★ ${stars}`
 }
 
+// 收藏和对比用“分类:条目”存储。条目换分类后按唯一 ID 找回，已下架的条目释放名额。
+export function resolveSavedProductKeys(keys) {
+  if (!Array.isArray(keys)) return []
+  const resolved = new Set()
+  for (const key of keys) {
+    if (typeof key !== 'string') continue
+    const [categoryId, siteId] = key.split(':')
+    const matches = mockData.categories.filter((category) =>
+      category.sites.some((site) => String(site.id) === siteId),
+    )
+    const category = matches.length === 1 ? matches[0] : matches.find((item) => String(item.id) === categoryId)
+    if (category) resolved.add(getCompareKey(category.id, siteId))
+  }
+  return [...resolved]
+}
+
 export function readCompareKeys() {
   if (typeof window === 'undefined' || !window.localStorage) return []
   try {
     const raw = window.localStorage.getItem(COMPARE_STORAGE_KEY)
     const parsed = raw ? JSON.parse(raw) : []
-    return Array.isArray(parsed) ? parsed.filter((k) => typeof k === 'string') : []
+    return resolveSavedProductKeys(parsed)
   } catch {
     return []
   }

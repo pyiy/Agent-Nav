@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-26T20:51:14.779Z",
-  "repositoryCount": 354,
-  "successfulCount": 351,
+  "repositoryCount": 361,
+  "successfulCount": 358,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -275,19 +275,6 @@
         "工作流自动化"
       ]
     },
-    "AITabby/dockyard-dsh": {
-      "stars": 80,
-      "pushedAt": "2026-12-23T04:15:21Z",
-      "language": "JavaScript",
-      "platforms": [
-        "macos"
-      ],
-      "capabilities": [
-        "MCP 扩展",
-        "终端工作流",
-        "工作流自动化"
-      ]
-    },
     "AkaraChen/angel-engine": {
       "stars": 19,
       "pushedAt": "2026-12-02T14:49:07Z",
@@ -513,6 +500,18 @@
         "工作流自动化"
       ]
     },
+    "anycua/kalino": {
+      "stars": 281,
+      "pushedAt": "2026-12-28T18:38:17Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "本地部署"
+      ]
+    },
     "anywhere-labs/Agents-Anywhere": {
       "stars": 4319,
       "pushedAt": "2026-12-26T20:45:10Z",
@@ -601,6 +600,23 @@
         "多 Agent",
         "MCP 扩展",
         "工作流自动化",
+        "Bot"
+      ]
+    },
+    "awoaCrim/AnonHub": {
+      "stars": 20,
+      "pushedAt": "2026-12-27T12:47:04Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "web"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "长期记忆",
+        "本地部署",
         "Bot"
       ]
     },
@@ -693,6 +709,21 @@
         "本地部署",
         "数据/研究",
         "工作流自动化"
+      ]
+    },
+    "BytePioneer-AI/codex-host": {
+      "stars": 4618,
+      "pushedAt": "2026-12-29T08:26:56Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "capabilities": [
+        "多 Agent"
       ]
     },
     "caicaicai/AgentPod": {
@@ -1750,6 +1781,19 @@
         "工作流自动化"
       ]
     },
+    "gee-fox/geefox": {
+      "stars": 703,
+      "pushedAt": "2026-12-22T09:01:13Z",
+      "language": "Python",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "数据/研究",
+        "工作流自动化"
+      ]
+    },
     "Gentleman-Programming/gentle-shell": {
       "stars": 3560,
       "pushedAt": "2026-12-26T19:19:31Z",
@@ -2095,6 +2139,22 @@
         "MCP 扩展",
         "终端工作流",
         "工作流自动化"
+      ]
+    },
+    "IwannaYuJie/dorobot": {
+      "stars": 88,
+      "pushedAt": "2026-12-29T06:56:39Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "长期记忆",
+        "Bot"
       ]
     },
     "J3n5en/EnsoAI": {
@@ -3900,6 +3960,20 @@
         "工作流自动化"
       ]
     },
+    "RyensX/OpenCodex": {
+      "stars": 784,
+      "pushedAt": "2026-12-28T12:26:07Z",
+      "language": "JavaScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "终端工作流"
+      ]
+    },
     "RZfive/WorldBase": {
       "stars": 145,
       "pushedAt": "2026-12-26T16:43:02Z",
@@ -4982,6 +5056,20 @@
         "写作/笔记"
       ]
     },
+    "Xiaohei-dsy/coseat": {
+      "stars": 6,
+      "pushedAt": "2026-12-10T02:52:22Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "终端工作流",
+        "工作流自动化"
+      ]
+    },
     "xibe-ai/xibe": {
       "stars": 584,
       "pushedAt": "2026-12-26T20:21:08Z",
@@ -5073,6 +5161,21 @@
         "长期记忆",
         "本地部署",
         "终端工作流"
+      ]
+    },
+    "yetone/alma": {
+      "stars": 7884,
+      "pushedAt": "2026-12-29T07:39:33Z",
+      "language": "Go",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "长期记忆"
       ]
     },
     "yicheng47/runner": {
