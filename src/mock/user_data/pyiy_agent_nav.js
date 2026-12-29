@@ -907,6 +907,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "codex-host",
+          "name": "CodexHost",
+          "url": "https://chost.dev",
+          "description": "把 Codex、Claude Code 和 Pi 等编程助手放进同一个工作台，支持群聊分工、并行编程和跨机器协作。",
+          "icon": "/icons/0291e677d82afd07.png",
+          "githubRepo": "BytePioneer-AI/codex-host",
+          "features": [
+            "可独立运行桌面应用，也可以给官方 Codex Desktop 添加协作功能",
+            "在群聊中为不同助手分配角色，用 @ 指定下一位接手任务的助手",
+            "将独立任务分给多个子会话并行执行，结果自动汇总到原会话",
+            "在不同编程助手之间移交对话上下文，继续处理同一个任务",
+            "连接多台电脑，在桌面、网页或手机上查看执行进度并审批命令"
+          ]
+        },
+        {
           "id": "monocode",
           "name": "MonoCode",
           "url": "https://usemono.dev",
@@ -917,6 +932,20 @@ export const mockData = {
             "兼容 Claude Code、Codex、Cursor、OpenCode、Pi、OMP 与 fx",
             "将标签页作为独立会话，并集中展示对话、diff、终端和代码编辑器",
             "直接复用用户已有的 Agent 登录与订阅，不额外销售模型 Token"
+          ]
+        },
+        {
+          "id": "agents-anywhere",
+          "name": "Agents Anywhere",
+          "url": "https://www.agents-anywhere.com",
+          "description": "跨设备开源 AI Agent 工作台，连接 Codex、Claude Code 与 DeepSeek Harness，支持在桌面、手机（iOS/Android）与 Web 端随时随地管理 Agent 会话、文件与终端。",
+          "icon": "/icons/1ee328dd0905bdfb.png",
+          "githubRepo": "anywhere-labs/Agents-Anywhere",
+          "features": [
+            "跨设备多端协同接力：在 Mac/Windows/Linux 上运行 Agent，用手机（iOS/Android）或 Web 随时随地查看与操控",
+            "多 Agent 广泛兼容：深度接入 Codex、Claude Code 与 DeepSeek Harness，支持会话漫游与工作区管理",
+            "实时交互与权限审批：实时查看执行上下文、一键回复用户确认与权限请求（Permission Prompts），调度文件与终端",
+            "开源自托管支持：提供 Connector CLI、官方 Web 云端与完整 Docker 自托管部署方案，采用安全 MeshCall 通信"
           ]
         },
         {
@@ -1515,6 +1544,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "opencodex-ryensx",
+          "name": "OpenCodex (RyensX)",
+          "url": "https://github.com/RyensX/OpenCodex",
+          "description": "RyensX 开发的 Codex 桌面端插件，可从手机、平板或电脑浏览器接入已有会话，查看文件、使用终端和审查代码。",
+          "icon": "/icons/1394448d2f6495e8.ico",
+          "githubRepo": "RyensX/OpenCodex",
+          "features": [
+            "在 macOS 或 Windows 上启动插件，用浏览器连接正在运行的 Codex",
+            "桌面与浏览器实时同步同一段对话，可切换设备继续工作",
+            "在浏览器中展开文件树、操作终端并审查代码变更",
+            "选择自动模式后，根据任务类型分配模型和推理强度",
+            "可并行启动多个实例，分别管理账号、配置和连接"
+          ]
+        },
+        {
           "id": "lexora",
           "name": "Lexora",
           "url": "https://uselexora.app/",
@@ -1882,6 +1926,22 @@ export const mockData = {
           ]
         },
         {
+          "id": "kalino",
+          "name": "Kalino",
+          "url": "https://heykalino.com",
+          "description": "用语音指挥电脑点击、输入和打开应用。Kalino 在执行过程中持续听取指令，随时可以暂停或改口。",
+          "icon": "/icons/28db60c4426bbff5.svg",
+          "githubRepo": "anycua/kalino",
+          "tag": "Skydive",
+          "features": [
+            "在本机识别语音，支持中英文指令和键盘输入",
+            "根据屏幕内容操作桌面应用，可整理文件、填写表格和安排日程",
+            "执行中可以直接用语音更正要求，发送、删除和付款前默认询问确认",
+            "每次会话的操作记录默认在本机保留 14 天",
+            "支持 macOS、Windows 和 Linux，可接入 ChatGPT、Claude、DeepSeek 或自托管模型"
+          ]
+        },
+        {
           "id": "leagent",
           "name": "LeAgent",
           "url": "https://vixues.com.cn",
@@ -2191,6 +2251,22 @@ export const mockData = {
           ]
         },
         {
+          "id": "dorobot",
+          "name": "DoroBot",
+          "url": "https://github.com/IwannaYuJie/dorobot",
+          "description": "基于 OpenMausBot 的本地多助手聊天工作台，采用复古 QQ 风格界面，可在群聊里分配任务并用手机跟进。",
+          "icon": "/icons/5ac9f5db76cef006.png",
+          "githubRepo": "IwannaYuJie/dorobot",
+          "tag": "Bot",
+          "features": [
+            "为每个 Bot 单独设置角色、模型和工作区，聊天记录保存在本机",
+            "接入 Claude Code、Codex、兼容 ACP 的编程助手或 Ollama 本地模型",
+            "在群聊里组织多 Agent 协作，也可开多个独立对话并行处理任务",
+            "使用内置浏览器访问网页，通过 MCP 服务和本地技能扩展工具",
+            "通过一次性配对在手机浏览器或 PWA 中收发消息、查看进度"
+          ]
+        },
+        {
           "id": "agy-bot",
           "name": "Agy Bot",
           "url": "https://github.com/JerryXiong/agy-bot",
@@ -2203,6 +2279,20 @@ export const mockData = {
             "Chief 可按需创建专业 Bot、委派多步骤任务并汇总执行结果",
             "提供 macOS、iPhone 与 Web/PWA 客户端，支持通过 Tailscale 跨设备配对",
             "支持群组协作、工具调用审批、文件与图片附件及本地数据存储"
+          ]
+        },
+        {
+          "id": "harness-relay",
+          "name": "Harness Relay",
+          "url": "https://harnessrelay.app/",
+          "description": "本地任务助手：让 Claude Code、Codex、Grok、Cursor 等十余个编码 Agent 组队，由 Lead Agent 按问题分配角色与话序。",
+          "icon": "/icons/62c6deade0416263.png",
+          "githubRepo": "Agentic-System-Lab/harness-relay",
+          "features": [
+            "十二个编码 Agent 混编：7 个闭源 CLI + 5 个开源 Agent（OpenCode、Goose、Cline、OpenHands、Pi），沿用各自登录与工具",
+            "每个问题自动组队：Lead Agent 从模板选人或现设计角色、模型、推理强度与话序，也会先问你再开跑",
+            "三种对话规则（圆桌 / 并行 / 接力）+ 长期记忆 + 团队检查（受保护路径、提交格式、必须跑通的命令）",
+            "自动化与 webhook 触发，产出先进草稿箱等人工发送；支持 Docker 自托管与 GitHub Codespaces 试用"
           ]
         },
         {
@@ -2465,6 +2555,22 @@ export const mockData = {
           ]
         },
         {
+          "id": "anonhub",
+          "name": "AnonHub",
+          "url": "https://github.com/awoaCrim/AnonHub",
+          "description": "带角色卡和长期记忆的自托管 AI 助手，可接入 QQ、微信私聊和群聊，也能处理文件、邮件和日程。",
+          "icon": "/icons/d6c2858895b77e0d.png",
+          "githubRepo": "awoaCrim/AnonHub",
+          "tag": "Bot",
+          "features": [
+            "用角色卡设定性格和说话方式，跨会话记住偏好与经历",
+            "按群设置 Bot 的回复条件，结合引用、提及和连续消息理解上下文",
+            "在独立工作区中处理文件，按计划执行任务并主动通知结果",
+            "连接 Gmail、Google 日历和云端硬盘，整理邮件、日程和文档",
+            "支持网页、桌面端和 Android 客户端，可通过 MCP 服务或扩展接入其他工具"
+          ]
+        },
+        {
           "id": "angel-engine",
           "name": "Angel Engine",
           "url": "https://github.com/AkaraChen/angel-engine",
@@ -2603,6 +2709,21 @@ export const mockData = {
             "兼容 OpenAI 与 Anthropic 协议的多模型接入",
             "支持多 Agent 协作与本地模型运行",
             "在本地加密保存凭据与对话数据"
+          ]
+        },
+        {
+          "id": "coseat",
+          "name": "Coseat",
+          "url": "https://coseat.chat",
+          "description": "把本机命令行助手、远程机器上的 Agent 和云端工作流拉进同一群聊，按职责分工并共享文件。",
+          "icon": "/icons/c4c4b75a9245d55f.png",
+          "githubRepo": "Xiaohei-dsy/coseat",
+          "features": [
+            "将 Claude Code、Codex、Gemini 和 Dify 工作流等添加为联系人",
+            "自动探测本机命令行助手，通过配对码连接远程机器",
+            "按成员职责自动分配任务，或用 @ 指定多位助手依次完成编码和审查",
+            "每个群有独立的共享文件夹，可分别设置各助手的读写权限",
+            "切换到开发工作台，使用分屏终端、Git Worktree、编辑器和代码差异审阅"
           ]
         },
         {
@@ -2796,6 +2917,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "qm",
+          "name": "QM",
+          "url": "https://github.com/yc-software/qm",
+          "description": "Y Combinator 开源的多人企业级 AI Agent Harness，支持团队在 Slack 与 Web 中协同调度隔离沙箱智能体。",
+          "icon": "/icons/272e25a08ab652b6.png",
+          "githubRepo": "yc-software/qm",
+          "features": [
+            "团队级多人协作架构：为每位成员提供隔离工作区与沙箱，同时支持在公共频道中多 Agent 协同",
+            "自托管与企业级基础设施：原生支持部署至 Fly.io 或 AWS，具备完整的身份认证与权限策略引擎",
+            "模块化执行核心：解耦 Harness、会话存储与沙箱环境，自由集成 Claude Code、Codex 等主流 Agent",
+            "断点续跑与持久化运行：会话日志、智能体运行时与执行沙箱独立隔离，支持服务重启后无缝恢复"
+          ]
+        },
+        {
           "id": "ekko-studio",
           "name": "Ekko Studio (原 Hermes Studio)",
           "url": "https://ekkostudio.xyz",
@@ -2821,6 +2956,20 @@ export const mockData = {
             "深度支持 Pi 智能体编排：内置 Pi Agent Harness 与 Subagent 协作调度，支持复杂编程任务分解与执行",
             "本地优先与模型自由：工程资产与执行状态完整留存本地，任意切换与接入各类开源与商业大模型",
             "全方位插件驱动生态：面板、视图、Widget、MCP 工具与后台服务均支持用户按需插件化扩展"
+          ]
+        },
+        {
+          "id": "linger",
+          "name": "Linger",
+          "url": "https://heylinger.com",
+          "description": "开源端侧个人智能体 Harness，通过高效模型-Harness 协同设计在普通消费级电脑上全本地运行 Claude 级智能大脑。",
+          "icon": "/icons/1bc162f5ee1474b3.png",
+          "githubRepo": "simplexai-labs/linger",
+          "features": [
+            "端侧全本地高效推理：无需将隐私数据上传云端，在普通消费级 Mac 与 PC 上流畅运行高智力 Agent",
+            "模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用",
+            "主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进",
+            "完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴"
           ]
         },
         {
@@ -3018,6 +3167,19 @@ export const mockData = {
             "可观测与可恢复：Runs、Trace、Replay、Run Compare 与 Evaluation 记录每次工具活动与结果；Policy、Budget、Checkpoints 与 Recovery 支持恢复、分叉与重试",
             "多智能体团队编排：Agent Teams、Task DAG 与 Worktrees 拆分依赖任务、在 Pi 智能体间传递结果并隔离各自改动，支持评审门禁与交接",
             "开箱即用的跨平台桌面端：macOS / Windows / Linux 安装包内置 Pi 与 Node.js，另含 SkyDive 屏幕共享与远程操作，可用免费模型或自带 API Key 配置供应商"
+          ]
+        },
+        {
+          "id": "dscode",
+          "name": "DSCode",
+          "url": "https://dscode.ai",
+          "description": "由 DeepSeek 驱动、面向实际开发任务的开源编码 Agent。",
+          "icon": "/icons/15ff9b6110574c37.png",
+          "githubRepo": "thinkany-ai/dscode",
+          "features": [
+            "以 DeepSeek 模型驱动编码任务",
+            "支持理解项目并执行代码修改",
+            "提供开源的 Agent 工作流"
           ]
         },
         {
@@ -3690,6 +3852,22 @@ export const mockData = {
             "在真实终端中并行运行 Claude Code、Codex 等 CLI Agent",
             "集中显示 Agent 状态并管理项目、会话与 Git worktree",
             "通过 iPhone 伴侣端查看会话、语音输入并远程响应"
+          ]
+        },
+        {
+          "id": "geefox",
+          "name": "GeeFox",
+          "url": "https://geefox.org",
+          "description": "用自然语言生成和维护网页采集工作流的可视化爬虫，支持在画布上调整翻页、字段提取和数据导出步骤。",
+          "icon": "/icons/f6b359769fd741c7.png",
+          "githubRepo": "gee-fox/geefox",
+          "tag": "爬虫",
+          "features": [
+            "描述目标网页和所需字段，由 Agent 生成采集流程并试跑样本",
+            "在画布中调整节点、条件分支和分页循环，可回滚到先前版本",
+            "将采集结果保存为结构化数据集，可按指定字段去重并导出 CSV",
+            "可接入兼容 OpenAI 接口的模型服务，或使用 Ollama 在本地运行模型",
+            "支持定时采集，也可把常用步骤封装为可复用的子流程"
           ]
         },
         {
@@ -4519,20 +4697,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "qm",
-          "name": "QM",
-          "url": "https://github.com/yc-software/qm",
-          "description": "Y Combinator 开源的多人企业级 AI Agent Harness，支持团队在 Slack 与 Web 中协同调度隔离沙箱智能体。",
-          "icon": "/icons/272e25a08ab652b6.png",
-          "githubRepo": "yc-software/qm",
-          "features": [
-            "团队级多人协作架构：为每位成员提供隔离工作区与沙箱，同时支持在公共频道中多 Agent 协同",
-            "自托管与企业级基础设施：原生支持部署至 Fly.io 或 AWS，具备完整的身份认证与权限策略引擎",
-            "模块化执行核心：解耦 Harness、会话存储与沙箱环境，自由集成 Claude Code、Codex 等主流 Agent",
-            "断点续跑与持久化运行：会话日志、智能体运行时与执行沙箱独立隔离，支持服务重启后无缝恢复"
-          ]
-        },
-        {
           "id": "ds-bot",
           "name": "DS Bot",
           "url": "https://dsbot.app",
@@ -4548,17 +4712,18 @@ export const mockData = {
           ]
         },
         {
-          "id": "linger",
-          "name": "Linger",
-          "url": "https://heylinger.com",
-          "description": "开源端侧个人智能体 Harness，通过高效模型-Harness 协同设计在普通消费级电脑上全本地运行 Claude 级智能大脑。",
-          "icon": "/icons/1bc162f5ee1474b3.png",
-          "githubRepo": "simplexai-labs/linger",
+          "id": "alma",
+          "name": "Alma",
+          "url": "https://alma.now",
+          "description": "跨平台 AI Agent Harness 与 herdr 图形客户端，可在电脑和手机上管理 Claude Code、Codex 和 Pi 会话。",
+          "icon": "/icons/c0f5dd00b18d080b.png",
+          "githubRepo": "yetone/alma",
           "features": [
-            "端侧全本地高效推理：无需将隐私数据上传云端，在普通消费级 Mac 与 PC 上流畅运行高智力 Agent",
-            "模型与 Harness 协同设计 (Co-Design)：结合 PolyStrata 与 Strata 架构优化调度吞吐与显存利用",
-            "主动型个人助手 (Proactive Agent)：支持主动提醒、智能任务规划与长期工作流自主跟进",
-            "完全开源与去中心化：打破科技巨头对 AI 运行时的垄断，让每个人都拥有完全受控的本地 AI 伙伴"
+            "把各个编程助手的运行会话显示为聊天列表，突出需要用户回复的任务",
+            "在桌面或手机上查看进度，直接回复正在等待输入的助手",
+            "内置独立 Agent，支持多种模型，可调用浏览器并在本地保存记忆",
+            "通过技能和 MCP 服务接入外部工具",
+            "提供 macOS、Windows、Linux 和 Android 客户端，iPhone 版通过 TestFlight 测试"
           ]
         },
         {
@@ -4587,20 +4752,6 @@ export const mockData = {
             "上下文精准控制与主动行为：具备主动环境感知、动态 DAG 任务编排与长短期上下文精细化治理能力",
             "技能进化与工具自主扩容：支持在真实任务中探索、提炼并沉淀新技能，实现跨域技能网络自我进化",
             "多智能体 Host Agent 协同底座：作为 Harness of Harnesses 调度内置与第三方专业 Agent，实现全域复杂任务协同"
-          ]
-        },
-        {
-          "id": "agents-anywhere",
-          "name": "Agents Anywhere",
-          "url": "https://www.agents-anywhere.com",
-          "description": "跨设备开源 AI Agent 工作台，连接 Codex、Claude Code 与 DeepSeek Harness，支持在桌面、手机（iOS/Android）与 Web 端随时随地管理 Agent 会话、文件与终端。",
-          "icon": "/icons/1ee328dd0905bdfb.png",
-          "githubRepo": "anywhere-labs/Agents-Anywhere",
-          "features": [
-            "跨设备多端协同接力：在 Mac/Windows/Linux 上运行 Agent，用手机（iOS/Android）或 Web 随时随地查看与操控",
-            "多 Agent 广泛兼容：深度接入 Codex、Claude Code 与 DeepSeek Harness，支持会话漫游与工作区管理",
-            "实时交互与权限审批：实时查看执行上下文、一键回复用户确认与权限请求（Permission Prompts），调度文件与终端",
-            "开源自托管支持：提供 Connector CLI、官方 Web 云端与完整 Docker 自托管部署方案，采用安全 MeshCall 通信"
           ]
         },
         {
@@ -4714,19 +4865,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "dscode",
-          "name": "DSCode",
-          "url": "https://dscode.ai",
-          "description": "由 DeepSeek 驱动、面向实际开发任务的开源编码 Agent。",
-          "icon": "/icons/15ff9b6110574c37.png",
-          "githubRepo": "thinkany-ai/dscode",
-          "features": [
-            "以 DeepSeek 模型驱动编码任务",
-            "支持理解项目并执行代码修改",
-            "提供开源的 Agent 工作流"
-          ]
-        },
-        {
           "id": "pilot-harness",
           "name": "Pilot Harness",
           "url": "https://github.com/op7418/pilot-harness",
@@ -4780,34 +4918,6 @@ export const mockData = {
             "多智能体协作与 Agent 工坊：主智能体拆解任务、成员并行执行并合成结果；一句话即可生成智能体，并发布为 API 或网页嵌入",
             "企业知识库与长期记忆：文档/问答知识库支持上传或网页解析、Weaviate 向量检索与引用溯源，也可接入 RAGFlow、Dify、WeKnora 等第三方知识库",
             "权限治理与一键部署：支持 LDAP / OIDC / 短信登录、细粒度 RBAC、审计日志、定时任务与 MCP Server，Vue 3 + FastAPI，Docker Compose 开箱即用"
-          ]
-        },
-        {
-          "id": "dockyard-dsh",
-          "name": "Dockyard DSH",
-          "url": "https://github.com/AITabby/dockyard-dsh",
-          "description": "为 DeepSeek Harness 提供统一账号池与原生 Provider 接入的桌面插件，支持 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy、Hermes 等多渠道账号与模型管理。",
-          "icon": "/icons/7420db3bd52aeb4b.jpg",
-          "githubRepo": "AITabby/dockyard-dsh",
-          "features": [
-            "统一接入 Codex、Antigravity、Grok、Claude、Cursor、WorkBuddy 与 Hermes 官方会话与免费模型",
-            "支持手动、粘性会话、轮询与故障转移等多种账号轮转调度策略",
-            "实时读取模型目录、推理档位、套餐余量与额度状态",
-            "支持 macOS Keychain 与 Windows 原生凭据隔离存储，提供开箱即用打包客户端"
-          ]
-        },
-        {
-          "id": "harness-relay",
-          "name": "Harness Relay",
-          "url": "https://harnessrelay.app/",
-          "description": "本地任务助手：让 Claude Code、Codex、Grok、Cursor 等十余个编码 Agent 组队，由 Lead Agent 按问题分配角色与话序。",
-          "icon": "/icons/62c6deade0416263.png",
-          "githubRepo": "Agentic-System-Lab/harness-relay",
-          "features": [
-            "十二个编码 Agent 混编：7 个闭源 CLI + 5 个开源 Agent（OpenCode、Goose、Cline、OpenHands、Pi），沿用各自登录与工具",
-            "每个问题自动组队：Lead Agent 从模板选人或现设计角色、模型、推理强度与话序，也会先问你再开跑",
-            "三种对话规则（圆桌 / 并行 / 接力）+ 长期记忆 + 团队检查（受保护路径、提交格式、必须跑通的命令）",
-            "自动化与 webhook 触发，产出先进草稿箱等人工发送；支持 Docker 自托管与 GitHub Codespaces 试用"
           ]
         },
         {

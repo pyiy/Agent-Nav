@@ -344,11 +344,7 @@ const route = useRoute()
 const router = useRouter()
 const themeStore = useThemeStore()
 const { categories, fetchCategories } = useNavigation()
-const {
-  lastFetchedAt: catalogLastFetchedAt,
-  fetchRepositoryCatalog,
-  getRepositoryRecord,
-} = useRepositoryCatalog()
+const { fetchRepositoryCatalog, getRepositoryRecord } = useRepositoryCatalog()
 const { isPinned, togglePin } = usePinnedFavorites()
 
 const loading = ref(!categories.value.length)
@@ -512,18 +508,25 @@ const loadUpdateInfo = async (site) => {
 
   updateInfo.value = { state: 'loading' }
   try {
-    updateInfo.value = { state: 'ready', ...(await fetchRepositoryUpdate(repositoryName)) }
+    const result = await fetchRepositoryUpdate(repositoryName)
+    if (product.value === site) updateInfo.value = { state: 'ready', ...result }
   } catch (error) {
-    updateInfo.value = { state: 'error', error: error.message }
+    if (product.value === site) updateInfo.value = { state: 'error', error: error.message }
   }
 }
 
 const loadProduct = async () => {
+  const key = productKey.value
   await Promise.all([
     categories.value.length ? Promise.resolve() : fetchCategories(),
     fetchRepositoryCatalog(),
   ])
+  if (key !== productKey.value) return
   loading.value = false
+  const site = product.value
+  if (!site) return
+  document.title = `${site.name} - AI Agent 导航`
+  loadUpdateInfo(site)
 }
 
 let leaveResetTimer = null
@@ -583,15 +586,6 @@ onUnmounted(() => {
   window.removeEventListener('keydown', handlePageTurnKeydown)
 })
 watch(productKey, loadProduct)
-watch(
-  [product, catalogLastFetchedAt],
-  ([site]) => {
-    if (!site) return
-    document.title = `${site.name} - AI Agent 导航`
-    loadUpdateInfo(site)
-  },
-  { immediate: true }
-)
 </script>
 
 <style scoped>

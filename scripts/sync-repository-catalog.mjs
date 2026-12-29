@@ -297,6 +297,9 @@ const verifiedPlatformEvidence = {
   'caicaicai/agentpod': { web: ['README：内置 Vue 3 对话界面，通过浏览器访问服务'] },
   'different-ai/openwork': { web: [] },
   'jetbrains/thinkrail': { web: ['README：CLI 可在浏览器中打开与桌面版相同的 Pi Worktree IDE'] },
+  'bytepioneer-ai/codex-host': { web: ['README：在响应式 Web 界面查看任务进度、审批命令和回复消息'] },
+  'ryensx/opencodex': { web: ['README：用手机、平板或电脑浏览器访问 Codex 桌面会话'] },
+  'awoacrim/anonhub': { web: ['README：网页聊天支持同时开启多个对话，分别选择角色和模型'] },
   'microsoft/freehand': { web: ['README：freehand web 提供浏览器界面，与终端和桌面版共享会话及设置'] },
   'juliakrivchikova/accordagents-desktop-app': { web: ['README：提供 mobile.accordagents.com 手机 Web 配套入口，用于查看进度与处理审批'] },
   'codeany-ai/codeany': {
@@ -327,7 +330,6 @@ const verifiedUnsupportedPlatforms = {
   'luochenw/deepseek-harness-macos': ['web'],
   'anywhere-labs/deepseek-harness-desktop': ['android', 'ios'],
   'wibus-wee/cradle-app': ['android', 'ios'],
-  'aitabby/dockyard-dsh': ['windows', 'android', 'ios', 'web'],
   'lencx/minke': ['android', 'ios'],
   'different-ai/openwork': ['web'],
   'msitarzewski/agency-agents': ['android', 'ios'],
@@ -339,6 +341,7 @@ const verifiedUnsupportedPlatforms = {
   'juliakrivchikova/accordagents-desktop-app': ['android', 'ios'],
   'evenworkspace/even': ['android', 'ios'],
   'bottomless/agent-duel': ['web'],
+  'ryensx/opencodex': ['android'],
 }
 
 const cleanEvidence = (value) => value
