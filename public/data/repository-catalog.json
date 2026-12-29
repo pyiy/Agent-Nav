@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-29T01:04:54.558Z",
-  "repositoryCount": 361,
-  "successfulCount": 358,
+  "repositoryCount": 364,
+  "successfulCount": 361,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -2305,6 +2305,59 @@
         ]
       },
       "sourcePushedAt": "2026-12-29T00:42:34Z",
+      "contentSource": "github-readme"
+    },
+    "Austin-Patrician/OPC": {
+      "repository": "Austin-Patrician/OPC",
+      "htmlUrl": "https://github.com/Austin-Patrician/OPC",
+      "homepage": "https://buddy.20250230.xyz/",
+      "pushedAt": "2026-12-29T08:56:04Z",
+      "fetchedAt": "2026-12-29T09:37:17.048Z",
+      "stars": 79,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "personal-agent"
+      ],
+      "latestRelease": {
+        "tagName": "v0.3.3",
+        "name": "Buddy 0.3.3",
+        "publishedAt": "2026-12-29T09:19:12Z",
+        "htmlUrl": "https://github.com/Austin-Patrician/OPC/releases/tag/v0.3.3"
+      },
+      "shortDescription": "面向日常办公的个人 AI 助手，可在聊天中安排任务，自动整理资料、生成文档和表格，并通过手机跟进进度。",
+      "detailedDescription": "Buddy 是 OPC 仓库中的桌面 AI 助手。你可以把会议纪要、附件和网页交给它，请它整理成行动清单或汇报材料。耗时任务在后台运行，需要登录或确认时会在对话中提示。生成的文档、表格和演示稿会集中保存到产出库，方便预览和取用。",
+      "features": [
+        "通过飞书、钉钉、企业微信、QQ 机器人或 Telegram 交代任务",
+        "汇总网页和附件，生成并预览 Word、Excel、PPT 和 PDF 文件",
+        "设置周期任务，监测网页或本地文件变化并发送提醒",
+        "通过 Buddy Mobile 在 Android 手机上查看结果、回复确认请求",
+        "以 Markdown 文件在本地保存长期记忆，支持查看和回滚历史版本"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Buddy-0.3.3-win-x64.exe",
+          "Release：Buddy-0.3.3-win-x64.exe.blockmap"
+        ],
+        "macos": [
+          "README：- macOS ：Xcode Command Line Tools（ xcode-select --install ）",
+          "Release：Buddy-0.3.3-mac-arm64.dmg"
+        ],
+        "android": [
+          "README：配套 Buddy Mobile（Android / Capacitor） 可通过局域网直连或端到端加密中继（ECDH P-256 + AES-256-GCM，零服务端明文存储）随时连回你的桌面工作台：在外也能用手机发消息、语音输入、调用桌面工具，并同步查阅桌面产出的完整报告与媒体文件。"
+        ],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-29T08:56:04Z",
       "contentSource": "github-readme"
     },
     "awoaCrim/AnonHub": {
@@ -10629,6 +10682,64 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-02T10:03:40Z",
+      "contentSource": "github-readme"
+    },
+    "Lynricsy/Oryn": {
+      "repository": "Lynricsy/Oryn",
+      "htmlUrl": "https://github.com/Lynricsy/Oryn",
+      "homepage": "https://oryn.best",
+      "pushedAt": "2026-12-29T09:35:39Z",
+      "fetchedAt": "2026-12-29T09:37:17.048Z",
+      "stars": 74,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Go",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.5.0",
+        "name": "Oryn 0.5.0",
+        "publishedAt": "2026-12-29T03:20:05Z",
+        "htmlUrl": "https://github.com/Lynricsy/Oryn/releases/tag/v0.5.0"
+      },
+      "shortDescription": "自托管的编程 Agent 工作台，为每个任务提供独立运行环境，可并行修改多个仓库，在浏览器中审查代码或用手机接手远程桌面。",
+      "detailedDescription": "Oryn 把编程任务分成独立的工作线程。例如，你可以在同一线程里修改前后端仓库，让其他线程并行运行测试，再在浏览器里逐项检查代码差异。需要做决定时，收件箱会汇总各个任务的问题，你可以在手机上回复或接手远程桌面。",
+      "features": [
+        "新工作线程默认使用独立的 orb 环境，桌面端也能在本机目录中执行任务",
+        "在同一线程中联调多个仓库，查看文件差异和命令输出",
+        "通过 Space 协调多个线程，跟踪子 Agent 和后台任务的进度",
+        "在收件箱集中处理待确认事项，需要时接手远程桌面",
+        "支持浏览器、Windows、macOS、Linux、Android 和 iOS 测试版客户端"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：orbd 0.5.0 windows-x64.tar.gz",
+          "Release：Oryn 0.5.0 x64-setup.exe"
+        ],
+        "macos": [
+          "Release：orbd 0.5.0 darwin-arm64.tar.gz",
+          "Release：Oryn 0.5.0 aarch64.dmg"
+        ],
+        "android": [
+          "README：- 把内容交给 Oryn ：从其他 App 分享文字、网址、图片或文件，选择新线程、已有工作线程、Bot 或 Space。Android 还可以选中文字点「问 Oryn」。桌面、PWA 和 Android 会预填输入框，等你发送。 iOS 分享扩展里写了话会直接发送 ；没写话时，下次回到 App 再补充。",
+          "README：docs/mobile.md 移动客户端：Android 双包、扫码配对、推送与省电、发版；附录 A 是 iOS"
+        ],
+        "ios": [
+          "README：快速开始 · 让 Agent 部署 · 生产部署 · 使用手册 · 全平台客户端 · CLI 速查 · iOS 测试版",
+          "README：iOS Tauri 2 App（TestFlight） iOS 26 原生 Liquid Glass：系统底栏悬浮在内容之上，页头视图菜单是系统液态玻璃菜单，标题菜单从胶囊里形变展开；iPhone Duo（iOS 27.1+）合上与展开横放时页头按钮和分区竖排进相机一侧的原生竖栏，折叠展开不重载页面；APNs 推送经官方网关，见 附录 A"
+        ],
+        "web": [
+          "README：浏览器 Web / PWA 无需安装"
+        ]
+      },
+      "sourcePushedAt": "2026-12-29T09:35:39Z",
       "contentSource": "github-readme"
     },
     "Maidang1/hergo": {
@@ -19164,6 +19275,69 @@
         "web": []
       },
       "sourcePushedAt": "2026-12-28T09:37:51Z",
+      "contentSource": "github-readme"
+    },
+    "weidu12123/Liyuan": {
+      "repository": "weidu12123/Liyuan",
+      "htmlUrl": "https://github.com/weidu12123/Liyuan",
+      "homepage": "",
+      "pushedAt": "2026-12-01T06:51:06Z",
+      "fetchedAt": "2026-12-29T09:37:17.048Z",
+      "stars": 302,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-agent",
+        "ai-roleplay",
+        "character-card",
+        "llm",
+        "mcp",
+        "nodejs",
+        "roleplay",
+        "sillytavern",
+        "typescript",
+        "websocket"
+      ],
+      "latestRelease": {
+        "tagName": "v1.7.2",
+        "name": "Liyuan Agent 1.7.2",
+        "publishedAt": "2026-12-01T06:51:37Z",
+        "htmlUrl": "https://github.com/weidu12123/Liyuan/releases/tag/v1.7.2"
+      },
+      "shortDescription": "基于 Pi 的 AI 角色扮演应用，为每张角色卡独立保存剧情和记忆，可在关键情节选择分支、回退或局部改写。",
+      "detailedDescription": "梨园（Liyuan）将 Pi 的工作区、记忆和检查点用于角色扮演。每张角色卡都有独立的故事记录，长篇对话会整理成前情提要。遇到关键转折时，你可以选择剧情分支，也可以给出自己的写法。想尝试另一种结局时，可以回到之前的检查点继续创作。",
+      "features": [
+        "每张角色卡单独保存会话、状态和跨会话记忆，复制目录即可迁移",
+        "自动整理前情提要，跟踪故事时间、地点、物品和在场角色",
+        "按需检索世界书与历史章节，核对人物关系和背景设定",
+        "在剧情转折处选择分支或自行输入走向，可回退到检查点并局部修改正文",
+        "在角色卡工坊与 Agent 共同编辑和测试卡片，支持导入角色卡、世界书和历史对话"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：Liyuan-1.7.2-win-desktop-setup.exe",
+          "Release：Liyuan-1.7.2-win-desktop-setup.exe.blockmap"
+        ],
+        "macos": [
+          "Release：Liyuan-1.7.2-mac-desktop-arm64.dmg",
+          "Release：Liyuan-1.7.2-mac-desktop-arm64.dmg.blockmap"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：- Open in your browser."
+        ]
+      },
+      "sourcePushedAt": "2026-12-01T06:51:06Z",
       "contentSource": "github-readme"
     },
     "wey-gu/ducter": {

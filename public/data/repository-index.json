@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-26T20:51:14.779Z",
-  "repositoryCount": 361,
-  "successfulCount": 358,
+  "repositoryCount": 364,
+  "successfulCount": 361,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -600,6 +600,20 @@
         "多 Agent",
         "MCP 扩展",
         "工作流自动化",
+        "Bot"
+      ]
+    },
+    "Austin-Patrician/OPC": {
+      "stars": 79,
+      "pushedAt": "2026-12-29T08:56:04Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "capabilities": [
+        "长期记忆",
         "Bot"
       ]
     },
@@ -2741,6 +2755,22 @@
       ],
       "capabilities": [
         "工作流自动化"
+      ]
+    },
+    "Lynricsy/Oryn": {
+      "stars": 74,
+      "pushedAt": "2026-12-29T09:35:39Z",
+      "language": "Go",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "本地部署"
       ]
     },
     "Maidang1/hergo": {
@@ -4960,6 +4990,20 @@
         "长期记忆",
         "写作/笔记",
         "数据/研究"
+      ]
+    },
+    "weidu12123/Liyuan": {
+      "stars": 302,
+      "pushedAt": "2026-12-01T06:51:06Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "长期记忆"
       ]
     },
     "wey-gu/ducter": {

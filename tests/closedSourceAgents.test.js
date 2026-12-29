@@ -95,6 +95,9 @@ const listings = [
   { category: 'agents', id: 'coseat', repo: 'Xiaohei-dsy/coseat' },
   { category: 'vertical-agents', id: 'geefox', repo: 'gee-fox/geefox', tag: '爬虫' },
   { category: 'dsh-agents', id: 'alma', repo: 'yetone/alma' },
+  { category: 'agents', id: 'oryn', repo: 'Lynricsy/Oryn' },
+  { category: 'agents', id: 'opc', repo: 'Austin-Patrician/OPC', tag: 'Bot' },
+  { category: 'vertical-agents', id: 'liyuan', repo: 'weidu12123/Liyuan' },
 ]
 
 for (const { category, id, repo, url, tag } of listings) {

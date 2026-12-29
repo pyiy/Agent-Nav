@@ -2267,6 +2267,22 @@ export const mockData = {
           ]
         },
         {
+          "id": "opc",
+          "name": "Buddy (OPC)",
+          "url": "https://buddy.20250230.xyz/",
+          "description": "面向日常办公的个人 AI 助手，可在聊天中安排任务，自动整理资料、生成文档和表格，并通过手机跟进进度。",
+          "icon": "/icons/b567710bfbfb3338.png",
+          "githubRepo": "Austin-Patrician/OPC",
+          "tag": "Bot",
+          "features": [
+            "通过飞书、钉钉、企业微信、QQ 机器人或 Telegram 交代任务",
+            "汇总网页和附件，生成并预览 Word、Excel、PPT 和 PDF 文件",
+            "设置周期任务，监测网页或本地文件变化并发送提醒",
+            "通过 Buddy Mobile 在 Android 手机上查看结果、回复确认请求",
+            "以 Markdown 文件在本地保存长期记忆，支持查看和回滚历史版本"
+          ]
+        },
+        {
           "id": "agy-bot",
           "name": "Agy Bot",
           "url": "https://github.com/JerryXiong/agy-bot",
@@ -2293,6 +2309,21 @@ export const mockData = {
             "每个问题自动组队：Lead Agent 从模板选人或现设计角色、模型、推理强度与话序，也会先问你再开跑",
             "三种对话规则（圆桌 / 并行 / 接力）+ 长期记忆 + 团队检查（受保护路径、提交格式、必须跑通的命令）",
             "自动化与 webhook 触发，产出先进草稿箱等人工发送；支持 Docker 自托管与 GitHub Codespaces 试用"
+          ]
+        },
+        {
+          "id": "oryn",
+          "name": "Oryn",
+          "url": "https://oryn.best",
+          "description": "自托管的编程 Agent 工作台，为每个任务提供独立运行环境，可并行修改多个仓库，在浏览器中审查代码或用手机接手远程桌面。",
+          "icon": "/icons/1e1a189693dfe3ee.png",
+          "githubRepo": "Lynricsy/Oryn",
+          "features": [
+            "新工作线程默认使用独立的 orb 环境，桌面端也能在本机目录中执行任务",
+            "在同一线程中联调多个仓库，查看文件差异和命令输出",
+            "通过 Space 协调多个线程，跟踪子 Agent 和后台任务的进度",
+            "在收件箱集中处理待确认事项，需要时接手远程桌面",
+            "支持浏览器、Windows、macOS、Linux、Android 和 iOS 测试版客户端"
           ]
         },
         {
@@ -4047,6 +4078,21 @@ export const mockData = {
             "异步视频生成工作流：支持 Seedance、Veo 3.1 等模型的文生视频与图生视频任务调度及状态轮询",
             "电商营销图与提示词工程：内置模板化商品图批量生成、DeepSeek 驱动的提示词改写与以图反推提示词工具",
             "社区广场与积分体系：内置作品展示广场支持点赞与 Remix 二创，并结合邮箱、OAuth 登录与任务积分流转管理"
+          ]
+        },
+        {
+          "id": "liyuan",
+          "name": "梨园 (Liyuan)",
+          "url": "https://docs.liyuan.pro",
+          "description": "基于 Pi 的 AI 角色扮演应用，为每张角色卡独立保存剧情和记忆，可在关键情节选择分支、回退或局部改写。",
+          "icon": "/icons/c9738021faae6c4e.png",
+          "githubRepo": "weidu12123/Liyuan",
+          "features": [
+            "每张角色卡单独保存会话、状态和跨会话记忆，复制目录即可迁移",
+            "自动整理前情提要，跟踪故事时间、地点、物品和在场角色",
+            "按需检索世界书与历史章节，核对人物关系和背景设定",
+            "在剧情转折处选择分支或自行输入走向，可回退到检查点并局部修改正文",
+            "在角色卡工坊与 Agent 共同编辑和测试卡片，支持导入角色卡、世界书和历史对话"
           ]
         },
         {
