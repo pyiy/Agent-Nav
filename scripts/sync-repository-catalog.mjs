@@ -329,6 +329,7 @@ const verifiedPlatformEvidenceRakazo = {
 }
 
 const verifiedUnsupportedPlatforms = {
+  'tony-sha/holm': ['windows', 'android'],
   'termio-sh/termio': ['windows', 'web'],
   'luochenw/deepseek-harness-macos': ['web'],
   'anywhere-labs/deepseek-harness-desktop': ['android', 'ios'],

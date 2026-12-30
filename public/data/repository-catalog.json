@@ -19109,14 +19109,11 @@
         "提供 macOS 主应用和可在 Xcode 构建的 iOS 配套端"
       ],
       "platforms": [
-        "windows",
         "macos",
         "ios"
       ],
       "platformEvidence": {
-        "windows": [
-          "README：跨平台桌面应用"
-        ],
+        "windows": [],
         "macos": [
           "GitHub Topics：macos",
           "README：Install Holm on Apple silicon macOS 15+ (the app bundle ships the signed holm CLI at /Applications/Holm.app/Contents/Helpers/holm , exposed automatically via Homebrew Cask):"
