@@ -106,6 +106,18 @@ const listings = [
   { category: 'agents', id: 'real-app', repo: 'RazinAleksandr/real-app' },
   { category: 'pi-agents', id: 'pi-blood', repo: 'arhen/pi-blood' },
   { category: 'closed-source-agents', id: 'octron', url: 'https://www.octron.ai/' },
+  { category: 'agents', id: 'dusk-bot', repo: 'DuskBotAI/duskbot', tag: 'Bot' },
+  { category: 'agents', id: 'holm', repo: 'tony-sha/holm' },
+  { category: 'agents', id: 'savrion', repo: 'savrion-app/savrion' },
+  { category: 'agents', id: 'ambo', repo: 'geragarazagh/ambo' },
+  { category: 'agents', id: 'praxi-bot', repo: 'emreocell/Praxi-Bot', tag: 'Bot' },
+  { category: 'vertical-agents', id: 'condr', repo: 'condrdev/condr' },
+  { category: 'vertical-agents', id: 'nit', repo: 'sidwebworks/nit' },
+  { category: 'vertical-agents', id: 'firevoice', repo: 'fabwaseem/firevoice' },
+  { category: 'vertical-agents', id: 'supervisor', repo: 'ParthJadhav/Supervisor' },
+  { category: 'vertical-agents', id: 'op-studio', repo: 'ZSeven-W/op-studio', tag: 'Design' },
+  { category: 'dsh-agents', id: 'ling-harness', repo: 'inclusionAI/Ling-Harness' },
+  { category: 'pi-agents', id: 'pui', repo: 'Anbeeld/PUI' },
 ]
 
 for (const { category, id, repo, url, tag } of listings) {

@@ -21,6 +21,7 @@
 /product/dsh-agents/qm  /product/pi-agents/qm  301
 /product/dsh-agents/dscode  /product/pi-agents/dscode  301
 /product/dsh-agents/linger  /product/pi-agents/linger  301
+/product/closed-source-agents/dusk-bot  /product/agents/dusk-bot  301
 
 # 「自建工具」分类及其 8 个站点原先使用时间戳 ID，已改为语义 slug。
 # 旧地址整体 301 到新地址。

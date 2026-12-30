@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-26T20:51:14.779Z",
-  "repositoryCount": 371,
-  "successfulCount": 368,
+  "repositoryCount": 383,
+  "successfulCount": 380,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -405,6 +405,19 @@
         "多 Agent",
         "本地部署",
         "数据/研究"
+      ]
+    },
+    "Anbeeld/PUI": {
+      "stars": 19,
+      "pushedAt": "2026-12-25T14:32:19Z",
+      "language": "JavaScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "capabilities": [
+        "MCP 扩展"
       ]
     },
     "ANDRETRIPOL/OpenGhost": {
@@ -934,6 +947,21 @@
         "工作流自动化"
       ]
     },
+    "condrdev/condr": {
+      "stars": 108,
+      "pushedAt": "2026-12-30T03:28:10Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "终端工作流"
+      ]
+    },
     "CopilotKit/OpenBot": {
       "stars": 16877,
       "pushedAt": "2026-12-26T19:09:24Z",
@@ -1319,6 +1347,23 @@
         "工作流自动化"
       ]
     },
+    "DuskBotAI/duskbot": {
+      "stars": 955,
+      "pushedAt": "2026-12-30T03:42:38Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "长期记忆",
+        "本地部署",
+        "Bot"
+      ]
+    },
     "earayu/Mingle": {
       "stars": 240,
       "pushedAt": "2026-12-25T10:44:01Z",
@@ -1468,6 +1513,23 @@
         "数据/研究"
       ]
     },
+    "emreocell/Praxi-Bot": {
+      "stars": 43,
+      "pushedAt": "2026-12-28T06:46:57Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "MCP 扩展",
+        "本地部署",
+        "终端工作流",
+        "工作流自动化",
+        "Bot"
+      ]
+    },
     "enowdev/enowx": {
       "stars": 49,
       "pushedAt": "2026-12-23T22:02:42Z",
@@ -1598,6 +1660,19 @@
         "长期记忆",
         "本地部署",
         "写作/笔记",
+        "工作流自动化"
+      ]
+    },
+    "fabwaseem/firevoice": {
+      "stars": 22,
+      "pushedAt": "2026-12-22T21:32:15Z",
+      "language": "Python",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "MCP 扩展",
         "工作流自动化"
       ]
     },
@@ -1852,6 +1927,16 @@
         "写作/笔记",
         "工作流自动化"
       ]
+    },
+    "geragarazagh/ambo": {
+      "stars": 2,
+      "pushedAt": "2026-12-26T05:41:21Z",
+      "language": "Swift",
+      "platforms": [
+        "macos",
+        "ios"
+      ],
+      "capabilities": []
     },
     "getpaseo/paseo": {
       "stars": 28973,
@@ -2155,6 +2240,19 @@
         "MCP 扩展",
         "长期记忆",
         "本地部署",
+        "工作流自动化"
+      ]
+    },
+    "inclusionAI/Ling-Harness": {
+      "stars": 124,
+      "pushedAt": "2026-12-24T14:49:25Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "终端工作流",
         "工作流自动化"
       ]
     },
@@ -3665,6 +3763,18 @@
         "工作流自动化"
       ]
     },
+    "ParthJadhav/Supervisor": {
+      "stars": 25,
+      "pushedAt": "2026-03-19T15:11:23Z",
+      "language": "TypeScript",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "工作流自动化"
+      ]
+    },
     "penpot/penpot": {
       "stars": 63798,
       "pushedAt": "2026-12-26T13:15:42Z",
@@ -4155,6 +4265,19 @@
         "工作流自动化"
       ]
     },
+    "savrion-app/savrion": {
+      "stars": 41,
+      "pushedAt": "2026-12-30T03:35:10Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "capabilities": [
+        "多 Agent",
+        "终端工作流"
+      ]
+    },
     "ShenSeanChen/waku-agent": {
       "stars": 2530,
       "pushedAt": "2026-12-18T23:48:46Z",
@@ -4217,6 +4340,18 @@
         "数据/研究",
         "工作流自动化",
         "Bot"
+      ]
+    },
+    "sidwebworks/nit": {
+      "stars": 418,
+      "pushedAt": "2026-12-28T17:32:42Z",
+      "language": "Rust",
+      "platforms": [
+        "macos"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "终端工作流"
       ]
     },
     "simplexai-labs/linger": {
@@ -4778,6 +4913,21 @@
         "工作流自动化"
       ]
     },
+    "tony-sha/holm": {
+      "stars": 5,
+      "pushedAt": "2026-12-28T13:15:11Z",
+      "language": "Swift",
+      "platforms": [
+        "windows",
+        "macos",
+        "ios"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "本地部署",
+        "数据/研究"
+      ]
+    },
     "TouchAI-org/TouchAI": {
       "stars": 62,
       "pushedAt": "2026-12-26T16:20:06Z",
@@ -5312,8 +5462,8 @@
       ]
     },
     "yetone/alma": {
-      "stars": 7884,
-      "pushedAt": "2026-12-29T07:39:33Z",
+      "stars": 8091,
+      "pushedAt": "2026-12-30T01:26:34Z",
       "language": "Go",
       "platforms": [
         "windows",
@@ -5486,6 +5636,20 @@
         "长期记忆",
         "终端工作流",
         "工作流自动化"
+      ]
+    },
+    "ZSeven-W/op-studio": {
+      "stars": 8155,
+      "pushedAt": "2026-12-30T03:36:06Z",
+      "language": "Rust",
+      "platforms": [
+        "windows",
+        "macos",
+        "android"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "终端工作流"
       ]
     },
     "zucchiniEvader/baggy": {

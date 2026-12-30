@@ -1502,6 +1502,22 @@ export const mockData = {
           ]
         },
         {
+          "id": "dusk-bot",
+          "name": "Dusk Bot",
+          "url": "https://dusk.bot/",
+          "githubRepo": "DuskBotAI/duskbot",
+          "icon": "/icons/c85f7e626c5b6ad6.ico",
+          "description": "可在本机或自建服务器运行的多机器人工作台。每个 Bot 都有独立记忆、浏览器和会话，可复用已有的 ChatGPT、Claude 或 Grok 订阅。",
+          "features": [
+            "为不同任务分配专属机器人，在群聊里协同并汇报进度",
+            "为机器人分配独立浏览器或桌面，实时查看操作并按权限审批",
+            "通过定时计划、应用事件或 Webhook 触发例程",
+            "通过 GitHub、Notion 等服务和 MCP 接入外部工具",
+            "可选择本机、自建服务器或 Dusk Cloud 作为运行环境"
+          ],
+          "tag": "Bot"
+        },
+        {
           "id": "pine",
           "name": "Pine",
           "url": "https://pine.pmnd.re",
@@ -2548,6 +2564,37 @@ export const mockData = {
           ]
         },
         {
+          "id": "praxi-bot",
+          "name": "Praxi Bot",
+          "url": "https://emreocel.com/en/projects/praxi-bot/",
+          "githubRepo": "emreocell/Praxi-Bot",
+          "icon": "/icons/4b50f5d69f4d0d94.png",
+          "description": "本地优先的自动化机器人平台，可为每个 Bot 选择模型、配置权限和开支上限，并审批会改变系统状态的操作。",
+          "features": [
+            "支持本地模型、云端模型 API 和电脑上已安装的编程 CLI",
+            "为机器人设置独立模型、权限预设和开支限制",
+            "在桌面应用、命令行或 Telegram 中查看任务和处理审批",
+            "按计划运行多步工作流，通过 MCP 接入外部工具",
+            "提供 Windows 桌面界面，可将 Linux 主机用于后台持续运行"
+          ],
+          "tag": "Bot"
+        },
+        {
+          "id": "savrion",
+          "name": "Savrion",
+          "url": "https://savrion.app",
+          "githubRepo": "savrion-app/savrion",
+          "icon": "/icons/ae8d82ea576459b1.svg",
+          "description": "用于并行运行 Claude Code、Codex、OpenCode 等编程 Agent 的桌面工作台，可隔离任务并在合并前审查改动。",
+          "features": [
+            "让多个编程 Agent 并行运行，并为每项任务创建独立 Git Worktree",
+            "在任务总览查看进度、回应问题和决定是否合并结果",
+            "可让另一位 Agent 审查代码变更，给出待处理问题",
+            "在对话旁打开并预览项目文件，可直接编辑文本",
+            "提供 Windows 测试版及 macOS、Linux 预览版"
+          ]
+        },
+        {
           "id": "springagent",
           "name": "SpringAgent",
           "url": "https://spring.guoliguoli.cc",
@@ -2861,6 +2908,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "holm",
+          "name": "Holm",
+          "url": "https://tony-sha.github.io/holm/",
+          "githubRepo": "tony-sha/holm",
+          "icon": "/icons/68809eaf819253d6.svg",
+          "description": "为 Claude Code、Codex 等编程助手提供原生界面的 A2UI 与 MCP 工作台，可将模型需要的参数和审批转为交互面板。",
+          "features": [
+            "用 SwiftUI 原生组件展示表单、任务拓扑、代码差异和日志",
+            "以浮动选择或确认面板接收人工输入，将结构化结果返回 Agent",
+            "通过本地 MCP 服务运行界面工具，并按权限控制读写",
+            "预览 Agent 提议的改动，可在 Time Machine 中查看和回滚版本",
+            "提供 macOS 主应用和可在 Xcode 构建的 iOS 配套端"
+          ]
+        },
+        {
           "id": "knack",
           "name": "Knack",
           "url": "https://github.com/Maidang1/knack",
@@ -2914,6 +2976,21 @@ export const mockData = {
             "一个核心三种交互方式：无缝支持 Windows 原生桌面、终端 CLI 与沉浸式 TUI",
             "共享 Agent Harness 底座：统一管理模型配置、上下文推理与工具调用",
             "极低资源占用与本地隐私：完全本地化运行与管理，不产生多余遥测数据"
+          ]
+        },
+        {
+          "id": "ambo",
+          "name": "Ambo",
+          "url": "https://geragaraza.com/apps/ambo/",
+          "githubRepo": "geragarazagh/ambo",
+          "icon": "/icons/9af362df7d925448.png",
+          "description": "Apple 设备上的编程 Agent 图形客户端，可在 Mac 运行 Antigravity、Claude Code 或 Codex，并用 iPhone 或 iPad 继续会话。",
+          "features": [
+            "在图形界面中使用 Antigravity、Claude Code 或 Codex",
+            "通过 Apple 芯片 Mac 运行编程会话",
+            "从 iPhone 或 iPad 连接正在运行的 Mac",
+            "由 Mac 上的 Agent 读取和修改项目文件、执行命令",
+            "提供 macOS 安装包和 iPhone、iPad 配套应用"
           ]
         },
         {
@@ -3513,17 +3590,18 @@ export const mockData = {
           ]
         },
         {
-          "id": "orb",
-          "name": "Orb",
-          "url": "https://github.com/OrdalieTech/orb",
-          "description": "由 Ordalie 开源的轻量纯 Go 语言 Pi 编码智能体实现，以 SDK 优先设计并提供静态单二进制 CLI，与 Mario Zechner 的官方 Pi 协议严格互通。",
-          "icon": "/icons/df648189623902f6.png",
-          "githubRepo": "OrdalieTech/orb",
+          "id": "pui",
+          "name": "PUI",
+          "url": "https://anbeeld.com/projects/pui",
+          "githubRepo": "Anbeeld/PUI",
+          "icon": "/icons/7b09f9c0df431295.png",
+          "description": "将原版 Pi 及其生态组件组合成编程工作台，提供桌面客户端、浏览器界面、子 Agent 和长任务目标管理。",
           "features": [
-            "纯 Go 语言精简重写：摆脱庞大运行时依赖，编译为超轻量无外部依赖的静态单二进制文件",
-            "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
-            "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
-            "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
+            "在 Windows、macOS 桌面端使用 Pi，也可通过 Pi Web 或 PWA 访问",
+            "用 Explorer 和 Worker 子 Agent 处理只读调查和独立任务",
+            "用目标管理追踪长任务，在后台运行构建、测试或开发服务器",
+            "集成网页搜索和 Playwright MCP，可操作浏览器并检查页面",
+            "沿用原版 Pi，可发现仓库技能并在上下文压缩后找回必要信息"
           ]
         },
         {
@@ -3537,6 +3615,20 @@ export const mockData = {
             "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
             "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
             "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版"
+          ]
+        },
+        {
+          "id": "orb",
+          "name": "Orb",
+          "url": "https://github.com/OrdalieTech/orb",
+          "description": "由 Ordalie 开源的轻量纯 Go 语言 Pi 编码智能体实现，以 SDK 优先设计并提供静态单二进制 CLI，与 Mario Zechner 的官方 Pi 协议严格互通。",
+          "icon": "/icons/df648189623902f6.png",
+          "githubRepo": "OrdalieTech/orb",
+          "features": [
+            "纯 Go 语言精简重写：摆脱庞大运行时依赖，编译为超轻量无外部依赖的静态单二进制文件",
+            "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
+            "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
+            "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
           ]
         },
         {
@@ -3754,6 +3846,22 @@ export const mockData = {
             "不可变实验谱系追踪：完整留存每次实验的代码快照、日志、Diff 与成果文件，保证可复现性",
             "弹性算力调度：支持本地机器、远程 SSH 服务器以及 Slurm、Kubernetes、Modal 等分布式集群"
           ]
+        },
+        {
+          "id": "op-studio",
+          "name": "OP Studio",
+          "url": "https://op.zseven.tech",
+          "githubRepo": "ZSeven-W/op-studio",
+          "icon": "/icons/b13b113765e27310.png",
+          "description": "面向界面设计、交互原型和可编辑 3D 场景的 AI 设计工具，可用内置 MCP 让 Agent 操作设计文档。",
+          "features": [
+            "用图层、组件和变量制作界面，配置页面之间的交互",
+            "在同一文档编辑 3D 场景、零件和材质，可按部件继续修改",
+            "支持参考图驱动的界面设计，可导出设计素材或前端代码",
+            "通过内置 MCP 和 CLI 自动读取、编辑及导出设计",
+            "用 .op 保存可继续编辑的源文件，也可将 3D 场景导出为 GLB"
+          ],
+          "tag": "Design"
         },
         {
           "id": "mrnote",
@@ -4117,6 +4225,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "nit",
+          "name": "nit",
+          "url": "https://nit.sidwebworks.com",
+          "githubRepo": "sidwebworks/nit",
+          "icon": "/icons/7a233fc971203baa.svg",
+          "description": "面向 GitHub Pull Request 的代码审查工具，可在并排差异中跳到定义、查看引用，并搜索整个仓库来理解改动。",
+          "features": [
+            "在同一界面对照 PR 的文件列表与并排代码差异",
+            "从差异中的符号跳到定义，查看调用位置和引用",
+            "跨仓库文件搜索相关实现，即使文件未在本次 PR 修改",
+            "用键盘快捷键在改动和符号之间快速定位",
+            "从以往的 PR 审查提炼规则，供后续协同审查参考"
+          ]
+        },
+        {
           "id": "reviva",
           "name": "Reviva",
           "url": "https://github.com/mingchen666/Reviva",
@@ -4256,6 +4379,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "condr",
+          "name": "Condr",
+          "url": "https://condr.dev",
+          "githubRepo": "condrdev/condr",
+          "icon": "/icons/4376316b98109162.png",
+          "description": "把本机和远程服务器上的编程 Agent 与终端集中到一个窗口，断开客户端后任务仍可在服务端继续。",
+          "features": [
+            "通过 SSH、直接连接或 P2P 管理多个远程会话",
+            "在同一窗口查看 Agent 状态，接收完成或等待输入的提醒",
+            "用 Git Worktree 隔离多个并行任务，或把不同助手组织为协作团队",
+            "在聊天或终端中查看输出、差异与权限请求",
+            "提供桌面客户端及 Android、iOS 移动预览"
+          ]
+        },
+        {
           "id": "datafoundry",
           "name": "DataFoundry",
           "url": "https://datagallery-lab.github.io/datafoundry/",
@@ -4349,6 +4487,36 @@ export const mockData = {
             "以普通 Markdown 文件保存笔记、任务与项目资料",
             "通过 Ollama 或兼容接口提供本地 AI 对话与语义搜索",
             "内置看板、语音输入及可供其他 Agent 使用的 MCP 服务"
+          ]
+        },
+        {
+          "id": "supervisor",
+          "name": "Supervisor",
+          "url": "https://www.parthjadhav.com/products/supervisor",
+          "githubRepo": "ParthJadhav/Supervisor",
+          "icon": "/icons/c83107b2d5aba8ce.png",
+          "description": "面向开发工作流的代理编排与监控工具，可按项目配置多个 Agent，在同一画布上安排、切换和跟踪它们的会话。",
+          "features": [
+            "通过无限画布组织多条 Agent 会话，并排查看运行进度",
+            "让代理继承项目目录，可配置名称、角色、模型和系统提示词",
+            "在全局搜索与单代理专注视图之间切换，快速定位所需会话",
+            "任务完成或需要输入时接收桌面通知，也可查看托盘中的运行数量",
+            "在会话中通过斜杠命令执行常见操作并附加截图等图片"
+          ]
+        },
+        {
+          "id": "firevoice",
+          "name": "FireVoice",
+          "url": "https://firevoice.fabwaseem.com",
+          "githubRepo": "fabwaseem/firevoice",
+          "icon": "/icons/105e101fe1b87134.png",
+          "description": "在本机运行的 AI 语音工作台，支持文字转语音、音色克隆、快捷键听写、配音和带时间戳的转录。",
+          "features": [
+            "为长稿设置节奏和停顿，生成带不同角色音色的对话",
+            "从短语音样本建立音色，也可以用文字描述生成音色",
+            "通过全局快捷键在其他应用里听写并自动添加标点",
+            "把录音配音为其他语言，或转录为带说话人和时间戳的字幕",
+            "通过 MCP 让 Claude、Cursor 等助手发起语音合成或转录"
           ]
         },
         {
@@ -5058,6 +5226,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "ling-harness",
+          "name": "Ling-Harness",
+          "url": "https://github.com/inclusionAI/Ling-Harness",
+          "githubRepo": "inclusionAI/Ling-Harness",
+          "icon": "/icons/885eacaeb730aae8.jpg",
+          "description": "基于 Pi 的终端编程 Agent Harness，面向持续数小时的任务，重点处理上下文压缩、结构化输出校验和变更验证。",
+          "features": [
+            "保留 Pi 的 Agent 循环及文件读取、编辑和命令执行工具",
+            "让长期任务在多次上下文压缩后继续保有原始目标和关键证据",
+            "校验工具调用格式，对可恢复的输出执行确定性修正",
+            "将调查、修复和验证过程纳入任务流程，保留可核查结果",
+            "提供 Windows、macOS 和 Linux 的独立终端发行包"
+          ]
+        },
+        {
           "id": "weftrix",
           "name": "Weftrix",
           "url": "https://github.com/suwtyunwei/Weftrix",
@@ -5342,26 +5525,6 @@ export const mockData = {
             "游戏化舞台可观测（Game View）：将每次读写文件与子智能体调用映射到 Westworld、Loom、Chips、Rhythm 等 7 种动态可视舞台与 Git 地铁图",
             "轻量原生 GPUI 桌面核心：桌面控制平面仅约 32 MB，支持浮动终端、痕迹回放与零云锁定的 ~/.cromma-bees 全本地落盘存储",
             "全桌面支持与极客榜互动：支持 macOS、Windows 与 Linux，可登录参与 VibeLoft 每日建造者榜单并仅上传聚合数据"
-          ]
-        },
-        {
-          "id": "dusk-bot",
-          "name": "Dusk Bot",
-          "url": "https://dusk.bot/",
-          "description": "基于你自有 ChatGPT、Claude、Gemini、Grok、Cursor 或 DeepSeek 账号构建的多机器人协作团队，每个 Bot 配备独立电脑画面与记忆，支持聊天直派与云端挂机。",
-          "icon": "/icons/c85f7e626c5b6ad6.ico",
-          "tag": "Bot",
-          "platforms": [
-            "windows",
-            "macos",
-            "android",
-            "ios"
-          ],
-          "features": [
-            "一职一 Bot 并行协同：为研究、收件箱整理、代码审查、记账或行程规划配置专属 Bot，各自具备独立对话、工作记忆与专用虚拟电脑/浏览器",
-            "可观演与随时接管鼠标：实时观看 Bot 操作浏览器的现场画面，需要时一键收回鼠标控制权，关键决策等待明确审批后执行",
-            "例程自动化与全天候续航：支持用自然语言创建定时任务与 GitHub Issue 触发例程；本地免费运行，合盖后可切至 Dusk Cloud 离线续跑",
-            "自带账号全平台覆盖：直接复用已有 AI 订阅或 API Key，提供 macOS、Windows 10/11、Linux（.deb/.AppImage）、iPhone 与 Android 客户端"
           ]
         },
         {
