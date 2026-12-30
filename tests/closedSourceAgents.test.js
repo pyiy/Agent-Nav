@@ -106,6 +106,8 @@ const listings = [
   { category: 'agents', id: 'real-app', repo: 'RazinAleksandr/real-app' },
   { category: 'pi-agents', id: 'pi-blood', repo: 'arhen/pi-blood' },
   { category: 'closed-source-agents', id: 'octron', url: 'https://www.octron.ai/' },
+  { category: 'closed-source-agents', id: 'aria', url: 'https://joinariapp.com/', tag: 'Mac Only' },
+  { category: 'dsh-agents', id: 'dsh-ee', repo: 'hikariming/dsh-ee' },
   { category: 'agents', id: 'dusk-bot', repo: 'DuskBotAI/duskbot', tag: 'Bot' },
   { category: 'agents', id: 'holm', repo: 'tony-sha/holm' },
   { category: 'agents', id: 'savrion', repo: 'savrion-app/savrion' },

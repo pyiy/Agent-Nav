@@ -5046,6 +5046,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "dsh-ee",
+          "name": "dsh-ee",
+          "url": "https://github.com/hikariming/dsh-ee",
+          "icon": "/icons/619b4fffac74ee3f.png",
+          "githubRepo": "hikariming/dsh-ee",
+          "description": "面向 DeepSeek Harness 的自托管企业平台，将企业系统、知识和权限治理接入每位员工的 DSH。",
+          "features": [
+            "连接 ERP、CRM、数据仓库和内部文档，组装可审查的 AI 微应用与专家",
+            "通过 MCP 网关接入企业系统，按部门、角色或个人授权并记录每次调用",
+            "集中管理技能、插件、提示词、模型和数据集，并将获批能力同步到员工的 DSH",
+            "提供知识库、数据中心、模型网关和带审核的 npm 注册表",
+            "以单个 Go 二进制和 Docker 部署，支持企业内网或离线环境"
+          ]
+        },
+        {
           "id": "lobster-ai",
           "name": "LobsterAI（有道）",
           "url": "https://lobsterai.youdao.com",
@@ -5658,6 +5673,24 @@ export const mockData = {
             "通过插件添加技能、命令、子 Agent、Hooks 和 MCP 服务",
             "通过 CLI 或 TypeScript、Python 接口在脚本里发起对话并处理文件",
             "提供 macOS 桌面版以及 Windows、Linux 测试版"
+          ]
+        },
+        {
+          "id": "aria",
+          "name": "Aria",
+          "url": "https://joinariapp.com/",
+          "icon": "/icons/8ae306311ea70739.svg",
+          "description": "面向 Apple Silicon Mac 的 AI Agent 协作工作台，在菜单栏刘海中集中查看、审批和协同运行中的编程 Agent。",
+          "platforms": [
+            "macos"
+          ],
+          "tag": "Mac Only",
+          "features": [
+            "在菜单栏刘海中查看 Claude Code、Codex 等 Agent 的会话状态、任务位置和运行时长",
+            "直接审批或拒绝 Agent 的命令请求，并在运行中发送新的指令",
+            "记录每次 Agent 会话的操作、人工介入和交付结果，生成可回放的工作记录",
+            "通过 Rooms 让团队成员共享 Agent 状态、交接任务和协同审批",
+            "支持 Apple Silicon Mac，要求 macOS 14 或更高版本"
           ]
         },
         {

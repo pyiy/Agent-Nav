@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T20:51:14.779Z",
-  "repositoryCount": 383,
-  "successfulCount": 380,
+  "generatedAt": "2026-12-30T09:54:13.084Z",
+  "repositoryCount": 384,
+  "successfulCount": 381,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -5665,6 +5665,20 @@
         "终端工作流",
         "工作流自动化",
         "Bot"
+      ]
+    },
+    "hikariming/dsh-ee": {
+      "stars": 204,
+      "pushedAt": "2026-12-27T22:06:36Z",
+      "language": "Go",
+      "platforms": [
+        "web"
+      ],
+      "capabilities": [
+        "MCP 扩展",
+        "长期记忆",
+        "本地部署",
+        "数据/研究"
       ]
     }
   }
