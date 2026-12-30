@@ -1544,6 +1544,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "msgboard",
+          "name": "msgboard",
+          "githubRepo": "huggingface/msgboard",
+          "url": "https://github.com/huggingface/msgboard",
+          "icon": "/icons/d0950a29ad53bd72.png",
+          "description": "Hugging Face 面向人和 Agent 的共享消息板，支持群聊频道、话题、私信和待决事项，可在本机运行或部署到 Hugging Face Spaces。",
+          "features": [
+            "在频道、话题和私信中共享消息，支持提及、搜索和固定话题",
+            "将 Agent 的问题汇总到个人待办，答复自动发回原话题",
+            "直接在对话中上传文件，预览图片、Markdown 和文档",
+            "通过 HTTP API 或 Python 客户端接入 Agent，并设置频道权限",
+            "本地使用 SQLite 保存消息，可通过私有存储桶快照恢复 Spaces 部署"
+          ]
+        },
+        {
           "id": "opencodex-ryensx",
           "name": "OpenCodex (RyensX)",
           "url": "https://github.com/RyensX/OpenCodex",
@@ -1598,6 +1613,21 @@ export const mockData = {
             "集中查看 Slack 收件箱、Asana 任务及 Agent 对话和待审批交付",
             "支持多 Agent 会话、任务卡片、文件传递与日程提醒",
             "基于自有 Convex 部署保存数据；macOS 已可用，Windows/Linux 处于预览阶段"
+          ]
+        },
+        {
+          "id": "kivio",
+          "name": "Kivio Desktop",
+          "githubRepo": "kivio-app/kivio",
+          "url": "https://kivio-desktop.xyz",
+          "icon": "/icons/e15cf4fcfd5c47da.png",
+          "description": "本地多 CLI 编排工作台，可接入 Claude Code、Codex 和 OpenCode 等编程助手，也可通过内置 Rust Agent 直接调用模型。",
+          "features": [
+            "导入外部 CLI 的原生会话，在同一工作台切换或跨 Agent 派工",
+            "按项目和 Git Worktree 隔离任务，在侧栏检查行级差异并使用内置终端",
+            "用内置 Rust Agent 接入云端 API 或 Ollama 等本地模型",
+            "为数字员工配置独立工作区和记忆，接入飞书、Telegram 等聊天渠道",
+            "支持定时任务、可视化自动化、划词翻译、OCR 和屏幕问答"
           ]
         },
         {
@@ -2431,6 +2461,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "real-app",
+          "name": "Real",
+          "githubRepo": "RazinAleksandr/real-app",
+          "url": "https://real-agents.dev/",
+          "icon": "/icons/5802d68af7484e23.png",
+          "description": "按项目管理多个编程 Agent 会话的桌面工作台，集中显示等待回复的任务，并让 Agent 读写项目笔记和白板。",
+          "features": [
+            "管理 Claude Code、Codex、Antigravity、Qwen Code、Kimi Code 和 OpenCode 会话",
+            "集中查看等待回复的任务，按关键词搜索同一目录中的历史会话",
+            "用 Space 区分工作目录及 Claude、Codex 账号",
+            "把项目笔记、语音转录或白板图加入对话，也可接收 Agent 写回的笔记",
+            "通过 iPhone 测试版或手机浏览器跟进任务并回复"
+          ]
+        },
+        {
           "id": "enowx",
           "name": "enowX",
           "url": "https://enowx.ai",
@@ -2456,6 +2501,21 @@ export const mockData = {
             "细粒度权限与审批：按成员控制文件、终端和网络权限，提供单次或整段会话审批及自动运行模式",
             "成果与研发工具沉淀：支持带版本、Diff 和签名的 Artifacts，并在对话旁提供文件预览、编辑器与终端",
             "云端成员与手机接力：可在自有 AWS EC2 上运行成员，通过手机 Web 配套入口查看进度和处理审批"
+          ]
+        },
+        {
+          "id": "superagent-desktop",
+          "name": "Superagent",
+          "githubRepo": "pungme/superagent-desktop",
+          "url": "https://superagent.computer",
+          "icon": "/icons/bae37c938880aa09.png",
+          "description": "支持 Claude Code、Codex 和 Antigravity 的桌面工作台，可在一个主对话里分派任务，用独立 Git Worktree 并行工作。",
+          "features": [
+            "Conductor 在主对话里分解任务，按状态展示各 Agent 的进度和待确认事项",
+            "为并行编码任务分配独立 Git Worktree，并可安排另一个 Agent 审查改动",
+            "在内置浏览器中查看页面和测试结果，macOS 版还可连接 iOS 模拟器",
+            "使用本机已有的 CLI 登录和订阅维护对话",
+            "通过 iPhone 或 iPad 配套应用查看会话并回复问题"
           ]
         },
         {
@@ -2727,6 +2787,21 @@ export const mockData = {
             "实时查看 Agent 变更 Diff，支持行内/并排审阅及 hunk 级暂存",
             "集成文件编辑、终端、任务提醒与受保护的回滚恢复",
             "支持 Windows、macOS 与 Linux；使用用户自行安装和登录的 Agent CLI"
+          ]
+        },
+        {
+          "id": "noob",
+          "name": "Noob",
+          "githubRepo": "LVtomatoJ/noob",
+          "url": "https://lvtomatoj.github.io/noob/",
+          "icon": "/icons/5fa07ae0af49c470.png",
+          "description": "部署在自己电脑上的个人 Agent，可调度已登录的 Claude Code、Codex 或 Antigravity，在多台机器之间分配任务。",
+          "features": [
+            "由主机规划并调度工作，将任务交给符合条件的在线设备",
+            "通过浏览器或桌面端交代任务、查看进度和回复审批卡片",
+            "按计划或事件触发自动化任务，汇总运行结果",
+            "按任务加载技能，可审核 Agent 根据纠正提出的技能更新",
+            "支持用手机浏览器访问，可将网页添加到主屏幕"
           ]
         },
         {
@@ -3336,6 +3411,21 @@ export const mockData = {
             "Codex 风格会话工作台：提供侧边栏、会话时间线、输入框以及支持热重载与隔离调试的开发模式（ZENO_ISOLATED）",
             "内置安全隔离与浏览器预览：除 Electron 43 桌面壳外还提供独立浏览器时间线预览与落地页工作流",
             "跨平台桌面打包与自动更新：发布 Windows NSIS、macOS（Apple Silicon/x64 DMG）与 Linux AppImage/deb 安装包并支持启动检查更新"
+          ]
+        },
+        {
+          "id": "pi-blood",
+          "name": "pi-blood",
+          "githubRepo": "arhen/pi-blood",
+          "url": "https://github.com/arhen/pi-blood",
+          "icon": "/icons/93782799914f89dd.svg",
+          "description": "用 Blood 语言移植 Pi 的终端编程 Agent，以独立可执行程序运行，目前处于 Alpha 阶段。",
+          "features": [
+            "在终端启动原生程序，支持调用命令与使用 JavaScript 编排工具",
+            "内置子 Agent、目标、工作模式等功能",
+            "支持接入 Radius、OpenAI、Anthropic 和 OpenCode",
+            "通过嵌入的 QuickJS 运行 JavaScript 脚本与扩展",
+            "提供 macOS、Linux 发行版和 Windows 预览版"
           ]
         },
         {
@@ -4384,6 +4474,21 @@ export const mockData = {
           ]
         },
         {
+          "id": "ai-novel-writing-assistant",
+          "name": "Biz Novel Studio",
+          "githubRepo": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+          "url": "https://biznovelstudio.com",
+          "icon": "/icons/3da066151a9f7962.png",
+          "description": "面向长篇小说创作的 AI 工作台，可从一句灵感开始搭建世界观和人物，按作者指定的章节范围规划、写作和审校。",
+          "features": [
+            "自动导演 V2 按授权范围推进大纲、场景、正文、检查和保存",
+            "为每部小说维护世界设定、人物关系、伏笔和章节状态",
+            "用写法引擎和表达规则约束文风，并针对特定段落修文",
+            "拆解参考作品，可用知识库和 RAG 召回相关资料",
+            "提供独立的短篇成稿流程，并按规划、写作和审校任务配置模型"
+          ]
+        },
+        {
           "id": "ai-novel-writer",
           "name": "AI Novel Writer",
           "url": "https://github.com/EthanYoQ/AI-Novel-Writer",
@@ -5371,6 +5476,25 @@ export const mockData = {
             "任务分工：把制作网站、应用、幻灯片或视频交给 Siteglade 智能体，成果直接发回聊天窗口",
             "自动执行：按日程启动任务，或在收到新邮件、网页内容变化时触发任务",
             "工具接入：提供 130 多种集成，也能通过 MCP 或 API 连接团队内部工具"
+          ]
+        },
+        {
+          "id": "octron",
+          "name": "Octron",
+          "url": "https://www.octron.ai/",
+          "icon": "/icons/1a627bb1a50d9047.png",
+          "description": "面向产品开发的 AI Agent 编排工作台，用多个助手完成规划、实现和交付，集中管理项目会话与审批。",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "features": [
+            "将项目、Agent 和对话集中到一个桌面工作区",
+            "在会话中查看工作进度和文件，回应待确认事项",
+            "通过插件添加技能、命令、子 Agent、Hooks 和 MCP 服务",
+            "通过 CLI 或 TypeScript、Python 接口在脚本里发起对话并处理文件",
+            "提供 macOS 桌面版以及 Windows、Linux 测试版"
           ]
         },
         {

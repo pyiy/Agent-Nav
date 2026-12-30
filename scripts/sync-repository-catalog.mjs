@@ -300,6 +300,9 @@ const verifiedPlatformEvidence = {
   'bytepioneer-ai/codex-host': { web: ['README：在响应式 Web 界面查看任务进度、审批命令和回复消息'] },
   'ryensx/opencodex': { web: ['README：用手机、平板或电脑浏览器访问 Codex 桌面会话'] },
   'awoacrim/anonhub': { web: ['README：网页聊天支持同时开启多个对话，分别选择角色和模型'] },
+  'kivio-app/kivio': { web: ['README：可启用宿主机网页网关，在手机或电脑浏览器中管理会话'] },
+  'lvtomatoj/noob': { web: ['README：电脑和手机可从浏览器访问，支持将网页添加到手机主屏幕'] },
+  'razinaleksandr/real-app': { web: ['README：配对后可通过手机浏览器查看会话并回复'] },
   'microsoft/freehand': { web: ['README：freehand web 提供浏览器界面，与终端和桌面版共享会话及设置'] },
   'juliakrivchikova/accordagents-desktop-app': { web: ['README：提供 mobile.accordagents.com 手机 Web 配套入口，用于查看进度与处理审批'] },
   'codeany-ai/codeany': {
@@ -342,6 +345,7 @@ const verifiedUnsupportedPlatforms = {
   'evenworkspace/even': ['android', 'ios'],
   'bottomless/agent-duel': ['web'],
   'ryensx/opencodex': ['android'],
+  'lvtomatoj/noob': ['android', 'ios'],
 }
 
 const cleanEvidence = (value) => value

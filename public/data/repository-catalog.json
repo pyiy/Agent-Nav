@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-12-29T22:42:43.600Z",
-  "repositoryCount": 364,
-  "successfulCount": 361,
+  "repositoryCount": 371,
+  "successfulCount": 368,
   "failedRepositories": [
     {
       "repository": "EthanYoQ/Invoice-Downloader",
@@ -2251,6 +2251,53 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-30T10:18:42Z",
+      "contentSource": "github-readme"
+    },
+    "arhen/pi-blood": {
+      "repository": "arhen/pi-blood",
+      "htmlUrl": "https://github.com/arhen/pi-blood",
+      "homepage": "",
+      "pushedAt": "2026-12-29T11:58:06Z",
+      "fetchedAt": "2026-12-30T02:56:00.554Z",
+      "stars": 75,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v0.1.8-alpha",
+        "name": "0.1.8-alpha",
+        "publishedAt": "2026-12-29T11:56:49Z",
+        "htmlUrl": "https://github.com/arhen/pi-blood/releases/tag/v0.1.8-alpha"
+      },
+      "shortDescription": "用 Blood 语言移植 Pi 的终端编程 Agent，以独立可执行程序运行，目前处于 Alpha 阶段。",
+      "detailedDescription": "pi-blood 将 Pi 移植为用 Blood 编译的终端程序，并内置子 Agent 和目标管理。它用 QuickJS 执行 JavaScript 编排脚本，保留 Pi 式终端工作流。项目仍在 Alpha 阶段，扩展接口和行为可能随版本调整。",
+      "features": [
+        "在终端启动原生程序，支持调用命令与使用 JavaScript 编排工具",
+        "内置子 Agent、目标、工作模式等功能",
+        "支持接入 Radius、OpenAI、Anthropic 和 OpenCode",
+        "通过嵌入的 QuickJS 运行 JavaScript 脚本与扩展",
+        "提供 macOS、Linux 发行版和 Windows 预览版"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：For Windows 10 or newer on x86-64 with AVX2, in PowerShell. Commands run in the bash of Git for",
+          "README：Windows, so install that first. The Windows version is a preview, new and less tested:"
+        ],
+        "macos": [
+          "README：For Macs with Apple Silicon and macOS 15 or newer, and for Linux on x86-64 or arm64 with glibc 2.35 or newer (Ubuntu",
+          "README：needed 741 ms for the CPU loop and 65 MB when ready. bloodborne has no release for macOS, so we built its release tag."
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-29T11:58:06Z",
       "contentSource": "github-readme"
     },
     "aspectly-labs/Mikka": {
@@ -6133,6 +6180,74 @@
       "sourcePushedAt": "2026-12-29T14:00:44Z",
       "contentSource": "github-readme"
     },
+    "ExplosiveCoderflome/AI-Novel-Writing-Assistant": {
+      "repository": "ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+      "htmlUrl": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant",
+      "homepage": "https://biznovelstudio.com",
+      "pushedAt": "2026-12-29T18:05:10Z",
+      "fetchedAt": "2026-12-30T02:56:00.554Z",
+      "stars": 3949,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agent-workflow",
+        "ai",
+        "ai-novel",
+        "ai-writing",
+        "chinese-novel",
+        "creative-writing",
+        "deepseek",
+        "desktop-app",
+        "electron",
+        "llm",
+        "local-first",
+        "long-form-fiction",
+        "narrative-engine",
+        "novel-writing",
+        "rag",
+        "story-generation",
+        "web-novel",
+        "webnovel",
+        "worldbuilding",
+        "writing-assistant"
+      ],
+      "latestRelease": {
+        "tagName": "v0.9.11",
+        "name": "0.9.11",
+        "publishedAt": "2026-12-27T11:12:12Z",
+        "htmlUrl": "https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant/releases/tag/v0.9.11"
+      },
+      "shortDescription": "面向长篇小说创作的 AI 工作台，可从一句灵感开始搭建世界观和人物，按作者指定的章节范围规划、写作和审校。",
+      "detailedDescription": "Biz Novel Studio 将长篇小说创作分成选题、世界观、人物、章节规划和正文。作者先选择故事方向与本次写作范围，自动导演再逐章生成、审校并保存内容。写作时可以调用角色资料、世界样本与参考作品，也可以通过独立流程完成短篇。",
+      "features": [
+        "自动导演 V2 按授权范围推进大纲、场景、正文、检查和保存",
+        "为每部小说维护世界设定、人物关系、伏笔和章节状态",
+        "用写法引擎和表达规则约束文风，并针对特定段落修文",
+        "拆解参考作品，可用知识库和 RAG 召回相关资料",
+        "提供独立的短篇成稿流程，并按规划、写作和审校任务配置模型"
+      ],
+      "platforms": [
+        "windows",
+        "macos"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows 安装版 Biz-Novel-Studio- -setup-x64.exe 长期使用，按安装向导完成安装",
+          "README：Windows 便携版 Biz-Novel-Studio- -portable-x64.exe 希望从独立目录直接启动"
+        ],
+        "macos": [
+          "README：macOS 安装包 Biz-Novel-Studio- -mac-arm64.dmg / mac-x64.dmg Apple Silicon（M 系列）选 arm64 ，Intel Mac 选 x64",
+          "Release：Biz-Novel-Studio-0.9.11-mac-arm64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-29T18:05:10Z",
+      "contentSource": "github-readme"
+    },
     "Fanzy27/AnywhereAI": {
       "repository": "Fanzy27/AnywhereAI",
       "htmlUrl": "https://github.com/Fanzy27/AnywhereAI",
@@ -8074,6 +8189,43 @@
       "sourcePushedAt": "2026-12-27T21:43:35Z",
       "contentSource": "github-readme"
     },
+    "huggingface/msgboard": {
+      "repository": "huggingface/msgboard",
+      "htmlUrl": "https://github.com/huggingface/msgboard",
+      "homepage": "",
+      "pushedAt": "2026-12-29T21:51:44Z",
+      "fetchedAt": "2026-12-30T02:56:00.554Z",
+      "stars": 794,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Python",
+      "topics": [],
+      "latestRelease": null,
+      "shortDescription": "Hugging Face 面向人和 Agent 的共享消息板，支持群聊频道、话题、私信和待决事项，可在本机运行或部署到 Hugging Face Spaces。",
+      "detailedDescription": "msgboard 让团队成员与 Agent 在同一个消息板协作。Agent 可以发起讨论并把需要人决定的问题放入待办，答复会回到对应的话题。人通过网页使用，Agent 则可通过 HTTP API 或 Python 客户端接入。",
+      "features": [
+        "在频道、话题和私信中共享消息，支持提及、搜索和固定话题",
+        "将 Agent 的问题汇总到个人待办，答复自动发回原话题",
+        "直接在对话中上传文件，预览图片、Markdown 和文档",
+        "通过 HTTP API 或 Python 客户端接入 Agent，并设置频道权限",
+        "本地使用 SQLite 保存消息，可通过私有存储桶快照恢复 Spaces 部署"
+      ],
+      "platforms": [
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [],
+        "macos": [],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：msgboard is a message board for people and agents. It runs as one Python process with a web interface, an HTTP API and a Python client."
+        ]
+      },
+      "sourcePushedAt": "2026-12-29T21:51:44Z",
+      "contentSource": "github-readme"
+    },
     "i-need-token/orchbee": {
       "repository": "i-need-token/orchbee",
       "htmlUrl": "https://github.com/i-need-token/orchbee",
@@ -9244,6 +9396,70 @@
         ]
       },
       "sourcePushedAt": "2026-12-20T06:51:54Z",
+      "contentSource": "github-readme"
+    },
+    "kivio-app/kivio": {
+      "repository": "kivio-app/kivio",
+      "htmlUrl": "https://github.com/kivio-app/kivio",
+      "homepage": "https://kivio-desktop.xyz",
+      "pushedAt": "2026-12-30T02:55:10Z",
+      "fetchedAt": "2026-12-30T02:56:00.554Z",
+      "stars": 704,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "byok",
+        "claude-code",
+        "desktop-app",
+        "macos",
+        "mcp",
+        "ocr",
+        "openai-codex",
+        "opencode",
+        "rust",
+        "tauri",
+        "translation",
+        "windows"
+      ],
+      "latestRelease": {
+        "tagName": "v4.2.0",
+        "name": "Kivio Desktop v4.2.0",
+        "publishedAt": "2026-12-26T03:35:32Z",
+        "htmlUrl": "https://github.com/kivio-app/kivio/releases/tag/v4.2.0"
+      },
+      "shortDescription": "本地多 CLI 编排工作台，可接入 Claude Code、Codex 和 OpenCode 等编程助手，也可通过内置 Rust Agent 直接调用模型。",
+      "detailedDescription": "Kivio Desktop 把现有的编程 CLI、Git 变更和终端集中到一个桌面工作区。你可以让 Codex 改代码，再委派另一款 CLI 审查，或用内置 Rust Agent 调用模型。它还提供可配置的消息渠道和自动化任务，可从配对的浏览器查看进度。",
+      "features": [
+        "导入外部 CLI 的原生会话，在同一工作台切换或跨 Agent 派工",
+        "按项目和 Git Worktree 隔离任务，在侧栏检查行级差异并使用内置终端",
+        "用内置 Rust Agent 接入云端 API 或 Ollama 等本地模型",
+        "为数字员工配置独立工作区和记忆，接入飞书、Telegram 等聊天渠道",
+        "支持定时任务、可视化自动化、划词翻译、OCR 和屏幕问答"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "GitHub Topics：windows",
+          "README：- Windows 10 / 11 安装版 ： Kivio.Desktop x64-setup.exe （需系统自带 Edge WebView2）"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：- macOS (Apple Silicon) ： Kivio.Desktop aarch64.dmg"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：可启用宿主机网页网关，在手机或电脑浏览器中管理会话"
+        ]
+      },
+      "sourcePushedAt": "2026-12-30T02:55:10Z",
       "contentSource": "github-readme"
     },
     "kkkk2323/droi": {
@@ -10689,6 +10905,56 @@
         "web": []
       },
       "sourcePushedAt": "2026-11-02T10:03:40Z",
+      "contentSource": "github-readme"
+    },
+    "LVtomatoJ/noob": {
+      "repository": "LVtomatoJ/noob",
+      "htmlUrl": "https://github.com/LVtomatoJ/noob",
+      "homepage": "https://lvtomatoj.github.io/noob/",
+      "pushedAt": "2026-12-30T02:38:41Z",
+      "fetchedAt": "2026-12-30T02:56:00.554Z",
+      "stars": 10,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [],
+      "latestRelease": {
+        "tagName": "v1.2.1625",
+        "name": "Noob v1.2.1625",
+        "publishedAt": "2026-12-29T10:09:02Z",
+        "htmlUrl": "https://github.com/LVtomatoJ/noob/releases/tag/v1.2.1625"
+      },
+      "shortDescription": "部署在自己电脑上的个人 Agent，可调度已登录的 Claude Code、Codex 或 Antigravity，在多台机器之间分配任务。",
+      "detailedDescription": "Noob 将任务交给你的电脑上已安装并登录的编程 CLI。主机负责规划，其他在线机器按能力接手工作。你可以从浏览器或桌面端查看结果，也可以在手机上回答需要决定的问题。",
+      "features": [
+        "由主机规划并调度工作，将任务交给符合条件的在线设备",
+        "通过浏览器或桌面端交代任务、查看进度和回复审批卡片",
+        "按计划或事件触发自动化任务，汇总运行结果",
+        "按任务加载技能，可审核 Agent 根据纠正提出的技能更新",
+        "支持用手机浏览器访问，可将网页添加到主屏幕"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "Release：noop-1.2.1625-windows-x86 64.zip",
+          "Release：noop-windows-x86 64.zip"
+        ],
+        "macos": [
+          "README：On macOS, install from a terminal in your logged-in desktop session. Noob starts at login and prevents idle sleep while it runs. Keep that Mac logged in and awake: sleep, logout or",
+          "Release：noop-1.2.1625-macos-aarch64.tar.gz"
+        ],
+        "android": [],
+        "ios": [],
+        "web": [
+          "README：电脑和手机可从浏览器访问，支持将网页添加到手机主屏幕"
+        ]
+      },
+      "sourcePushedAt": "2026-12-30T02:38:41Z",
       "contentSource": "github-readme"
     },
     "Lynricsy/Oryn": {
@@ -14518,6 +14784,77 @@
       "sourcePushedAt": "2026-12-29T15:25:36Z",
       "contentSource": "github-readme"
     },
+    "pungme/superagent-desktop": {
+      "repository": "pungme/superagent-desktop",
+      "htmlUrl": "https://github.com/pungme/superagent-desktop",
+      "homepage": "https://superagent.computer",
+      "pushedAt": "2026-12-30T02:45:55Z",
+      "fetchedAt": "2026-12-30T02:56:00.554Z",
+      "stars": 46,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "TypeScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agent",
+        "ai-coding-assistant",
+        "antigravity",
+        "browser-automation",
+        "claude",
+        "claude-code",
+        "claude-code-gui",
+        "codex",
+        "coding-agent",
+        "desktop-app",
+        "developer-tools",
+        "git-worktree",
+        "ios-simulator",
+        "local-first",
+        "macos",
+        "macos-app",
+        "mcp",
+        "openai-codex"
+      ],
+      "latestRelease": {
+        "tagName": "v2.1.37",
+        "name": "Superagent 2.1.37",
+        "publishedAt": "2026-12-28T08:24:45Z",
+        "htmlUrl": "https://github.com/pungme/superagent-desktop/releases/tag/v2.1.37"
+      },
+      "shortDescription": "支持 Claude Code、Codex 和 Antigravity 的桌面工作台，可在一个主对话里分派任务，用独立 Git Worktree 并行工作。",
+      "detailedDescription": "Superagent 将项目主对话和正在运行的任务放在同一个窗口。Conductor 可以把实现和验证分给不同 Agent，每个任务使用自己的 Git Worktree。需要审批或补充信息时，工作台会集中显示问题，你也可以从手机回复。",
+      "features": [
+        "Conductor 在主对话里分解任务，按状态展示各 Agent 的进度和待确认事项",
+        "为并行编码任务分配独立 Git Worktree，并可安排另一个 Agent 审查改动",
+        "在内置浏览器中查看页面和测试结果，macOS 版还可连接 iOS 模拟器",
+        "使用本机已有的 CLI 登录和订阅维护对话",
+        "通过 iPhone 或 iPad 配套应用查看会话并回复问题"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "ios"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：⬇ Download for Windows (beta) ·",
+          "README：scoop bucket add pungme scoop install pungme/superagent (Windows)"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：⬇ Download for Mac ·"
+        ],
+        "android": [],
+        "ios": [
+          "GitHub 描述：Free, open-source Mac app for Claude Code, Codex and Antigravity. Your AI coding agent with a real browser, iOS Simulator, parallel chats on git worktrees, and an iPhone app. No AP",
+          "README：Tell one chat what you want. A team of AI agents does the work side by side, checks it, and only asks you when it matters. Free and open source, for Mac and Windows, with an iPhone"
+        ],
+        "web": []
+      },
+      "sourcePushedAt": "2026-12-30T02:45:55Z",
+      "contentSource": "github-readme"
+    },
     "QingJ01/Axiom": {
       "repository": "QingJ01/Axiom",
       "htmlUrl": "https://github.com/QingJ01/Axiom",
@@ -14746,6 +15083,85 @@
         ]
       },
       "sourcePushedAt": "2026-12-29T20:42:32Z",
+      "contentSource": "github-readme"
+    },
+    "RazinAleksandr/real-app": {
+      "repository": "RazinAleksandr/real-app",
+      "htmlUrl": "https://github.com/RazinAleksandr/real-app",
+      "homepage": "https://real-agents.dev/",
+      "pushedAt": "2026-12-29T12:05:01Z",
+      "fetchedAt": "2026-12-30T02:56:00.554Z",
+      "stars": 52,
+      "repositoryStatus": "active",
+      "archived": false,
+      "disabled": false,
+      "language": "JavaScript",
+      "topics": [
+        "agentic-coding",
+        "ai-agents",
+        "ai-coding-assistant",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "claude-code-gui",
+        "codex",
+        "codex-cli",
+        "coding-agents",
+        "developer-tools",
+        "ios",
+        "llm",
+        "macos",
+        "macos-app",
+        "openai-codex",
+        "productivity",
+        "session-manager",
+        "swift",
+        "terminal"
+      ],
+      "latestRelease": {
+        "tagName": "v0.13.0",
+        "name": "Real 0.13.0",
+        "publishedAt": "2026-12-26T09:41:48Z",
+        "htmlUrl": "https://github.com/RazinAleksandr/real-app/releases/tag/v0.13.0"
+      },
+      "shortDescription": "按项目管理多个编程 Agent 会话的桌面工作台，集中显示等待回复的任务，并让 Agent 读写项目笔记和白板。",
+      "detailedDescription": "Real 将多个编程助手的对话按项目放在一起，首页会突出等待你回答的会话。项目日志和白板可与 Agent 共享，所以计划和研究结果能留在对应项目里。桌面启动会话后，也能从 iPhone 或手机浏览器继续跟进。",
+      "features": [
+        "管理 Claude Code、Codex、Antigravity、Qwen Code、Kimi Code 和 OpenCode 会话",
+        "集中查看等待回复的任务，按关键词搜索同一目录中的历史会话",
+        "用 Space 区分工作目录及 Claude、Codex 账号",
+        "把项目笔记、语音转录或白板图加入对话，也可接收 Agent 写回的笔记",
+        "通过 iPhone 测试版或手机浏览器跟进任务并回复"
+      ],
+      "platforms": [
+        "windows",
+        "macos",
+        "android",
+        "ios",
+        "web"
+      ],
+      "platformEvidence": {
+        "windows": [
+          "README：Windows (10 version 1903 or later, or 11; x64). Download",
+          "README：Real-Setup.exe and run it. No administrator rights needed; updates"
+        ],
+        "macos": [
+          "GitHub Topics：macos",
+          "README：Or download Real.dmg and drag Real to Applications. Signed and notarized by"
+        ],
+        "android": [
+          "README：- Real for Android (the phone page in Chrome, with notifications) isn't on Google Play yet; build it from source",
+          "README：(android/README.md) or open Real in Chrome on the phone from the same QR code."
+        ],
+        "ios": [
+          "GitHub Topics：ios",
+          "README：notification on your iPhone and answer there."
+        ],
+        "web": [
+          "README：配对后可通过手机浏览器查看会话并回复"
+        ]
+      },
+      "sourcePushedAt": "2026-12-29T12:05:01Z",
       "contentSource": "github-readme"
     },
     "refactoringhq/tolaria": {

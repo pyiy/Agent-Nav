@@ -98,6 +98,14 @@ const listings = [
   { category: 'agents', id: 'oryn', repo: 'Lynricsy/Oryn' },
   { category: 'agents', id: 'opc', repo: 'Austin-Patrician/OPC', tag: 'Bot' },
   { category: 'vertical-agents', id: 'liyuan', repo: 'weidu12123/Liyuan' },
+  { category: 'writing-agents', id: 'ai-novel-writing-assistant', repo: 'ExplosiveCoderflome/AI-Novel-Writing-Assistant' },
+  { category: 'agents', id: 'superagent-desktop', repo: 'pungme/superagent-desktop' },
+  { category: 'agents', id: 'kivio', repo: 'kivio-app/kivio' },
+  { category: 'agents', id: 'msgboard', repo: 'huggingface/msgboard' },
+  { category: 'agents', id: 'noob', repo: 'LVtomatoJ/noob' },
+  { category: 'agents', id: 'real-app', repo: 'RazinAleksandr/real-app' },
+  { category: 'pi-agents', id: 'pi-blood', repo: 'arhen/pi-blood' },
+  { category: 'closed-source-agents', id: 'octron', url: 'https://www.octron.ai/' },
 ]
 
 for (const { category, id, repo, url, tag } of listings) {
