@@ -113,6 +113,7 @@ const listings = [
   { category: 'agents', id: 'savrion', repo: 'savrion-app/savrion' },
   { category: 'agents', id: 'ambo', repo: 'geragarazagh/ambo' },
   { category: 'agents', id: 'praxi-bot', repo: 'emreocell/Praxi-Bot', tag: 'Bot' },
+  { category: 'agents', id: 'hivra', repo: 'hivra-cloud/hivra' },
   { category: 'vertical-agents', id: 'condr', repo: 'condrdev/condr' },
   { category: 'vertical-agents', id: 'nit', repo: 'sidwebworks/nit' },
   { category: 'vertical-agents', id: 'firevoice', repo: 'fabwaseem/firevoice' },

@@ -2865,6 +2865,20 @@ export const mockData = {
           ]
         },
         {
+          "id": "hivra",
+          "name": "Hivra",
+          "url": "https://hivra.cloud",
+          "description": "开源、可自托管的 AI Agent 计算机控制平面与本地优先 CLI，为每个 Agent 提供持久终端、共享记忆、舰队编排和隔离沙箱，也支持 Hivra Cloud 托管算力。",
+          "icon": "/icons/9ce55645b3ecf6ea.png",
+          "githubRepo": "hivra-cloud/hivra",
+          "features": [
+            "自托管控制平面：通过 Docker Compose 在笔记本、家庭服务器或 VPS 部署，提供本地操作者认证与 Agent、计算机管理",
+            "持久终端与 Agent 工具链：Hivra CLI 支持 Agent 设置、Host Mode、共享终端与 stdio MCP",
+            "跨 Agent 共享记忆与舰队编排：提供 hivra-mem、主机连接器、局域网发现和多机任务协同",
+            "隔离沙箱与多运行时：支持 Claude Code、Codex、Hermes、OpenClaw、Agent Zero、Aeon 等 Agent 运行时"
+          ]
+        },
+        {
           "id": "coseat",
           "name": "Coseat",
           "url": "https://coseat.chat",
@@ -3605,6 +3619,19 @@ export const mockData = {
           ]
         },
         {
+          "id": "beichen-pi-desktop",
+          "name": "北辰 Pi 桌面端",
+          "url": "https://github.com/opopile/beichen-pi-desktop",
+          "description": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。",
+          "icon": "/icons/5e06b80fe269835c.png",
+          "githubRepo": "opopile/beichen-pi-desktop",
+          "features": [
+            "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
+            "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
+            "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版"
+          ]
+        },
+        {
           "id": "orb",
           "name": "Orb",
           "url": "https://github.com/OrdalieTech/orb",
@@ -3616,19 +3643,6 @@ export const mockData = {
             "严格保持与官方 Pi 协议兼容：线缆协议、扩展行为与会话格式对齐上游 Pi，可与官方生态无缝混用",
             "SQLite 与 JSONL 原生支持：内置 SQLite 本地持久化状态，支持 Pi 标准 JSONL 格式导入导出",
             "SDK 优先架构设计：不仅是交互式终端 CLI，更能作为 Go 语言模块直接嵌入任意应用或服务中"
-          ]
-        },
-        {
-          "id": "beichen-pi-desktop",
-          "name": "北辰 Pi 桌面端",
-          "url": "https://github.com/opopile/beichen-pi-desktop",
-          "description": "面向本地部署模型的极简 Pi Agent 平台，具备显式上下文生命周期控制与 Token 实时仪表。",
-          "icon": "/icons/5e06b80fe269835c.png",
-          "githubRepo": "opopile/beichen-pi-desktop",
-          "features": [
-            "本地优先极简架构：支持 Ollama、LM Studio、vLLM 与云端模型，凭据经 Windows 级加密存储",
-            "精细化上下文治理：提供 Quantum Collapse 与 Ghost Payload 控制，并内置实时 Token 仪表",
-            "双工作区与多主题：提供 Chat / Agent 双操作模式，内置 7 套精美主题与 Windows 安装包及免安装版"
           ]
         },
         {
@@ -5817,58 +5831,6 @@ export const mockData = {
           ]
         },
         {
-          "id": "aways-api",
-          "name": "away's API",
-          "url": "https://api.hiing.net/",
-          "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
-          "icon": "/icons/83b89cbb0222b2a9.svg",
-          "features": [
-            "主流模型协议统一适配：兼容 OpenAI、Claude、Gemini 等标准接口格式，无缝对接各类开源与桌面客户端",
-            "多渠道负载均衡与故障转移：支持按权重分配上游通道与多 Key 轮询调度，提升高并发调用稳定性",
-            "精细化鉴权与请求安全过滤：内置 API 令牌分发、模型权限隔离与异常请求拦截，保障个人与团队网关安全",
-            "低延迟边缘代理与调用审计：优化跨区域 API 请求链路延迟，支持接口调用用量与消耗统计追踪"
-          ]
-        },
-        {
-          "id": "sublink-worker",
-          "name": "Sublink Worker",
-          "url": "https://sublink1.away.nyc.mn/",
-          "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
-          "icon": "/icons/1139a1aaf85e0935.ico",
-          "features": [
-            "Cloudflare Workers 边缘无服务器架构：依托全球边缘节点按需实时处理订阅请求，免维护独立后台服务器",
-            "主流客户端格式全面兼容：支持 Clash、Sing-box、Surge 等多种常见客户端配置文件解析与目标格式转换",
-            "灵活的节点过滤与分组策略：支持按地区关键词、正则匹配重命名、协议筛选及自定义策略组编排",
-            "可视化链接优化与即时导出：支持在线快速预览转换结果并生成可订阅链接，简化多设备配置维护流程"
-          ]
-        },
-        {
-          "id": "umami",
-          "name": "umami站点统计",
-          "url": "https://umami.hiing.net/",
-          "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
-          "icon": "/icons/2b7c14a90caee9eb.ico",
-          "features": [
-            "隐私友好且无 Cookie 追踪：不依赖跨站 Cookie 与指纹识别，默认符合 GDPR 等现代数据隐私合规要求",
-            "实时访客与核心指标看板：直观展示站点 PV、UV、跳出率、平均停留时长与热门受访页面排行",
-            "来源引荐与受众画像分析：清晰统计搜索引擎、社交媒体与外部链接引荐流量及访客设备、系统与地域分布",
-            "极简轻量化自托管部署：超低客户端脚本体积与服务端资源占用，不影响业务站点自身加载速度"
-          ]
-        },
-        {
-          "id": "online-paint",
-          "name": "在线画图",
-          "url": "https://draw.away.nyc.mn/",
-          "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
-          "icon": "/icons/8084948c1c2a1291.svg",
-          "features": [
-            "多模型 AI 图像生成：内置 Z-Image Turbo 与 Qwen 等图像生成模型，快速响应多样化风格出图需求",
-            "智能提示词优化辅助：内置提示词润色与扩展能力，帮助用户将简短灵感转化为高细节描述词",
-            "4 倍高清超分放大 (4x Upscaling)：支持对生成图像进行无损感官级清晰度增强，输出更锐利的高分辨率成品",
-            "深色创作界面与历史画廊：采用专注视觉呈现的暗色工作区，自动留存历史创作记录便于随时回溯与导出"
-          ]
-        },
-        {
           "id": "server-probe",
           "name": "服务器探针",
           "url": "https://tz.step.qzz.io/",
@@ -5905,6 +5867,58 @@ export const mockData = {
             "多阶段自主发散与迭代检索：自动将复杂问题拆解为多条检索子路径，并根据中间结果动态追问补全盲区",
             "全流程思考链与证据可追溯：可视化展示检索关键词、已阅读信源列表与推理过程，降低黑箱幻觉风险",
             "结构化长篇综述研报输出：将多源信息去重、对比与交叉验证后，直接整理为逻辑清晰、带来源引用的研究报告"
+          ]
+        },
+        {
+          "id": "online-paint",
+          "name": "在线画图",
+          "url": "https://draw.away.nyc.mn/",
+          "description": "基于 Peinture 搭建的免费在线 AI 图像生成与创意画图工具，集成 Z-Image Turbo 与 Qwen 等图像生成模型，提供提示词智能优化、4 倍高清超分放大与历史作品画廊管理，支持浏览器即开即用完成视觉创作。",
+          "icon": "/icons/8084948c1c2a1291.svg",
+          "features": [
+            "多模型 AI 图像生成：内置 Z-Image Turbo 与 Qwen 等图像生成模型，快速响应多样化风格出图需求",
+            "智能提示词优化辅助：内置提示词润色与扩展能力，帮助用户将简短灵感转化为高细节描述词",
+            "4 倍高清超分放大 (4x Upscaling)：支持对生成图像进行无损感官级清晰度增强，输出更锐利的高分辨率成品",
+            "深色创作界面与历史画廊：采用专注视觉呈现的暗色工作区，自动留存历史创作记录便于随时回溯与导出"
+          ]
+        },
+        {
+          "id": "aways-api",
+          "name": "away's API",
+          "url": "https://api.hiing.net/",
+          "description": "自建多渠道大模型 API 统一中转与智能路由网关，将多家模型服务商接口聚合为标准兼容端点，提供多 Key 轮询负载均衡、请求鉴权管控与低延迟代理转发，方便各类 AI 客户端与开发工具开箱接入。",
+          "icon": "/icons/83b89cbb0222b2a9.svg",
+          "features": [
+            "主流模型协议统一适配：兼容 OpenAI、Claude、Gemini 等标准接口格式，无缝对接各类开源与桌面客户端",
+            "多渠道负载均衡与故障转移：支持按权重分配上游通道与多 Key 轮询调度，提升高并发调用稳定性",
+            "精细化鉴权与请求安全过滤：内置 API 令牌分发、模型权限隔离与异常请求拦截，保障个人与团队网关安全",
+            "低延迟边缘代理与调用审计：优化跨区域 API 请求链路延迟，支持接口调用用量与消耗统计追踪"
+          ]
+        },
+        {
+          "id": "sublink-worker",
+          "name": "Sublink Worker",
+          "url": "https://sublink1.away.nyc.mn/",
+          "description": "基于 Cloudflare Workers 部署的轻量级边缘无服务器订阅链接转换与规则定制工具，支持在线解析、优化与重组网络代理订阅配置，按预设或自定义分流模板即时生成兼容多款主流客户端的订阅输出。",
+          "icon": "/icons/1139a1aaf85e0935.ico",
+          "features": [
+            "Cloudflare Workers 边缘无服务器架构：依托全球边缘节点按需实时处理订阅请求，免维护独立后台服务器",
+            "主流客户端格式全面兼容：支持 Clash、Sing-box、Surge 等多种常见客户端配置文件解析与目标格式转换",
+            "灵活的节点过滤与分组策略：支持按地区关键词、正则匹配重命名、协议筛选及自定义策略组编排",
+            "可视化链接优化与即时导出：支持在线快速预览转换结果并生成可订阅链接，简化多设备配置维护流程"
+          ]
+        },
+        {
+          "id": "umami",
+          "name": "umami站点统计",
+          "url": "https://umami.hiing.net/",
+          "description": "基于开源 Umami 构建的自托管轻量级网站访问统计分析平台，坚持无 Cookie 追踪与隐私优先原则，在不采集个人敏感信息的前提下精准呈现站点实时访客、页面流量、引荐来源与终端环境指标。",
+          "icon": "/icons/2b7c14a90caee9eb.ico",
+          "features": [
+            "隐私友好且无 Cookie 追踪：不依赖跨站 Cookie 与指纹识别，默认符合 GDPR 等现代数据隐私合规要求",
+            "实时访客与核心指标看板：直观展示站点 PV、UV、跳出率、平均停留时长与热门受访页面排行",
+            "来源引荐与受众画像分析：清晰统计搜索引擎、社交媒体与外部链接引荐流量及访客设备、系统与地域分布",
+            "极简轻量化自托管部署：超低客户端脚本体积与服务端资源占用，不影响业务站点自身加载速度"
           ]
         }
       ]
