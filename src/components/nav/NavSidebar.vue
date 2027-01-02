@@ -1,19 +1,23 @@
 <template>
-  <aside class="sidebar">
+  <aside class="sidebar" :class="{ collapsed }">
     <!-- Logo区域 -->
     <div class="logo-section">
       <img src="/logo.png" alt="logo" class="logo" @error="handleLogoError" />
       <div class="site-branding">
-        <h1 class="site-title">{{ title || 'AI Agent 导航' }}</h1>
-        <span class="site-tag">开源智能体精选</span>
+        <div class="site-title">{{ title || 'AI Agent 导航' }}</div>
+        <span class="site-tag">智能体工具导航</span>
       </div>
     </div>
+
+    <button class="side-toggle" :title="collapsed ? '展开导航' : '收起导航'" :aria-expanded="!collapsed" @click="$emit('toggle-sidebar')">
+      <MdiIcon :path="collapsed ? mdiChevronRight : mdiChevronLeft" :size="18" />
+    </button>
 
     <!-- 快捷全局搜索入口 (Cmd+K) -->
     <button
       type="button"
       class="sidebar-search-trigger"
-      aria-label="打开全站指令搜索面板"
+      aria-label="打开全站指令搜索面板" title="全站搜索 · Ctrl / ⌘ K"
       @click="openCommandPalette"
     >
       <MdiIcon class="search-trigger-icon" :path="mdiMagnify" :size="13" />
@@ -26,7 +30,7 @@
       <!-- 全部 All -->
       <button
         type="button"
-        class="category-item all-item"
+        class="category-item all-item" :title="'全站 Agents 总览 · ' + totalSitesCount"
         :class="{ 'is-active': highlightId === 'all' }"
         :aria-pressed="highlightId === 'all'"
         @click="$emit('select-category', 'all')"
@@ -47,7 +51,7 @@
         >
           <button
             type="button"
-            class="category-item"
+            class="category-item" :title="category.name + ' · ' + category.sites.length"
             :class="{ 'is-active': highlightId === String(category.id) }"
             :aria-pressed="highlightId === String(category.id)"
             @click="$emit('select-category', category.id)"
@@ -61,47 +65,24 @@
         </li>
       </ul>
 
-      <!-- 🌟 精选专区入口 (Boutique Showcase Badges) -->
       <div class="showcase-section">
-        <div class="showcase-divider">
-          <span class="divider-label">精选特色专区</span>
-        </div>
-
-        <!-- ⚡ Skills 独立页面入口 -->
-        <router-link
-          to="/skills"
-          class="showcase-entry-card skill-entry"
-        >
-          <div class="entry-icon-wrap skill-icon-wrap">
-            <MdiIcon :path="mdiLightningBolt" :size="14" />
-          </div>
-          <div class="entry-text">
-            <div class="entry-title-row">
-              <span class="entry-title">精选 Skills 专区</span>
-              <span class="entry-count-pill skill-pill">{{ totalSkillsCount }}款</span>
-            </div>
-            <span class="entry-desc">Prompt SOP 与行动规范</span>
-          </div>
-          <MdiIcon class="entry-arrow" :path="mdiChevronRight" :size="12" />
-        </router-link>
-
-        <!-- 🔌 MCP 独立页面入口 -->
-        <router-link
-          to="/mcp"
-          class="showcase-entry-card mcp-entry"
-        >
-          <div class="entry-icon-wrap mcp-icon-wrap">
-            <MdiIcon :path="mdiPlus" :size="14" />
-          </div>
-          <div class="entry-text">
-            <div class="entry-title-row">
-              <span class="entry-title">精选 MCP 协议中心</span>
-              <span class="entry-count-pill mcp-pill">{{ totalMcpCount }}款</span>
-            </div>
-            <span class="entry-desc">多客户端 JSON 配置生成</span>
-          </div>
-          <MdiIcon class="entry-arrow" :path="mdiChevronRight" :size="12" />
-        </router-link>
+        <div class="showcase-divider">精选特色专区</div>
+        <ul class="category-list">
+          <li v-for="entry in showcaseLinks" :key="entry.to" class="category-list-entry">
+            <router-link
+              :to="entry.to"
+              :title="entry.label"
+              :aria-label="entry.label"
+              class="category-item showcase-link"
+            >
+              <span class="category-icon" aria-hidden="true">
+                <MdiIcon :path="entry.icon" :size="14" />
+              </span>
+              <span class="category-name">{{ entry.label }}</span>
+              <MdiIcon class="entry-arrow" :path="mdiChevronRight" :size="12" />
+            </router-link>
+          </li>
+        </ul>
       </div>
     </nav>
 
@@ -143,8 +124,9 @@ import {
   mdiMagnify,
   mdiViewGrid,
   mdiLightningBolt,
-  mdiPlus,
+  mdiPowerPlug,
   mdiChevronRight,
+  mdiChevronLeft,
   mdiWhiteBalanceSunny,
   mdiWeatherNight,
   mdiInformationOutline,
@@ -153,20 +135,16 @@ import {
 } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 import { useThemeStore } from '@/stores/theme.js'
-import { skillCategories, mcpCategories } from '@/mock/skills_and_mcp_seeds.js'
 import { categoryIconPath } from '@/utils/categoryIcons.js'
 
 const themeStore = useThemeStore()
-
-const totalSkillsCount = computed(() => {
-  return skillCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)
-})
-
-const totalMcpCount = computed(() => {
-  return mcpCategories.reduce((total, cat) => total + (cat.sites?.length || 0), 0)
-})
+const showcaseLinks = [
+  { to: '/skills', label: '精选 Skills 专区', icon: mdiLightningBolt },
+  { to: '/mcp', label: '精选 MCP 协议中心', icon: mdiPowerPlug },
+]
 
 const props = defineProps({
+  collapsed: Boolean,
   title: {
     type: String,
     default: 'AI Agent 导航',
@@ -187,7 +165,7 @@ const props = defineProps({
   },
 })
 
-defineEmits(['select-category'])
+defineEmits(['select-category', 'toggle-sidebar'])
 
 const highlightId = computed(() => props.highlightCategoryId ?? props.activeCategoryId)
 
@@ -206,7 +184,8 @@ const handleLogoError = (e) => {
 
 <style scoped>
 .sidebar {
-  width: 250px;
+  position: relative;
+  width: 226px;
   height: 100vh;
   background: var(--color-background);
   border-right: 1px solid var(--color-border);
@@ -217,7 +196,8 @@ const handleLogoError = (e) => {
 }
 
 .logo-section {
-  padding: 18px 16px 12px;
+  padding: 12px 16px;
+  min-height: 64px;
   display: flex;
   align-items: center;
   gap: 10px;
@@ -410,135 +390,26 @@ const handleLogoError = (e) => {
   font-weight: 500;
 }
 
-/* 精选专区入口卡片 */
 .showcase-section {
-  margin-top: 14px;
-  padding-top: 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--color-border);
 }
 
 .showcase-divider {
-  display: flex;
-  align-items: center;
-  padding: 0 4px 4px;
-}
-
-.divider-label {
+  padding: 0 10px 4px;
   font-size: var(--text-label-sm);
-  font-weight: 700;
+  font-weight: 600;
   color: var(--color-text-subtle);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
 }
 
-.showcase-entry-card {
-  display: flex;
-  align-items: center;
-  gap: 9px;
-  padding: 8px 10px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
-  background: var(--color-background-soft);
-  cursor: pointer;
-  transition: all var(--duration-feedback) ease-out;
+.showcase-link {
   text-decoration: none;
-  color: inherit;
-}
-
-.showcase-entry-card:hover {
-  transform: translateY(-1px);
-}
-
-.showcase-entry-card:active {
-  transform: scale(0.96);
-}
-
-.skill-entry:hover {
-  border-color: var(--color-domain-ui);
-  background: var(--color-domain-ui-bg);
-}
-
-.mcp-entry:hover {
-  border-color: var(--color-domain-dev);
-  background: var(--color-domain-dev-bg);
-}
-
-.entry-icon-wrap {
-  width: 28px;
-  height: 28px;
-  border-radius: var(--radius-sm);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.skill-icon-wrap {
-  background: var(--color-domain-ui-bg);
-  color: var(--color-domain-ui);
-}
-
-.mcp-icon-wrap {
-  background: var(--color-domain-dev-bg);
-  color: var(--color-domain-dev);
-}
-
-.entry-text {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 1px;
-}
-
-.entry-title-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.entry-title {
-  font-size: var(--text-label-sm);
-  font-weight: 700;
-  color: var(--color-heading);
-}
-
-.entry-count-pill {
-  font-size: var(--text-label-xs);
-  padding: 1px 5px;
-  border-radius: var(--radius-pill);
-  font-weight: 700;
-}
-
-.skill-pill {
-  background: var(--color-domain-ui-bg);
-  color: var(--color-domain-ui);
-}
-
-.mcp-pill {
-  background: var(--color-domain-dev-bg);
-  color: var(--color-domain-dev);
-}
-
-.entry-desc {
-  font-size: var(--text-label-sm);
-  color: var(--color-text-subtle);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 
 .entry-arrow {
-  font-size: var(--text-label-sm);
+  flex-shrink: 0;
   color: var(--color-text-subtle);
-  transition: transform var(--duration-feedback) ease-out;
-}
-
-.showcase-entry-card:hover .entry-arrow {
-  transform: translateX(2px);
-  color: var(--color-heading);
 }
 
 /* 底部区域 */
@@ -576,6 +447,33 @@ const handleLogoError = (e) => {
 }
 
 /* 移动端与平板隐藏侧边栏，由顶部 Omnibox 抽屉接管 */
+.side-toggle {
+  position: absolute;
+  right: 8px;
+  top: 17px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-background);
+  display: grid;
+  place-items: center;
+  color: var(--color-text-meta);
+  cursor: pointer;
+}
+.side-toggle:hover { color: var(--color-accent); background: var(--color-accent-bg); }
+.sidebar.collapsed { width: 72px; }
+.collapsed .side-toggle { right: 3px; width: 21px; height: 26px; padding: 0; z-index: 22; top: 19px; }
+.collapsed .logo-section { padding-left: 8px; padding-right: 0; }
+.collapsed .sidebar-search-trigger, .collapsed .category-item { justify-content: center; padding-inline: 0; }
+.collapsed .category-nav { padding: 0 10px; }
+.collapsed .category-item { height: 40px; }
+.collapsed .category-icon { transform: scale(1.2); }
+.collapsed .sidebar-footer { flex-wrap: wrap; padding: 6px; gap: 3px; }
+.collapsed .footer-link { flex: 1 0 40%; padding: 0; }
+.collapsed .site-branding, .collapsed .search-trigger-text, .collapsed .sidebar-kbd,
+.collapsed .category-name, .collapsed .category-count,
+.collapsed .entry-arrow, .collapsed .showcase-divider { display: none; }
 @media (max-width: 1024px) {
   .sidebar {
     display: none !important;

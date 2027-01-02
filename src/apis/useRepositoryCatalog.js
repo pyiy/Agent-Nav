@@ -1,11 +1,12 @@
-import { computed, ref } from 'vue'
+import { computed, ref, shallowRef } from 'vue'
 import { normalizeGitHubRepository } from './useRepositoryUpdates.js'
 
 const CATALOG_URL = '/data/repository-catalog.json'
 const INDEX_URL = '/data/repository-index.json'
 
-const catalog = ref({ generatedAt: '', repositories: {} })
-const index = ref({ generatedAt: '', repositories: {} })
+// Parsed snapshots are replaced atomically and never edited in place.
+const catalog = shallowRef({ generatedAt: '', repositories: {} })
+const index = shallowRef({ generatedAt: '', repositories: {} })
 const loading = ref(false)
 const error = ref(null)
 let catalogLoadPromise = null

@@ -32,6 +32,15 @@ const entries = [
   },
 ]
 
+test('empty queries preserve filter order and later text searches still build accurate matches', () => {
+  const search = createDirectorySearch(entries)
+
+  assert.deepEqual(search.search('', { capability: 'MCP' }).map(({ item }) => item.id), ['openchamber'])
+  assert.deepEqual(search.search('').map(({ item }) => item.id), entries.map(({ id }) => id))
+  assert.equal(search.search('openchmber')[0].item.id, 'openchamber')
+  assert.ok(search.search('pinyin').some(({ item }) => item.id === 'pinyin-studio'))
+})
+
 test('directory search ranks fuzzy name matches before description matches', () => {
   const search = createDirectorySearch(entries)
   const results = search.search('openchmber')

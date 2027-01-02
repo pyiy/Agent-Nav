@@ -1,18 +1,8 @@
 import { normalizeGitHubRepository } from '@/apis/useRepositoryUpdates.js'
 import { mockData } from '@/mock/navigation_data.js'
-import { matchCapabilities } from '@/utils/capabilityPatterns.js'
+import { capabilityEvidence, CAPABILITY_PATTERNS, deriveMobileSupport } from '@/utils/capabilityPatterns.js'
 
-export const CAPABILITY_FILTERS = [
-  '多 Agent',
-  'MCP 扩展',
-  '长期记忆',
-  '本地部署',
-  '终端工作流',
-  '写作/笔记',
-  '数据/研究',
-  '工作流自动化',
-  'Bot',
-]
+export const CAPABILITY_FILTERS = Object.keys(CAPABILITY_PATTERNS)
 
 export const MAX_COMPARE_ITEMS = 4
 const COMPARE_STORAGE_KEY = 'agent_nav_compare_keys_v1'
@@ -35,36 +25,17 @@ export function getSitePlatforms(site = {}, catalogInfo = null) {
   return ['web']
 }
 
+export function getSiteMobileSupport(site = {}, catalogInfo = null) {
+  const source = catalogInfo || site || {}
+  return deriveMobileSupport(source)
+}
+
 export function getSiteShortDescription(site = {}, catalogInfo = null, fallback = '') {
   return site?.description || catalogInfo?.shortDescription || fallback
 }
 
 export function getSiteCapabilities(site = {}, catalogInfo = null) {
-  const info = catalogInfo || {}
-  // 瘦索引已带预计算 capabilities（sync 脚本用同一套正则生成）；
-  // 完整 catalog 或旧索引没有该字段时，回退到文本匹配。
-  const precomputed = Array.isArray(info.capabilities) ? info.capabilities : null
-  const searchableText = [
-    site?.name,
-    site?.tag,
-    getSiteShortDescription(site, info),
-    ...(site?.features || []),
-    ...(info.features || []),
-    ...(info.topics || []),
-    info.detailedDescription,
-  ]
-    .filter(Boolean)
-    .join(' ')
-    .toLowerCase()
-
-  const matched = precomputed
-    ? [...new Set([...precomputed, ...matchCapabilities(searchableText)])]
-    : matchCapabilities(searchableText)
-
-  if (site?.tag && String(site.tag).toLowerCase() === 'bot' && !matched.includes('Bot')) {
-    matched.push('Bot')
-  }
-  return matched
+  return Object.keys(capabilityEvidence(site, catalogInfo || {}))
 }
 
 export function getCompareKey(categoryId, siteId) {

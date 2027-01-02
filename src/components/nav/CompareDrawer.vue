@@ -1,149 +1,75 @@
 <template>
-  <aside v-if="compareEntries.length || notice" ref="drawerRef" class="compare-drawer" aria-label="产品对比">
-    <div v-if="notice" class="compare-notice-banner" role="status" aria-live="polite">
-      <span>{{ notice }}</span>
-    </div>
+  <aside ref="drawerRef" class="compare-drawer" aria-label="产品对比" @keydown.esc="expanded = false">
+    <div v-if="notice" class="compare-notice-banner" role="status">{{ notice }}</div>
     <div v-if="compareEntries.length" class="compare-drawer-inner">
       <div class="compare-drawer-header">
-        <div class="header-left">
-          <span class="compare-badge">对比中</span>
-          <h2 class="compare-title">多工具对比 ({{ compareEntries.length }}/4)</h2>
+        <div class="compare-chips-row">
+          <span v-for="entry in compareEntries" :key="entry.key" class="compare-chip" :title="entry.site.name">
+            <img :src="entry.site.icon" :alt="entry.site.name" class="chip-icon" @error="handleImageError" />
+            <span class="chip-name">{{ entry.site.name }}</span>
+            <button class="chip-remove-btn" :aria-label="'移除 ' + entry.site.name" @click="$emit('remove-compare', entry.key)">
+              <MdiIcon :path="mdiClose" :size="14" />
+            </button>
+          </span>
         </div>
-        <div class="header-actions">
-          <button
-            type="button"
-            class="compare-clear-btn"
-            aria-label="清空对比清单"
-            @click="$emit('clear-compare')"
-          >
-            清空
-          </button>
-          <button
-            type="button"
-            class="compare-close-btn"
-            aria-label="关闭对比抽屉"
-            title="关闭对比抽屉"
-            @click="$emit('clear-compare')"
-          >
-            <MdiIcon :path="mdiClose" :size="14" />
-          </button>
-        </div>
+        <button class="compare-clear-btn" aria-label="清空对比清单" @click="$emit('clear-compare')">清空</button>
+        <button class="expand" :aria-expanded="expanded" @click="expanded = !expanded">
+          {{ expanded ? '收起' : '对比' }} {{ compareEntries.length }}/4
+          <MdiIcon :path="expanded ? mdiChevronDown : mdiChevronUp" :size="16" />
+        </button>
       </div>
-
-      <!-- 选择标签胶囊 -->
-      <div class="compare-chips-row">
-        <span
-          v-for="entry in compareEntries"
-          :key="entry.key"
-          class="compare-chip"
-        >
-          <img :src="entry.site.icon" :alt="entry.site.name" class="chip-icon" @error="handleImageError" />
-          <span class="chip-name">{{ entry.site.name }}</span>
-          <button
-            type="button"
-            class="chip-remove-btn"
-            :aria-label="`移除 ${entry.site.name}`"
-            :title="`移除 ${entry.site.name}`"
-            @click="$emit('remove-compare', entry.key)"
-          >
-            <MdiIcon :path="mdiClose" :size="12" />
-          </button>
-        </span>
-      </div>
-
-      <!-- 对比表格 -->
-      <div class="compare-table-wrapper">
-        <table class="compare-table">
-          <thead>
-            <tr>
+      <template v-if="expanded">
+        <label class="diff"><input v-model="differencesOnly" type="checkbox" />只看差异</label>
+        <div class="compare-table-wrapper">
+          <table class="compare-table">
+            <thead><tr>
               <th scope="col" class="dimension-col">对比维度</th>
-              <th
-                v-for="entry in compareEntries"
-                :key="entry.key"
-                scope="col"
-                class="tool-col"
-              >
-                <div class="tool-th-inner">
-                  <span class="tool-th-name">{{ entry.site.name }}</span>
-                  <a :href="entry.site.url" target="_blank" rel="noopener noreferrer" class="th-link">
-                    主页
-                    <MdiIcon :path="mdiOpenInNew" :size="11" />
-                  </a>
-                </div>
+              <th v-for="entry in compareEntries" :key="entry.key" scope="col" class="tool-col">
+                <a :href="entry.site.url" target="_blank" rel="noopener noreferrer" class="th-link">
+                  {{ entry.site.name }} <MdiIcon :path="mdiOpenInNew" :size="13" />
+                </a>
               </th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">所属分类</th>
-              <td v-for="entry in compareEntries" :key="`${entry.key}-cat`">
-                <span class="cat-pill">{{ entry.category?.name || '未分类' }}</span>
-              </td>
-            </tr>
-            <tr v-if="compareEntries.some((entry) => typeof entry.catalogInfo?.stars === 'number')">
-              <th scope="row">GitHub Stars</th>
-              <td v-for="entry in compareEntries" :key="`${entry.key}-stars`" class="numeric-cell">
-                {{ formatStars(entry.catalogInfo?.stars) }}
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">适用平台</th>
-              <td v-for="entry in compareEntries" :key="`${entry.key}-plat`">
-                {{ entry.platforms?.length ? entry.platforms.join('、') : 'Web' }}
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">核心能力</th>
-              <td v-for="entry in compareEntries" :key="`${entry.key}-cap`">
-                <div class="caps-cell">
-                  <span v-for="cap in entry.capabilities" :key="cap" class="cell-cap-tag">
-                    {{ cap }}
-                  </span>
-                  <span v-if="!entry.capabilities?.length" class="empty-text">基础导航</span>
-                </div>
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">技术栈</th>
-              <td v-for="entry in compareEntries" :key="`${entry.key}-lang`">
-                {{ entry.catalogInfo?.language || '暂无记录' }}
-              </td>
-            </tr>
-            <tr>
-              <th scope="row">Last Update</th>
-              <td v-for="entry in compareEntries" :key="`${entry.key}-update`" class="numeric-cell">
-                {{ formatLastUpdate(entry.catalogInfo?.pushedAt) }}
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+            </tr></thead>
+            <tbody>
+              <tr v-for="dimension in dimensions" :key="dimension.name">
+                <th scope="row" class="dimension-col">{{ dimension.name }}</th>
+                <td v-for="(value, index) in dimension.values" :key="compareEntries[index].key" :class="{ 'numeric-cell': dimension.numeric }">{{ value }}</td>
+              </tr>
+              <tr v-if="!dimensions.length"><td :colspan="1 + compareEntries.length">当前项目没有可显示的差异</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </template>
     </div>
   </aside>
 </template>
 
 <script setup>
-import { onBeforeUnmount, onMounted, ref, watch, nextTick } from 'vue'
-import { mdiClose, mdiOpenInNew } from '@mdi/js'
+import { computed, onBeforeUnmount, onMounted, ref, watch, nextTick } from 'vue'
+import { mdiClose, mdiOpenInNew, mdiChevronUp, mdiChevronDown } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
-import { formatStars } from '@/utils/catalogHelpers.js'
+import { CAPABILITY_FILTERS } from '@/utils/catalogHelpers.js'
+import { evidenceLabels } from '@/utils/capabilityPatterns.js'
 import { formatIsoDate } from '@/utils/formatDate.js'
 
-const props = defineProps({
-  compareEntries: {
-    type: Array,
-    default: () => [],
-  },
-  notice: {
-    type: String,
-    default: '',
-  },
-})
-
+const props = defineProps({ compareEntries: Array, notice: String })
 defineEmits(['remove-compare', 'clear-compare'])
+const expanded = ref(false)
+const differencesOnly = ref(false)
+const platformNames = { macos: 'macOS', windows: 'Windows', android: 'Android', ios: 'iOS', web: 'Web' }
+const fields = [
+  { name: '所属分类', get: row => row.category.name },
+  { name: '功能摘要', get: row => row.site.description },
+  { name: 'GitHub Stars', get: row => row.info?.stars?.toLocaleString('en-US'), numeric: true },
+  { name: '最近更新', get: row => formatIsoDate(row.info?.pushedAt), numeric: true },
+  { name: '开发语言', get: row => row.info?.language },
+  { name: '适用平台', get: row => row.platforms.map(id => platformNames[id] || id).sort().join('、') },
+  ...CAPABILITY_FILTERS.map(name => ({ name, get: row => evidenceLabels[row.evidence[name]?.level || 0] })),
+]
+const dimensions = computed(() => fields.map(({ name, get, numeric }) => ({
+  name, numeric, values: props.compareEntries.map(entry => get(entry) || '暂无资料'),
+})).filter(field => !differencesOnly.value || new Set(field.values).size > 1))
 
-// 抽屉实际高度写回 CSS 变量，让滚动区预留的底部余量始终等于抽屉高度，
-// 避免固定 340px 余量小于抽屉实际高度时末尾条目被遮挡。
 const drawerRef = ref(null)
 let resizeObserver = null
 
@@ -171,9 +97,9 @@ watch(() => [props.compareEntries.length, props.notice], async () => {
 
 onBeforeUnmount(() => {
   resizeObserver?.disconnect()
+  drawerRef.value?.closest('.nav-layout')?.style.removeProperty('--compare-drawer-clearance')
 })
 
-const formatLastUpdate = (val) => formatIsoDate(val) || '暂无记录'
 
 const handleImageError = (e) => {
   e.target.src = '/logo.png'
@@ -185,7 +111,7 @@ const handleImageError = (e) => {
   position: fixed;
   bottom: 20px;
   right: 24px;
-  left: 274px;
+  left: var(--compare-left, 250px);
   max-width: 1000px;
   margin: 0 auto;
   z-index: 1000;
@@ -218,49 +144,12 @@ const handleImageError = (e) => {
   }
 }
 
-.compare-drawer-inner {
-  padding: 16px 20px;
-  max-height: 480px;
-  overflow-y: auto;
-}
-
-.compare-drawer-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--color-border);
-}
-
-.header-left {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.compare-badge {
-  font-size: 11px;
-  font-weight: 700;
-  padding: 2px 7px;
-  border-radius: 4px;
-  background: var(--color-accent-fill);
-  color: var(--color-on-primary);
-}
-
-.compare-title {
-  margin: 0;
-  font-size: 16px;
-  font-weight: 700;
-  color: var(--color-heading);
-}
-
-.header-actions {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
+.compare-drawer-inner { padding: 10px 14px; max-height: 65dvh; overflow-y: auto; }
+.compare-drawer-header { display: flex; align-items: center; gap: 8px; }
+.expand { display: flex; align-items: center; color: var(--color-on-primary); background: var(--color-accent-fill); border: 0; padding: 8px 10px; gap: 4px; border-radius: var(--radius-md); font-size: var(--text-caption); cursor: pointer; white-space: nowrap; }
+.diff { display: inline-flex; align-items: center; gap: 6px; margin-top: 10px; font-size: var(--text-caption); cursor: pointer; }
 .compare-clear-btn {
+  white-space: nowrap;
   background: transparent;
   border: 1px solid var(--color-border);
   border-radius: 6px;
@@ -276,30 +165,9 @@ const handleImageError = (e) => {
   border-color: var(--color-danger-border);
 }
 
-.compare-close-btn {
-  background: transparent;
-  border: none;
-  font-size: 16px;
-  color: var(--color-text-meta);
-  cursor: pointer;
-  padding: 2px 6px;
-  border-radius: 6px;
-}
-
-.compare-close-btn:hover {
-  background: var(--color-background-mute);
-  color: var(--color-heading);
-}
-
-.compare-chips-row {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 0;
-  flex-wrap: wrap;
-}
-
+.compare-chips-row { display: flex; flex: 1; min-width: 0; gap: 5px; }
 .compare-chip {
+  min-width: 0;
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -317,6 +185,9 @@ const handleImageError = (e) => {
 }
 
 .chip-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   font-weight: 600;
   color: var(--color-heading);
 }
@@ -335,7 +206,8 @@ const handleImageError = (e) => {
 }
 
 .compare-table-wrapper {
-  overflow-x: auto;
+  max-height: 44dvh;
+  overflow: auto;
   margin-top: 6px;
 }
 
@@ -353,6 +225,7 @@ const handleImageError = (e) => {
 }
 
 .numeric-cell {
+  text-align: right;
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum";
 }
@@ -369,53 +242,17 @@ const handleImageError = (e) => {
   background: var(--color-background-soft);
 }
 
-.tool-th-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+.compare-table thead { position: sticky; top: 0; z-index: 1; }
+.dimension-col { position: sticky; left: 0; min-width: 90px; }
+.th-link { color: var(--color-accent); font-weight: 600; }
+@media (max-width: 760px) {
+  .chip-name { display: none; }
+  .compare-chip { padding: 4px 2px; gap: 1px; }
+  .compare-chip img { width: 15px; height: 15px; }
+  .compare-drawer-inner { padding: 8px; }
+  .compare-drawer-header { flex-wrap: wrap; gap: 4px; }
+  .compare-chips-row { flex-wrap: wrap; }
 }
-
-.tool-th-name {
-  font-weight: 700;
-  color: var(--color-heading);
-}
-
-.th-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 3px;
-  font-size: 11px;
-  color: var(--color-accent);
-  text-decoration: none;
-}
-
-.cat-pill {
-  font-size: 11px;
-  padding: 2px 6px;
-  border-radius: 4px;
-  background: var(--color-background-mute);
-}
-
-.caps-cell {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 4px;
-}
-
-.cell-cap-tag {
-  font-size: 11px;
-  padding: 1px 6px;
-  border-radius: 4px;
-  background: var(--color-accent-bg);
-  color: var(--color-accent);
-}
-
-.empty-text {
-  color: var(--color-text-subtle);
-  font-size: 12px;
-}
-
 @media (max-width: 1024px) {
   .compare-drawer {
     left: 16px;

@@ -3,7 +3,7 @@ import { realpathSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { mockData } from '../src/mock/user_data/pyiy_agent_nav.js'
-import { matchCapabilities } from '../src/utils/capabilityPatterns.js'
+import { capabilityEvidence, deriveMobileSupport } from '../src/utils/capabilityPatterns.js'
 
 const rootDirectory = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const outputPath = resolve(rootDirectory, 'public/data/repository-catalog.json')
@@ -45,6 +45,21 @@ const getCatalogSites = (catalogMockData = mockData) =>
   (catalogMockData.categories || [])
     .flatMap((category) => category.sites || [])
     .filter((site) => site.githubRepo)
+
+// Keep matching levels in the index and fetch source excerpts only on demand.
+export function buildRepositoryIndex(catalog) {
+  const repositories = {}
+  for (const [key, record] of Object.entries(catalog.repositories)) {
+    const evidence = capabilityEvidence({}, record)
+    const capabilities = Object.keys(evidence)
+    const { stars, pushedAt, language, platforms } = record
+    repositories[key] = {
+      stars, pushedAt, language, platforms, mobileSupport: deriveMobileSupport(record), capabilities,
+      directCapabilities: capabilities.filter(name => evidence[name].level === 2),
+    }
+  }
+  return { ...catalog, repositories }
+}
 
 const readExistingCatalog = async (catalogOutputPath = outputPath) => {
   try {
@@ -647,7 +662,7 @@ export async function syncCatalog(options = {}) {
   for (const item of evidence) {
     const repositoryKey = sitesByRepository.get(item.requestedRepository.toLowerCase())?.githubRepo || item.requestedRepository
     if (item.reusedExistingContent && item.existingRecord) {
-      nextRepositories[repositoryKey] = {
+      const nextRecord = {
         ...item.existingRecord,
         repository: item.repository,
         htmlUrl: item.metadata.html_url,
@@ -662,6 +677,10 @@ export async function syncCatalog(options = {}) {
         topics: item.metadata.topics || [],
         sourcePushedAt: item.metadata.pushed_at,
       }
+      nextRepositories[repositoryKey] = {
+        ...nextRecord,
+        mobileSupport: deriveMobileSupport(nextRecord),
+      }
       continue
     }
 
@@ -671,7 +690,7 @@ export async function syncCatalog(options = {}) {
       .map(({ id }) => id)
       .filter((id) => platformEvidence[id].length)
 
-    nextRepositories[repositoryKey] = {
+    const nextRecord = {
       repository: item.repository,
       htmlUrl: item.metadata.html_url,
       homepage: item.metadata.homepage || '',
@@ -697,6 +716,10 @@ export async function syncCatalog(options = {}) {
       sourcePushedAt: item.metadata.pushed_at,
       contentSource: 'github-readme',
     }
+    nextRepositories[repositoryKey] = {
+      ...nextRecord,
+      mobileSupport: deriveMobileSupport(nextRecord),
+    }
   }
 
   const output = {
@@ -710,34 +733,7 @@ export async function syncCatalog(options = {}) {
   await mkdir(dirname(catalogOutputPath), { recursive: true })
   await writeFile(catalogOutputPath, JSON.stringify(output, null, 2) + '\n')
 
-  // Slim index for first paint: only ranking / badge / filter fields the home page,
-  // search and command palette actually read. Audit payloads (platformEvidence,
-  // detailedDescription, features, topics, latestRelease, …) stay in the full
-  // catalog, fetched on demand by /admin and the product detail page.
-  // `capabilities` is precomputed with the same patterns the browser uses, so the
-  // capability filter works identically on the slim index and the full catalog.
-  const indexOutput = {
-    generatedAt: output.generatedAt,
-    repositoryCount: output.repositoryCount,
-    repositories: Object.fromEntries(
-      Object.entries(output.repositories).map(([key, record]) => {
-        const capabilityText = [
-          record.shortDescription,
-          ...(record.features || []),
-          ...(record.topics || []),
-          record.detailedDescription,
-        ].filter(Boolean).join(' ').toLowerCase()
-        const slim = {
-          stars: record.stars,
-          pushedAt: record.pushedAt,
-          language: record.language,
-          platforms: record.platforms,
-          capabilities: matchCapabilities(capabilityText),
-        }
-        return [key, slim]
-      }),
-    ),
-  }
+  const indexOutput = buildRepositoryIndex(output)
   await writeFile(resolve(dirname(catalogOutputPath), 'repository-index.json'), JSON.stringify(indexOutput, null, 2) + '\n')
   console.log('Repository catalog updated: ' + evidence.length + '/' + targetRepositories.length)
   console.log('Chinese README feature summaries refreshed: ' + evidence.length)

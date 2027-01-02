@@ -42,6 +42,9 @@ export default defineConfig(({ mode }) => {
     resolve: {
       alias: {
         '@': fileURLToPath(new URL('./src', import.meta.url)),
+        // All SFC templates are compiled by Vite. Pin CommonJS consumers (including
+        // vuedraggable) to the same runtime instead of bundling Vue's compiler too.
+        vue: 'vue/dist/vue.runtime.esm-bundler.js',
       },
     },
     server: {

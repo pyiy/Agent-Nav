@@ -1,150 +1,55 @@
 <template>
   <div class="directory-toolbar-wrapper">
-    <!-- 精炼紧凑的标题与指标区 -->
-    <section class="directory-hero" aria-labelledby="directory-title">
-      <!-- 卷首版次行：年鉴的刊头，只承载版次、收录数与数据更新日 -->
-      <div class="masthead-line">
-        <span class="masthead-vol">Vol.{{ editionMajor }} · {{ editionDateLabel }}</span>
-        <span class="masthead-catalog">
-          收录 <strong>{{ totalSiteCount }}</strong> 款
-          <template v-if="lastUpdatedLabel">
-            <span class="masthead-sep">·</span>
-            数据更新 <strong>{{ lastUpdatedLabel }}</strong>
-          </template>
-        </span>
-      </div>
-
-      <div class="hero-header-row">
-        <h1 id="directory-title" class="hero-title">开源 AI Agent 智能体索引</h1>
-        <div class="directory-stats-badge" aria-label="索引数据汇总">
-          <span class="stats-dot"></span>
-          <span class="stats-text">
-            <strong>{{ filteredSiteCount }}</strong> 款已索引
-            <span class="stats-sep">·</span>
-            <strong>{{ visibleCategoryCount }}</strong> 大分类
-          </span>
-        </div>
-      </div>
-    </section>
-
-    <!-- 筛选工具条 -->
+    <header class="directory-heading">
+      <h1>AI Agent 工具索引</h1>
+      <span class="result-count" role="status">{{ filteredSiteCount }} 款 · {{ visibleCategoryCount }} 个分类</span>
+      <span v-if="lastUpdatedLabel" class="edition">Vol.2 · {{ lastUpdatedLabel }} 更新</span>
+    </header>
     <section class="directory-toolbar" aria-label="工具筛选">
-      <!-- 平台快捷筛选 -->
-      <div class="quick-filters-row">
-        <div class="directory-quick-filters" role="group" aria-label="平台快捷筛选">
-          <button
-            v-for="filter in quickFilters"
-            :key="filter.id"
-            type="button"
-            class="filter-pill"
-            :class="{ 'is-active': activeQuickFilter === filter.id }"
-            :aria-pressed="activeQuickFilter === filter.id"
-            @click="$emit('update:activeQuickFilter', filter.id)"
-          >
-            <MdiIcon v-if="filter.icon" :path="filter.icon" :size="15" />
-            {{ filter.label }}
+      <div class="toolbar-topline">
+        <div class="scope-tabs" role="group" aria-label="浏览范围">
+          <button v-for="tab in tabs" :key="tab.id" :aria-pressed="scope === tab.id" @click="chooseScope(tab.id)">
+            <MdiIcon v-if="tab.icon" :path="tab.icon" :size="16" />{{ tab.label }} <span>{{ tab.count }}</span>
           </button>
         </div>
-
-        <!-- 视图切换 (网格/列表) -->
-        <div class="view-mode-toggle" role="group" aria-label="查看方式">
-          <button
-            type="button"
-            :class="{ 'is-active': viewMode === 'grid' }"
-            :aria-pressed="viewMode === 'grid'"
-            aria-label="网格查看"
-            title="网格查看"
-            @click="$emit('update:viewMode', 'grid')"
-          >
-            <MdiIcon :path="mdiViewGrid" :size="17" />
-          </button>
-          <button
-            type="button"
-            :class="{ 'is-active': viewMode === 'list' }"
-            :aria-pressed="viewMode === 'list'"
-            aria-label="列表查看"
-            title="列表查看"
-            @click="$emit('update:viewMode', 'list')"
-          >
-            <MdiIcon :path="mdiViewList" :size="17" />
+        <div class="toolbar-actions">
+          <div class="modes" role="group" aria-label="查看方式">
+            <button v-for="mode in modes" :key="mode.id" :aria-pressed="viewMode === mode.id" :title="mode.label + '查看'" :aria-label="mode.label + '查看'" @click="emit('view', mode.id)">
+              <MdiIcon :path="mode.icon" :size="17" /><span>{{ mode.label }}</span>
+            </button>
+          </div>
+          <button v-if="query" class="query-chip" @click="emit('clear-query')">{{ query }} ×</button>
+          <button v-if="chips.length || query || sortMode !== 'default' || favoritesOnly" class="reset-button" @click="emit('clear-filters')">重置</button>
+        </div>
+      </div>
+      <div class="filter-row" role="group" aria-label="平台筛选">
+        <span class="filter-label">平台</span>
+        <div class="filter-options">
+          <button v-for="filter in quickFilters" :key="filter.id" class="filter-pill" :aria-pressed="platform === filter.id" @click="platform = filter.id">
+            <MdiIcon v-if="filter.icon" :path="filter.icon" :size="15" />{{ filter.label }}
           </button>
         </div>
       </div>
-
-      <!-- 能力胶囊标签行 -->
-      <div class="capability-pills-row" aria-label="能力标签">
-        <span class="pills-label">能力标签:</span>
-        <div class="pills-container">
-          <button
-            type="button"
-            class="cap-pill"
-            :class="{ 'is-active': activeCapability === 'all' }"
-            @click="$emit('update:activeCapability', 'all')"
-          >
-            全部
-          </button>
-          <button
-            v-for="capability in capabilityFilters"
-            :key="capability"
-            type="button"
-            class="cap-pill"
-            :class="{
-              'is-active': activeCapability === capability,
-              'cap-pill-bot': capability === 'Bot'
-            }"
-            @click="$emit('update:activeCapability', capability)"
-          >
-            {{ capability }}
-          </button>
+      <div class="filter-row capability-row" role="group" aria-label="能力标签筛选">
+        <span class="filter-label">能力</span>
+        <div class="filter-options">
+          <button class="filter-pill" :aria-pressed="capability === 'all'" @click="capability = 'all'">全部</button>
+          <button v-for="item in capabilityFilters" :key="item" class="filter-pill" :class="{ 'is-bot': item === 'Bot' }" :aria-pressed="capability === item" @click="capability = item">{{ item }}</button>
         </div>
       </div>
-
-      <!-- 排序与下拉组合行 -->
-      <div class="filter-dropdowns-row">
-        <!-- 分类选择 -->
-        <label class="toolbar-select-label">
-          <span class="label-text">分类:</span>
-          <select
-            :value="activeCategoryId"
-            @change="$emit('update:activeCategoryId', $event.target.value)"
-            class="toolbar-select"
-          >
-            <option value="all">全部分类</option>
-            <option
-              v-for="category in categories"
-              :key="category.id"
-              :value="String(category.id)"
-            >
-              {{ category.name }}
-            </option>
-          </select>
+      <div class="filter-row bottom-row">
+        <label class="select-control"><span class="filter-label">分类</span>
+          <select v-model="activeCategory" aria-label="分类筛选"><option value="all">全部分类</option><option v-for="category in categories" :key="category.id" :value="String(category.id)">{{ category.name }}</option></select>
         </label>
-
-        <!-- 排序选择 -->
-        <label class="toolbar-select-label">
-          <span class="label-text">排序:</span>
-          <select
-            :value="sortMode"
-            @change="$emit('update:sortMode', $event.target.value)"
-            class="toolbar-select"
-          >
-            <option value="default">默认顺序</option>
-            <option value="stars">GitHub Stars</option>
-            <option value="name">名称 A-Z</option>
-            <option value="updated">最近更新</option>
-          </select>
+        <label class="select-control"><span class="filter-label">排序</span>
+          <select :value="sortMode" aria-label="排序方式" @change="emit('sort', $event.target.value)"><option value="default">默认顺序</option><option value="stars">GitHub Stars</option><option value="name">名称</option><option value="updated">最近更新</option><option v-if="capabilityFilters.includes(sortMode)" :value="sortMode">{{ sortMode }}</option></select>
+          <button v-if="sortMode !== 'default'" class="direction-button" :title="direction === 'asc' ? '升序，切换降序' : '降序，切换升序'" @click="emit('sort', sortMode)"><MdiIcon :path="direction === 'asc' ? mdiArrowUp : mdiArrowDown" :size="16" /></button>
         </label>
-
-        <!-- 清除全部筛选 -->
-        <button
-          v-if="hasActiveFilters"
-          type="button"
-          class="clear-filters-btn"
-          @click="$emit('clear-filters')"
-        >
-          <MdiIcon :path="mdiClose" :size="13" />
-          清除筛选
-        </button>
+        <span class="filter-summary">显示 {{ filteredSiteCount }} 款工具</span>
+      </div>
+      <div v-if="chips.length || query || favoritesOnly" class="applied-filters" aria-label="已应用筛选">
+        <button v-for="chip in chips" :key="chip.label" @click="chip.clear()">{{ chip.label }} <MdiIcon :path="mdiClose" :size="14" /></button>
+        <button v-if="favoritesOnly && pinnedCount" @click="emit('clear-pinned')">清空收藏</button>
       </div>
     </section>
   </div>
@@ -152,399 +57,53 @@
 
 <script setup>
 import { computed } from 'vue'
-import { mdiClose, mdiViewGrid, mdiViewList } from '@mdi/js'
+import { mdiArrowDown, mdiArrowUp, mdiBookmarkOutline, mdiClose, mdiStarOutline, mdiTableLarge, mdiViewGridOutline, mdiViewListOutline } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
-import pkg from '../../../package.json'
 
-// 刊头版次：主版本号作为卷号，当前年月作为刊期
-const editionMajor = computed(() => {
-  const major = Number(String(pkg.version).split('.')[0])
-  return Number.isFinite(major) && major > 0 ? major : 1
-})
-
-const props = defineProps({
-  filteredSiteCount: { type: Number, default: 0 },
-  visibleCategoryCount: { type: Number, default: 0 },
-  totalSiteCount: { type: Number, default: 0 },
-  lastUpdatedLabel: { type: String, default: '' },
-  categories: { type: Array, default: () => [] },
-  activeCategoryId: { type: String, default: 'all' },
-  activeQuickFilter: { type: String, default: 'all' },
-  activeCapability: { type: String, default: 'all' },
-  sortMode: { type: String, default: 'default' },
-  viewMode: { type: String, default: 'grid' },
-  hasActiveFilters: { type: Boolean, default: false },
-  quickFilters: { type: Array, default: () => [] },
-  capabilityFilters: { type: Array, default: () => [] },
-  editionDate: { type: String, default: '' },
-})
-
-const editionDateLabel = computed(() => {
-  if (props.editionDate) return props.editionDate.slice(0, 7).replace('-', '.')
-  const now = new Date()
-  return `${now.getFullYear()}.${String(now.getMonth() + 1).padStart(2, '0')}`
-})
+const props = defineProps({ categories: { type: Array, default: () => [] }, filteredSiteCount: { type: Number, default: 0 }, visibleCategoryCount: { type: Number, default: 0 }, totalSiteCount: { type: Number, default: 0 }, pinnedCount: { type: Number, default: 0 }, lastUpdatedLabel: { type: String, default: '' }, quickFilters: { type: Array, default: () => [] }, capabilityFilters: { type: Array, default: () => [] }, sortMode: { type: String, default: 'default' }, direction: { type: String, default: 'desc' }, viewMode: { type: String, default: 'grid' }, query: { type: String, default: '' } })
+const activeCategory = defineModel('activeCategoryId', { type: String, default: 'all' })
+const platform = defineModel('activeQuickFilter', { type: String, default: 'all' })
+const capability = defineModel('activeCapability', { type: String, default: 'all' })
+const favoritesOnly = defineModel('favoritesOnly', { type: Boolean, default: false })
+const emit = defineEmits(['clear-filters', 'clear-query', 'clear-pinned', 'sort', 'view'])
+const modes = [{ id: 'grid', label: '网格', icon: mdiViewGridOutline }, { id: 'list', label: '列表', icon: mdiViewListOutline }, { id: 'matrix', label: '矩阵', icon: mdiTableLarge }]
+const tabs = computed(() => [{ id: 'all', label: '全部', count: props.totalSiteCount }, { id: 'featured-agents', label: '头部精选', icon: mdiStarOutline, count: props.categories.find(category => category.id === 'featured-agents')?.sites.length || 0 }, { id: 'saved', label: '我的收藏', icon: mdiBookmarkOutline, count: props.pinnedCount }])
+const scope = computed(() => favoritesOnly.value ? 'saved' : activeCategory.value)
+const filterGroups = computed(() => [{ value: platform.value, label: props.quickFilters.find(item => item.id === platform.value)?.label || platform.value, clear: () => { platform.value = 'all' } }, { value: capability.value, label: capability.value, clear: () => { capability.value = 'all' } }, { value: activeCategory.value, label: props.categories.find(item => String(item.id) === String(activeCategory.value))?.name || activeCategory.value, clear: () => { activeCategory.value = 'all' } }])
+const chips = computed(() => filterGroups.value.filter(group => group.value !== 'all').map(group => ({ label: group.label, clear: group.clear })))
+function chooseScope(id) { favoritesOnly.value = id === 'saved'; activeCategory.value = id === 'saved' ? 'all' : id }
 </script>
 
 <style scoped>
-.directory-toolbar-wrapper {
-  margin-bottom: 16px;
-}
-
-.directory-hero {
-  padding: 10px 0 8px;
-}
-
-/* 卷首版次行：年鉴刊头。等宽小字 + 表格数字 + 通栏细线，
-   只承载版次与真实数据，不做任何装饰 */
-.masthead-line {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: var(--space-xs) var(--space-md);
-  padding: var(--space-xs) 2px 10px;
-  border-bottom: 1px solid var(--color-border);
-  font-family: var(--font-mono);
-  font-size: var(--text-label-xs);
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--color-text-subtle);
-  font-variant-numeric: tabular-nums;
-}
-
-.masthead-line strong {
-  font-weight: 600;
-  color: var(--color-text-meta);
-}
-
-.masthead-sep {
-  color: var(--color-border-hover);
-}
-
-.hero-header-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  flex-wrap: wrap;
-}
-
-.hero-title {
-  font-size: var(--text-title-lg);
-  font-weight: 600;
-  color: var(--color-heading);
-  margin: 0;
-  letter-spacing: -0.015em;
-}
-
-.directory-stats-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 4px 10px;
-  border-radius: var(--radius-pill);
-  background: var(--color-background-soft);
-  border: 1px solid var(--color-border);
-  font-size: var(--text-label-sm);
-  color: var(--color-text-meta);
-}
-
-.directory-stats-badge .stats-dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--color-accent);
-}
-
-.directory-stats-badge .stats-sep {
-  color: var(--color-border-hover);
-  margin: 0 2px;
-}
-
-.directory-stats-badge strong {
-  color: var(--color-heading);
-  font-weight: 600;
-}
-
-/* 工具条主体 */
-.directory-toolbar {
-  background: var(--color-background);
-  border: 1px solid var(--color-border);
-  border-radius: var(--radius-lg);
-  padding: 10px 14px;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.quick-filters-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.directory-quick-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.filter-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-xs);
-  padding: 5px 12px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
-  background: var(--color-background-soft);
-  color: var(--color-text-meta);
-  font-size: var(--text-label-sm);
-  font-weight: 500;
-  cursor: pointer;
-  transition: all var(--duration-feedback) ease-out;
-}
-
-.filter-pill:hover {
-  border-color: var(--color-border-hover);
-  color: var(--color-heading);
-  background: var(--color-background-mute);
-}
-
-.filter-pill:active {
-  transform: scale(0.97);
-}
-
-.filter-pill.is-active {
-  background: var(--color-accent-bg);
-  border-color: var(--color-accent-border);
-  color: var(--color-accent);
-  font-weight: 600;
-}
-
-/* 能力标签行 */
-.capability-pills-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  flex-wrap: wrap;
-  padding-top: 10px;
-  border-top: 1px solid var(--color-border);
-}
-
-.pills-label {
-  font-size: var(--text-label-sm);
-  font-weight: 700;
-  color: var(--color-text-subtle);
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-}
-
-.pills-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-}
-
-.cap-pill {
-  padding: 4px 10px;
-  border-radius: var(--radius-md);
-  border: 1px solid transparent;
-  background: var(--color-background-soft);
-  color: var(--color-text-meta);
-  font-size: var(--text-label-sm);
-  font-weight: 500;
-  cursor: pointer;
-  transition: all var(--duration-feedback) ease-out;
-}
-
-.cap-pill:hover {
-  color: var(--color-heading);
-  background: var(--color-background-mute);
-}
-
-.cap-pill.is-active {
-  background: var(--color-accent-bg);
-  color: var(--color-accent);
-  border-color: var(--color-accent-border);
-  font-weight: 600;
-}
-
-.cap-pill.cap-pill-bot.is-active {
-  background: var(--tag-bot-bg);
-  color: var(--tag-bot-text);
-  border-color: var(--tag-bot-border);
-}
-
-/* 下拉与排序行 */
-.filter-dropdowns-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  padding-top: 10px;
-  border-top: 1px solid var(--color-border);
-}
-
-.toolbar-select-label {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  font-size: var(--text-label-sm);
-  color: var(--color-text-meta);
-}
-
-.toolbar-select-label .label-text {
-  flex-shrink: 0;
-  white-space: nowrap;
-}
-
-.toolbar-select {
-  padding: 5px 10px;
-  border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
-  background: var(--color-background-soft);
-  color: var(--color-heading);
-  font-size: var(--text-label-sm);
-  font-weight: 500;
-  outline: none;
-  cursor: pointer;
-}
-
-.toolbar-select:focus {
-  border-color: var(--color-accent);
-}
-
-.clear-filters-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-xs);
-  padding: 4px 10px;
-  border-radius: var(--radius-md);
-  border: 1px dashed var(--color-border);
-  background: transparent;
-  color: var(--color-text-subtle);
-  font-size: var(--text-label-sm);
-  cursor: pointer;
-  margin-left: auto;
-  transition: all var(--duration-feedback) ease-out;
-}
-
-.clear-filters-btn:hover {
-  color: var(--color-danger);
-  border-color: var(--color-danger);
-}
-
-@media (max-width: 768px) {
-  .directory-hero {
-    padding: 12px 0 10px;
-  }
-
-  .hero-header-row {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
-
-  .hero-title {
-    font-size: var(--text-title-md);
-    line-height: 1.3;
-  }
-
-  .directory-toolbar {
-    padding: 12px;
-    gap: 10px;
-    border-radius: var(--radius-lg);
-  }
-
-  .quick-filters-row {
-    flex-direction: column;
-    align-items: stretch;
-    gap: 8px;
-  }
-
-  .directory-quick-filters {
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 2px;
-    scrollbar-width: none;
-  }
-
-  .directory-quick-filters::-webkit-scrollbar {
-    display: none;
-  }
-
-  .filter-pill {
-    flex-shrink: 0;
-    padding: 5px 12px;
-    min-height: 36px;
-    font-size: var(--text-label-sm);
-  }
-
-  .view-mode-toggle {
-    align-self: flex-start;
-  }
-
-  .view-mode-toggle > button {
-    min-width: 40px;
-    min-height: 36px;
-  }
-
-  .capability-pills-row {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 6px;
-    padding-top: 8px;
-  }
-
-  .pills-container {
-    width: 100%;
-    overflow-x: auto;
-    flex-wrap: nowrap;
-    -webkit-overflow-scrolling: touch;
-    padding-bottom: 4px;
-    scrollbar-width: none;
-  }
-
-  .pills-container::-webkit-scrollbar {
-    display: none;
-  }
-
-  .cap-pill {
-    flex-shrink: 0;
-    padding: 4px 8px;
-    min-height: 36px;
-    font-size: var(--text-label-sm);
-  }
-
-  .filter-dropdowns-row {
-    flex-wrap: wrap;
-    gap: 8px;
-    padding-top: 8px;
-  }
-
-  .toolbar-select-label {
-    flex: 1;
-    min-width: 0;
-    font-size: var(--text-label-sm);
-  }
-
-  .toolbar-select {
-    width: 100%;
-    font-size: var(--text-caption);
-    padding: 6px 8px;
-    min-height: 36px;
-  }
-
-  .clear-filters-btn {
-    width: 100%;
-    text-align: center;
-    margin-left: 0;
-    margin-top: 4px;
-    padding: 6px;
-  }
-}
+.directory-toolbar-wrapper { margin-bottom: 16px; }
+.directory-heading, .toolbar-topline, .toolbar-actions, .scope-tabs, .modes, .filter-row, .filter-options, .select-control, .applied-filters, button { display: flex; align-items: center; }
+.directory-heading { gap: 12px; padding: 14px 0 8px; }
+h1 { margin: 0; font-size: var(--text-title-lg); font-weight: 700; letter-spacing: -0.025em; }
+.result-count, .edition, .scope-tabs span, .filter-summary { color: var(--color-text-meta); font-size: var(--text-label-sm); font-variant-numeric: tabular-nums; }
+.edition { margin-left: auto; font-family: var(--font-mono); }
+.directory-toolbar { display: flex; flex-direction: column; gap: 0; padding: 8px 12px; background: var(--color-background); border: 1px solid var(--color-border); border-radius: var(--radius-lg); }
+.toolbar-topline { justify-content: space-between; gap: 12px; }
+.toolbar-actions { gap: 8px; margin-left: auto; }
+.scope-tabs, .modes { gap: 2px; padding: 3px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-background-soft); }
+button, select { font: inherit; font-size: var(--text-caption); color: var(--color-text-body); cursor: pointer; border: 0; background: transparent; }
+button { justify-content: center; gap: 5px; min-height: 32px; padding: 0 9px; white-space: nowrap; border-radius: var(--radius-sm); }
+button:hover, button[aria-pressed=true] { color: var(--color-accent); background: var(--color-accent-bg); }
+button[aria-pressed=true] { font-weight: 600; }
+.modes button[aria-pressed=true] { color: var(--color-on-primary); background: var(--color-accent-fill); }
+.filter-row { gap: 10px; min-height: 44px; padding: 7px 0; border-top: 1px solid var(--color-border); }
+.filter-label { flex: 0 0 42px; font-size: var(--text-label-sm); font-weight: 600; color: var(--color-text-meta); }
+.filter-options { flex-wrap: wrap; gap: 5px; }
+.filter-pill { min-height: 29px; padding: 0 10px; border: 1px solid var(--color-border); background: var(--color-background-soft); }
+.filter-pill.is-bot[aria-pressed=true] { color: var(--tag-bot-text); background: var(--tag-bot-bg); border-color: var(--tag-bot-border); }
+.bottom-row { gap: 16px; }
+.select-control { gap: 7px; }
+.select-control select { min-height: 31px; padding: 0 9px; color: var(--color-heading); border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-background-soft); }
+.direction-button { min-width: 31px; border: 1px solid var(--color-border); }
+.filter-summary { margin-left: auto; }
+.applied-filters { flex-wrap: wrap; gap: 6px; padding-top: 7px; border-top: 1px solid var(--color-border); }
+.applied-filters button { min-height: 26px; color: var(--color-accent); background: var(--color-accent-bg); font-size: var(--text-label-sm); }
+.query-chip { max-width: 260px; overflow: hidden; text-overflow: ellipsis; }
+.reset-button { border: 1px solid var(--color-border); }
+@media (max-width: 1024px) { .directory-heading { padding-top: 10px; } .edition { display: none; } }
+@media (max-width: 768px) { .directory-heading { flex-wrap: wrap; gap: 4px 8px; } h1 { font-size: var(--text-title-md); } .result-count { margin-left: auto; } .toolbar-topline { align-items: stretch; flex-direction: column; gap: 7px; } .toolbar-actions { justify-content: space-between; margin-left: 0; } .scope-tabs, .modes { flex: 1; } .scope-tabs button, .modes button { flex: 1; padding-inline: 4px; } .filter-row { align-items: flex-start; } .filter-label { padding-top: 6px; } .filter-options { min-width: 0; } .bottom-row { flex-wrap: wrap; gap: 8px 12px; } .filter-summary { margin-left: 0; width: 100%; } }
 </style>

@@ -153,12 +153,18 @@ const matchesDirectSubstring = (entry, term) => {
 
 export function createDirectorySearch(items = []) {
   const source = Array.isArray(items) ? items : []
-  const enriched = source.map(enrichEntry)
-  const byOriginal = new Map(enriched.map((entry) => [entry.original, entry]))
-  const fuse = new Fuse(
-    enriched.map((entry) => entry.searchable),
-    fuseOptions
-  )
+  // Empty queries only need filtering. Defer pinyin enrichment and Fuse indexing
+  // until the first text query, then reuse them for every subsequent query.
+  let byOriginal
+  let searchableToOriginal
+  let fuse
+  const ensureIndex = () => {
+    if (fuse) return
+    const enriched = source.map(enrichEntry)
+    byOriginal = new Map(enriched.map((entry) => [entry.original, entry]))
+    searchableToOriginal = new Map(enriched.map((entry) => [entry.searchable, entry.original]))
+    fuse = new Fuse(enriched.map((entry) => entry.searchable), fuseOptions)
+  }
 
   const searchSingleTerm = (term, allowedSearchableSet, allowedOriginals) => {
     const fuseResults = fuse.search(term).filter((result) => allowedSearchableSet.has(result.item))
@@ -203,7 +209,6 @@ export function createDirectorySearch(items = []) {
     return hitMap
   }
 
-  const searchableToOriginal = new Map(enriched.map((entry) => [entry.searchable, entry.original]))
   const byOriginalForSearchable = (searchableItem) => searchableToOriginal.get(searchableItem)
 
   const search = (query = '', filters = {}) => {
@@ -219,6 +224,8 @@ export function createDirectorySearch(items = []) {
       }))
     }
 
+    if (!filteredOriginals.length) return []
+    ensureIndex()
     const allowedSearchableSet = new Set(
       filteredOriginals.map((orig) => byOriginal.get(orig)?.searchable).filter(Boolean)
     )

@@ -50,12 +50,13 @@
             type="text"
             :value="modelValue"
             @input="$emit('update:modelValue', $event.target.value)"
-            :placeholder="`搜索本页工具、能力，或回车使用 ${currentEngineConfig.label} 搜索…`"
+            :placeholder="`搜索工具或能力，回车用 ${currentEngineConfig.label} 搜索…`"
             aria-label="站内检索或外部搜索"
             class="omni-input"
             @focus="isInputFocused = true"
             @blur="isInputFocused = false"
-            @keydown.enter="handleEnterKey"
+            :aria-activedescendant="activeSuggestionId"
+            @keydown="handleInputKeydown"
             @keydown.esc="handleEscKey"
           />
           <button
@@ -74,6 +75,24 @@
         <kbd class="shortcut-badge" title="按 / 键聚焦站内搜索框">
           /
         </kbd>
+      </div>
+      <div v-if="showSuggestions" class="search-suggestions" role="listbox" aria-label="站内搜索建议">
+        <button
+          v-for="(suggestion, index) in searchSuggestions"
+          :id="suggestionId(index)"
+          :key="suggestion.key"
+          type="button"
+          role="option"
+          class="search-suggestion"
+          :class="{ 'is-active': index === activeSuggestionIndex }"
+          :aria-selected="index === activeSuggestionIndex"
+          @mousedown.prevent
+          @click="selectSuggestion(suggestion)"
+        >
+          <span class="suggestion-name">{{ suggestion.name }}</span>
+          <span class="suggestion-meta">{{ suggestion.categoryName }}</span>
+        </button>
+        <p v-if="!searchSuggestions.length" class="search-suggestions-empty">按 Enter 查看站内搜索结果</p>
       </div>
     </div>
 
@@ -227,6 +246,10 @@ const props = defineProps({
     type: Array,
     default: () => [],
   },
+  searchSuggestions: {
+    type: Array,
+    default: () => [],
+  },
   catalogLastFetchedLabel: {
     type: String,
     default: '',
@@ -237,13 +260,14 @@ const props = defineProps({
   },
 })
 
-const emit = defineEmits(['update:modelValue', 'select-category'])
+const emit = defineEmits(['update:modelValue', 'select-category', 'submit-search'])
 
 const themeStore = useThemeStore()
 const searchInputRef = ref(null)
 const isInputFocused = ref(false)
 const showEngineMenu = ref(false)
 const showMobileMenu = ref(false)
+const activeSuggestionIndex = ref(-1)
 const selectedEngine = ref(props.defaultEngine || 'duckduckgo')
 watch(() => props.defaultEngine, (value) => {
   if (value && searchEngines[value]) selectedEngine.value = value
@@ -273,6 +297,15 @@ const searchEngines = {
 }
 
 const currentEngineConfig = computed(() => searchEngines[selectedEngine.value] || searchEngines.bing)
+const showSuggestions = computed(() => isInputFocused.value && Boolean(props.modelValue.trim()))
+const suggestionId = (index) => 'nav-search-suggestion-' + index
+const activeSuggestionId = computed(() => (
+  activeSuggestionIndex.value >= 0 ? suggestionId(activeSuggestionIndex.value) : undefined
+))
+
+watch(() => props.modelValue, () => {
+  activeSuggestionIndex.value = -1
+})
 
 const toggleEngineMenu = () => {
   showEngineMenu.value = !showEngineMenu.value
@@ -290,14 +323,43 @@ const focusSearch = () => {
   }
 }
 
-const handleEnterKey = (e) => {
+const selectSuggestion = (suggestion) => {
+  emit('update:modelValue', suggestion.name)
+  activeSuggestionIndex.value = -1
+  emit('submit-search', {
+    query: suggestion.name,
+    suggestion,
+    externalUrl: currentEngineConfig.value.url + encodeURIComponent(suggestion.name),
+  })
+  searchInputRef.value?.blur()
+}
+
+const handleInputKeydown = (e) => {
   if (e.isComposing) return
+  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+    if (!showSuggestions.value || !props.searchSuggestions.length) return
+    e.preventDefault()
+    const offset = e.key === 'ArrowDown' ? 1 : -1
+    const count = props.searchSuggestions.length
+    let nextIndex = activeSuggestionIndex.value + offset
+    if (nextIndex >= count) nextIndex = -1
+    if (nextIndex < -1) nextIndex = count - 1
+    activeSuggestionIndex.value = nextIndex
+    return
+  }
+  if (e.key !== 'Enter') return
   const query = props.modelValue.trim()
   if (!query) return
-  // If user presses Enter while focused, and no local matches or wants external search
-  const engine = currentEngineConfig.value
-  const targetUrl = engine.url + encodeURIComponent(query)
-  window.open(targetUrl, '_blank')
+  e.preventDefault()
+  const suggestion = props.searchSuggestions[activeSuggestionIndex.value]
+  if (suggestion) {
+    selectSuggestion(suggestion)
+    return
+  }
+  emit('submit-search', {
+    query,
+    externalUrl: currentEngineConfig.value.url + encodeURIComponent(query),
+  })
 }
 
 const handleEscKey = () => {
@@ -383,6 +445,61 @@ defineExpose({ focusSearch })
 .search-box-wrapper {
   flex: 1;
   max-width: 680px;
+  position: relative;
+}
+
+.search-suggestions {
+  position: absolute;
+  z-index: 80;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  padding: 5px;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.search-suggestion {
+  width: 100%;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding: 9px 10px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--color-heading);
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.search-suggestion:hover,
+.search-suggestion.is-active {
+  background: var(--color-accent-bg);
+}
+
+.suggestion-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.suggestion-meta {
+  margin-left: auto;
+  color: var(--color-text-meta);
+  font-size: var(--text-label-sm);
+  white-space: nowrap;
+}
+
+.search-suggestions-empty {
+  margin: 0;
+  padding: 10px;
+  color: var(--color-text-meta);
+  font-size: var(--text-label-sm);
 }
 
 .omni-search-container {
@@ -866,5 +983,10 @@ defineExpose({ focusSearch })
   .shortcut-badge {
     display: none;
   }
+}
+.omni-header { z-index: 30; }
+@media (max-width: 768px) {
+  .omni-header { position: static; }
+  .search-box-wrapper { min-width: 0; }
 }
 </style>

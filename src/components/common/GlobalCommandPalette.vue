@@ -125,7 +125,7 @@
 </template>
 
 <script setup>
-import { computed, nextTick, onMounted, onUnmounted, reactive, ref, watch } from 'vue'
+import { computed, nextTick, onUnmounted, reactive, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import {
   mdiClockOutline,
@@ -413,6 +413,7 @@ const searchEngine = computed(() =>
 
 // 过滤与聚合
 const flatFilteredResults = computed(() => {
+  if (!isOpen.value) return []
   const q = searchQuery.value.trim()
   const filter = activeFilter.value
 
@@ -544,6 +545,8 @@ const openPalette = () => {
     activeIndex.value = 0
     return
   }
+  fetchCategories()
+  fetchRepositoryIndex()
   isOpen.value = true
   searchQuery.value = ''
   activeIndex.value = 0
@@ -556,53 +559,33 @@ const closePalette = () => {
   isOpen.value = false
 }
 
-// 快捷键全局监听 (独占 Cmd+K / Ctrl+K)
-const handleKeyDown = (e) => {
-  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-    e.preventDefault()
-    if (isAppLocked()) {
-      closePalette()
-      return
-    }
-    if (isOpen.value) {
-      closePalette()
-    } else {
-      openPalette()
-    }
-  }
-}
-
-// 锁定层可能在面板打开后出现，监听 DOM 变化立即关闭面板
+// App owns the global trigger. Observe locks only while the panel is visible;
+// pointer spotlight class changes elsewhere must not trigger whole-DOM checks.
 let lockObserver = null
-
-onMounted(() => {
-  fetchCategories()
-  fetchRepositoryIndex()
-  window.addEventListener('keydown', handleKeyDown)
-  window.addEventListener('open-command-palette', openPalette)
-
-  if (typeof MutationObserver !== 'undefined' && typeof document !== 'undefined') {
-    lockObserver = new MutationObserver(() => {
-      if (isOpen.value && isAppLocked()) closePalette()
-    })
-    lockObserver.observe(document.documentElement, {
-      attributes: true,
-      childList: true,
-      subtree: true,
-      attributeFilter: ['data-app-locked', 'data-lock-overlay', 'class'],
-    })
-  }
-})
-
-onUnmounted(() => {
-  window.removeEventListener('keydown', handleKeyDown)
-  window.removeEventListener('open-command-palette', openPalette)
+watch(isOpen, (open) => {
   lockObserver?.disconnect()
-})
+  if (!open || typeof MutationObserver === 'undefined') return
+  lockObserver = new MutationObserver(() => {
+    if (isAppLocked()) closePalette()
+  })
+  lockObserver.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ['data-app-locked'],
+  })
+  lockObserver.observe(document.body, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: ['data-lock-overlay'],
+  })
+}, { flush: 'post' })
+
+onUnmounted(() => lockObserver?.disconnect())
 
 defineExpose({
   open: openPalette,
   close: closePalette,
+  isOpen,
 })
 </script>
 

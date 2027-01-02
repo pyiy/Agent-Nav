@@ -1,7 +1,8 @@
-import { ref } from 'vue'
+import { ref, shallowRef } from 'vue'
 import { mockData } from '../mock/navigation_data.js'
 
-const categories = ref([])
+// Navigation data is a read-only snapshot; /admin edits an independent copy.
+const categories = shallowRef([])
 const title = ref('')
 const icpNumber = ref('')
 const defaultSearchEngine = ref('bing')

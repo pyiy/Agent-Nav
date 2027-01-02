@@ -1,9 +1,8 @@
 <template>
   <article
     class="site-card nav-card-shell"
-    :data-card-spotlight="viewMode === 'list' ? null : ''"
+    data-card-spotlight=""
     :class="{
-      'is-list-view': viewMode === 'list',
       'is-pinned': isPinned,
       'is-in-compare': isCompareSelected,
       'is-featured': isFeatured,
@@ -19,7 +18,6 @@
       @keydown.enter="$emit('open-details', site, category)"
       @keydown.space.prevent="$emit('open-details', site, category)"
     >
-      <span v-if="entryNumber" class="site-index" aria-hidden="true">{{ entryNumber }}</span>
 
       <div class="site-icon-wrapper">
         <img
@@ -38,7 +36,7 @@
         <div class="site-header-line">
           <div class="site-title-wrapper">
             <h3 class="site-name">
-              <template v-for="(seg, idx) in getNameSegments()" :key="idx">
+              <template v-for="(seg, idx) in nameSegments" :key="idx">
                 <mark v-if="seg.match" class="search-mark">{{ seg.text }}</mark>
                 <template v-else>{{ seg.text }}</template>
               </template>
@@ -49,18 +47,18 @@
             </span>
             <span v-if="site.tag" class="site-tag-badge" :class="'tag-' + site.tag.toLowerCase()">{{ site.tag }}</span>
           </div>
-          <span v-if="showCategoryBadge" class="site-category-badge">{{ category.name }}</span>
+
         </div>
 
         <p class="site-description">
-          <template v-for="(seg, idx) in getDescSegments()" :key="idx">
+          <template v-for="(seg, idx) in descSegments" :key="idx">
             <mark v-if="seg.match" class="search-mark">{{ seg.text }}</mark>
             <template v-else>{{ seg.text }}</template>
           </template>
         </p>
 
         <!-- 核心特性亮点 (Feature Highlight Snippet) -->
-        <div v-if="featureHighlight" class="site-feature-preview">
+        <div v-if="featureHighlight && !searchMatchLabel" class="site-feature-preview">
           <MdiIcon :path="mdiStarFourPoints" :size="12" class="feature-spark" />
           <span class="feature-text">{{ featureHighlight }}</span>
         </div>
@@ -72,12 +70,10 @@
         </p>
 
         <!-- 平台支持 -->
-        <PlatformSupport
-          v-if="platforms.length"
-          class="site-platforms"
-          :platforms="platforms"
-          compact
-        />
+        <div class="site-platforms">
+          <PlatformSupport v-if="platforms.length" :platforms="platforms" compact />
+          <span v-if="showCategoryBadge" class="site-category-badge">{{ category.name }}</span>
+        </div>
       </div>
     </div>
 
@@ -95,6 +91,9 @@
         <MdiIcon :path="mdiOpenInNew" :size="12" />
       </a>
 
+      <span v-if="Number.isFinite(catalogInfo?.stars)" class="stars" :title="'GitHub Stars · ' + catalogInfo.stars">
+        {{ formatStars(catalogInfo.stars) }}
+      </span>
       <!-- 更新徽标：有仓库数据显示日期；无仓库数据用「未关联」占位，保持 footer 三栏对齐 -->
       <div
         class="site-update-badge"
@@ -110,6 +109,7 @@
         <button
           type="button"
           class="pin-btn"
+          :aria-pressed="isPinned"
           :class="{ 'is-pinned': isPinned }"
           :title="isPinned ? '取消置顶收藏' : '置顶收藏到常用'"
           :aria-label="isPinned ? '取消置顶收藏' : '置顶收藏到常用'"
@@ -122,6 +122,7 @@
         <button
           type="button"
           class="compare-btn"
+          :aria-pressed="isCompareSelected"
           :class="{ 'is-selected': isCompareSelected }"
           :title="isCompareSelected ? '从对比中移除' : '加入多工具对比'"
           :aria-label="isCompareSelected ? '从对比中移除' : '加入多工具对比'"
@@ -140,7 +141,7 @@ import { computed } from 'vue'
 import { mdiStar, mdiStarOutline, mdiStarFourPoints, mdiUpdate, mdiTarget, mdiOpenInNew, mdiCompare } from '@mdi/js'
 import MdiIcon from '@/components/common/MdiIcon.vue'
 import PlatformSupport from '@/components/PlatformSupport.vue'
-import { getSitePlatforms, getSiteShortDescription } from '@/utils/catalogHelpers.js'
+import { getSitePlatforms, getSiteShortDescription, formatStars } from '@/utils/catalogHelpers.js'
 import { formatIsoDate } from '@/utils/formatDate.js'
 
 const props = defineProps({
@@ -148,17 +149,10 @@ const props = defineProps({
     type: Object,
     required: true,
   },
-  entryIndex: {
-    type: Number,
-    default: null,
-  },
+  merged: Boolean,
   category: {
     type: Object,
     default: () => ({}),
-  },
-  viewMode: {
-    type: String,
-    default: 'grid',
   },
   isPinned: {
     type: Boolean,
@@ -190,20 +184,12 @@ defineEmits(['open-details', 'toggle-pin', 'toggle-compare'])
 
 const productKey = computed(() => `${props.category?.id || 'cat'}:${props.site?.id || 'site'}`)
 
-// 目录行左端的等宽序号，只在列表视图渲染；网格视图不占位
-const entryNumber = computed(() => {
-  const index = Number(props.entryIndex)
-  if (props.viewMode !== 'list') return ''
-  if (!Number.isInteger(index) || index < 0) return ''
-  return String(index).padStart(2, '0')
-})
-
 const isFeatured = computed(() => {
   return props.category?.id === 'featured-agents' || props.site?.featured === true || props.site?.tag === 'Featured'
 })
 
 const showCategoryBadge = computed(() => {
-  return Boolean(props.category?.name && (props.searchQuery.trim() || props.viewMode === 'list'))
+  return Boolean(props.category?.name && (props.searchQuery.trim() || props.merged))
 })
 
 const featureHighlight = computed(() => {
@@ -260,8 +246,8 @@ const splitHighlight = (text = '') => {
   return res
 }
 
-const getNameSegments = () => splitHighlight(props.site.name)
-const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site, props.catalogInfo, '暂无详细介绍'))
+const nameSegments = computed(() => splitHighlight(props.site.name))
+const descSegments = computed(() => splitHighlight(getSiteShortDescription(props.site, props.catalogInfo, '暂无详细介绍')))
 </script>
 
 <style scoped>
@@ -305,7 +291,7 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 }
 
 .site-card-body {
-  padding: var(--space-md) var(--space-md) var(--space-sm);
+  padding: var(--space-md);
   cursor: pointer;
   outline: none;
   display: flex;
@@ -417,8 +403,11 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
 }
 
 .site-category-badge {
-  font-size: var(--text-label-xs);
-  padding: var(--space-xs) var(--space-sm);
+  font-size: var(--text-label-sm);
+  padding: 0 5px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
   border-radius: var(--radius-sm);
   background: var(--color-background-mute);
   color: var(--color-text-meta);
@@ -481,9 +470,8 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   width: fit-content;
 }
 
-.site-platforms {
-  margin-top: var(--space-xs);
-}
+.site-platforms { display: flex; align-items: center; justify-content: space-between; min-height: 21px; margin-top: auto; gap: 4px; }
+.site-platforms :deep(.platform-support) { gap: 3px; }
 
 .search-mark {
   background: var(--color-mark-bg);
@@ -497,9 +485,10 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: var(--space-xs) var(--space-md) var(--space-sm);
-  background: transparent;
-  gap: var(--space-sm);
+  padding: 6px 12px;
+  border-top: 1px solid var(--color-border);
+  margin-top: auto;
+  gap: 4px;
   font-size: var(--text-label-sm);
 }
 
@@ -584,109 +573,17 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
   color: var(--color-accent);
 }
 
-/* 列表模式：年鉴式目录行 —— 去掉卡片外框，靠列对齐与行分隔线组织 */
-.site-card.is-list-view {
-  flex-direction: row;
-  align-items: center;
-  background: transparent;
-  border: 0;
-  border-bottom: 1px solid var(--color-border);
-  border-radius: 0;
-}
+.stars { color: var(--color-text-body); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.site-card { container-type: inline-size; min-width: 0; min-height: 214px; }
 
-.site-card.is-list-view:hover {
-  background: var(--color-background-soft);
-  box-shadow: none;
-}
 
-/* 旗舰卡片的顶部渐变线是卡片语言，目录行里由行分隔线承担同样的职责，不重复 */
-.site-card.is-list-view.is-featured::before {
-  display: none;
+.footer-actions-group { gap: 0; }
+.site-update-badge { white-space: nowrap; }
+@container (max-width: 360px) {
+  .compare-btn-text { display: none; }
+  .pin-btn, .compare-btn { padding-inline: 6px; }
+  .site-card-footer { padding-inline: 10px; }
 }
-
-.site-card.is-list-view .site-card-body {
-  display: flex;
-  align-items: center;
-  gap: var(--space-md);
-  padding: var(--space-sm) var(--space-md);
-  flex: 1;
-  min-width: 0;
-}
-
-.site-card.is-list-view .site-index {
-  flex: none;
-  width: 28px;
-  font-family: var(--font-mono);
-  font-size: var(--text-label-sm);
-  line-height: 1;
-  color: var(--color-text-subtle);
-  font-variant-numeric: tabular-nums;
-  text-align: right;
-}
-
-/* 名称列固定宽度，描述列填充剩余空间，形成目录行的两栏对齐 */
-.site-card.is-list-view .site-info {
-  flex: 1;
-  min-width: 0;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  gap: var(--space-lg);
-}
-
-.site-card.is-list-view .site-header-line {
-  flex: 0 0 220px;
-  min-width: 0;
-}
-
-/* 章节头已经说明了分类，行内不再重复分类徽标，把宽度让给名称 */
-.site-card.is-list-view .site-category-badge {
-  display: none;
-}
-
-/* 「旗舰」章节里的每一行都是旗舰，行内徽标与章节语义重复，目录行里隐藏 */
-.site-card.is-list-view.is-featured .site-featured-badge {
-  display: none;
-}
-
-/* 目录行里描述单行省略，不用 -webkit-box + line-clamp */
-.site-card.is-list-view .site-description {
-  flex: 1 1 auto;
-  min-width: 0;
-  margin: 0;
-  display: block;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-/* 目录行只保留识别所需的三项，细节留给详情页 */
-.site-card.is-list-view .site-feature-preview,
-.site-card.is-list-view .site-search-match,
-.site-card.is-list-view .site-platforms {
-  display: none;
-}
-
-.site-card.is-list-view .site-icon-wrapper {
-  width: 28px;
-  height: 28px;
-  min-width: 28px;
-  border-radius: var(--radius-sm);
-}
-
-.site-card.is-list-view .site-icon {
-  width: 20px;
-  height: 20px;
-}
-
-.site-card.is-list-view .site-card-footer {
-  border-top: none;
-  border-left: 1px solid var(--color-border);
-  background: transparent;
-  padding: var(--space-xs) var(--space-md);
-  flex-shrink: 0;
-}
-
 @media (max-width: 640px) {
   .site-card-body {
     padding: var(--space-md) var(--space-md) var(--space-sm);
@@ -715,24 +612,5 @@ const getDescSegments = () => splitHighlight(getSiteShortDescription(props.site,
     font-size: var(--text-label-sm);
   }
 
-  .site-card.is-list-view {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .site-card.is-list-view .site-info {
-    flex-direction: column;
-    align-items: stretch;
-    gap: var(--space-xs);
-  }
-
-  .site-card.is-list-view .site-header-line {
-    flex: 0 0 auto;
-  }
-
-  .site-card.is-list-view .site-card-footer {
-    border-left: none;
-    border-top: 1px solid var(--color-border);
-  }
 }
 </style>
